@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Toni's Landscaping &amp; Fencing Services | Katy &amp; Houston, TX</title>
+<meta name="description" content="Toni's Landscaping &amp; Fencing Services: new grass install, mulching, new flower beds, wood fence, tree service, French drains, sprinkler repairs. Free estimates. (713) 517-5037.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0e0f0d; --ink-2:#1a1c18; --green:#2fa33a; --green-deep:#1d7a2a; --green-pale:#ecf7e8;
+    --yellow:#f4e01c; --yellow-soft:#fffbd6; --red:#c9262c; --line:#e5e7e1; --text:#1f221d; --muted:#5f665b; --wrap:1200px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:16.5px/1.6 "DM Sans",system-ui,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  h1,h2,h3,.disp{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;line-height:.98;letter-spacing:-.025em;color:var(--ink)}
+  .kick{display:inline-block;font:700 12.5px/1 "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--green-deep)}
+
+  header{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff}
+  header .wrap{display:flex;align-items:center;gap:26px;min-height:74px;position:relative}
+  .mark{text-decoration:none;line-height:1;display:flex;align-items:center;gap:12px}
+  .mark b{font:800 31px/1 "Bricolage Grotesque",sans-serif;color:var(--yellow);letter-spacing:-.01em}
+  .mark span{font:700 10.5px/1.25 "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#d8e8d3;border-left:2px solid var(--green);padding-left:11px}
+  nav{display:flex;gap:2px;margin-left:auto}
+  nav a{color:#e8ebe5;text-decoration:none;font:500 15px/1 "DM Sans",sans-serif;padding:11px 13px;border-radius:999px}
+  nav a:hover{background:rgba(255,255,255,.1)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:#fff;text-decoration:none;font:700 16px/1 "DM Sans",sans-serif;padding:15px 22px;border-radius:999px;border:0;cursor:pointer;white-space:nowrap;transition:background .15s,transform .15s}
+  .btn:hover{background:var(--green-deep)}
+  .btn svg{width:17px;height:17px}
+  .btn.y{background:var(--yellow);color:var(--ink)}
+  .btn.y:hover{background:#fff}
+  .btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+  .btn.o:hover{background:var(--ink);color:#fff}
+  .menu{display:none;margin-left:auto;background:none;border:1px solid rgba(255,255,255,.25);border-radius:10px;width:46px;height:42px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+  .menu i{display:block;width:20px;height:2px;background:#fff}
+
+  /* hero */
+  .hero{background:var(--ink);color:#fff;overflow:hidden}
+  .hero .top{display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:end;padding-top:56px;padding-bottom:40px}
+  .hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+  .hero .chips span{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:500;color:#e6eadf}
+  .hero .chips span b{color:var(--yellow);font-weight:700}
+  .hero h1{color:#fff;font-size:clamp(46px,7vw,98px)}
+  .hero h1 .t{color:var(--yellow);display:block}
+  .hero h1 .g{color:var(--green)}
+  .hero .side p{color:#c9cfc4;font-size:17.5px;margin-bottom:22px}
+  .hero .ctas{display:flex;flex-direction:column;gap:10px}
+  .hero .ctas .btn.o{color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+  .hero .ctas .btn.o:hover{background:#fff;color:var(--ink)}
+  .rating{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:14.5px;color:#c9cfc4}
+  .stars{color:var(--yellow);letter-spacing:2px}
+  .rating b{color:#fff}
+  .truck{position:relative}
+  .truck img{width:100%;aspect-ratio:16/6.2;object-fit:cover;object-position:center 30%}
+  .truck::after{content:"";position:absolute;left:0;right:0;top:0;height:90px;background:linear-gradient(var(--ink),transparent)}
+
+  /* services */
+  .svc{background:var(--green);color:#fff;position:relative}
+  .svc .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;padding-top:88px;padding-bottom:88px;align-items:start}
+  .svc .kick{color:var(--yellow)}
+  .svc h2{color:#fff;font-size:clamp(36px,4.6vw,58px);margin:14px 0 20px}
+  .svc p{color:#e5f5e2;font-size:17px;max-width:420px}
+  .free{display:inline-flex;align-items:center;gap:12px;margin-top:28px;background:var(--yellow);color:var(--ink);border-radius:14px;padding:16px 20px;font:800 24px/1 "Bricolage Grotesque",sans-serif;transform:rotate(-2deg);box-shadow:6px 6px 0 var(--ink)}
+  .list{list-style:none;counter-reset:s;border-top:2px solid rgba(255,255,255,.35)}
+  .list li{counter-increment:s;display:flex;align-items:center;gap:22px;padding:17px 0;border-bottom:2px solid rgba(255,255,255,.35);font:800 clamp(24px,2.8vw,34px)/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
+  .list li::before{content:counter(s,decimal-leading-zero);font:700 14px/1 "DM Sans",sans-serif;letter-spacing:.06em;color:var(--ink);background:var(--yellow);border-radius:999px;padding:7px 10px;flex:none}
+  .list li.more{font-size:18px;color:#e5f5e2;font-weight:700}
+  .list li.more::before{content:"+"}
+
+  /* work */
+  .work .wrap{padding-top:92px;padding-bottom:92px}
+  .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
+  .head h2{font-size:clamp(36px,4.6vw,58px);margin-top:14px}
+  .head p{color:var(--muted);max-width:420px}
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:12px}
+  .gal figure{position:relative;border-radius:16px;overflow:hidden;background:#ddd}
+  .gal img{width:100%;height:100%;object-fit:cover}
+  .gal .t{grid-row:span 2}
+  .gal .w{grid-column:span 2}
+  .gal .big{grid-column:span 2;grid-row:span 2}
+  .gal figcaption{position:absolute;left:12px;bottom:12px;background:var(--yellow);color:var(--ink);font:700 13.5px/1 "DM Sans",sans-serif;padding:8px 12px;border-radius:999px}
+
+  /* about */
+  .about{background:var(--green-pale)}
+  .about .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;padding-top:92px;padding-bottom:92px;align-items:center}
+  .about blockquote{font:700 clamp(22px,2.5vw,30px)/1.32 "Bricolage Grotesque",sans-serif;letter-spacing:-.015em;color:var(--ink);margin-top:18px}
+  .about blockquote::before{content:"“";display:block;font-size:80px;line-height:.6;color:var(--green);margin-bottom:6px}
+  .facts{list-style:none;display:grid;gap:10px}
+  .facts li{display:flex;align-items:center;gap:14px;background:#fff;border-radius:14px;padding:16px 18px;font-weight:700;color:var(--ink)}
+  .facts .ic{width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--yellow);display:grid;place-items:center;flex:none}
+  .facts .ic svg{width:19px;height:19px}
+  .facts small{display:block;font-weight:500;color:var(--muted);font-size:14px}
+
+  /* contact */
+  .contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;padding-top:92px;padding-bottom:92px;align-items:start}
+  .contact h2{font-size:clamp(36px,4.6vw,58px);margin:14px 0 18px}
+  .contact .sub{color:var(--muted)}
+  .cards{display:grid;gap:12px;margin-top:28px}
+  .cards a,.cards div{display:flex;align-items:center;gap:16px;text-decoration:none;border:1.5px solid var(--line);border-radius:16px;padding:18px 20px}
+  .cards a:hover{border-color:var(--ink)}
+  .cards .ic{width:46px;height:46px;border-radius:12px;background:var(--yellow);display:grid;place-items:center;flex:none}
+  .cards .ic svg{width:21px;height:21px}
+  .cards small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .cards b{font:800 20px/1.2 "Bricolage Grotesque",sans-serif;color:var(--ink);word-break:break-word}
+  .cards b.em{font-size:16.5px;letter-spacing:-.01em}
+  .areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .areas span{background:var(--green-pale);color:var(--green-deep);border-radius:999px;padding:5px 12px;font-weight:700;font-size:14px}
+  form{background:var(--ink);color:#e6eadf;border-radius:22px;padding:36px}
+  form h3{color:#fff;font-size:34px;margin-bottom:6px}
+  form .note{color:var(--yellow);font-weight:700;margin-bottom:22px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-size:13.5px;font-weight:700;margin-bottom:7px;color:#fff}
+  label i{color:var(--yellow);font-style:normal}
+  input,select,textarea{width:100%;font:inherit;font-size:15.5px;border:1px solid #3a3e36;border-radius:12px;padding:12px 13px;margin-bottom:16px;background:#1d201b;color:#fff}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--yellow);outline-offset:-1px}
+  textarea{min-height:110px;resize:vertical}
+  form .btn{width:100%;padding:17px}
+  .sent{display:none;margin-top:14px;text-align:center;font-weight:700;color:var(--yellow)}
+
+  footer{background:var(--ink);color:#9aa294;font-size:14.5px;border-top:6px solid var(--green)}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px}
+  footer a{color:#e8ebe5;text-decoration:none}
+
+  .mobile-call{display:none}
+
+  @media (max-width:1060px){
+    nav{display:none}
+    .menu{display:flex;margin-left:12px}
+    header .btn{margin-left:auto}
+    header.open nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--ink-2);padding:8px 16px 16px;border-top:1px solid rgba(255,255,255,.08);box-shadow:0 20px 30px -12px rgba(0,0,0,.5)}
+    header.open nav a{border-radius:0;padding:15px 8px;border-bottom:1px solid rgba(255,255,255,.08)}
+  }
+  @media (max-width:980px){
+    .hero .top,.svc .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr;gap:40px}
+    .hero .ctas{flex-direction:row;flex-wrap:wrap}
+    .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:210px}
+    .gal .big{grid-column:span 2}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    header .wrap{min-height:66px;gap:12px}
+    .mark b{font-size:26px}
+    .mark span{font-size:9.5px;letter-spacing:.1em}
+    header .btn{display:none}
+    .menu{margin-left:auto}
+    .hero .top{padding-top:40px}
+    .hero .ctas .btn{flex:1 1 100%}
+    .truck img{aspect-ratio:16/10;object-position:center 25%}
+    .list li{gap:14px;padding:14px 0}
+    .gal{grid-auto-rows:150px;gap:8px}
+    .gal .w{grid-column:span 2}
+    .row{grid-template-columns:1fr}
+    form{padding:24px}
+    body{padding-bottom:62px}
+    .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;border-radius:0;padding:19px;font-size:18px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top"><b>TONI'S</b><span>Landscaping &amp;<br>Fencing Services</span></a>
+    <nav onclick="if(event.target.tagName==='A')this.closest('header').classList.remove('open')">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:7135175037"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>(713) 517-5037</a>
+    <button class="menu" aria-label="Menu" onclick="this.closest('header').classList.toggle('open')"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap top">
+    <div>
+      <div class="chips"><span><b>Available 24/7</b></span><span>Free Estimates</span><span>Se habla español</span></div>
+      <h1><span class="t">Toni's</span>Landscaping <span class="g">&amp;</span> Fencing Services</h1>
+    </div>
+    <div class="side">
+      <p>We offer a variety of lawn care and landscaping services that are customizable to each individual property.</p>
+      <div class="ctas">
+        <a class="btn y" href="tel:7135175037"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call (713) 517-5037</a>
+        <a class="btn o" href="#contact">Get your free estimate</a>
+      </div>
+      <div class="rating"><span class="stars">★★★★★</span><span><b>4.9 on Angi / HomeAdvisor</b> · 102 reviews</span></div>
+    </div>
+  </div>
+  <div class="truck"><img src="img/truck.jpg" alt="Toni's Landscaping &amp; Fencing Services truck and dump trailer"></div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div>
+      <div class="kick">Services</div>
+      <h2>Grass install, mulching, flower beds, wood fence &amp; more</h2>
+      <p>We pride ourselves on the quality of our work as well as our commitment to outstanding results.</p>
+      <div class="free">Free Estimates</div>
+    </div>
+    <ul class="list">
+      <li>New Grass Install</li>
+      <li>Mulching</li>
+      <li>New Flower Beds</li>
+      <li>Wood Fence</li>
+      <li>Tree Service</li>
+      <li>French Drains</li>
+      <li>Sprinkler Repairs</li>
+      <li class="more">&amp; More</li>
+    </ul>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kick">Our Work</div>
+        <h2>Customizable to each individual property</h2>
+      </div>
+    </div>
+    <div class="gal">
+      <figure class="big"><img src="img/beds-curve.jpg" alt="Curved flower bed with stone border in front of a new home"><figcaption>New Flower Beds</figcaption></figure>
+      <figure class="t"><img src="img/beds-walk.jpg" alt="Raised flower beds with white stone edging along a front walk"></figure>
+      <figure class="t"><img src="img/drain.jpg" alt="French drain trench with black drain pipe along a house"><figcaption>French Drains</figcaption></figure>
+      <figure class="t"><img src="img/fence.jpg" alt="New wood privacy fence under a blue sky"><figcaption>Wood Fence</figcaption></figure>
+      <figure class="t"><img src="img/grass.jpg" alt="Freshly installed grass in a fenced backyard"><figcaption>New Grass Install</figcaption></figure>
+      <figure class="t"><img src="img/mulch.jpg" alt="Black mulch bed with stone border beside a brick house"><figcaption>Mulching</figcaption></figure>
+      <figure class="t"><img src="img/stones.jpg" alt="Side-yard path of square pavers set in blue gravel"></figure>
+      <figure class="w"><img src="img/palms.jpg" alt="Palms in a new mulch bed with stone edging along a fence"></figure>
+      <figure class="w"><img src="img/patio.jpg" alt="Red paver patio beside a brick home"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <div class="kick">About Us</div>
+      <blockquote>We are a locally owned and operated company that values honesty and integrity in all aspects of our business. We look forward to building lasting relationships with our clients and guarantee your satisfaction!</blockquote>
+    </div>
+    <ul class="facts">
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div>Available 24/7<small>Emergency services offered</small></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 11 12 4l9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></span><div>Locally owned and operated<small>9 years of experience</small></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 5h16v11H8l-4 4z"/></svg></span><div>Se habla español</div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg></span><div>Free Estimates</div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="kick">Contact</div>
+      <h2>Free Estimates</h2>
+      <p class="sub">Available 24/7.</p>
+      <div class="cards">
+        <a href="tel:7135175037"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span><span><small>Phone</small><b>(713) 517-5037</b></span></a>
+        <a href="mailto:tonislandscapingandfencing@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><b class="em">tonislandscapingandfencing@gmail.com</b></span></a>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Service area</small><span class="areas"><span>Katy, TX</span><span>Houston, TX</span></span></span></div>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.sent').style.display='block';this.querySelector('button').disabled=true">
+      <h3>Get your free estimate</h3>
+      <p class="note">Se habla español</p>
+      <div class="row">
+        <div><label for="n">Name <i>*</i></label><input id="n" required autocomplete="name"></div>
+        <div><label for="p">Phone <i>*</i></label><input id="p" type="tel" required autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div>
+        <div><label for="s">Service</label>
+          <select id="s"><option>New Grass Install</option><option>Mulching</option><option>New Flower Beds</option><option>Wood Fence</option><option>Tree Service</option><option>French Drains</option><option>Sprinkler Repairs</option><option>Other</option></select></div>
+      </div>
+      <label for="m">Project details</label>
+      <textarea id="m"></textarea>
+      <button class="btn y" type="submit">Send message</button>
+      <p class="sent">Thanks! We'll get back to you shortly.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="mark" href="#top"><b>TONI'S</b><span>Landscaping &amp;<br>Fencing Services</span></a>
+    <div><a href="tel:7135175037">(713) 517-5037</a> · <a href="mailto:tonislandscapingandfencing@gmail.com">tonislandscapingandfencing@gmail.com</a></div>
+    <div>© 2026 Toni's Landscaping &amp; Fencing Services</div>
+  </div>
+</footer>
+
+<a class="btn y mobile-call" href="tel:7135175037">Call (713) 517-5037</a>
+
+</body>
+</html>
