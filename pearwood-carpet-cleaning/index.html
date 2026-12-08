@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pearwood Carpet Cleaning - Serving Pearland and Friendswood</title>
+<meta name="description" content="Pearwood Carpet Cleaning is a family owned business that very proudly serves the Pearland and Friendswood area. Call 832.350.0494.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --walnut:#3a2414; --walnut-2:#563620; --wood:#8b4a1e; --wood-hi:#a65a26;
+    --pear:#a9c83a; --pear-deep:#5f7d1c; --pear-soft:#f1f6df; --pear-pale:#f8fbef;
+    --sky:#2f6fb8; --line:#e4e6da; --text:#2d2a26; --muted:#6c675f; --wrap:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:16.5px/1.65 "Nunito Sans",system-ui,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  h1,h2,h3,.disp{font-family:Outfit,system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.015em;color:var(--walnut)}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font:700 12.5px/1 Outfit,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--pear-deep)}
+  .kicker::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--pear)}
+
+  /* top row */
+  .top{background:var(--walnut);color:#d9cbbd;font-size:13.5px}
+  .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px;flex-wrap:wrap}
+  .top b{color:#fff;font-weight:700}
+  .top .sep{color:var(--pear);margin:0 9px}
+  .top a{text-decoration:none}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 0 var(--line)}
+  .brandrow{display:flex;align-items:center;gap:20px;min-height:78px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand svg{width:38px;height:46px;flex:none}
+  .brand .wm{line-height:1}
+  .brand b{display:block;font:800 30px/1 Outfit,sans-serif;letter-spacing:-.02em;color:var(--pear-deep)}
+  .brand b span{color:var(--wood)}
+  .brand small{display:block;font:600 11.5px/1 Outfit,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--walnut-2);margin-top:6px}
+  .hcall{margin-left:auto;display:flex;align-items:center;gap:14px;text-decoration:none}
+  .hcall .lbl{font-size:12.5px;line-height:1.25;color:var(--muted);text-align:right}
+  .hcall .lbl b{display:block;color:var(--walnut);font:700 21px/1.1 Outfit,sans-serif;letter-spacing:.01em}
+  .hcall .ico{width:46px;height:46px;border-radius:50%;background:var(--pear);display:grid;place-items:center;color:var(--walnut)}
+  .hcall .ico svg{width:20px;height:20px}
+  nav{border-top:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between}
+  nav a{color:var(--walnut-2);text-decoration:none;font:600 14px/1 Outfit,sans-serif;letter-spacing:.01em;padding:15px 2px;white-space:nowrap;border-bottom:3px solid transparent}
+  nav a:hover{color:var(--wood)}
+  nav a.on{color:var(--walnut);border-bottom-color:var(--pear)}
+  .menu{display:none;margin-left:6px;background:none;border:1px solid var(--line);border-radius:10px;width:46px;height:44px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+  .menu i{display:block;width:20px;height:2px;background:var(--walnut)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--wood);color:#fff;text-decoration:none;font:600 16px/1 Outfit,sans-serif;letter-spacing:.01em;padding:16px 24px;border-radius:12px;border:0;cursor:pointer;white-space:nowrap;transition:background .15s}
+  .btn:hover{background:var(--wood-hi)}
+  .btn svg{width:17px;height:17px}
+  .btn.soft{background:#fff;color:var(--walnut);box-shadow:inset 0 0 0 1.5px #d4d8c4}
+  .btn.soft:hover{box-shadow:inset 0 0 0 1.5px var(--walnut)}
+
+  /* hero */
+  .hero{position:relative;background:
+      radial-gradient(900px 380px at 50% 0,rgba(169,200,58,.22),transparent 70%),
+      radial-gradient(circle at 1px 1px,rgba(58,36,20,.07) 1px,transparent 1.4px) 0 0/9px 9px,
+      var(--pear-pale);border-bottom:1px solid var(--line);text-align:center}
+  .hero .wrap{padding-top:78px;padding-bottom:70px;max-width:980px}
+  .hero .fam{font:500 17px/1.4 Outfit,sans-serif;color:var(--walnut-2)}
+  .hero h1{font-size:clamp(40px,5.6vw,68px);margin:18px auto 22px;max-width:900px}
+  .hero h1 em{font-style:normal;color:var(--pear-deep);background:linear-gradient(transparent 72%,rgba(169,200,58,.45) 72%)}
+  .hero .lede{font-size:18.5px;color:#4c463f;max-width:720px;margin:0 auto}
+  .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+  .rating{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-size:14.5px;color:var(--muted)}
+  .stars{color:#e3a823;letter-spacing:2px;font-size:16px}
+  .rating b{color:var(--walnut)}
+
+  .facts{background:var(--walnut);color:#e6d9cb}
+  .facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+  .facts li{padding:30px 22px;border-left:1px solid rgba(255,255,255,.1)}
+  .facts li:last-child{border-right:1px solid rgba(255,255,255,.1)}
+  .facts strong{display:block;font:800 40px/1 Outfit,sans-serif;color:var(--pear);letter-spacing:-.02em;margin-bottom:10px}
+  .facts span{font-size:14.5px;line-height:1.45;display:block}
+
+  /* services */
+  .services .wrap{padding-top:90px;padding-bottom:90px}
+  .head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+  .head h2{font-size:clamp(32px,4vw,46px);margin-top:14px}
+  .head p{color:var(--muted);font-size:17px}
+  .cards{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+  .card{grid-column:span 2;border:1px solid var(--line);border-radius:18px;padding:28px 26px 26px;background:#fff;position:relative}
+  .card:nth-child(n+4){grid-column:span 3}
+  .card .n{font:700 13px/1 Outfit,sans-serif;color:var(--wood);letter-spacing:.1em}
+  .card h3{font-size:24px;margin:12px 0 10px}
+  .card p{color:#544e47;font-size:15.5px}
+  .card .tag{display:inline-block;margin-top:14px;font:600 13px/1 Outfit,sans-serif;color:var(--pear-deep);background:var(--pear-soft);padding:8px 11px;border-radius:999px}
+  .card.wide{grid-column:span 6;display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--pear-soft);border-color:#dde8bd}
+  .card.wide h3{margin:0}
+  .card.wide ul{list-style:none;display:flex;gap:10px;flex-wrap:wrap}
+  .card.wide li{background:#fff;border-radius:999px;padding:8px 14px;font:600 14px/1 Outfit,sans-serif;color:var(--walnut)}
+
+  /* steam */
+  .steam{background:linear-gradient(180deg,#2c1b0f,var(--walnut));color:#e3d6c8;overflow:hidden}
+  .steam .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center;padding-top:96px;padding-bottom:96px}
+  .gauge{position:relative;width:min(400px,100%);aspect-ratio:1;margin:0 auto}
+  .gauge svg{width:100%;height:100%}
+  .gauge .read{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .gauge .read b{font:800 clamp(64px,9vw,104px)/1 Outfit,sans-serif;color:#fff;letter-spacing:-.04em}
+  .gauge .read b sup{font-size:.42em;vertical-align:.95em;color:var(--pear)}
+  .gauge .read span{font:600 13px/1.3 Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#bfae9b;margin-top:8px}
+  .steam .kicker{color:var(--pear)}
+  .steam h2{color:#fff;font-size:clamp(32px,4vw,46px);margin:14px 0 18px}
+  .steam .intro{font-size:17px;color:#d7c8b8}
+  .qa{margin-top:28px;display:grid;gap:14px}
+  .qa div{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:22px 24px}
+  .qa h3{color:#fff;font-size:20px;margin-bottom:8px;display:flex;gap:10px;align-items:baseline}
+  .qa h3::before{content:"Q";font-size:14px;color:var(--walnut);background:var(--pear);border-radius:6px;padding:3px 7px;flex:none}
+  .qa p{font-size:15.5px;color:#cdbdab}
+
+  /* why */
+  .why .wrap{padding-top:90px;padding-bottom:40px}
+  .why .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .why article{background:var(--pear-pale);border-radius:18px;padding:28px;border:1px solid #e6ecd2}
+  .why article h3{font-size:20px;margin-bottom:10px;line-height:1.2}
+  .why article p{font-size:15.5px;color:#544e47}
+  .quote{margin:40px 0 0;padding:34px 38px;border-radius:20px;background:#fff;border:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+  .quote .mark{width:64px;height:64px;border-radius:16px;background:var(--pear);display:grid;place-items:center;color:var(--walnut)}
+  .quote .mark svg{width:32px;height:32px}
+  .quote p{font:500 clamp(19px,2.1vw,23px)/1.45 Outfit,sans-serif;color:var(--walnut);letter-spacing:-.005em}
+
+  /* community + area */
+  .area .wrap{padding-top:50px;padding-bottom:90px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+  .panel{border-radius:20px;padding:34px}
+  .panel h2{font-size:clamp(26px,3vw,32px);margin:14px 0 18px}
+  .towns{background:var(--pear-soft)}
+  .chips{list-style:none;display:flex;flex-wrap:wrap;gap:9px}
+  .chips li{display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:9px 15px;font:600 14.5px/1 Outfit,sans-serif;color:var(--walnut)}
+  .chips li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pear)}
+  .chips li.all{background:var(--walnut);color:#fff}
+  .chips li.all::before{background:var(--pear)}
+  .members{border:1px solid var(--line)}
+  .members ul{list-style:none}
+  .members li{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-weight:600;color:var(--walnut)}
+  .members li:last-child{border-bottom:0}
+  .members li svg{width:22px;height:22px;color:var(--pear-deep);flex:none}
+  .members .give{margin-top:18px;font-size:15px;color:var(--muted)}
+  .members .give a{color:var(--wood);font-weight:700}
+
+  /* contact */
+  .contact{background:var(--pear-pale);border-top:1px solid var(--line)}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;padding-top:90px;padding-bottom:90px}
+  .contact h2{font-size:clamp(32px,4vw,46px);margin:14px 0 14px}
+  .contact .sub{color:var(--muted);font-size:17px}
+  .lines{list-style:none;margin:28px 0 0;display:grid;gap:12px}
+  .lines li{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .lines .i{width:42px;height:42px;border-radius:12px;background:var(--pear-soft);display:grid;place-items:center;color:var(--pear-deep);flex:none}
+  .lines .i svg{width:20px;height:20px}
+  .lines small{display:block;font:600 11.5px/1 Outfit,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+  .lines a,.lines span.v{text-decoration:none;font-weight:700;color:var(--walnut);font-size:16.5px;word-break:break-word}
+  form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px;box-shadow:0 30px 60px -40px rgba(58,36,20,.45)}
+  form h3{font-size:28px;margin-bottom:22px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font:600 13.5px/1 Outfit,sans-serif;color:var(--walnut);margin-bottom:8px}
+  label i{color:var(--wood);font-style:normal}
+  input,select,textarea{width:100%;font:inherit;font-size:15.5px;border:1px solid #d9dccb;border-radius:11px;padding:12px 13px;margin-bottom:16px;background:var(--pear-pale);color:var(--text)}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--pear);outline-offset:-1px;background:#fff}
+  textarea{min-height:120px;resize:vertical}
+  form .btn{width:100%;padding:17px}
+  .sent{display:none;margin-top:14px;font-weight:700;color:var(--pear-deep);text-align:center}
+
+  footer{background:var(--walnut);color:#bfae9b;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-top:30px;padding-bottom:30px}
+  footer .fb{font:800 22px/1 Outfit,sans-serif;color:var(--pear)}
+  footer .fb span{color:#e2b48d}
+  footer a{text-decoration:none;color:#efe4d8}
+
+  .mobile-call{display:none}
+
+  @media (max-width:1140px){
+    nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;box-shadow:0 20px 30px -16px rgba(0,0,0,.25);border-top:1px solid var(--line)}
+    nav .wrap{flex-direction:column;padding-top:6px;padding-bottom:12px}
+    nav a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:15px}
+    nav a.on{border-bottom-color:var(--line);color:var(--pear-deep)}
+    header.open nav{display:block}
+    .menu{display:flex}
+  }
+  @media (max-width:980px){
+    .facts ul{grid-template-columns:repeat(2,1fr)}
+    .facts li{border-bottom:1px solid rgba(255,255,255,.1)}
+    .head,.steam .wrap,.contact .wrap,.area .wrap{grid-template-columns:1fr;gap:36px}
+    .cards{grid-template-columns:1fr 1fr}
+    .card,.card:nth-child(n+4){grid-column:span 1}
+    .card.wide{grid-column:span 2}
+    .why .grid{grid-template-columns:1fr}
+    .gauge{width:min(320px,100%)}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .top .hide-sm{display:none}
+    .brand b{font-size:25px}
+    .brand small{letter-spacing:.24em;font-size:10.5px}
+    .brand svg{width:30px;height:38px}
+    .hcall{display:none}
+    .menu{margin-left:auto}
+    .hero .wrap{padding-top:52px;padding-bottom:52px}
+    .hero .lede{font-size:17px}
+    .hero .kicker{display:block;line-height:1.5}
+    .hero .kicker::before{display:none}
+    .rating{flex-direction:column;gap:4px}
+    .ctas .btn{width:100%}
+    .facts li{padding:22px 16px}
+    .facts strong{font-size:32px}
+    .cards{grid-template-columns:1fr}
+    .card.wide{grid-column:span 1}
+    .quote{grid-template-columns:1fr;padding:26px}
+    .panel{padding:26px}
+    .row{grid-template-columns:1fr}
+    form{padding:24px}
+    body{padding-bottom:62px}
+    .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;border-radius:0;padding:19px;font-size:18px}
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <div><b>Available 24/7</b><span class="sep">●</span>Bonded and insured</div>
+    <div class="hide-sm">A Family Owned Business Proudly Serving the Pearland/Friendswood Area<span class="sep">●</span><a href="tel:8323500494"><b>832.350.0494</b></a></div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap brandrow">
+    <a class="brand" href="#top" aria-label="Pearwood Carpet Cleaning home">
+      <svg viewBox="0 0 38 46" aria-hidden="true"><path d="M19 9c-4.6 0-6.3 4.2-6.9 8.2C11.4 21.6 4 25 4 33.2 4 40.4 10.6 45 19 45s15-4.6 15-11.8c0-8.2-7.4-11.6-8.1-16C25.3 13.2 23.6 9 19 9z" fill="#a9c83a"/><path d="M14 22c-2.6 2.2-5 5-5 10" stroke="#fff" stroke-opacity=".55" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M19 10.5V4" stroke="#563620" stroke-width="2.6" stroke-linecap="round"/><path d="M20 6c3-4.6 8.6-5 12-3.6-2.2 3.8-7.4 5.6-12 3.6z" fill="#5f7d1c"/></svg>
+      <span class="wm"><b>Pear<span>wood</span></b><small>Carpet Cleaning</small></span>
+    </a>
+    <a class="hcall" href="tel:8323500494"><span class="lbl">Call us now<b>832.350.0494</b></span><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span></a>
+    <button class="menu" aria-label="Menu" onclick="this.closest('header').classList.toggle('open')"><i></i><i></i><i></i></button>
+  </div>
+  <nav onclick="if(event.target.tagName==='A')this.closest('header').classList.remove('open')">
+    <div class="wrap">
+      <a class="on" href="#top">Home</a>
+      <a href="#" onclick="return false">About Us</a>
+      <a href="#" onclick="return false">Contact Us</a>
+      <a href="#" onclick="return false">FAQ</a>
+      <a href="#" onclick="return false">Carpet Cleaning</a>
+      <a href="#" onclick="return false">Tile and Grout Cleaning</a>
+      <a href="#" onclick="return false">Upholstery Cleaning</a>
+      <a href="#" onclick="return false">Area Rug Cleaning</a>
+      <a href="#" onclick="return false">Carpet Steam Pricing</a>
+      <a href="#" onclick="return false">Why Choose Us?</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">Welcome to Pearwood Carpet Cleaning</div>
+    <h1>Completely <em>baby safe</em> and non-toxic carpet cleaning</h1>
+    <p class="lede">Pearwood Carpet Cleaning offers completely baby safe and non-toxic carpet cleaning and stain removal, water damage cleanup along with tile and grout cleaning.</p>
+    <div class="ctas">
+      <a class="btn" href="tel:8323500494"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call 832.350.0494</a>
+      <a class="btn soft" href="#contact">Send us a message</a>
+    </div>
+    <div><div class="rating"><span class="stars">★★★★★</span><span><b>4.8 on Google &amp; Birdeye</b> · 100+ reviews</span></div></div>
+  </div>
+</section>
+
+<section class="facts" aria-label="At a glance">
+  <div class="wrap">
+    <ul>
+      <li><strong>24/7</strong><span>Our services are always available 24/7</span></li>
+      <li><strong>250°</strong><span>Our high temperature (250 degrees) steam</span></li>
+      <li><strong>IICR</strong><span>All technicians are fully trained and certified</span></li>
+      <li><strong>Bonded</strong><span>We are bonded and insured</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="services">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kicker">The services we offer</div>
+        <h2>We offer a variety of cleaning services</h2>
+      </div>
+      <p>We are always professional, courteous, timely and focused to ensure your satisfaction.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="n">01</div>
+        <h3>Carpet Cleaning</h3>
+        <p>Our high temperature (250 degrees) steam is the best way to get something clean. Your carpeting is left clean, fresh smelling and safe for kids and pets.</p>
+        <span class="tag">Advanced Steam Carpet Cleaning</span>
+      </article>
+      <article class="card">
+        <div class="n">02</div>
+        <h3>Upholstery Cleaning</h3>
+        <p>We love taking care of your sofas, loveseats, ottomans and more! Our patented dry steam cleaning technology steams your upholstery, leaving it dry in 45 minutes to an hour.</p>
+      </article>
+      <article class="card">
+        <div class="n">03</div>
+        <h3>Area Rug Cleaning</h3>
+        <p>From rugs valued at $50 to $50,000 we take the utmost care of your asset and return it usually within 7 days.</p>
+        <span class="tag">Free pickup and delivery 5 days a week</span>
+      </article>
+      <article class="card">
+        <div class="n">04</div>
+        <h3>Tile and Grout Cleaning</h3>
+        <p>We can save your hands and knees by using our high pressure extraction system which is restorative and will help prolong the life of your floor.</p>
+        <span class="tag">Extend the life of your tile flooring</span>
+      </article>
+      <article class="card">
+        <div class="n">05</div>
+        <h3>Water Damage Cleanup</h3>
+        <p>Our services are always available 24/7 and we are bonded and insured.</p>
+      </article>
+      <div class="card wide">
+        <h3>Also offered</h3>
+        <ul><li>Pressure Washing</li><li>Stain Removal</li><li>Oriental and Persian Rugs</li><li>Stain guarding fabrics and carpeting</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="steam">
+  <div class="wrap">
+    <div class="gauge" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="84" fill="none" stroke="rgba(255,255,255,.09)" stroke-width="14" stroke-dasharray="395.8 527.8" transform="rotate(135 100 100)" stroke-linecap="round"/>
+        <circle cx="100" cy="100" r="84" fill="none" stroke="#a9c83a" stroke-width="14" stroke-dasharray="340 527.8" transform="rotate(135 100 100)" stroke-linecap="round"/>
+        <g stroke="rgba(255,255,255,.28)" stroke-width="1.5">
+          <line x1="100" y1="6" x2="100" y2="12" transform="rotate(-135 100 100)"/><line x1="100" y1="6" x2="100" y2="12" transform="rotate(-90 100 100)"/><line x1="100" y1="6" x2="100" y2="12" transform="rotate(-45 100 100)"/><line x1="100" y1="6" x2="100" y2="12"/><line x1="100" y1="6" x2="100" y2="12" transform="rotate(45 100 100)"/><line x1="100" y1="6" x2="100" y2="12" transform="rotate(90 100 100)"/><line x1="100" y1="6" x2="100" y2="12" transform="rotate(135 100 100)"/>
+        </g>
+      </svg>
+      <div class="read"><b>250<sup>°</sup></b><span>Pure steam</span></div>
+    </div>
+    <div>
+      <div class="kicker">Advanced Steam Carpet Cleaning</div>
+      <h2>A carpet cleaning that can't be surpassed</h2>
+      <p class="intro">Our high temperature (250 degrees) steam is the best way to get something clean. Anything below 213 degrees is subpar and not a true steam cleaning. There are two important things you need to ask when calling a carpet cleaner to ensure you're getting your money's worth.</p>
+      <div class="qa">
+        <div>
+          <h3>How hot does the water get?</h3>
+          <p>The correct answer is at least 245 degrees, since that is the point water turns into steam. Using steam allows a better cleaning and sanitizes without the use of chemicals.</p>
+        </div>
+        <div>
+          <h3>What is the drying time of the carpet?</h3>
+          <p>Normal dry times are from 30 minutes to 3 hours. Extended dry times often result when too much water is used or dirty water is not fully extracted which can lead to mold and mildew problems.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kicker">Why Choose Pearwood Carpet Cleaning?</div>
+        <h2>The true difference is in the service</h2>
+      </div>
+      <p>Pearwood Carpet Cleaning prides ourselves on delivering phenomenal service you can trust.</p>
+    </div>
+    <div class="grid">
+      <article>
+        <h3>Is the person cleaning my carpet a subcontractor?</h3>
+        <p>No, the technician sent to your home will be a fully trained, bonded and insured employee of Pearwood Carpet Cleaning.</p>
+      </article>
+      <article>
+        <h3>Are your technicians paid by commission?</h3>
+        <p>No, our technicians are not paid on a commission basis. Whichever company you use should do a pre job inspection to get an accurate idea of the job scope and to give you a hard number to chew on.</p>
+      </article>
+      <article>
+        <h3>Are your technicians trained and experienced?</h3>
+        <p>All technicians are fully trained and certified through the IICR (Institute of Inspection Cleaning and Restoration).</p>
+      </article>
+    </div>
+    <div class="quote">
+      <div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10.2A4.8 4.8 0 0 1 12 7a4.8 4.8 0 0 1 7 3.8C19 16.6 12 21 12 21z"/></svg></div>
+      <p>We would like to take your worries from you and let you know that our cleaning solutions are completely safe and environmentally friendly. In other words we use a non-toxic and baby safe carpet cleaning solution!</p>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <div class="panel towns">
+      <div class="kicker">Service area</div>
+      <h2>Serving Pearland, Friendswood and the Greater Houston area</h2>
+      <ul class="chips">
+        <li>Pearland</li><li>Friendswood</li><li>LaPorte</li><li>Dickinson</li><li>Clear Lake</li><li class="all">and the rest of the Greater Houston area</li>
+      </ul>
+    </div>
+    <div class="panel members">
+      <div class="kicker">Proud members</div>
+      <h2>A family owned business</h2>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Pearland Chamber of Commerce</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Friendswood Chamber of Commerce</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Greater Houston Better Business Bureau</li>
+      </ul>
+      <p class="give">We are also proud to mention that a portion of all proceeds generated from your business with Pearwood Carpet Cleaning goes to benefit <a href="http://www.christianhelpinghands.org/" target="_blank" rel="noopener">Christian Helping Hands</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Contact Us</div>
+      <h2>Give us a call today.</h2>
+      <p class="sub">Our services are always available 24/7.</p>
+      <ul class="lines">
+        <li><span class="i"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span><div><small>Phone</small><a href="tel:8323500494">832.350.0494</a></div></li>
+        <li><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><small>Email</small><a href="mailto:pearwoodcarpetcleaning@yahoo.com">pearwoodcarpetcleaning@yahoo.com</a></div></li>
+        <li><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2"/><rect x="6" y="14" width="12" height="7"/></svg></span><div><small>Fax</small><span class="v">281.996.7787</span></div></li>
+        <li><span class="i"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6c0-.8.2-1.3 1.4-1.3H17V1.2C16.7 1.1 15.6 1 14.4 1 11.8 1 10 2.6 10 5.5V8H7v3.6h3V23h4V11.6h2.9l.5-3.6z"/></svg></span><div><small>Facebook</small><a href="https://www.facebook.com/pearwoodcarpetcleaning.houston" target="_blank" rel="noopener">Find us on Facebook</a></div></li>
+      </ul>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.sent').style.display='block';this.querySelector('button').disabled=true">
+      <h3>Send us a message</h3>
+      <div class="row">
+        <div><label for="n">Name <i>*</i></label><input id="n" required autocomplete="name"></div>
+        <div><label for="p">Phone <i>*</i></label><input id="p" type="tel" required autocomplete="tel"></div>
+      </div>
+      <label for="e">Email</label>
+      <input id="e" type="email" autocomplete="email">
+      <label for="s">Service</label>
+      <select id="s">
+        <option>Carpet Cleaning</option>
+        <option>Upholstery Cleaning</option>
+        <option>Area Rug Cleaning</option>
+        <option>Tile and Grout Cleaning</option>
+        <option>Water Damage Cleanup</option>
+        <option>Pressure Washing</option>
+      </select>
+      <label for="m">Message</label>
+      <textarea id="m"></textarea>
+      <button class="btn" type="submit">Send message</button>
+      <p class="sent">Thanks! We'll get back to you shortly.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="fb">Pear<span>wood</span></span>
+    <div><a href="tel:8323500494">832.350.0494</a> · Fax 281.996.7787 · <a href="mailto:pearwoodcarpetcleaning@yahoo.com">pearwoodcarpetcleaning@yahoo.com</a></div>
+    <div>Copyright 2026 by www.pearwoodcarpetcleaning.com</div>
+  </div>
+</footer>
+
+<a class="btn mobile-call" href="tel:8323500494">Call 832.350.0494</a>
+
+</body>
+</html>
