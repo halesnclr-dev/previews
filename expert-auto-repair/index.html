@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Expert Auto Repair · Professional Diagnostics &amp; Repair in Willowick, OH</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,600;0,700;1,600;1,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sign:#ffe01b; --sign-2:#f5cf00; --red:#d42a1e; --red-2:#b11f15; --blue:#1d48a6;
+  --asphalt:#24262b; --asphalt-2:#1a1b1f; --ink:#1c1d21; --muted:#5f6168; --line:#e2e1dc; --paper:#f6f5f1;
+  --slab:"Zilla Slab", Rockwell, Georgia, serif; --f:"Work Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);color:var(--ink);background:#fff;font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1180px;margin:0 auto;padding:0 26px}
+h1,h2,h3{font-family:var(--slab);font-weight:700;line-height:1.06;letter-spacing:-.005em}
+.label{font:600 13px/1.3 var(--f);letter-spacing:.16em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:4px;font:700 17px/1 var(--f);text-decoration:none;transition:background .15s,border-color .15s}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-sign{background:var(--sign);color:var(--asphalt-2)}
+.btn-sign:hover{background:#fff06a}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-2)}
+
+/* top + header */
+.topbar{background:var(--asphalt-2);color:#b7b8be;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:38px;gap:18px}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+header.site{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:24px;min-height:80px;position:relative}
+.brand{text-decoration:none;color:var(--ink);flex:none;display:flex;align-items:center;gap:12px}
+.brand .plate{background:var(--sign);border:2px solid var(--asphalt);border-radius:4px;padding:6px 10px 5px;font:700 23px/1 var(--slab);white-space:nowrap}
+.brand .plate em{color:var(--blue);font-style:italic}
+.brand .plate span{color:var(--red)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none}
+nav.main a{display:block;padding:10px 12px;font-weight:600;font-size:15.5px;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav.main a:hover{color:var(--red)}
+nav.main a.current{color:var(--red);box-shadow:inset 0 -3px 0 var(--sign-2)}
+.head-call{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--asphalt);font:700 22px/1 var(--slab);white-space:nowrap;background:var(--sign);padding:11px 16px;border-radius:4px}
+.head-call svg{width:18px;height:18px;fill:var(--asphalt)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px auto}
+
+/* hero */
+.hero{background:var(--asphalt);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero .certs{display:inline-flex;gap:10px;align-items:center;font:700 15px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--sign)}
+.hero .certs i{width:6px;height:6px;border-radius:50%;background:var(--red)}
+.hero h1{font-size:clamp(38px,4.7vw,60px);margin:16px 0 18px}
+.hero .sub{font-size:20px;color:#d6d7dc;max-width:28em}
+.hero .phone{display:block;font:italic 700 clamp(40px,4.6vw,56px)/1 var(--slab);color:var(--sign);text-decoration:none;margin:30px 0 22px;letter-spacing:.01em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.rating{font-size:15px;color:#c3c4ca}
+.rating .stars{color:var(--sign);letter-spacing:2px;margin-right:6px}
+.rating strong{color:#fff}
+.photo{position:relative}
+.photo img{width:100%;max-width:800px;border-radius:4px;box-shadow:0 30px 50px -24px rgba(0,0,0,.7)}
+.photo:after{content:"";position:absolute;left:-14px;bottom:-14px;width:120px;height:120px;border-left:6px solid var(--sign);border-bottom:6px solid var(--sign);z-index:-0;pointer-events:none}
+
+/* sign band */
+.band{background:var(--sign);color:var(--asphalt-2)}
+.band .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.band .wrap>div{padding:22px 20px;border-left:2px solid rgba(0,0,0,.12);font:700 20px/1.2 var(--slab)}
+.band .wrap>div:first-child{border-left:0;padding-left:0}
+.band small{display:block;font:600 12px var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--red-2);margin-bottom:6px}
+
+/* what */
+.what{padding:90px 0}
+.what .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.what .label,.why .label{color:var(--red)}
+.what h2{font-size:clamp(34px,4vw,50px);margin-top:12px}
+.what p{font-size:19px;color:#33343a;margin-bottom:20px}
+.what p .hl{color:var(--blue);font-weight:600}
+.what .tech{border-left:5px solid var(--sign-2);background:var(--paper);padding:20px 24px;font-size:18px;margin:0}
+
+/* why */
+.why{background:var(--paper);padding:90px 0;border-top:1px solid var(--line)}
+.why .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:36px}
+.why h2{font-size:clamp(34px,4vw,50px);margin-top:12px}
+.why h2 span{display:block;font-size:.55em;color:var(--muted);font-style:italic;margin-top:6px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{background:#fff;border:1px solid var(--line);border-top:5px solid var(--red);border-radius:4px;padding:24px 22px}
+.tile b{display:block;font:700 23px/1.15 var(--slab)}
+.tile span{display:block;color:var(--muted);font-size:15px;margin-top:8px}
+.tile:nth-child(4){border-top-color:var(--blue)}
+.why .pledge{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.why .pledge blockquote{font:600 italic clamp(22px,2.2vw,28px)/1.3 var(--slab);color:var(--asphalt)}
+.why .pledge p{font-size:17.5px;color:#33343a}
+.why .links{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border-radius:40px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:15.5px;color:var(--ink);text-decoration:none}
+.chip.epa{color:#5f8a00;border-color:#cfe39a}
+.chip svg{width:16px;height:16px;fill:currentColor}
+
+/* call */
+.call{background:var(--asphalt);color:#fff;padding:84px 0}
+.call .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.call h2{font-size:clamp(30px,3.4vw,42px);color:var(--sign)}
+.call h3{font:700 clamp(44px,5.4vw,66px)/1 var(--slab);font-style:italic;margin:12px 0 26px}
+.call h3 a{color:#fff;text-decoration:none}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:6px 26px;font-size:19px;max-width:360px;border-top:1px solid rgba(255,255,255,.15);padding-top:18px}
+.hours span:nth-child(odd){font-weight:700}
+.hours .t{color:var(--sign)}
+.hours .c{color:#b7b8be}
+.contact{margin-top:28px;display:grid;gap:6px;color:#c3c4ca;font-size:16px}
+.contact a{color:#fff;text-decoration:none;font-weight:600}
+.cert{background:#fff;color:var(--ink);border-radius:6px;padding:30px 28px;text-align:center;border-bottom:6px solid var(--sign)}
+.cert img{margin:0 auto 14px;width:196px}
+.cert b{display:block;font:700 italic 27px/1.15 var(--slab);color:#6e7a12}
+.cert small{display:block;color:var(--muted);margin-top:8px;font-size:14px}
+
+footer{background:var(--asphalt-2);color:#9fa0a7;padding:34px 0;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 30px}
+footer b{color:#fff;font-family:var(--slab);font-size:18px}
+footer a{color:#fff;text-decoration:none;font-weight:600}
+.callbar{display:none}
+
+@media (max-width:1120px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:4px solid var(--sign);box-shadow:0 16px 24px -16px rgba(0,0,0,.3);margin:0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:4px 26px 12px}
+  nav.main a{padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+  nav.main a.current{box-shadow:none}
+  .head-call{margin-left:auto}
+  .burger{display:block}
+}
+@media (max-width:940px){
+  .hero .wrap,.what .wrap,.call .wrap,.why .pledge{grid-template-columns:1fr}
+  .hero .wrap{gap:40px}
+  .photo:after{display:none}
+  .band .wrap,.tiles{grid-template-columns:1fr 1fr}
+  .band .wrap>div:nth-child(3){border-left:0;padding-left:0}
+  .band .wrap>div:nth-child(n+3){border-top:2px solid rgba(0,0,0,.12)}
+  .cert{max-width:420px}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  .topbar{display:none}
+  header.site .wrap{min-height:68px}
+  .brand .plate{font-size:20px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  nav.main ul{padding:4px 18px 12px}
+  .hero .wrap{padding-top:36px;padding-bottom:44px}
+  .hero .sub{font-size:18px}
+  .hero .ctas{flex-direction:column}
+  .hero .ctas .btn{justify-content:center}
+  .band .wrap>div{font-size:17px;padding:16px 12px}
+  .what,.why,.call{padding:58px 0}
+  .what p{font-size:17.5px}
+  .tiles{grid-template-columns:1fr}
+  .why .head{display:block}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--sign);color:var(--asphalt-2);justify-content:center;align-items:center;gap:10px;height:60px;font:700 21px var(--slab);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.2);border-top:2px solid var(--asphalt)}
+  .callbar svg{width:20px;height:20px;fill:var(--asphalt-2)}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="topbar"><div class="wrap">
+  <span>32501 Vine St, Willowick, OH 44095</span>
+  <span>ph: <a href="tel:4409440422">440-944-0422</a> · alt: 440-944-0554 FAX · <a href="mailto:expertauto@sbcglobal.net">expertauto@sbcglobal.net</a></span>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top"><span class="plate"><em>Expert</em> <span>Auto Repair</span></span></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Our Services</a></li>
+    <li><a href="#" onclick="return false">Specials</a></li>
+    <li><a href="#" onclick="return false">Car Care Tips</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:4409440422"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>440-944-0422</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="certs">ASE <i></i> EPA Certified</span>
+    <h1>Professional Diagnostics &amp; Repair in Willowick, OH</h1>
+    <p class="sub">Complete range of car care services at affordable rates.</p>
+    <a class="phone" href="tel:4409440422">440-944-0422</a>
+    <div class="ctas">
+      <a class="btn btn-sign" href="tel:4409440422"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Us Today!</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><strong>4.8</strong> on Birdeye · 300+ reviews</p>
+  </div>
+  <figure class="photo"><img src="img/shop.jpg" alt="The Expert Auto Repair shop at 32501 Vine St, Willowick" width="800" height="600"></figure>
+</div></section>
+
+<section class="what"><div class="wrap">
+  <div>
+    <span class="label">Expert Auto Repair</span>
+    <h2>What We Can Do:</h2>
+  </div>
+  <div>
+    <p>Take care of your engine, and your car has a better chance of lasting for the long haul. If you stay on top of your engine maintenance and tend to any engine repairs immediately, your car or truck will last longer. With something as important as car engine repair, trust the experts at Expert Auto. Our skilled <span class="hl">ASE certified Master Technician and ASE Technicians</span> have been servicing automotive for a long time and have a lot of experience. You'll get no greater service or advice than from an Expert Auto technician.</p>
+    <p class="tech">We are using the latest technology to diagnose the problem on any vehicle with OEM diagnostic tools &amp; equipment on most of the vehicles.</p>
+  </div>
+</div></section>
+
+<section class="why"><div class="wrap">
+  <div class="head">
+    <div>
+      <span class="label">Why Choose Us?</span>
+      <h2>Expert Auto Repair:</h2>
+    </div>
+  </div>
+  <div class="tiles">
+    <div class="tile"><b>Over 49 Years Of Experience</b></div>
+    <div class="tile"><b>Licensed E-check Repair Facility</b></div>
+    <div class="tile"><b>High Quality Products.</b></div>
+    <div class="tile"><b>Member Of Automotive Service Excellence (ASE)</b></div>
+  </div>
+  <div class="pledge">
+    <blockquote>Personal customer care, fair and up front pricing, as well as high quality in our work are of the greatest importance to us.</blockquote>
+    <p>With a Team of experienced, professional Licensed Technicians, we provide expert vehicle computer diagnostic services as well as complete auto repair ranging from engine and transmission replacement to wheel alignment and brake repair.</p>
+  </div>
+  <div class="links">
+    <a class="chip" href="https://www.google.com/search?q=expert+auto+repair+32501+vine+st.+willowick+oh%252C44095+440-944-0422#lrd=0x8831abb3415ce751:0x5f2b42f97c8e8e70,1,,," target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 17.3 18.2 21l-1.6-7L22 9.2l-7.2-.6L12 2 9.2 8.6 2 9.2 7.5 14l-1.7 7z"/></svg>Google reviews</a>
+    <span class="chip epa"><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Ohio EPA Certified</span>
+  </div>
+</div></section>
+
+<section class="call" id="call"><div class="wrap">
+  <div>
+    <h2>Call Us Today!</h2>
+    <h3><a href="tel:4409440422">440-944-0422</a></h3>
+    <div class="hours">
+      <span>Mon-Fri.</span><span class="t">8:30-5:00</span>
+      <span>Sat-Sun.</span><span class="c">Closed</span>
+    </div>
+    <div class="contact">
+      <span>32501 Vine St, Willowick, OH 44095</span>
+      <span>ph: <a href="tel:4409440422">440-944-0422</a> · alt: 440-944-0554 FAX</span>
+      <span><a href="mailto:expertauto@sbcglobal.net">expertauto@sbcglobal.net</a></span>
+    </div>
+  </div>
+  <div class="cert">
+    <a href="https://www.ase.com/Home.aspx" target="_blank" rel="noopener"><img src="img/ase.jpg" alt="ASE Certified" width="196" height="153"></a>
+    <b>Ohio E'Check Repair Facility</b>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>Expert Auto Repair</b><br>32501 Vine St, Willowick, OH 44095</div>
+  <div>ph: <a href="tel:4409440422">440-944-0422</a> · alt: 440-944-0554 FAX<br><a href="mailto:expertauto@sbcglobal.net">expertauto@sbcglobal.net</a></div>
+  <div>Copyright 2026 Expert Auto Repair. All rights reserved.</div>
+</div></footer>
+
+<a class="callbar" href="tel:4409440422"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 440-944-0422</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
