@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Benjamin Auto Mechanic | Hillsboro, Oregon</title>
+<meta name="description" content="Benjamin Auto Mechanic is a family-owned auto repair shop at 335 SW Oak St, Hillsboro, OR. Towing, tune up, electric, brake system. Call (503) 648-9881.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;0,800;1,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#141b63; --navy-2:#0d1347; --teal:#05425e; --green:#3f9a4a; --green-hi:#4da54f;
+    --paper:#f2f5f3; --line:#dde4e0; --text:#262b33; --muted:#5e6670; --wrap:1140px;
+    --grad:linear-gradient(135deg,#4da54f 0%,#05425e 52%,#141b63 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:16px/1.65 "Work Sans",system-ui,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:Bitter,Georgia,serif;font-weight:700;line-height:1.1;color:var(--navy)}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font:600 13px/1 "Work Sans",sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--teal)}
+  .kicker::before{content:"";flex:none;width:10px;height:10px;background:var(--grad);transform:rotate(45deg)}
+
+  header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+  header::after{content:"";display:block;height:4px;background:var(--grad)}
+  header .wrap{display:flex;align-items:center;gap:26px;min-height:84px}
+  .logo img{height:68px;width:auto}
+  nav{display:flex;margin-left:auto}
+  nav a{color:var(--navy);text-decoration:none;font:600 15px/1 "Work Sans",sans-serif;padding:10px 14px;border-bottom:2px solid var(--green)}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--navy);color:#fff;text-decoration:none;font:600 15.5px/1 "Work Sans",sans-serif;padding:14px 19px;border-radius:4px;white-space:nowrap;border:0;cursor:pointer;transition:background .15s}
+  .btn:hover{background:var(--teal)}
+  .btn svg{width:17px;height:17px}
+  .btn.green{background:var(--green)}
+  .btn.green:hover{background:#358640}
+  .btn.line{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
+  .btn.line:hover{background:var(--navy);color:#fff}
+
+  /* hero */
+  .hero{background:var(--paper);overflow:hidden;position:relative}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:76px;padding-bottom:88px}
+  .hero h1{font-size:clamp(42px,5.6vw,70px);font-weight:800;letter-spacing:-.01em;margin:18px 0 6px}
+  .hero .sub{font:600 clamp(17px,1.8vw,20px)/1.2 "Work Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:24px}
+  .hero .tag{font:italic 600 clamp(21px,2.2vw,26px)/1.35 Bitter,Georgia,serif;color:var(--text);border-left:4px solid var(--green);padding-left:16px;max-width:520px}
+  .hero .lede{color:var(--muted);font-size:17px;margin-top:18px;max-width:520px}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .rating{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:14.5px;color:var(--muted)}
+  .stars{color:#e8a422;letter-spacing:2px;font-size:16px}
+  .rating b{color:var(--navy)}
+  .gem{position:relative;width:420px;height:420px;justify-self:center}
+  .gem .ring{position:absolute;inset:0;transform:rotate(45deg) scale(.86);border:3px solid transparent;border-radius:10px;background:var(--grad) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+  .gem .fill{position:absolute;inset:74px;transform:rotate(45deg);background:var(--grad);border-radius:8px;box-shadow:0 30px 50px -22px rgba(13,19,71,.6)}
+  .gem .pic{position:absolute;left:50%;top:50%;width:300px;height:300px;margin:-150px 0 0 -150px;clip-path:polygon(50% 3%,97% 50%,50% 97%,3% 50%)}
+  .gem .pic img{width:100%;height:100%;object-fit:cover}
+  .gem .addr{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);white-space:nowrap;background:#fff;border-radius:6px;padding:12px 18px;box-shadow:0 16px 30px -14px rgba(13,19,71,.45);font-size:14px;color:var(--muted);text-align:center;line-height:1.35}
+  .gem .addr b{display:block;font:700 17px/1.2 Bitter,Georgia,serif;color:var(--navy)}
+
+  /* services */
+  .services .wrap{padding-top:84px;padding-bottom:84px}
+  .head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:36px}
+  .head h2{font-size:clamp(32px,4vw,46px);margin-top:12px}
+  .head p{max-width:430px;color:var(--muted)}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;list-style:none}
+  .tiles li{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+  .tiles li:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px rgba(13,19,71,.45)}
+  .tiles img{width:100%;aspect-ratio:1;object-fit:cover;max-width:304px;margin:0 auto}
+  .tiles h3{display:flex;align-items:center;gap:12px;font-size:22px;padding:16px 18px;border-top:4px solid var(--green)}
+  .tiles li:nth-child(2) h3{border-color:#1f7a59}
+  .tiles li:nth-child(3) h3{border-color:var(--teal)}
+  .tiles li:nth-child(4) h3{border-color:var(--navy)}
+
+  /* about */
+  .about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;padding-top:84px;padding-bottom:84px;align-items:start}
+  .about h2{font-size:clamp(32px,4vw,46px);margin:12px 0 22px}
+  .about blockquote{font-size:17.5px;line-height:1.75;color:var(--text)}
+  .about blockquote p+p{margin-top:16px}
+  .about blockquote strong{color:var(--navy)}
+  .years{background:#fff;border:1px solid var(--line);border-radius:10px;padding:30px;position:relative;overflow:hidden}
+  .years::before{content:"";position:absolute;right:-60px;top:-60px;width:140px;height:140px;background:var(--grad);transform:rotate(45deg);opacity:.9}
+  .years .big{font:800 72px/1 Bitter,Georgia,serif;color:var(--navy)}
+  .years .big span{color:var(--green)}
+  .years p{color:var(--muted);margin:8px 0 22px;max-width:240px}
+  .years h4{font:600 12px/1 "Work Sans",sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+  .towns{display:flex;flex-wrap:wrap;gap:7px;list-style:none}
+  .towns li{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:500;color:var(--navy);background:var(--paper)}
+  .towns li.home{background:var(--navy);border-color:var(--navy);color:#fff}
+
+  /* thanks */
+  .thanks{background:var(--grad);color:#fff;position:relative;overflow:hidden}
+  .thanks::before,.thanks::after{content:"";position:absolute;width:260px;height:260px;border:2px solid rgba(255,255,255,.14);transform:rotate(45deg)}
+  .thanks::before{left:-120px;top:-60px}.thanks::after{right:-110px;bottom:-140px}
+  .thanks .wrap{padding-top:70px;padding-bottom:70px;text-align:center;position:relative}
+  .thanks p{font:italic 600 clamp(22px,2.8vw,32px)/1.4 Bitter,Georgia,serif;max-width:860px;margin:0 auto}
+  .thanks small{display:block;margin-top:18px;font:600 13px/1 "Work Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+
+  /* contact */
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding-top:84px;padding-bottom:84px}
+  .contact h2{font-size:clamp(32px,4vw,46px);margin:12px 0 14px}
+  .contact .intro{color:var(--muted);margin-bottom:22px}
+  .lines{list-style:none;border-top:1px solid var(--line)}
+  .lines li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .lines span{font:600 12px/1 "Work Sans",sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--teal)}
+  .lines a{text-decoration:none;font-weight:600;color:var(--navy)}
+  .lines a:hover{color:var(--green)}
+  .map{display:block;position:relative;border-radius:8px;overflow:hidden;height:220px;margin-top:26px;border:1px solid var(--line)}
+  .map img{width:100%;height:100%;object-fit:cover}
+  .map b{position:absolute;right:12px;bottom:12px;background:var(--navy);color:#fff;font:600 14px/1 "Work Sans",sans-serif;padding:11px 14px;border-radius:4px}
+  .map:hover b{background:var(--green)}
+  .osm{font-size:11px;color:#8a929b;margin-top:6px}
+  form{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--navy);border-radius:8px;padding:32px;align-self:start}
+  form h3{font-size:26px;margin-bottom:20px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:6px}
+  label i{color:var(--green);font-style:normal}
+  input,textarea{width:100%;font:inherit;font-size:15px;border:1px solid #cdd5d0;border-radius:4px;padding:11px 12px;margin-bottom:16px;background:#fff}
+  input:focus,textarea:focus{outline:2px solid var(--green);outline-offset:-1px}
+  textarea{min-height:120px;resize:vertical}
+  form .btn{width:100%;justify-content:center;font-size:16px;padding:16px}
+  .sent{display:none;margin-top:14px;font-size:14px;color:var(--teal);font-weight:600;text-align:center}
+
+  footer{background:var(--navy-2);color:#a9b0c9;font-size:14px}
+  footer::before{content:"";display:block;height:4px;background:var(--grad)}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:28px;padding-bottom:28px;flex-wrap:wrap}
+  footer b{font:700 19px/1 Bitter,Georgia,serif;color:#fff}
+  footer a{text-decoration:none;color:#e2e6f3;white-space:nowrap}
+
+  .mobile-call{display:none}
+
+  @media (max-width:980px){
+    .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr;gap:48px}
+    .hero .wrap{padding-top:52px}
+    .tiles{grid-template-columns:repeat(2,1fr)}
+    .tiles li{max-width:none}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    header .wrap{min-height:72px;gap:12px}
+    .logo img{height:54px}
+    header .btn{display:none}
+    .gem{width:280px;height:280px}
+    .gem .fill{inset:48px}
+    .gem .pic{width:210px;height:210px;margin:-105px 0 0 -105px}
+    .tiles{gap:12px}
+    .tiles h3{font-size:18px;padding:12px 14px}
+    .row{grid-template-columns:1fr}
+    .lines li{grid-template-columns:1fr;gap:6px}
+    form{padding:24px}
+    .years .big{font-size:60px}
+    body{padding-bottom:64px}
+    .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;justify-content:center;border-radius:0;padding:19px;font-size:18px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Benjamin Auto Mechanic home"><img src="img/logo.jpg" alt="Benjamin Auto Mechanic &amp; Accessories"></a>
+    <nav>
+      <a href="#top">Home</a>
+    </nav>
+    <a class="btn" href="tel:5036489881"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>(503) 648-9881</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Family-owned auto repair shop · Hillsboro, Oregon</div>
+      <h1>Benjamin Auto Mechanic</h1>
+      <div class="sub">&amp; Accessories</div>
+      <p class="tag">Expertise for your peace of mind.</p>
+      <p class="lede">Please call or text us at (503) 421-0510 or (503) 648-9881 to schedule your appointment.</p>
+      <div class="ctas">
+        <a class="btn" href="tel:5036489881"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call (503) 648-9881</a>
+        <a class="btn green" href="sms:5034210510">Text (503) 421-0510</a>
+        <a class="btn line" href="#contact">Schedule your appointment</a>
+      </div>
+      <div class="rating"><span class="stars">★★★★★</span><span><b>4.7 stars</b> · 70+ reviews</span></div>
+    </div>
+    <div class="gem">
+      <div class="ring"></div>
+      <div class="fill"></div>
+      <div class="pic"><img src="img/towing.jpg" alt="Benjamin Auto Mechanic &amp; Accessories tow truck"></div>
+      <div class="addr"><b>335 SW Oak St</b>Hillsboro, OR 97123</div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kicker">At our shop and once you're back on the road</div>
+        <h2>Towing · Tune Up · Electric · Brake System</h2>
+      </div>
+      <p>We hold our work to the highest standard in the automotive industry.</p>
+    </div>
+    <ul class="tiles">
+      <li><img src="img/towing.jpg" alt="Benjamin Auto Mechanic tow truck"><h3>Towing</h3></li>
+      <li><img src="img/tune-up.jpg" alt="Engine opened up for a tune up"><h3>Tune Up</h3></li>
+      <li><img src="img/electric.jpg" alt="Vehicle tail light assembly"><h3>Electric</h3></li>
+      <li><img src="img/brakes.jpg" alt="Wheel hub with the brake system exposed"><h3>Brake System</h3></li>
+    </ul>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <div class="kicker">About Us</div>
+      <h2>Honesty, integrity, and good business</h2>
+      <blockquote>
+        <p><strong>Benjamin Auto Mechanic is a family-owned auto repair shop where honesty, integrity, and good business are as important to us as to our customers.</strong> We hold our work to the highest standard in the automotive industry.</p>
+        <p>We have been serving the Hillsboro Oregon area for more than 20 years. Our affordable service and customer satisfaction have expanded our customer base to Beaverton, Portland, Tigard, Sherwood, Forest Grove and Cornelius areas.</p>
+        <p>Expertise for your peace of mind, you can rest assured that you and your car will be well cared for—at our shop and once you’re back on the road.</p>
+      </blockquote>
+    </div>
+    <aside class="years">
+      <div class="big">20<span>+</span></div>
+      <p>Serving the Hillsboro Oregon area for more than 20 years.</p>
+      <h4>Our customer base</h4>
+      <ul class="towns">
+        <li class="home">Hillsboro</li><li>Beaverton</li><li>Portland</li><li>Tigard</li><li>Sherwood</li><li>Forest Grove</li><li>Cornelius</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="thanks">
+  <div class="wrap">
+    <p>“We would like to thank you for keeping us in business for these past 20 years and hope to serve you and your vehicles for many more.”</p>
+    <small>Benjamin Auto Mechanic</small>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Contact Us</div>
+      <h2>Our location: 335 SW Oak St</h2>
+      <p class="intro">Please call or text us, or email us to schedule your appointment.</p>
+      <ul class="lines">
+        <li><span>Business</span><a href="tel:5036489881">(503) 648-9881</a></li>
+        <li><span>Cell</span><a href="tel:5034210510">(503) 421-0510</a></li>
+        <li><span>Email</span><a href="mailto:benauto2002@gmail.com">benauto2002@gmail.com</a></li>
+        <li><span>Location</span><div>335 SW Oak St, Hillsboro, OR 97123</div></li>
+        <li><span>Facebook</span><a href="https://www.facebook.com/bensauto" target="_blank" rel="noopener">facebook.com/bensauto</a></li>
+      </ul>
+      <a class="map" href="https://www.google.com/maps/dir/?api=1&amp;destination=335+SW+Oak+St,+Hillsboro,+OR+97123" target="_blank" rel="noopener"><img src="img/map.jpg" alt="Map: 335 SW Oak St, Hillsboro, OR 97123"><b>Get directions →</b></a>
+      <p class="osm">Map © OpenStreetMap contributors</p>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.sent').style.display='block';this.querySelector('button').disabled=true">
+      <h3>Schedule your appointment</h3>
+      <div class="row">
+        <div><label for="n">Name <i>*</i></label><input id="n" required autocomplete="name"></div>
+        <div><label for="p">Phone <i>*</i></label><input id="p" type="tel" required autocomplete="tel"></div>
+      </div>
+      <label for="e">Email</label>
+      <input id="e" type="email" autocomplete="email">
+      <label for="m">Message <i>*</i></label>
+      <textarea id="m" required placeholder="Year, make &amp; model, and what's going on"></textarea>
+      <button class="btn" type="submit">Send message</button>
+      <p class="sent">Thanks! We'll get back to you shortly.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Benjamin Auto Mechanic</b>
+    <div>335 SW Oak St, Hillsboro, OR 97123 · <a href="tel:5036489881">(503) 648-9881</a> · <a href="mailto:benauto2002@gmail.com">benauto2002@gmail.com</a></div>
+    <div>© 2026 Benjamin Auto Mechanic</div>
+  </div>
+</footer>
+
+<a class="btn mobile-call" href="tel:5036489881">Call (503) 648-9881</a>
+
+</body>
+</html>
