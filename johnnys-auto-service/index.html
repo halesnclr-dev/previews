@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Johnny's Auto Service | Douglasville, GA | (770) 942-8999</title>
+<meta name="description" content="Johnny's Auto Service is an independent auto repair shop in Douglasville, GA, for foreign and domestic vehicles. 7630 Hardrock Road. (770) 942-8999.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f3ecdd; --cream-2:#e9dfca; --paper:#fbf7ee; --black:#151311; --char:#2a2622;
+    --orange:#de5018; --orange-hi:#f0601f; --text:#2e2a25; --muted:#6c645a; --line:#dcd1bb;
+    --wrap:1140px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:16px/1.6 "Work Sans",system-ui,sans-serif;color:var(--text);background:var(--paper);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 26px}
+  h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;font-weight:700;line-height:1.02;letter-spacing:-.01em;color:var(--black)}
+  .over{font:700 12.5px/1 "Work Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+
+  header{position:sticky;top:0;z-index:20;background:var(--black);color:var(--cream)}
+  header .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand img{width:52px;height:52px}
+  .brand b{font:700 21px/1 "Zilla Slab",serif;letter-spacing:.01em}
+  nav{display:flex;gap:4px;margin-left:auto}
+  nav a{text-decoration:none;font:600 14.5px/1 "Work Sans",sans-serif;padding:10px 13px;color:var(--cream);opacity:.85}
+  nav a:hover{opacity:1;color:#fff}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;text-decoration:none;font:700 16px/1 "Work Sans",sans-serif;padding:15px 22px;border-radius:4px;border:0;cursor:pointer;white-space:nowrap;transition:background .15s}
+  .btn:hover{background:var(--orange-hi)}
+  .btn svg{width:17px;height:17px}
+  .btn.dark{background:var(--black)}
+  .btn.dark:hover{background:var(--char)}
+  .btn.out{background:transparent;color:var(--black);box-shadow:inset 0 0 0 2px var(--black)}
+  .btn.out:hover{background:var(--black);color:var(--cream)}
+  .menu{display:none;background:none;border:1.5px solid rgba(243,236,221,.4);border-radius:4px;width:46px;height:42px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+  .menu i{display:block;width:20px;height:2px;background:var(--cream)}
+
+  /* hero: the arch */
+  .hero{background:var(--cream);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero::before{content:"";position:absolute;left:50%;top:84px;width:1500px;height:1500px;transform:translateX(-50%);border-radius:50%;
+    background:repeating-conic-gradient(from 0deg at 50% 50%, rgba(21,19,17,.035) 0deg 6deg, transparent 6deg 12deg)}
+  .hero .wrap{position:relative;text-align:center;padding-top:56px;padding-bottom:0}
+  .arch{width:200px;margin:0 auto 26px}
+  .hero h1{font-size:clamp(44px,6.4vw,86px);max-width:900px;margin:12px auto 18px}
+  .hero h1 span{color:var(--orange)}
+  .hero .lede{font-size:clamp(17px,1.7vw,20px);color:var(--char);max-width:640px;margin:0 auto}
+  .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;background:var(--black);color:var(--cream);border-radius:120px 120px 0 0;overflow:hidden}
+  .facts > div{padding:34px 20px 30px;text-align:center}
+  .facts > div+div{border-left:1px solid #3a352f}
+  .facts b{display:block;font:700 clamp(26px,3vw,36px)/1 "Zilla Slab",serif;color:#fff;margin-bottom:8px}
+  .facts b .st{color:#f2b33d}
+  .facts span{font-size:14px;color:#c9bfae}
+
+  /* services */
+  .svc .wrap{padding-top:96px;padding-bottom:96px}
+  .svc .top{display:grid;grid-template-columns:1fr;gap:56px;align-items:end;margin-bottom:44px}
+  .svc h2{font-size:clamp(34px,4.2vw,54px);margin-top:14px}
+  .svc .top p{color:var(--muted);font-size:17px}
+  .svc .top p b{color:var(--black);font-weight:600}
+  .bays{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;list-style:none}
+  .bays li{background:#fff;border:1.5px solid var(--line);border-radius:6px;padding:24px 22px 22px;display:flex;flex-direction:column;gap:30px;min-height:170px;position:relative}
+  .bays li .no{font:700 13px/1 "Work Sans",sans-serif;letter-spacing:.14em;color:var(--muted)}
+  .bays li b{font:700 26px/1.05 "Zilla Slab",serif;color:var(--black);margin-top:auto}
+  .bays li svg{position:absolute;right:20px;top:20px;width:30px;height:30px;color:var(--orange)}
+  .bays li.last{background:var(--black);border-color:var(--black)}
+  .bays li.last b{color:var(--cream);font-size:22px}
+  .bays li.last .no{color:#a99f8e}
+  .jobs{margin-top:40px;border-top:2px solid var(--black);padding-top:26px;display:grid;grid-template-columns:260px 1fr;gap:32px}
+  .jobs h3{font-size:24px}
+  .jobs ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+  .jobs li{background:var(--cream);border-radius:3px;padding:6px 11px;font-size:14.5px;font-weight:500;color:var(--char)}
+
+  /* makes */
+  .makes{background:var(--black);color:var(--cream)}
+  .makes .wrap{padding-top:64px;padding-bottom:64px;display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:center}
+  .makes h2{color:#fff;font-size:clamp(30px,3.4vw,42px)}
+  .makes h2 span{color:var(--orange)}
+  .makes p{font:600 clamp(17px,1.7vw,21px)/1.75 "Zilla Slab",serif;color:#8f8677;letter-spacing:.01em}
+  .makes p i{font-style:normal;color:var(--cream)}
+  .makes p em{font-style:normal;color:var(--orange);margin:0 2px}
+
+  /* visit */
+  .visit .wrap{padding-top:96px;padding-bottom:96px;display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:stretch}
+  .sign{background:var(--black);color:var(--cream);border-radius:10px;padding:34px 32px;position:relative;box-shadow:0 26px 50px -30px rgba(0,0,0,.6)}
+  .sign::before,.sign::after{content:"";position:absolute;top:16px;width:12px;height:12px;border-radius:50%;background:var(--cream-2);box-shadow:inset 0 1px 2px rgba(0,0,0,.4)}
+  .sign::before{left:16px}.sign::after{right:16px}
+  .sign .open{display:inline-block;border:2px solid var(--orange);color:var(--orange);font:700 14px/1 "Work Sans",sans-serif;letter-spacing:.28em;padding:8px 12px 7px 15px;border-radius:3px;margin:6px 0 20px}
+  .sign h2{color:#fff;font-size:clamp(32px,3.6vw,44px);margin-bottom:22px}
+  .sign dl{display:grid;grid-template-columns:1fr auto;border-top:1px solid #3b352f}
+  .sign dt,.sign dd{padding:12px 0;border-bottom:1px solid #3b352f;font-size:16px}
+  .sign dt{font-weight:600;color:#fff}
+  .sign dd{text-align:right;color:var(--cream)}
+  .sign dd.c{color:#8f8677}
+  .sign .addr{margin-top:24px;font-size:16px;color:var(--cream)}
+  .sign .addr b{display:block;font:700 20px/1.25 "Zilla Slab",serif;color:#fff}
+  .sign .ph{display:block;margin-top:18px;font:700 30px/1 "Zilla Slab",serif;color:#fff;text-decoration:none}
+  .mapbox{display:flex;flex-direction:column}
+  .map{display:block;position:relative;flex:1;min-height:300px;border-radius:10px;overflow:hidden;border:1.5px solid var(--line)}
+  .map img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .map span{position:absolute;left:16px;bottom:16px}
+  .osm{font-size:11.5px;color:var(--muted);margin-top:7px}
+
+  /* contact */
+  .contact{background:var(--cream);border-top:1px solid var(--line)}
+  .contact .wrap{padding-top:96px;padding-bottom:96px;display:grid;grid-template-columns:1fr 1.1fr;gap:64px}
+  .contact h2{font-size:clamp(34px,4.2vw,54px);margin:14px 0 18px}
+  .contact .lines{list-style:none;margin-top:26px;border-top:2px solid var(--black)}
+  .contact .lines li{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .contact .lines span{font:600 12.5px/1.8 "Work Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .contact .lines a,.contact .lines p{text-decoration:none;font-weight:600;color:var(--black)}
+  form{background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:34px;align-self:start}
+  form h3{font-size:30px;margin-bottom:20px}
+  label{display:block;font-size:13.5px;font-weight:600;color:var(--black);margin-bottom:6px}
+  label i{color:var(--orange);font-style:normal}
+  input,textarea{width:100%;font:inherit;font-size:15px;border:1.5px solid #d6cbb4;border-radius:5px;padding:12px;margin-bottom:16px;background:#fff;color:var(--black)}
+  input:focus,textarea:focus{outline:2px solid var(--orange);outline-offset:-1px}
+  textarea{min-height:110px;resize:vertical}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  form .btn{width:100%}
+  .sent{display:none;margin-top:14px;text-align:center;font-weight:600;color:var(--orange)}
+
+  footer{background:var(--black);color:#a99f8e;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px 30px;padding-top:28px;padding-bottom:28px;flex-wrap:wrap}
+  footer img{width:60px;height:60px}
+  footer a{text-decoration:none;color:var(--cream)}
+
+  .mobile-call{display:none}
+
+  @media (max-width:900px){
+    nav{display:none}
+    header .btn{margin-left:auto}
+    .menu{display:flex}
+    header .wrap{position:relative}
+    header.open nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--black);border-top:1px solid #3a352f;box-shadow:0 22px 30px -14px rgba(0,0,0,.5);padding:6px 16px 14px}
+    header.open nav a{padding:15px 8px;font-size:16px;border-bottom:1px solid #3a352f}
+    .svc .top,.makes .wrap,.visit .wrap,.contact .wrap,.jobs{grid-template-columns:1fr;gap:28px}
+    .bays{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .brand b{font-size:18px}
+    .brand img{width:44px;height:44px}
+    header .btn{display:none}
+    .menu{margin-left:auto}
+    .arch{width:150px}
+    .facts{grid-template-columns:1fr;border-radius:70px 70px 0 0}
+    .facts > div{padding:22px 16px}
+    .facts > div:first-child{padding-top:34px}
+    .facts > div+div{border-left:0;border-top:1px solid #3a352f}
+    .svc .wrap,.visit .wrap,.contact .wrap{padding-top:64px;padding-bottom:64px}
+    .bays li{min-height:130px;gap:18px}
+    .bays li b{font-size:22px}
+    .bays li.last{grid-column:1/-1;min-height:0}
+    .over{letter-spacing:.12em;font-size:11.5px}
+    .row{grid-template-columns:1fr}
+    form{padding:24px 20px}
+    .sign{padding:30px 22px}
+    body{padding-bottom:62px}
+    .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;border-radius:0;padding:19px;font-size:18px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo-cream.png" alt="Johnny's Auto Service logo"><b>Johnny's Auto Service</b></a>
+    <nav onclick="if(event.target.tagName==='A')this.closest('header').classList.remove('open')">
+      <a href="#services">Services</a>
+      <a href="#hours">Hours</a>
+      <a href="#hours">Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:7709428999"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>(770) 942-8999</a>
+    <button class="menu" aria-label="Menu" onclick="this.closest('header').classList.toggle('open')"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <img class="arch" src="img/logo.png" alt="Johnny's Auto Service">
+    <div class="over">7630 Hardrock Road · Douglasville, GA</div>
+    <h1>An independent auto repair shop <span>for foreign and domestic vehicles.</span></h1>
+    <p class="lede">Diagnostic, maintenance, brake, tire, air-conditioning, electrical, suspension, and other major and minor vehicle repair services.</p>
+    <div class="ctas">
+      <a class="btn" href="tel:7709428999">Call (770) 942-8999</a>
+      <a class="btn out" href="https://www.google.com/maps/dir/?api=1&amp;destination=7630+Hardrock+Rd,+Douglasville,+GA+30134" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <div class="facts">
+      <div><b><span class="st">★</span> 4.7</b><span>on Google · ~149 reviews</span></div>
+      <div><b>2017 · 2022 · 2024</b><span>Nextdoor Neighborhood Favorite</span></div>
+      <div><b>Mon–Fri 8–5</b><span>Closed Saturday &amp; Sunday</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="over">Services</div>
+        <h2>Major and minor vehicle repair</h2>
+      </div>
+    </div>
+    <ul class="bays">
+      <li><span class="no">01</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 12l3-3 2 2 4-4"/></svg><b>Diagnostic</b></li>
+      <li><span class="no">02</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><b>Maintenance</b></li>
+      <li><span class="no">03</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg><b>Brake</b></li>
+      <li><span class="no">04</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v4.5M12 16.5V21M3 12h4.5M16.5 12H21"/></svg><b>Tire</b></li>
+      <li><span class="no">05</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11M9 3.5l3 2 3-2M9 20.5l3-2 3 2"/></svg><b>Air-Conditioning</b></li>
+      <li><span class="no">06</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><b>Electrical</b></li>
+      <li><span class="no">07</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v3M12 19v3M8 5h8M8 19h8M9 5l6 2.5-6 2.5 6 2.5-6 2.5 6 2.5"/></svg><b>Suspension</b></li>
+      <li class="last"><span class="no">08</span><b>Other major and minor vehicle repair services</b></li>
+    </ul>
+    <div class="jobs">
+      <h3>Services at this location</h3>
+      <ul>
+        <li>Air conditioning diagnosis</li><li>Air conditioning recharge</li><li>Battery replacement</li><li>Brake pad replacement</li><li>Brake rotor replacement</li><li>Brake shoe replacement</li><li>Brake system diagnosis</li><li>Catalytic converter replacement</li><li>Check engine light diagnosis</li><li>Coolant system flush</li><li>Drive belt replacement</li><li>Engine oil and filter change</li><li>Fuel pump replacement</li><li>Fuel system repairs</li><li>Ignition system diagnosis</li><li>Oxygen sensor replacement</li><li>Spark plug replacement</li><li>Starter replacement</li><li>Suspension ball joint</li><li>Timing belt replacement</li><li>Tire rotation</li><li>Transmission diagnosis</li><li>Wheel alignment</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="makes">
+  <div class="wrap">
+    <h2>Foreign <span>&amp;</span> domestic vehicles</h2>
+    <p><i>Acura</i> <em>·</em> <i>Audi</i> <em>·</em> <i>BMW</i> <em>·</em> <i>Buick</i> <em>·</em> <i>Cadillac</i> <em>·</em> <i>Chevrolet</i> <em>·</em> <i>Chrysler</i> <em>·</em> <i>Dodge</i> <em>·</em> <i>Ford</i> <em>·</em> <i>GMC</i> <em>·</em> <i>Honda</i> <em>·</em> <i>Hyundai</i> <em>·</em> <i>INFINITI</i> <em>·</em> <i>Jeep</i> <em>·</em> <i>Kia</i> <em>·</em> <i>Lexus</i> <em>·</em> <i>Lincoln</i> <em>·</em> <i>Mazda</i> <em>·</em> <i>Mercedes-Benz</i> <em>·</em> <i>Nissan</i> <em>·</em> <i>Ram</i> <em>·</em> <i>Subaru</i> <em>·</em> <i>Toyota</i> <em>·</em> <i>Volkswagen</i> <em>·</em> <i>Volvo</i></p>
+  </div>
+</section>
+
+<section class="visit" id="hours">
+  <div class="wrap">
+    <div class="sign">
+      <span class="open">OPEN</span>
+      <h2>Hours</h2>
+      <dl>
+        <dt>Monday – Friday</dt><dd>8:00 AM – 5:00 PM</dd>
+        <dt>Saturday</dt><dd class="c">Closed</dd>
+        <dt>Sunday</dt><dd class="c">Closed</dd>
+      </dl>
+      <p class="addr"><b>7630 Hardrock Road</b>Douglasville, GA 30134</p>
+      <a class="ph" href="tel:7709428999">(770) 942-8999</a>
+    </div>
+    <div class="mapbox">
+      <a class="map" href="https://www.google.com/maps/dir/?api=1&amp;destination=7630+Hardrock+Rd,+Douglasville,+GA+30134" target="_blank" rel="noopener"><img src="img/map.jpg" alt="Map: 7630 Hardrock Road, Douglasville, GA 30134"><span class="btn dark">Get directions →</span></a>
+      <p class="osm">Map © OpenStreetMap contributors</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="over">Contact</div>
+      <h2>Johnny's Auto Service</h2>
+      <ul class="lines">
+        <li><span>Phone</span><a href="tel:7709428999">(770) 942-8999</a></li>
+        <li><span>Email</span><a href="mailto:johnny.snead3@gmail.com">johnny.snead3@gmail.com</a></li>
+        <li><span>Address</span><p>7630 Hardrock Road, Douglasville, GA 30134</p></li>
+        <li><span>Hours</span><p>Mon–Fri 8:00 AM – 5:00 PM</p></li>
+      </ul>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.sent').style.display='block';this.querySelector('button').disabled=true">
+      <h3>Send us a message</h3>
+      <div class="row">
+        <div><label for="n">Name <i>*</i></label><input id="n" required autocomplete="name"></div>
+        <div><label for="p">Phone <i>*</i></label><input id="p" type="tel" required autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div>
+        <div><label for="v">Year, make &amp; model</label><input id="v"></div>
+      </div>
+      <label for="m">Message <i>*</i></label>
+      <textarea id="m" required></textarea>
+      <button class="btn" type="submit">Send message</button>
+      <p class="sent">Thanks! Your message has been sent.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo-cream.png" alt="Johnny's Auto Service">
+    <div>7630 Hardrock Road, Douglasville, GA 30134 · <a href="tel:7709428999">(770) 942-8999</a></div>
+    <div>© 2026 Johnny's Auto Service</div>
+  </div>
+</footer>
+
+<a class="btn mobile-call" href="tel:7709428999">Call (770) 942-8999</a>
+
+</body>
+</html>
