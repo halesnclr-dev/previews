@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Army's Transmissions Auto transmission service &amp; repair in Pittsburgh, PA.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#00407f; --navy-2:#002b57; --navy-3:#001b38; --red:#d63a3a; --chrome:#d9dce1; --steel:#eef0f3;
+  --ink:#1d222b; --muted:#5a6270; --line:#d5d9e0;
+  --h:"Red Hat Display", system-ui, sans-serif; --f:"Source Serif 4", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);color:var(--ink);background:#fff;font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1180px;margin:0 auto;padding:0 26px}
+h1,h2,h3{font-family:var(--h);font-weight:900;line-height:1.08;letter-spacing:-.01em}
+.tag{font:800 13px/1.3 var(--h);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:6px;font:800 17px/1 var(--h);text-decoration:none;transition:background .15s}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#b92c2c}
+.btn-steel{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn-steel:hover{background:var(--steel)}
+
+/* top + header */
+.topbar{background:var(--navy-3);color:#c3cfe0;font:600 14px var(--h)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px}
+.topbar nav{display:flex;gap:18px}
+.topbar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.topbar a svg{width:15px;height:15px;fill:#9fc0ea}
+header.site{background:linear-gradient(#fff,#eef0f3);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.site .wrap{display:flex;align-items:center;gap:26px;min-height:96px;position:relative}
+.logo{flex:none}
+.logo img{width:150px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:6px}
+nav.main a{display:block;padding:11px 18px;font:800 16px/1 var(--h);color:#fff;text-decoration:none;background:linear-gradient(#1d5aa0,var(--navy-2));border-radius:6px;border:1px solid var(--navy-3);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+nav.main a:hover{background:linear-gradient(#2a6bb5,var(--navy))}
+nav.main a.current{color:#ffe680}
+.appt{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;white-space:nowrap;color:var(--ink)}
+.appt small{font:700 13px var(--h);color:var(--muted)}
+.appt b{font:900 26px/1 var(--h);color:var(--navy-2);letter-spacing:-.01em}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer}
+.burger span{display:block;width:26px;height:3px;background:var(--navy-2);margin:5px auto;border-radius:2px}
+
+/* hero */
+.hero{background:radial-gradient(90% 120% at 100% 0%,#1c5596 0%,var(--navy-2) 55%,var(--navy-3) 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding-top:62px;padding-bottom:66px}
+.hero .tag{color:#ff8f8f}
+.hero h1{font-size:clamp(38px,4.6vw,60px);margin:14px 0 20px}
+.hero .lead{font-size:20px;color:#d3ddeb;max-width:30em}
+.phonebox{display:inline-flex;flex-direction:column;background:#fff;color:var(--ink);border-radius:10px;padding:14px 22px 12px;margin:28px 0 22px;border:4px solid var(--navy);box-shadow:0 0 0 3px var(--chrome),0 20px 34px -18px rgba(0,0,0,.6);text-decoration:none}
+.phonebox small{font:700 17px var(--h)}
+.phonebox b{font:900 clamp(34px,3.6vw,44px)/1.05 var(--h);letter-spacing:-.01em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.hero .ctas .btn-steel{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.rating{font:500 15px var(--h);color:#b9c8dc}
+.rating .stars{color:#ffd44d;letter-spacing:2px;margin-right:6px}
+.rating strong{color:#fff}
+.skyline{position:relative}
+.skyline img{width:100%;max-width:710px;border-radius:8px;border:3px solid var(--chrome);box-shadow:0 26px 44px -22px rgba(0,0,0,.7)}
+.skyline .free{position:absolute;left:-22px;bottom:-34px;width:185px;background:#fff;border-radius:6px;padding:4px;transform:rotate(-4deg);box-shadow:0 14px 26px -12px rgba(0,0,0,.6)}
+
+/* welcome */
+.welcome{padding:90px 0 70px}
+.welcome .wrap{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:start}
+.welcome figure{background:var(--steel);border:1px solid var(--line);border-radius:8px;padding:10px}
+.welcome figure img{width:312px;border-radius:4px}
+.welcome figure figcaption{font:700 14px var(--h);color:var(--muted);padding:10px 4px 2px}
+.welcome h2{font-size:clamp(30px,3.4vw,42px);color:var(--navy-2);margin:12px 0 20px}
+.welcome p{color:#2f3642}
+.welcome .wrap.one{display:block}
+.warn{margin-top:46px;background:#fff6f5;border:1px solid #f1c9c6;border-left:6px solid var(--red);border-radius:8px;padding:28px 30px}
+.warn p{font-size:17.5px;color:#3a2f30}
+.warn p strong{font-family:var(--h);font-weight:800}
+.warn .whole{margin-top:14px;font-size:18.5px;color:var(--ink)}
+.warn .whole b{font-family:var(--h);font-weight:900;color:var(--navy-2)}
+
+/* problems */
+.problems{background:var(--steel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:84px 0}
+.problems .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.problems h2{font-size:clamp(32px,3.8vw,48px);color:var(--navy-2);margin:12px 0 24px}
+.problems ul{list-style:none;display:grid;gap:10px}
+.problems li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:15px 20px;font-style:italic;font-size:18.5px;position:relative;padding-left:52px}
+.problems li:before{content:"?";position:absolute;left:16px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font:900 15px/24px var(--h);text-align:center;font-style:normal}
+.problems .then{margin-top:22px;font:900 24px/1.2 var(--h);color:var(--red)}
+.problems figure img{width:325px;margin:0 auto;border-radius:8px;border:3px solid #fff;box-shadow:0 22px 40px -22px rgba(0,0,0,.55)}
+
+/* shop */
+.shop{padding:84px 0}
+.shop .intro{max-width:52em}
+.shop h2{font-size:clamp(30px,3.4vw,42px);color:var(--navy-2);margin:12px 0 18px}
+.shop .intro p{color:#2f3642}
+.shop .intro p b{font-family:var(--h);font-weight:900;color:var(--red)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.fact{border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:8px;padding:22px 22px;background:#fff}
+.fact b{display:block;font:900 22px/1.15 var(--h);color:var(--navy-2);margin-bottom:8px}
+.fact p{font-size:16.5px;color:#3b4350}
+.fact:nth-child(2){border-top-color:var(--red)}
+.fact:nth-child(5){border-top-color:var(--red)}
+
+/* info + affiliations */
+.info{background:var(--navy-3);color:#fff;padding:84px 0}
+.info .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.info h2{font-size:28px;margin-bottom:20px}
+.links{display:grid;gap:12px}
+.links a{display:grid;grid-template-columns:60px 1fr auto;gap:16px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:14px 18px;color:#fff;text-decoration:none}
+.links a:hover{background:rgba(255,255,255,.1)}
+.links img{width:50px;margin:0 auto;border-radius:50%}
+.links b{font:800 19px var(--h)}
+.links span{font:800 15px var(--h);color:#ffe680;white-space:nowrap}
+.affil{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.affil div{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;background:#fff;color:var(--ink);border-radius:8px;padding:14px 16px;min-height:88px}
+.affil div i{display:grid;place-items:center}
+.affil div i img{max-height:66px;width:auto}
+.affil div b{font:700 15.5px/1.3 var(--h)}
+.book{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+
+/* visit */
+.visit{padding:72px 0;background:var(--steel)}
+.visit .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.visit .box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px}
+.visit .box small{display:block;font:800 13px var(--h);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.visit .box p{font:700 20px/1.35 var(--h)}
+.visit .box a{color:var(--navy-2);text-decoration:none}
+.visit .box .big{font:900 28px var(--h)}
+
+footer{background:var(--navy-3);color:#9fb0c8;padding:30px 0;font:500 14.5px var(--h)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 30px}
+footer b{color:#fff}
+footer a{color:#fff;text-decoration:none;font-weight:700}
+.callbar{display:none}
+
+@media (max-width:920px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:4px solid var(--navy);box-shadow:0 16px 24px -16px rgba(0,0,0,.3);margin:0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:12px 26px 16px;gap:8px}
+  nav.main a{padding:15px 18px;font-size:17px}
+  .appt{margin-left:auto}
+  .burger{display:block}
+}
+@media (max-width:960px){
+  .hero .wrap,.problems .wrap,.info .wrap{grid-template-columns:1fr}
+  .hero .wrap{gap:60px}
+  .skyline{max-width:600px}
+  .welcome .wrap{grid-template-columns:1fr}
+  .welcome figure{justify-self:start}
+  .facts{grid-template-columns:1fr 1fr}
+  .visit .wrap{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  .topbar{display:none}
+  header.site .wrap{min-height:80px}
+  .logo img{width:118px}
+  .appt{display:none}
+  .burger{margin-left:auto}
+  nav.main ul{padding:12px 18px 16px}
+  .hero .wrap{padding-top:38px;padding-bottom:70px}
+  .hero .lead{font-size:18px}
+  .phonebox{display:flex}
+  .hero .ctas{flex-direction:column}
+  .hero .ctas .btn{justify-content:center}
+  .skyline .free{width:140px;left:-6px;bottom:-40px}
+  .welcome,.problems,.shop,.info{padding:58px 0}
+  .welcome figure img{width:100%;max-width:312px}
+  .warn{padding:22px 20px}
+  .facts,.affil{grid-template-columns:1fr}
+  .problems figure img{width:100%;max-width:325px}
+  .links a{grid-template-columns:48px 1fr;padding:14px}
+  .links img{width:42px}
+  .links span{grid-column:2}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:900 20px var(--h);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.2)}
+  .callbar svg{width:20px;height:20px;fill:#fff}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="topbar"><div class="wrap">
+  <span>Transmission Repair Experts - Pittsburgh, PA</span>
+  <nav>
+    <a href="#" onclick="return false"><svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14z"/></svg>schedule an appointment</a>
+    <a href="#" onclick="return false"><svg viewBox="0 0 24 24"><path d="M18.9 6a1.5 1.5 0 0 0-1.4-1h-11a1.5 1.5 0 0 0-1.4 1L3 12v8a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h12v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-8zM6.5 16A1.5 1.5 0 1 1 8 14.5 1.5 1.5 0 0 1 6.5 16zm11 0a1.5 1.5 0 1 1 1.5-1.5 1.5 1.5 0 0 1-1.5 1.5zM5 11l1.5-4.5h11L19 11z"/></svg>get a quote</a>
+  </nav>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top"><img src="img/logo.png" alt="Army's Transmissions Inc." width="282" height="190"></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Location</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Specials</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul></nav>
+  <a class="appt" href="tel:4124625100"><small>Make an Appointment</small><b>412-462-5100</b></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="tag">Transmission Repair Experts - Pittsburgh, PA</span>
+    <h1>Welcome to Army's Transmissions</h1>
+    <p class="lead">We are a family owned transmission shop located in West Homestead, Pa. and have been serving the greater Pittsburgh area for over 35 years.</p>
+    <a class="phonebox" href="tel:4124625100"><small>Make an Appointment</small><b>412-462-5100</b></a>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:4124625100"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 412-462-5100</a>
+      <a class="btn btn-steel" href="#" onclick="return false">get a quote</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><strong>4.6</strong> on Birdeye · 130+ reviews</p>
+  </div>
+  <div class="skyline">
+    <img src="img/skyline.jpg" alt="Pittsburgh skyline" width="710" height="180">
+    <img class="free" src="img/free_diag.jpg" alt="FREE DIAGNOSTIC · Check and Test Drive!" width="185" height="96">
+  </div>
+</div></section>
+
+<section class="welcome"><div class="wrap">
+  <figure><img src="img/shop.jpg" alt="The Army's Transmissions shop" width="312" height="152"><figcaption>Army's Transmissions Inc. · West Homestead, Pa.</figcaption></figure>
+  <div>
+    <span class="tag">Welcome to Army's Transmissions</span>
+    <h2>At this same location since 1986.</h2>
+    <p>Army's Transmissions Inc. welcomes you to our automatic transmission repair shop website. We are a family owned transmission shop located in West Homestead, Pa. and have been serving the greater Pittsburgh area for over 35 years. Each transmission technician at our transmission repair shop in West Homestead is highly qualified and ready to deliver their expert automotive knowledge &amp; skills necessary for your transmission repair needs. We at Army's Transmissions Inc. have been handling transmission repairs at this same location since 1986.</p>
+  </div>
+</div>
+<div class="wrap one">
+  <div class="warn">
+    <p><strong>Don't get sucked in by most transmission shop's "get you in the door" estimate!</strong> They will give you a low price going in, but once they get your transmission into 1000 pieces, they call you with the bad news! Now the price is usually doubled, and it's too late to bail out, because if you do, YOU are charged the full original estimate for disassembly fees! And like that's not enough, you will have to pay to have your vehicle towed to another shop!</p>
+    <p class="whole">You can count on Army's Transmissions to give you the <b>WHOLE STORY</b> up front. Taking fluid condition, trans type, and driving symptoms into consideration, we'll give you an accurate estimate with no surprises.</p>
+  </div>
+</div></section>
+
+<section class="problems"><div class="wrap">
+  <div>
+    <span class="tag">Army's Transmissions</span>
+    <h2>Do You Have Transmission Problems?</h2>
+    <ul>
+      <li>Does your transmission have you pulling your hair out?</li>
+      <li>Never thought you wouldn't be able to fix it?</li>
+      <li>Wondering if your car really needs a rebuilt transmission?</li>
+      <li>Do you just need some fresh ideas?</li>
+    </ul>
+    <p class="then">Then Army's Transmissions is the shop for you!</p>
+  </div>
+  <figure><img src="img/breakdown.jpg" alt="Driver on the phone beside a car with steam coming from the engine" width="325" height="365"></figure>
+</div></section>
+
+<section class="shop"><div class="wrap">
+  <div class="intro">
+    <span class="tag">Army's Transmission Service</span>
+    <h2>We will stick to our estimate. Guaranteed!</h2>
+    <p>Army's Transmission Service is a locally owned transmission repair facility located in the heart of Pittsburgh Pa. Specializing in automatic transmission service and repair, standard transmissions and clutches for all domestic cars and trucks. Our shop strives on honesty and excellent service. <b>We will stick to our estimate. Guaranteed!</b></p>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>We honor most aftermarket and dealer issued warranties!</b></div>
+    <div class="fact"><b>Our warranties…</b><p>12 months/12,000 standard rebuild warranty… extended warranties offered.</p></div>
+    <div class="fact"><b>Our 14 bay facility</b><p>will handle vehicles up to 18,000 lbs. Offering medium duty truck and bus repairs.</p></div>
+    <div class="fact"><b>Allison transmission repair</b><p>We offer Allison transmission repair with certified Allison Doc scanner hardware.</p></div>
+    <div class="fact"><b>A combined 159 years</b><p>Our crew offers a combined 159 years transmission repair experience.</p></div>
+    <div class="fact"><b>FREE DIAGNOSTIC</b><p>Check and Test Drive!</p></div>
+  </div>
+</div></section>
+
+<section class="info"><div class="wrap">
+  <div>
+    <h2>Transmission Repair Info</h2>
+    <div class="links">
+      <a href="#" onclick="return false"><img src="img/ask.jpg" alt="" width="47" height="47"><b>Ask a Technician</b><span>Click Here →</span></a>
+      <a href="#" onclick="return false"><img src="img/warranty.gif" alt="" width="55" height="54"><b>Service Warranties</b><span>Turn Here →</span></a>
+      <a href="#" onclick="return false"><img src="img/quote1.jpg" alt="" width="60" height="60"><b>Army's Guaranteed Pricing</b><span>Inquire Here →</span></a>
+    </div>
+    <div class="book">
+      <a class="btn btn-red" href="#" onclick="return false">schedule an appointment</a>
+      <a class="btn btn-steel" href="#" onclick="return false">get a quote</a>
+    </div>
+  </div>
+  <div>
+    <h2>Our Affiliations</h2>
+    <div class="affil">
+      <div><i><img src="img/atsg.jpg" alt="ATSG" width="85" height="31"></i><b>Automatic Transmission Service Group</b></div>
+      <div><i><img src="img/ase.gif" alt="ASE" width="53" height="52"></i><b>Automotive Service Excellence Certified</b></div>
+      <div><i><img src="img/aaa.gif" alt="AAA Approved Auto Repair" width="61" height="55"></i><b>AAA Approved Auto Repair Facility</b></div>
+      <div><i><img src="img/bbb.jpg" alt="BBB Accredited Business" width="46" height="75"></i><b>Better Business Bureau Accredited Business</b></div>
+      <div><i><img src="img/trnw.gif" alt="Transmission Rebuilders Network Worldwide" width="71" height="65"></i><b>Transmission Rebuilders Network Worldwide</b></div>
+      <div><i><img src="img/transgo.jpg" alt="TransGo" width="85" height="31"></i><b>Transgo Technical Support</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit"><div class="wrap">
+  <div class="box"><small>Make an Appointment</small><p><a class="big" href="tel:4124625100">412-462-5100</a></p></div>
+  <div class="box"><small>Hours</small><p>7:30 - 4:30<br>Mondays thru Fridays</p></div>
+  <div class="box"><small>Army's Transmissions Inc.</small><p>West Homestead, Pa.<br>serving the greater Pittsburgh area</p></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>Army's Transmissions Inc.</b> · Transmission Repair Experts - Pittsburgh, PA</div>
+  <div>Make an Appointment <a href="tel:4124625100">412-462-5100</a></div>
+</div></footer>
+
+<a class="callbar" href="tel:4124625100"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 412-462-5100</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
