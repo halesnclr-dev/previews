@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Buff's Cleaning &amp; Restoration | Eastern North Carolina since 1988</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;1,800;1,900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b1f45; --navy-2:#13306a; --blue:#0d55b5; --red:#d4171f; --red-dark:#a90f16;
+  --ink:#141c2e; --muted:#536079; --line:#dde3ee; --mist:#f2f5fa; --white:#fff;
+  --head:"Archivo", Arial, sans-serif; --sans:"Public Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.1;color:var(--navy)}
+h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.01em}
+.eyebrow{display:inline-block;font:700 13px/1.45 var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:4px;font:700 17px/1 var(--head);text-decoration:none;transition:background .15s,color .15s}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark)}
+.btn-line{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+
+/* header */
+header.site{background:#fff;position:sticky;top:0;z-index:20;border-bottom:4px solid var(--red)}
+header.site .wrap{display:flex;align-items:center;gap:24px;min-height:94px}
+.logo img{width:212px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;white-space:nowrap;padding:10px 12px;font:700 15px var(--head);color:var(--navy);text-decoration:none;border-radius:3px}
+nav.main a:hover{background:var(--mist);color:var(--blue)}
+nav.main a.current{background:var(--navy);color:#fff}
+.head-call{display:flex;align-items:center;gap:10px;white-space:nowrap;text-decoration:none;font:800 22px var(--head);color:var(--red)}
+.head-call i{display:flex;width:38px;height:38px;border-radius:8px;background:var(--red);align-items:center;justify-content:center}
+.head-call i svg{width:20px;height:20px;fill:#fff}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--navy);margin:5px auto}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-10%;bottom:0;width:70%;height:46px;background:var(--blue);transform:skewY(-2.2deg);transform-origin:right bottom;opacity:.9}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 570px;gap:48px;align-items:center;padding-top:62px;padding-bottom:84px}
+.hero .eyebrow{color:#ff8f93}
+.hero h1{color:#fff;font-size:clamp(36px,4.6vw,56px);margin:16px 0 18px;letter-spacing:-.015em}
+.hero h1 em{font-style:italic;font-weight:900;color:#fff;background:linear-gradient(transparent 62%,rgba(212,23,31,.85) 62%)}
+.hero p.lead{font-size:19px;color:#cdd8ee;max-width:30em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 0}
+.hero figure{position:relative}
+.hero figure img{border-radius:6px;border:4px solid #fff;box-shadow:0 26px 50px -22px rgba(0,0,0,.7)}
+.hero figure figcaption{position:absolute;left:-16px;bottom:-18px;background:var(--red);color:#fff;font:italic 800 15px/1 var(--head);padding:12px 16px;border-radius:3px;letter-spacing:.02em}
+
+/* badges */
+.badges{background:#fff;border-bottom:1px solid var(--line)}
+.badges .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 56px;padding-top:30px;padding-bottom:30px}
+.badge{display:flex;align-items:center;gap:16px}
+.badge img{height:94px;width:auto;border-radius:4px}
+.badge b{display:block;font:800 18px/1.25 var(--head);color:var(--navy)}
+.badge span{font-size:14.5px;color:var(--muted)}
+
+/* welcome */
+.welcome{padding:82px 0}
+.welcome .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.welcome h2{margin-top:14px}
+.welcome p{color:#2c3650;font-size:18px}
+
+/* services */
+.services{background:var(--mist);padding:82px 0}
+.services .head{margin-bottom:34px}
+.services h2{margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:4px;padding:24px 24px 22px}
+.card:nth-child(-n+4){border-top-color:var(--red)}
+.card h3{font-size:18px;letter-spacing:.03em;text-transform:uppercase;margin-bottom:10px}
+.card p{font-size:16px;color:#3a4560}
+.card a.more{display:inline-block;margin-top:10px;font:700 14px var(--head);color:var(--blue);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+.card a.more:hover{color:var(--red)}
+.card.sales{background:var(--navy);border-color:var(--navy);border-top-color:var(--red)}
+.card.sales h3{color:#fff}
+.card.sales p{color:#cdd8ee}
+
+/* contact */
+.contact{padding:82px 0}
+.contact{background:var(--mist);padding-top:0!important}
+.contact .info{display:grid;grid-template-columns:1fr auto;gap:10px 56px;align-items:end;background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:40px 44px}
+.contact .info>.eyebrow,.contact .info>h2{grid-column:1}
+.contact .info>h2{margin:8px 0 0}
+.contact .bigtel{grid-column:1;margin-top:18px}
+.contact .info .social{grid-column:2;grid-row:2/4;margin:0;text-align:right}
+.contact h2{margin:14px 0 24px}
+.bigtel{display:flex;align-items:center;gap:14px;text-decoration:none;font:800 clamp(32px,4vw,44px)/1 var(--head);color:var(--red)}
+.bigtel i{display:flex;width:56px;height:56px;border-radius:12px;background:var(--red);align-items:center;justify-content:center;flex:none}
+.bigtel i svg{width:28px;height:28px;fill:#fff}
+.info .social{margin-top:30px}
+.info dt{font:700 12.5px var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.info dd a{font-weight:700;color:var(--navy)}
+.info .logo-sm{margin-top:34px;width:270px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:#2c3650}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:12px 13px;border:1px solid #c5cfdf;border-radius:4px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.field{margin-bottom:16px}
+textarea{min-height:120px;resize:vertical}
+form .btn{border:0;cursor:pointer;width:100%;justify-content:center;padding:16px}
+.thanks{display:none;padding:14px;background:#fff;border-radius:4px;margin-top:14px;font-weight:600;color:var(--blue)}
+
+footer{background:var(--blue);background:linear-gradient(180deg,#0d55b5,#0a4597);color:#d6e2f7;padding:30px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+footer nav a{color:#fff;text-decoration:none;font-weight:600;padding:0 10px;border-left:1px solid rgba(255,255,255,.45)}
+footer nav a:first-child{padding-left:0;border-left:0}
+footer .tel{color:#fff;font-weight:700;text-decoration:none}
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 24px -14px rgba(0,0,0,.25)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:8px 24px 16px;gap:0}
+  nav.main a{padding:14px 4px;border-radius:0;border-bottom:1px solid var(--line)}
+  nav.main a.current{background:none;color:var(--red)}
+  .burger{display:block}
+  header.site .wrap{position:relative}
+  .head-call{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr 440px}
+}
+@media (max-width:900px){
+  .hero .wrap,.welcome .wrap,.contact .wrap{grid-template-columns:1fr;gap:38px}
+  .hero figure{max-width:570px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:64px}
+  .wrap{padding:0 18px}
+  header.site .wrap{min-height:72px;gap:10px}
+  .logo img{width:150px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  .hero .wrap{padding-top:36px;padding-bottom:70px}
+  .hero p.lead{font-size:17px}
+  .hero .ctas{flex-direction:column}
+  .hero .ctas .btn{justify-content:center}
+  .hero figure img{border-width:3px}
+  .hero figure figcaption{left:10px;bottom:-14px;font-size:13.5px}
+  .badges .wrap{flex-direction:column;align-items:flex-start;gap:18px}
+  .badge img{height:78px}
+  .welcome,.services,.contact{padding:58px 0}
+  .welcome p{font-size:16.5px}
+  .cards{grid-template-columns:1fr}
+  .contact .info{grid-template-columns:1fr;padding:26px 22px}
+  .contact .info .social{grid-column:1;grid-row:auto;text-align:left;margin-top:18px}
+  .bigtel{font-size:30px}
+  .info .logo-sm{width:220px}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer nav a{border-left:0;padding:0}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--head);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.2)}
+  .callbar svg{width:20px;height:20px;fill:#fff}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Buff's Cleaning and Restoration, home"><img src="img/logo.jpg" alt="Buff's Cleaning and Restoration" width="270" height="106"></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Air Quality</a></li>
+    <li><a href="#" onclick="return false">Smoke/Fire/Water Restoration</a></li>
+    <li><a href="#" onclick="return false">News/Photos</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:2527567786"><i><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>252-756-7786</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Serving eastern North Carolina since 1988</span>
+    <h1>Welcome to Buff's Cleaning &amp; <em>Restoration</em></h1>
+    <p class="lead">For disasters or spring cleaning we have you covered.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:2527567786"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 252-756-7786</a>
+      <a class="btn btn-line" href="#contact">Contact us</a>
+    </div>
+  </div>
+  <figure>
+    <img src="img/room.jpg" alt="A clean living room with a white sofa and rug" width="570" height="290">
+    <figcaption>Certified Professionals Serving You</figcaption>
+  </figure>
+</div></section>
+
+<section class="badges"><div class="wrap">
+  <div class="badge"><img src="img/b-mspca.jpg" alt="MSPCA seal" width="87" height="94"><div><b>Member of Mid-South<br>Cleaners Association</b></div></div>
+  <div class="badge"><img src="img/b-iicrc.jpg" alt="Institute of Inspection Cleaning and Restoration Certification seal" width="100" height="98"><div><b>IICRC Certified</b></div></div>
+</div></section>
+
+<section class="welcome"><div class="wrap">
+  <div>
+    <span class="eyebrow">Residential and commercial accounts</span>
+    <h2>A full line of specialized cleaning and disaster services.</h2>
+  </div>
+  <div>
+    <p>Welcome to Buff's Cleaning and Restoration serving eastern North Carolina since 1988. We offer a full line of specialized cleaning and disaster services for residential and commercial accounts. For disasters or spring cleaning we have you covered. When Fire, smoke or water damage occurs you need a company that is committed to restoring your property to pre loss condition. We use a full line of equipment from industry leading manufacturers and follow industry guidelines (S500) in restoring your property. Buff's Cleaning offers a complete restoration from cleaning to construction with on-site emergency assistance and estimates using insurance industry estimating software. Contents pack out and cleaning is available to prevent further damage to your belongings.</p>
+  </div>
+</div></section>
+
+<section class="services"><div class="wrap">
+  <div class="head">
+    <span class="eyebrow">For disasters or spring cleaning</span>
+    <h2>We have you covered.</h2>
+  </div>
+  <div class="cards">
+    <div class="card"><h3>Smoke/Fire/Water Restoration</h3><p>Certified in smoke/fire/water damage restoration, our company provides on site emergency assistance and insurance estimates for disasters.</p><a class="more" href="#" onclick="return false">More…</a></div>
+    <div class="card"><h3>Indoor Air Quality</h3><p>We offer a variety of services to improve air quality: air duct cleaning, air filtration equipment, electrostatic air filters, mold remediation.</p><a class="more" href="#" onclick="return false">More…</a></div>
+    <div class="card"><h3>Mold Remediation</h3><p>We utilize industry procedures (S520) for removal from structures and crawlspaces. Mold contamination services include containment, moisture control, removal of mold and damaged materials.</p></div>
+    <div class="card"><h3>Carpet Care</h3><p>For your total carpet care we use a variety of cleaning methods tailored to your needs. Scotchgard protection and water damage extraction also available.</p></div>
+    <div class="card"><h3>Upholstery</h3><p>Specialists in fine fabric care, we provide steam or dry cleaning with fabric protection option.</p></div>
+    <div class="card"><h3>Tile Floors</h3><p>Let us professionally evaluate your specific needs. Stripping, waxing and buffing for residential or commercial accounts.</p></div>
+    <div class="card"><h3>Exterior Pressure Cleaning</h3><p>On site free estimates for decks, sidewalks, vinyl, wood or brick structures.</p></div>
+    <div class="card"><h3>Odor Control</h3><p>We offer a variety of services for odor removal to include pet odor, smoke, food odor and death scenes.</p></div>
+    <div class="card sales"><h3>Sales</h3><p>Permanent high filtration air filters<br>Vacuum Cleaners</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="info">
+    <span class="eyebrow">Certified Professionals Serving You</span>
+    <h2>Buff's Cleaning &amp; Restoration</h2>
+    <a class="bigtel" href="tel:2527567786"><i><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>252-756-7786</a>
+    <dl class="social"><dt>Follow us</dt><dd><a href="http://www.facebook.com/buffscleaningandrestoration" target="_blank" rel="noopener">Facebook</a> · <a href="http://www.twitter.com/BuffsCleaning" target="_blank" rel="noopener">Twitter</a></dd></dl>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav><a href="#top">Home</a><a href="#" onclick="return false">About Us</a><a href="#" onclick="return false">Air Quality</a><a href="#" onclick="return false">Smoke Fire &amp; Restoration</a></nav>
+  <a class="tel" href="tel:2527567786">252-756-7786</a>
+  <div>© 2026 Buffs Cleaning. All Rights Reserved.</div>
+</div></footer>
+
+<a class="callbar" href="tel:2527567786"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 252-756-7786</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
