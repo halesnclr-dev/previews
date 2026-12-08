@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Superior Brake And Auto Repair</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,700;1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --yel:#f9ed25; --yel-2:#e3d40f; --coal:#231f20; --coal-2:#2c2829; --black:#121011;
+  --ink:#1a1718; --muted:#5f5a55; --line:#e4e0d6; --paper:#f6f4ee;
+  --head:"Exo 2", "Arial Black", sans-serif; --sans:"Barlow", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:3px;font:700 17px/1 var(--sans);text-decoration:none;letter-spacing:.01em}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-yel{background:var(--yel);color:var(--coal)}
+.btn-yel:hover{background:#fff}
+.kicker{font:800 italic 15px/1 var(--head);letter-spacing:.06em;text-transform:uppercase;color:var(--yel-2)}
+h2{font:900 italic clamp(28px,3.4vw,38px)/1.1 var(--head);text-transform:uppercase;letter-spacing:.01em}
+
+/* top bar */
+.hours-bar{background:var(--yel);color:var(--coal);font:700 14.5px/1.3 var(--sans);letter-spacing:.04em;text-transform:uppercase}
+.hours-bar .wrap{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;align-items:center;min-height:38px;padding-top:6px;padding-bottom:6px}
+.hours-bar a{color:var(--coal);text-decoration:none}
+
+/* header */
+header.site{background:var(--coal);position:sticky;top:0;z-index:20;border-bottom:3px solid var(--yel)}
+header.site .wrap{display:flex;align-items:center;gap:26px;min-height:92px;position:relative}
+.brand img{width:236px;height:auto}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;padding:10px 15px;font:700 15px/1 var(--sans);letter-spacing:.09em;color:#e8e4da;text-decoration:none;white-space:nowrap}
+nav.main a:hover{color:var(--yel)}
+nav.main a.current{color:var(--yel);box-shadow:inset 0 -3px 0 var(--yel)}
+.head-call{display:flex;align-items:center;gap:12px;text-decoration:none;white-space:nowrap}
+.head-call img{width:38px;height:auto;border-radius:50%}
+.head-call span{display:flex;flex-direction:column;line-height:1.1}
+.head-call small{color:#b9b3a8;font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.head-call strong{color:var(--yel);font:800 italic 23px var(--head)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:auto}
+.burger span{display:block;width:26px;height:3px;background:var(--yel);margin:5px auto}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--coal) 0%,var(--black) 100%);color:#fff;padding:60px 0 64px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 560px;gap:52px;align-items:center}
+.hero h1{font:900 italic clamp(32px,3.9vw,48px)/1.2 var(--head);text-transform:uppercase;margin:16px 0 22px;letter-spacing:.005em}
+.hero h1 em{font-style:inherit;color:var(--yel);display:block}
+.hero h1 small{display:block;font:800 italic clamp(19px,1.9vw,24px)/1.25 var(--head);color:#d9d4c9;margin-top:14px;letter-spacing:.02em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.hero .ase-line{display:flex;align-items:center;gap:12px;color:#cfc9bd;font-size:15.5px}
+.hero .ase-line img{width:52px;border-radius:50%}
+.rating{display:flex;align-items:center;gap:10px;color:#cfc9bd;font-size:15.5px;margin-top:10px}
+.rating .stars{color:var(--yel);letter-spacing:2px}
+.rating strong{color:#fff}
+.hero figure{position:relative}
+.hero figure img{width:560px;border:1px solid #4a4546;box-shadow:0 26px 50px -22px #000}
+.hero figure::after{content:"";position:absolute;left:-14px;top:-14px;width:120px;height:120px;border-left:5px solid var(--yel);border-top:5px solid var(--yel);pointer-events:none}
+
+
+/* welcome */
+.welcome{padding:76px 0}
+.welcome .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.welcome h2{margin:10px 0 20px}
+.welcome p{color:#36312f}
+.services-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.services-list li{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--yel-2);padding:8px 14px;font-weight:600;font-size:15.5px;line-height:1.2}
+.photos{display:grid;grid-template-columns:minmax(0,250fr) minmax(0,338fr);max-width:602px;margin-left:auto;gap:14px;align-items:start}
+.photos .col{display:grid;gap:14px}
+.photos img{border:1px solid #cfc9bd;width:100%}
+.photos .door{max-width:338px}
+.photos figcaption{grid-column:1/-1}
+.photos .tire{width:95%!important}
+
+/* promise */
+.promise{background:var(--coal-2);color:#fff;padding:76px 0;position:relative}
+.promise::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(-45deg,var(--yel) 0 16px,var(--coal) 16px 32px)}
+.promise .wrap{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.promise .badge{width:190px}
+.promise .badge img{width:190px;border-radius:50%}
+.promise h2{color:var(--yel);margin:10px 0 18px}
+.promise p{color:#ddd8cd;max-width:44em}
+.promise p+p{margin-top:14px}
+
+/* contact */
+.contact{padding:76px 0;background:var(--paper)}
+.contact .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.contact h2{margin:10px 0 18px}
+.bigphone{display:inline-block;font:900 italic clamp(34px,4.4vw,50px)/1 var(--head);color:var(--ink);text-decoration:none;margin:4px 0 16px;border-bottom:5px solid var(--yel);padding-bottom:4px}
+dl.c{display:grid;gap:14px;font-size:16.5px}
+dl.c dt{font:700 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+dl.c dd a{color:var(--ink);font-weight:600}
+.hours-card{background:var(--coal);color:#fff;padding:30px 30px 32px;border-top:6px solid var(--yel)}
+.hours-card h3{font:900 italic 21px/1.2 var(--head);text-transform:uppercase;color:var(--yel);margin-bottom:16px}
+.hours-card table{width:100%;border-collapse:collapse;font-size:17px}
+.hours-card td{padding:10px 0;border-bottom:1px solid #423c3d}
+.hours-card td+td{text-align:right;font-weight:700}
+.hours-card .closed{color:#a8a296}
+.rate{display:block;margin-top:18px;padding:18px 20px;background:var(--coal);border-left:6px solid var(--yel);color:var(--yel);text-decoration:none;font:800 italic 19px/1.3 var(--head);text-transform:uppercase;text-align:center}
+.rate:hover{background:var(--black)}
+.welcome .kicker,.contact .kicker{color:var(--muted)}
+
+footer{background:var(--black);color:#a8a296;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding-top:26px;padding-bottom:28px}
+footer b{color:var(--yel)}
+footer a{color:#fff;text-decoration:none;font-weight:600}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  .hero .wrap{grid-template-columns:1fr 1fr;gap:44px}
+  .hero figure img{width:100%}
+}
+@media (max-width:980px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--coal);border-top:1px solid #3a3536;border-bottom:3px solid var(--yel);margin:0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:4px 24px 12px;gap:0}
+  nav.main a{padding:15px 0;border-bottom:1px solid #3a3536}
+  nav.main a.current{box-shadow:none}
+  .burger{display:block;margin-left:0}
+  .head-call{margin-left:auto}
+}
+@media (max-width:900px){
+  .hero .wrap,.welcome .wrap,.contact .wrap{grid-template-columns:1fr;gap:40px}
+  .hero figure{max-width:600px}
+  .promise .wrap{grid-template-columns:1fr;gap:28px}
+  .promise .badge,.promise .badge img{width:130px}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  .hours-bar .wrap{justify-content:center;text-align:center;font-size:12.5px}
+  .hours-bar .ph{display:none}
+  header.site .wrap{min-height:72px}
+  .brand img{width:172px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  .hero{padding:36px 0 44px}
+  .hero .ctas .btn{width:100%;justify-content:center}
+  .hero figure::after{left:-8px;top:-8px;width:70px;height:70px;border-width:4px}
+  .welcome,.promise,.contact{padding:54px 0}
+  .photos{grid-template-columns:1fr 1fr}
+  .hours-card{padding:24px 20px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--yel);color:var(--coal);justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25)}
+  .callbar svg{width:20px;height:20px;fill:var(--coal)}
+}
+</style>
+</head>
+<body id="top">
+<div class="hours-bar"><div class="wrap">
+  <span>Hours of operation: Mon-Fri 7:00am - 6:00pm / Saturday &amp; Sunday closed</span>
+  <a class="ph" href="tel:7634971457">Phone: 763-497-1457</a>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top"><img src="img/logo.jpg" alt="Superior Brake &amp; Auto Repair" width="701" height="255"></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">HOME</a></li>
+    <li><a href="#" onclick="return false">SERVICES</a></li>
+    <li><a href="#" onclick="return false">CONTACT US</a></li>
+    <li><a href="#" onclick="return false">GREAT DEALS</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:7634971457"><img src="img/ase.jpg" alt="ASE Certified" width="230" height="219"><span><small>Phone</small><strong>763-497-1457</strong></span></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="kicker">Superior Brake &amp; Auto Repair · Albertville, MN</p>
+    <h1>Superior Quality. Superior Service. <em>Honest Pricing.</em><small>That's our guarantee to you.</small></h1>
+    <div class="ctas">
+      <a class="btn btn-yel" href="tel:7634971457"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 763-497-1457</a>
+    </div>
+    <p class="ase-line"><img src="img/ase.jpg" alt="ASE Certified" width="230" height="219">Mon-Fri 7:00am - 6:00pm<br>5952 Large Ave NE, Albertville, MN 55301</p>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>4.9</strong> on Birdeye · 175+ reviews</span></p>
+  </div>
+  <figure>
+    <img src="img/office.jpg" alt="Inside Superior Brake &amp; Auto Repair" width="600" height="450">
+  </figure>
+</div></section>
+
+<section class="welcome"><div class="wrap">
+  <div>
+    <p class="kicker">Albertville, MN</p>
+    <h2>Welcome to Superior Brake &amp; Auto</h2>
+    <p>Superior Brake &amp; Auto Repair - located in Albertville, MN - is dedicated to providing you the best service possible through quality workmanship, unbeatable customer service and honest pricing. We service foreign &amp; domestic vehicles, our services include but are not limited to:</p>
+    <ul class="services-list">
+      <li>Brakes</li><li>Steering</li><li>Suspension</li><li>Alignments</li><li>Fluid Changes</li><li>Starters</li><li>Batteries</li><li>Alternators</li><li>Water Pumps</li><li>Belts</li><li>Tires</li><li>Lighting</li><li>Etc.</li>
+    </ul>
+  </div>
+  <figure class="photos">
+    <div class="col"><img src="img/shop.jpg" alt="The Superior Brake &amp; Auto Repair shop" width="250" height="250"><img class="tire" src="img/tire.jpg" alt="" width="238" height="148"></div>
+    <img class="door" src="img/door.jpg" alt="The Superior Brake &amp; Auto Repair front door" width="338" height="450">
+  </figure>
+</div></section>
+
+<section class="promise"><div class="wrap">
+  <div class="badge"><img src="img/ase.jpg" alt="ASE Certified" width="230" height="219"></div>
+  <div>
+    <p class="kicker">Superior Brake &amp; Auto Repair</p>
+    <h2>Our Promise to You.</h2>
+    <p>Here at Superior Brake &amp; Auto Repair, our mission is to provide you with the best experience possible while having your car serviced. We build customer relationships based on fair prices, no pressure sales, honesty and high quality workmanship.</p>
+    <p>You &amp; Your Family's safety, while on the road, combined with unbeatable customer service is our highest priority each and every day.</p>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <p class="kicker">Phone:</p>
+    <h2>Superior Brake &amp; Auto Repair</h2>
+    <a class="bigphone" href="tel:7634971457">763-497-1457</a>
+    <dl class="c">
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/dir/?api=1&amp;destination=5952+Large+Ave+NE,+Albertville,+MN+55301" target="_blank" rel="noopener">5952 Large Ave NE, Albertville, MN 55301</a></dd></div>
+      <div><dt>Fax</dt><dd>763-497-0991</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:superiorbrakeauto@live.com">superiorbrakeauto@live.com</a></dd></div>
+    </dl>
+  </div>
+  <div>
+    <div class="hours-card">
+      <h3>Hours of Operation</h3>
+      <table>
+        <tr><td>Mon-Fri</td><td>7:00am - 6:00pm</td></tr>
+        <tr><td>Saturday &amp; Sunday</td><td class="closed">Closed</td></tr>
+      </table>
+    </div>
+    <a class="rate" href="https://www.google.com/maps/search/?api=1&amp;query=Superior+Brake+%26+Auto+Repair+5952+Large+Ave+NE+Albertville+MN" target="_blank" rel="noopener">Visited us recently? Please rate us on Google!</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Copyright 2026, All Rights Reserved, <b>Superior Brake &amp; Auto Repair.</b></span>
+  <span>5952 Large Ave NE, Albertville, MN 55301 · Phone: <a href="tel:7634971457">763-497-1457</a></span>
+</div></footer>
+
+<a class="callbar" href="tel:7634971457"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 763-497-1457</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
