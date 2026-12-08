@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Confide Roofing, LLC | Mesa Licensed Roofing Contractor, Free Estimates</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,500;0,600;0,700;1,500&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maroon:#5a1814; --maroon-2:#7a2a1c; --gold:#b8860b; --gold-soft:#e7d3a0; --sand:#d1c5a8; --cream:#f7f2e6; --charcoal:#2f2d2b;
+  --ink:#2a221c; --muted:#6b5e50; --line:#e4dac4; --white:#fff;
+  --slab:"Zilla Slab", Rockwell, Georgia, serif; --sans:"Libre Franklin", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.68;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--slab);font-weight:700;line-height:1.12;color:var(--maroon)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+.eyebrow{display:inline-block;font:600 13px/1.45 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#8a6408}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:3px;font:600 17px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:#8f6808}
+.btn-plate{background:linear-gradient(180deg,#e9dcbc,#cbb98c);color:var(--maroon);border:1px solid #a89668;box-shadow:inset 0 1px 0 rgba(255,255,255,.6);font-family:var(--slab);font-weight:600;font-size:18px}
+.btn-plate:hover{background:#f3e8cc}
+
+/* header */
+.topbar{background:var(--charcoal);color:#d8cfbd;font-size:13.5px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:36px;gap:16px}
+.topbar b{color:#fff;font-weight:600;letter-spacing:.04em}
+header.site{background:var(--cream);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:22px;min-height:84px}
+.logo img{width:215px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;white-space:nowrap;padding:9px 11px;font:500 16px var(--slab);color:var(--charcoal);text-decoration:none;border-radius:2px}
+nav.main a:hover{background:#ece2cb}
+nav.main a.current{background:var(--charcoal);color:#fff}
+.head-call{white-space:nowrap;text-decoration:none;text-align:right;line-height:1.1}
+.head-call strong{display:block;font:700 23px var(--slab);color:var(--maroon)}
+.head-call small{font:600 11.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--charcoal);margin:5px auto}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#6b2117 0%,#4a130f 55%,#5c2a18 100%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1fr 524px;gap:52px;align-items:center;padding-top:62px;padding-bottom:70px}
+.hero .eyebrow{color:var(--gold-soft)}
+.hero h1{color:#fff;font-size:clamp(36px,4.6vw,54px);margin:16px 0 18px}
+.hero h1 span{color:var(--gold-soft)}
+.hero p.lead{font-size:18.5px;color:#ecdcd0;max-width:31em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 22px}
+.bbb{display:inline-flex;align-items:center;gap:12px;font-size:15px;color:#e5d2c4;text-decoration:none}
+.bbb b{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:46px;border-radius:50%;background:#fff;color:#005a78;font:700 17px var(--sans)}
+.bbb strong{color:#fff}
+.hero figure{background:var(--sand);padding:10px;border-radius:6px;box-shadow:0 26px 50px -24px rgba(0,0,0,.7)}
+.hero figure img{border-radius:3px}
+
+/* welcome */
+.welcome{padding:84px 0;background:var(--cream)}
+.welcome .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:start}
+.welcome h2{margin:14px 0 22px}
+.welcome p{margin-bottom:16px;color:#3b3128}
+.welcome p strong{color:var(--maroon)}
+.quote{background:var(--charcoal);color:#fff;border-radius:6px;padding:36px 34px;position:relative}
+.quote:before{content:"\201C";position:absolute;top:8px;left:24px;font:700 90px/1 var(--slab);color:var(--gold)}
+.quote p{font:italic 500 23px/1.45 var(--slab);margin-top:44px;color:#fff}
+.quote cite{display:block;margin-top:18px;font-style:normal;color:var(--gold-soft);font-size:15.5px;line-height:1.5}
+.quote cite b{color:#fff;font-weight:600}
+
+/* maintenance + why */
+.two{padding:84px 0}
+.two .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.two h2{margin:14px 0 20px}
+.two p{color:#3b3128;margin-bottom:16px}
+.panel{border-top:4px solid var(--gold);padding-top:26px}
+
+/* services */
+.services{background:var(--sand);background:linear-gradient(180deg,#ddd2b8,#cfc2a3);padding:76px 0}
+.services .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.services h2{margin:14px 0 18px}
+.services p{color:#3b3128}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.types span{background:var(--cream);border:1px solid #bfae86;border-radius:3px;padding:13px 14px;font:600 17px var(--slab);color:var(--maroon);text-align:center}
+.types span:nth-child(-n+4){background:var(--charcoal);border-color:var(--charcoal);color:#fff}
+
+/* areas */
+.areas{background:var(--maroon);color:#fff;padding:72px 0}
+.areas h2{color:#fff;margin:12px 0 14px}
+.areas .eyebrow{color:var(--gold-soft)}
+.areas p{color:#ecdcd0;max-width:50em;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{border:1px solid rgba(231,211,160,.45);border-radius:30px;padding:8px 16px;font:500 16px var(--sans);color:#fbefe0}
+
+/* contact */
+.contact{padding:84px 0;background:var(--cream)}
+.contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.cquote{background:var(--charcoal);color:#fff;border-radius:6px;padding:34px}
+.cquote b{display:block;font:700 24px/1.25 var(--slab);color:var(--gold-soft);margin-bottom:10px}
+.cquote p{color:#e6dccb;margin-bottom:22px}
+.contact h2{margin:14px 0 18px}
+.contact .intro{color:#3b3128;margin-bottom:26px}
+.bigtel{display:block;text-decoration:none;font:700 clamp(36px,4.4vw,48px)/1 var(--slab);color:var(--maroon)}
+.lic{margin-top:22px;display:grid;gap:4px;font-size:16px;color:var(--muted)}
+.lic b{color:var(--ink);font-weight:600}
+form{background:#fff;border:1px solid var(--line);border-radius:6px;padding:32px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:#3b3128}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:12px 13px;border:1px solid #d3c5a6;border-radius:3px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.field{margin-bottom:16px}
+textarea{min-height:120px;resize:vertical}
+form .btn{border:0;cursor:pointer;width:100%;justify-content:center;padding:16px}
+.thanks{display:none;padding:14px;background:var(--cream);border-radius:3px;margin-top:14px;font-weight:600;color:var(--maroon)}
+
+footer{background:#2a0c09;color:#c9b3a5;padding:34px 0;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+footer a{color:#fff;font-weight:600}
+footer .tel{text-decoration:none}
+.callbar{display:none}
+
+@media (max-width:1180px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);border-bottom:1px solid var(--line);box-shadow:0 14px 24px -14px rgba(0,0,0,.25)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:8px 24px 16px;gap:0}
+  nav.main a{padding:14px 4px;border-radius:0;border-bottom:1px solid var(--line)}
+  nav.main a.current{background:none;color:var(--gold)}
+  .burger{display:block}
+  header.site .wrap{position:relative}
+  .head-call{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr 440px}
+}
+@media (max-width:900px){
+  .hero .wrap,.welcome .wrap,.two .wrap,.services .wrap,.contact .wrap{grid-template-columns:1fr;gap:38px}
+  .hero figure{max-width:544px}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:64px}
+  .wrap{padding:0 18px}
+  .topbar{display:none}
+  header.site .wrap{min-height:70px;gap:10px}
+  .logo img{width:176px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  .hero .wrap{padding-top:36px;padding-bottom:52px}
+  .hero p.lead{font-size:17px}
+  .hero .ctas{flex-direction:column}
+  .hero .ctas .btn{justify-content:center}
+  .hero figure{padding:6px}
+  .welcome,.two,.contact{padding:58px 0}
+  .services{padding:58px 0}
+  .quote{padding:30px 24px}
+  .quote p{font-size:20px}
+  .types{grid-template-columns:repeat(2,1fr)}
+  .cquote{padding:24px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--maroon);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 19px var(--slab);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--gold)}
+  .callbar svg{width:20px;height:20px;fill:#fff}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="topbar"><div class="wrap">
+  <span><b>Licensed Bonded Insured</b> · ROC #274346</span>
+  <span>Mesa · Chandler · Gilbert · Gold Canyon</span>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Confide Roofing LLC, home"><img src="img/logo.jpg" alt="Confide Roofing LLC" width="215" height="52"></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Tile Roofing</a></li>
+    <li><a href="#" onclick="return false">Shingle Roofing</a></li>
+    <li><a href="#" onclick="return false">Roof Coatings</a></li>
+    <li><a href="#" onclick="return false">Walk Decks</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:4802657840"><strong>480.265.7840</strong><small>Free Estimates!</small></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Licensed Roofing Contractor · Free Estimates!</span>
+    <h1>A licensed Mesa roofing company <span>you can trust.</span></h1>
+    <p class="lead">Confide Roofing LLC is a licensed Mesa roofing company you can trust to listen to your concerns, investigate your roof project, explain the options concerning your roof, and do the job properly with precision and care in a timely manner.</p>
+    <div class="ctas">
+      <a class="btn btn-gold" href="tel:4802657840"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 480.265.7840</a>
+      <a class="btn btn-plate" href="#contact">Free No Obligation Estimates</a>
+    </div>
+    <a class="bbb" href="http://www.bbb.org/central-northern-western-arizona/business-reviews/roofing-contractors/confide-roofing-in-apache-junction-az-1000020084" target="_blank" rel="noopener"><b>A+</b><span><strong>BBB Accredited</strong> · A+ rating</span></a>
+  </div>
+  <figure><img src="img/house.jpg" alt="A stucco home with clay tile roofs" width="524" height="324"></figure>
+</div></section>
+
+<section class="welcome"><div class="wrap">
+  <div>
+    <span class="eyebrow">Welcome to our website!</span>
+    <h2>Our Licensed Contractor. No sales estimators.</h2>
+    <p>Our business phone number connects you directly to our Licensed Contractor who has the experience and knowledge to answer your questions, address your concerns, and will schedule a <strong>FREE ESTIMATE</strong>.</p>
+    <p>No sales estimators to sell you something you do not need. We are committed to maximizing the potential life of your current roof, repairing small concerns, fixing serious leaks including damaged roofing materials, and/or perform a roof maintenance.</p>
+    <p>If a re-roof is needed Confide Roofing's contractor will listen to your concerns, explain material options, and discuss the best roofing solution to fit your individual needs.</p>
+  </div>
+  <blockquote class="quote">
+    <p>The quality is second to none. I never thought that a roofer would be so personal and understanding of my family's needs.</p>
+    <cite>Thank you,<br><b>The Jones Family</b><br>Queen Creek, AZ</cite>
+  </blockquote>
+</div></section>
+
+<section class="two"><div class="wrap">
+  <div class="panel">
+    <span class="eyebrow">Extend the life of the roof</span>
+    <h2>Roof Maintenance</h2>
+    <p>A roof maintenance has the potential to extend the life of the roof for years. Cleaning dirt and debris in valley areas of a tile roof, or off a flat roof, prevents water pooling and potential leaks. Penetrations such as pipes, vents, scuppers, flashing, A/C units, etc. are common leak areas that may need to be re-sealed. Installing bird stop, patching holes on foam, and adding a roof coating are also options for a roof maintenance.</p>
+  </div>
+  <div class="panel">
+    <span class="eyebrow">Done properly the first time</span>
+    <h2>Why Choose Confide Roofing</h2>
+    <p>Confide Roofing understands that your home or business is likely your most valued asset and you want the roof that protects your asset to be done properly the first time. This is the attitude we approach each job with, the reason we are committed to your complete satisfaction, and provide warranties backing our work.</p>
+    <p>Our contractor (employees) installs quality materials with professional experienced workmanship and attention to details that provide for a long lasting roof. We strive for minimal disruption during your roofing project. Respecting your property, attention to jobsite cleanliness, and professionalism are of primary concern to our company and our roofing employees.</p>
+  </div>
+</div></section>
+
+<section class="services"><div class="wrap">
+  <div>
+    <span class="eyebrow">Commercial and Residential</span>
+    <h2>Services</h2>
+    <p>Licensed Commercial and Residential roofing. We service Tile, Shingle, Roof Coatings, Walk Decks, Flat roofs, Shakes, Torch Down, Cold Process, and Metal roofs.</p>
+  </div>
+  <div class="types">
+    <span>Tile</span><span>Shingle</span><span>Roof Coatings</span><span>Walk Decks</span><span>Flat roofs</span><span>Shakes</span><span>Torch Down</span><span>Cold Process</span><span>Metal roofs</span>
+  </div>
+</div></section>
+
+<section class="areas"><div class="wrap">
+  <span class="eyebrow">Primarily servicing the East Valley</span>
+  <h2>Areas of Expertise</h2>
+  <p>Primarily servicing the East Valley including:</p>
+  <div class="chips">
+    <span>Gold Canyon</span><span>Apache Junction</span><span>Mesa</span><span>Gilbert</span><span>Chandler</span><span>Tempe</span><span>Fountain Hills</span><span>Scottsdale</span><span>Phoenix</span><span>Ahwatukee</span><span>San Tan Valley</span><span>Queen Creek</span>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="info">
+    <span class="eyebrow">Free No Obligation Estimates</span>
+    <h2>Licensed Roofing Contractor, Free Estimates!</h2>
+    <a class="bigtel" href="tel:4802657840">480.265.7840</a>
+    <div class="lic"><span><b>Licensed Bonded Insured</b></span><span>ROC #274346</span><span>Approved by <a href="http://www.bbb.org/central-northern-western-arizona/business-reviews/roofing-contractors/confide-roofing-in-apache-junction-az-1000020084" target="_blank" rel="noopener">BBB</a></span></div>
+  </div>
+  <div class="cquote"><b>Free No Obligation Estimates</b><p>No sales estimators to sell you something you do not need.</p><a class="btn btn-gold" href="tel:4802657840">Call 480.265.7840</a></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>Copyright © 2026 Confide Roofing, LLC All Rights Reserved</div>
+  <a class="tel" href="tel:4802657840">480.265.7840</a>
+  <div>Approved by <a href="http://www.bbb.org/central-northern-western-arizona/business-reviews/roofing-contractors/confide-roofing-in-apache-junction-az-1000020084" target="_blank" rel="noopener">BBB</a></div>
+</div></footer>
+
+<a class="callbar" href="tel:4802657840"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 480.265.7840</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
