@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fresh Cuts Lawn Care and Landscaping LLC | Grand Rapids, MI</title>
+<meta name="description" content="Residential and commercial landscaping and lawn care serving the Greater Grand Rapids area. Licensed & insured. Free estimates 7 days a week. (616) 970-7800.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#1e3a2a; --forest-2:#27493a; --leaf:#4f8a3c; --leaf-soft:#e6efdf;
+    --mulch:#a8432a; --mulch-hi:#c04f33; --cream:#f7f4ec; --sand:#efe9dc;
+    --line:#e2dccd; --text:#2e332f; --muted:#68706a; --wrap:1140px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:16px/1.65 Inter,system-ui,sans-serif;color:var(--text);background:var(--cream);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.08;letter-spacing:-.01em;color:var(--forest)}
+  .eyebrow{font:600 12.5px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf)}
+
+  .strip{background:var(--forest);color:#c9d6cc;font-size:13.5px}
+  .strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px;flex-wrap:wrap}
+  .strip b{color:#fff;font-weight:600}
+  .strip .dot{opacity:.5;margin:0 8px}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(247,244,236,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;gap:20px;min-height:76px}
+  .brand{text-decoration:none;line-height:1}
+  .brand b{display:block;font:700 27px/1 Fraunces,Georgia,serif;color:var(--forest);letter-spacing:-.01em}
+  .brand b span{color:var(--leaf)}
+  .brand small{display:block;font:600 10.5px/1 Inter,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  nav{display:flex;gap:0;margin-left:auto}
+  nav a{color:var(--forest);text-decoration:none;font:500 14px/1 Inter,sans-serif;padding:10px 9px;border-radius:5px;white-space:nowrap}
+  nav a:hover{background:var(--sand)}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--mulch);color:#fff;text-decoration:none;font:600 15px/1 Inter,sans-serif;padding:13px 18px;border-radius:999px;white-space:nowrap;transition:background .15s;border:0;cursor:pointer}
+  .btn:hover{background:var(--mulch-hi)}
+  .btn svg{width:16px;height:16px}
+  .btn.line{background:transparent;color:var(--forest);box-shadow:inset 0 0 0 1.5px var(--forest)}
+  .btn.line:hover{background:var(--forest);color:#fff}
+  .menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:46px;height:42px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+  .menu i{display:block;width:20px;height:2px;background:var(--forest)}
+
+  .hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center;padding-top:68px;padding-bottom:84px}
+  .hero h1{font-size:clamp(40px,5.2vw,64px);margin:16px 0 14px}
+  .hero h1 em{font-style:normal;color:var(--leaf)}
+  .tag{font:600 clamp(19px,2vw,22px)/1.35 Fraunces,Georgia,serif;color:var(--forest-2);margin-bottom:12px}
+  .lede{color:var(--muted);font-size:17px}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;list-style:none}
+  .chips li{display:flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:500;color:var(--forest)}
+  .chips svg{width:15px;height:15px;color:var(--leaf)}
+  .rating{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:14px;color:var(--muted)}
+  .stars{color:#e0a526;letter-spacing:2px;font-size:16px}
+  .rating b{color:var(--forest)}
+  .photo{position:relative}
+  .photo img{width:100%;aspect-ratio:585/320;object-fit:cover;border-radius:18px;box-shadow:0 30px 50px -28px rgba(30,58,42,.55)}
+  .photo .cap{position:absolute;right:18px;bottom:-20px;background:var(--forest);color:#fff;border-radius:12px;padding:12px 16px;font-size:13px;line-height:1.35;box-shadow:0 14px 28px -12px rgba(0,0,0,.45)}
+  .photo .cap b{display:block;font:700 19px/1.1 Fraunces,Georgia,serif}
+
+  .owners{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .owners .wrap{display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:center;padding-top:80px;padding-bottom:80px}
+  .portrait{text-align:center}
+  .portrait .ring{width:280px;height:280px;border-radius:50%;overflow:hidden;margin:0 auto;box-shadow:0 0 0 8px var(--leaf-soft)}
+  .portrait img{width:100%;height:100%;object-fit:cover;transform:scale(1.05)}
+  .portrait h3{font-size:30px;margin-top:22px}
+  .portrait p{color:var(--muted);font-size:14px}
+  .owners h2{font-size:clamp(30px,3.6vw,40px);margin:12px 0 16px}
+  .owners .mission{font:600 21px/1.45 Fraunces,Georgia,serif;color:var(--forest-2);border-left:3px solid var(--leaf);padding-left:20px;margin-bottom:26px}
+  .owners .story{color:var(--text);font-size:16.5px}
+
+  .services .wrap{padding-top:84px;padding-bottom:84px}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:36px}
+  .sec-head h2{font-size:clamp(32px,4vw,46px);margin-top:12px}
+  .sec-head p{color:var(--muted);max-width:420px}
+  .svc{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;list-style:none}
+  .svc li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px 16px;font-weight:500;color:var(--forest);font-size:15px;line-height:1.35;display:flex;gap:10px;align-items:flex-start}
+  .svc li::before{content:"";flex:none;width:9px;height:9px;margin-top:6px;border-radius:50% 0 50% 0;background:var(--leaf)}
+
+  .work{background:var(--forest);color:#d6e0d8}
+  .work .wrap{padding-top:84px;padding-bottom:84px}
+  .work h2{color:#fff}
+  .work .eyebrow{color:#9cc78a}
+  .work .sec-head p{color:#b4c4b8}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .grid figure{position:relative;border-radius:12px;overflow:hidden;background:#11241a}
+  .grid img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
+  .grid figure:hover img{transform:scale(1.04)}
+  .grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 13px;background:linear-gradient(transparent,rgba(10,22,15,.85));color:#fff;font:600 17px/1.2 Fraunces,Georgia,serif}
+  .portfolio{margin-top:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);padding-top:26px}
+  .portfolio p{max-width:640px}
+  .work .btn.line{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+  .work .btn.line:hover{background:#fff;color:var(--forest)}
+
+  .trust .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-top:84px;padding-bottom:40px}
+  .tcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}
+  .tcard .big{font:700 44px/1 Fraunces,Georgia,serif;color:var(--leaf);margin-bottom:12px}
+  .tcard h3{font-size:22px;margin-bottom:8px}
+  .tcard p{color:var(--muted);font-size:15px}
+
+  .area .wrap{padding-top:40px;padding-bottom:84px}
+  .areabox{background:var(--sand);border-radius:16px;padding:36px;display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+  .areabox h2{font-size:clamp(28px,3.2vw,36px);margin-top:12px}
+  .towns{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+  .towns li{background:#fff;border-radius:999px;padding:6px 13px;font-size:14px;font-weight:500;color:var(--forest)}
+  .towns li.all{background:var(--forest);color:#fff}
+
+  .contact{background:#fff;border-top:1px solid var(--line)}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding-top:84px;padding-bottom:84px}
+  .contact h2{font-size:clamp(32px,4vw,46px);margin:12px 0 16px}
+  .lines{list-style:none;margin:26px 0}
+  .lines li{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .lines svg{flex:none;width:20px;height:20px;color:var(--leaf)}
+  .lines a{text-decoration:none;font-weight:600;color:var(--forest)}
+  .reviews{display:flex;gap:14px;align-items:center;background:var(--leaf-soft);border-radius:12px;padding:18px 20px;font-size:15px}
+  .reviews a{font-weight:600;color:var(--forest)}
+  .signoff{font:600 19px/1.4 Fraunces,Georgia,serif;color:var(--forest-2);margin-top:26px}
+  form{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:32px}
+  form h3{font-size:26px;margin-bottom:20px}
+  label{display:block;font-size:13px;font-weight:600;color:var(--forest);margin-bottom:6px}
+  label i{color:var(--mulch);font-style:normal}
+  input,textarea{width:100%;font:inherit;font-size:15px;border:1px solid #d6cfbf;border-radius:8px;padding:11px 12px;margin-bottom:16px;background:#fff}
+  input:focus,textarea:focus{outline:2px solid var(--leaf);outline-offset:-1px}
+  textarea{min-height:120px;resize:vertical}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  form .btn{width:100%;justify-content:center;font-size:16px;padding:16px}
+  .sent{display:none;margin-top:14px;font-size:14px;color:var(--forest);font-weight:600;text-align:center}
+
+  footer{background:var(--forest);color:#a9bbad;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:28px;padding-bottom:28px;flex-wrap:wrap}
+  footer b{font:700 20px/1 Fraunces,Georgia,serif;color:#fff}
+  footer a{text-decoration:none;color:#dfe8e1}
+
+  .mobile-call{display:none}
+
+  @media (max-width:1180px){
+    nav{display:none}
+    header .btn{margin-left:auto}
+    .menu{display:flex}
+    header .wrap{position:relative}
+    header.open nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--cream);border-bottom:1px solid var(--line);box-shadow:0 20px 30px -14px rgba(0,0,0,.25);padding:8px 16px 14px}
+    header.open nav a{padding:14px 8px;font-size:15px;border-bottom:1px solid var(--line);border-radius:0}
+  }
+  @media (max-width:980px){
+    .hero .wrap,.owners .wrap,.contact .wrap,.areabox{grid-template-columns:1fr;gap:44px}
+    .hero .wrap{padding-top:44px}
+    .svc{grid-template-columns:repeat(2,1fr)}
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .trust .wrap{grid-template-columns:1fr}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .strip .hide-sm{display:none}
+    .brand b{font-size:23px}
+    header .btn{display:none}
+    .menu{margin-left:auto}
+    .grid,.row{grid-template-columns:1fr}
+    .svc{grid-template-columns:1fr 1fr;gap:8px}
+    .svc li{font-size:13.5px;padding:12px}
+    .portrait .ring{width:220px;height:220px}
+    .areabox{padding:26px}
+    form{padding:24px}
+    body{padding-bottom:64px}
+    .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;justify-content:center;border-radius:0;padding:18px;font-size:18px}
+  }
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>Free Estimates 7 days a week</b><span class="dot">·</span>Licensed &amp; Insured</div>
+    <div class="hide-sm">Servicing the Greater Grand Rapids Area<span class="dot">·</span><b>(616) 970-7800</b></div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><b>Fresh <span>Cuts</span></b><small>Lawn Care and Landscaping LLC</small></a>
+    <nav onclick="if(event.target.tagName==='A')this.closest('header').classList.remove('open')">
+      <a href="#top">Home</a>
+      <a href="#" onclick="return false">Our Story</a>
+      <a href="#" onclick="return false">Services</a>
+      <a href="#" onclick="return false">Photo Gallery</a>
+      <a href="#" onclick="return false">Specials</a>
+      <a href="#" onclick="return false">Reviews</a>
+      <a href="#" onclick="return false">Policies</a>
+      <a href="#" onclick="return false">Contact Us</a>
+    </nav>
+    <a class="btn" href="tel:6169707800"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>(616) 970-7800</a>
+    <button class="menu" aria-label="Menu" onclick="this.closest('header').classList.toggle('open')"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Servicing the Greater Grand Rapids Area</div>
+      <h1>Fresh Cuts Lawn Care <em>and Landscaping</em></h1>
+      <p class="tag">Meeting all your landscaping needs</p>
+      <p class="lede">Commercial and residential landscaping services.</p>
+      <div class="ctas">
+        <a class="btn" href="tel:6169707800">Call (616) 970-7800</a>
+        <a class="btn line" href="#contact">Get your FREE estimate</a>
+      </div>
+      <ul class="chips">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Free Estimates 7 days a week</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Licensed &amp; Insured</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>Senior, Military and New Customer Discounts</li>
+      </ul>
+      <div class="rating"><span class="stars">★★★★★</span><span><b>4.9 on Google</b> · 100+ reviews</span></div>
+    </div>
+    <div class="photo">
+      <img src="img/house.jpg" alt="Front yard landscaping by Fresh Cuts: new mulch beds, brick edging and plantings">
+      <div class="cap"><b>Curb Appeal</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="owners">
+  <div class="wrap">
+    <div class="portrait">
+      <div class="ring"><img src="img/owners.jpg" alt="Doug and Melisa, owners of Fresh Cuts Lawn Care and Landscaping"></div>
+      <h3>Doug &amp; Melisa</h3>
+      <p>Meet the Owners</p>
+    </div>
+    <div>
+      <div class="eyebrow">Our Mission</div>
+      <h2>Locally owned, reliable and affordable</h2>
+      <p class="mission">Our mission is to be helpful in our community, to be honest and fair with all our customers and treat them with dignity and respect every time.</p>
+      <p class="story">Fresh Cuts Lawn Care and Landscaping LLC is a locally owned business offering reliable and affordable pricing. We take pride in meeting with each of our customers individually, really taking the time to listen to our customers ideas and together coming up with the landscaping design of their dreams. Once the design is complete, we make that design a reality.</p>
+    </div>
+  </div>
+</section>
+
+<section class="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Residential &amp; Commercial Services</div>
+        <h2>Services Offered</h2>
+      </div>
+    </div>
+    <ul class="svc">
+      <li>Mulch Installation</li>
+      <li>Top Soil Installation</li>
+      <li>Seeding</li>
+      <li>Stone Installation</li>
+      <li>Flat Concrete Work</li>
+      <li>Patios &amp; Walkways</li>
+      <li>Retaining Walls</li>
+      <li>Fire Pits</li>
+      <li>Tree Removal</li>
+      <li>Brush Removal</li>
+      <li>Leaf Removal</li>
+      <li>Gutter Cleaning</li>
+      <li>Curb Appeal</li>
+      <li>Creating Flower Beds</li>
+      <li>Property Clean-Up</li>
+      <li>Weed Removal / Large Tare-Outs</li>
+      <li>Pruning – Perennials, Plants, Shrubs</li>
+      <li>Trimming – Overgrown Evergreens and Trees</li>
+      <li>Planting – Flowers, Plants, Trees, Shrubs</li>
+      <li>Snow Removal</li>
+    </ul>
+  </div>
+</section>
+
+<section class="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Photo Gallery</div>
+        <h2>Our Work</h2>
+      </div>
+      <p>For even more photos visit our <a href="https://www.facebook.com/freshcutslawncareandlandscaping" target="_blank" rel="noopener" style="color:#fff">Facebook page</a>.</p>
+    </div>
+    <div class="grid">
+      <figure><img src="img/patio.jpg" alt="Flagstone patio with a stone fire pit"><figcaption>Flagstone Patio with Fire Pit</figcaption></figure>
+      <figure><img src="img/wall.jpg" alt="Stepped wood retaining wall with mulch bed"><figcaption>Wood Retaining Walls</figcaption></figure>
+      <figure><img src="img/path.jpg" alt="Stepping stone path through a lawn"><figcaption>Stepping Stones</figcaption></figure>
+      <figure><img src="img/maple.jpg" alt="Japanese maple planted in a bed with hostas"><figcaption>Tree Planting</figcaption></figure>
+      <figure><img src="img/rock.jpg" alt="Rock garden bed around a birch tree"><figcaption>Rock Gardens</figcaption></figure>
+      <figure><img src="img/evergreen.jpg" alt="Evergreens planted in a new mulch bed"><figcaption>Evergreen / Shrub Planting</figcaption></figure>
+    </div>
+    <div class="portfolio">
+      <p>All photo gallery pics &amp; more are available in our portfolio book. Call or Email us Today for your FREE estimate &amp; to check out our Portfolio Book in person!</p>
+      <a class="btn line" href="#contact">Get your FREE estimate</a>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap">
+    <div class="tcard">
+      <div class="big">20-year</div>
+      <h3>Retaining Wall Warranty</h3>
+      <p>Fresh Cuts Lawn Care and Landscaping offers an optional 20-year warranty for most of our newly installed retaining walls and even some of the ones we have repaired. This warranty covers both the workmanship and materials.</p>
+    </div>
+    <div class="tcard">
+      <div class="big">Re-seed</div>
+      <h3>Topsoil &amp; Grass Seed Guarantee</h3>
+      <p>Fresh Cuts Lawn Care and Landscaping guarantees all topsoil/grass seed installations as long as the customer follows all care directions. If grass growth does not occur or there are any patchy areas, we will come out and re-seed at no additional cost.</p>
+    </div>
+    <div class="tcard">
+      <div class="big">Insured</div>
+      <h3>Licensed &amp; Insured</h3>
+      <p>We are fully licensed and insured for your peace of mind.</p>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <div class="areabox">
+      <div>
+        <div class="eyebrow">Service Area</div>
+        <h2>Servicing the Greater Grand Rapids Area</h2>
+      </div>
+      <ul class="towns">
+        <li>Grand Rapids</li><li>Walker</li><li>EGR</li><li>Ada</li><li>Cascade</li><li>Forest Hills</li><li>Grandville</li><li>Jenison</li><li>Hudsonville</li><li>Kentwood</li><li>Wyoming</li><li>Zeeland</li><li>Sand Lake area</li><li>Rockford</li><li>Belding</li><li>Belmont</li><li class="all">and all surrounding areas of each city</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Contact Us</div>
+      <h2>Call or Email us today for your FREE estimate!</h2>
+      <ul class="lines">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><a href="tel:6169707800">(616) 970-7800</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:Dfasburg@gmail.com">Dfasburg@gmail.com</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>2130 Wilson Ave NW, Grand Rapids, MI 49534</li>
+      </ul>
+      <div class="reviews">
+        <span class="stars">★★★★★</span>
+        <span>Tons of Customer Reviews Available on our <a href="https://www.facebook.com/freshcutslawncareandlandscaping" target="_blank" rel="noopener">Facebook Page</a>.</span>
+      </div>
+      <p class="signoff">Thanks and have a Blessed day! <br>— Doug &amp; Melisa</p>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.sent').style.display='block';this.querySelector('button').disabled=true">
+      <h3>Free landscape estimates</h3>
+      <div class="row">
+        <div><label for="n">Name <i>*</i></label><input id="n" required autocomplete="name"></div>
+        <div><label for="e">Email <i>*</i></label><input id="e" type="email" required autocomplete="email"></div>
+      </div>
+      <label for="s">Subject <i>*</i></label>
+      <input id="s" required>
+      <label for="m">Message <i>*</i></label>
+      <textarea id="m" required></textarea>
+      <button class="btn" type="submit">Send message</button>
+      <p class="sent">Thank you for contacting us! If needed, you will hear back within 48-72 hours.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Fresh Cuts</b>
+    <div><a href="tel:6169707800">(616) 970-7800</a> · <a href="mailto:Dfasburg@gmail.com">Dfasburg@gmail.com</a> · <a href="https://www.facebook.com/freshcutslawncareandlandscaping" target="_blank" rel="noopener">Facebook</a></div>
+    <div>© 2026 Fresh Cuts Lawn Care and Landscaping LLC. All Rights Reserved.</div>
+  </div>
+</footer>
+
+<a class="btn mobile-call" href="tel:6169707800">Call (616) 970-7800</a>
+
+</body>
+</html>
