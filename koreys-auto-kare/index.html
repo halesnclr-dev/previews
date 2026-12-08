@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Korey's Auto Kare - Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@700;800&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#fd4238; --red-dark:#d92b22; --char:#232323; --char-2:#2e2e2e; --ink:#1b1b1b;
+  --muted:#5d5d5d; --line:#e3e3e3; --paper:#f4f4f2;
+  --serif:"Noto Serif", Georgia, serif; --sans:"Noto Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:4px;font:700 16px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark)}
+.btn-line{border:2px solid rgba(255,255,255,.4);color:#fff}
+.btn-line:hover{border-color:#fff}
+h2.nut{display:flex;align-items:center;gap:12px;font:600 28px/1.2 var(--sans);color:var(--ink)}
+h2.nut img{width:26px;height:23px}
+
+/* top + header */
+.stripe{height:6px;background:var(--red)}
+.topbar{background:#1a1a1a;color:#a9a9a9;font-size:14px}
+.topbar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;min-height:38px;align-items:center}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar span+span,.topbar a+span{margin-left:14px}
+header.site{background:linear-gradient(#4a4a4a,var(--char));position:sticky;top:0;z-index:20;border-bottom:1px solid #111}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:22px;min-height:80px;position:relative}
+.brand{font:800 30px/1 var(--serif);color:#fff;text-decoration:none;white-space:nowrap}
+.brand small{font:700 13px var(--serif);margin-left:3px}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main a{display:block;padding:10px 13px;font-weight:600;font-size:16px;color:#e6e6e6;text-decoration:none;white-space:nowrap}
+nav.main a:hover{color:#fff}
+nav.main a.current{color:var(--red)}
+.head-call{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.15;white-space:nowrap}
+.head-call small{color:#bdbdbd;font-size:13px}
+.head-call strong{color:#fff;font-size:21px;font-weight:700}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:var(--char-2);color:#fff;padding:56px 0}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:center}
+.hero h1{font:800 clamp(34px,4.4vw,52px)/1.1 var(--serif);margin-bottom:18px}
+.hero h1 span{color:var(--red)}
+.hero p{color:#d6d6d6;font-size:18px;max-width:31em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 20px}
+.hours-hero{font-weight:600;color:#fff!important;margin-bottom:6px}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:15px;color:#bdbdbd}
+.rating .stars{color:#ffc83d;letter-spacing:2px}
+.rating strong{color:#fff}
+.rating a{color:#fff;font-weight:600}
+.hero figure{position:relative}
+.hero figure img{width:100%;border-radius:6px;box-shadow:0 22px 44px -20px rgba(0,0,0,.7)}
+.hero figure figcaption{position:absolute;left:16px;bottom:16px;background:rgba(20,20,20,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:3px;border-left:3px solid var(--red)}
+
+/* facts */
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.facts .wrap>div{padding:22px 22px;border-left:1px solid var(--line);display:flex;gap:12px;align-items:center}
+.facts .wrap>div:first-child{border-left:0;padding-left:0}
+.facts img{width:22px;height:auto;flex:none}
+.facts b{display:block;font-weight:700;line-height:1.3}
+.facts span{display:block;font-size:14.5px;color:var(--muted)}
+
+/* help */
+.help{padding:72px 0}
+.help .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.help h2{margin-bottom:18px}
+.help p{color:#333;margin-bottom:14px}
+.help .plug{width:270px!important;margin:4px 0 6px -8px}
+.provide h3{font:700 17px var(--sans);margin-bottom:14px}
+.provide ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.provide li{display:flex;gap:10px;align-items:center;background:var(--paper);border-radius:4px;padding:12px 14px;font-weight:500;font-size:15.5px;line-height:1.35}
+.provide li img{width:16px;height:auto;flex:none}
+
+/* call */
+.call{background:var(--paper);padding:72px 0;border-top:1px solid var(--line)}
+.call .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.call h2{margin-bottom:14px}
+.call p{color:#333}
+.bigphone{display:inline-block;font:800 clamp(30px,4vw,44px)/1.1 var(--serif);color:var(--ink);text-decoration:none;margin:16px 0 6px}
+.bigphone:hover{color:var(--red)}
+.hrs{font-weight:600}
+dl.c{display:grid;gap:12px;margin-top:22px;font-size:16px}
+dl.c dt{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+dl.c dd a{color:var(--ink);font-weight:600}
+.area h3{font:700 17px var(--sans);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:8px 15px;font-weight:600;font-size:15px}
+.chips span:first-child{background:var(--char);color:#fff;border-color:var(--char)}
+.reviews{display:inline-flex;align-items:center;gap:10px;margin-top:26px;color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:3px}
+
+footer{background:#fff}
+.tread{height:70px;background:url(img/tread.png) repeat-x center/auto 70px;opacity:.55}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding-top:22px;padding-bottom:30px;font-size:14px;color:var(--muted)}
+footer a{color:var(--ink);font-weight:600;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1060px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--char);border-top:1px solid #111;box-shadow:0 14px 24px -14px rgba(0,0,0,.6)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:6px 24px 14px;gap:0}
+  nav.main a{padding:14px 0;border-bottom:1px solid #3a3a3a}
+  .burger{display:block}
+  .head-call{margin-left:auto}
+}
+@media (max-width:900px){
+  .hero .wrap,.help .wrap,.call .wrap{grid-template-columns:1fr;gap:36px}
+  .facts .wrap{grid-template-columns:1fr}
+  .facts .wrap>div{border-left:0;padding:14px 0;border-top:1px solid var(--line)}
+  .facts .wrap>div:first-child{border-top:0}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  .topbar{display:none}
+  header.site .wrap{min-height:66px}
+  .brand{font-size:24px}
+  .head-call{display:none}
+  .hero{padding:34px 0 44px}
+  .hero p{font-size:16.5px}
+  .hero .ctas{flex-direction:column}
+  .hero .ctas .btn{justify-content:center}
+  .help,.call{padding:52px 0}
+  .help .plug{width:200px!important}
+  .provide ul{grid-template-columns:1fr}
+  h2.nut{font-size:24px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.2)}
+  .callbar svg{width:20px;height:20px;fill:#fff}
+}
+</style>
+</head>
+<body id="top">
+<div class="stripe"></div>
+<div class="topbar"><div class="wrap">
+  <div><span>416 S 7th St, Delavan, WI 53115</span><span>fax: 262-728-3045</span></div>
+  <div><a href="mailto:Korey@koreysautokare.com">Korey@koreysautokare.com</a><span>Follow us: <a href="https://www.facebook.com/koreysautokare" target="_blank" rel="noopener">Facebook</a></span></div>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top">Korey's Auto Kare<small>llc</small></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Specials</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:2627282886"><small>Call Us Today!</small><strong>262-728-2886</strong></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Welcome to <span>Korey's Auto Kare</span></h1>
+    <p>It is our goal to reach 100% satisfaction with our customers. We will never compromise our integrity and believe that honesty is the best policy.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:2627282886"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 262-728-2886</a>
+      <a class="btn btn-line" href="https://local.demandforce.com/b/koreysautokare" target="_blank" rel="noopener">Read Our Reviews ★★★★★</a>
+    </div>
+    <p class="hours-hero">Hours: 8am - 5 pm M-F</p>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>4.7</strong> on Birdeye · 250+ reviews</span></p>
+  </div>
+  <figure>
+    <img src="img/korey.jpg" alt="Korey working under a car at Korey's Auto Kare" width="1400" height="1050">
+  </figure>
+</div></section>
+
+<section class="facts"><div class="wrap">
+  <div><img src="img/nut.png" alt=""><div><b>ASE-certified shop</b><span>ASE-certified master technicians</span></div></div>
+  <div><img src="img/nut.png" alt=""><div><b>Quality NAPA® auto parts</b><span>Guaranteed parts and labor</span></div></div>
+  <div><img src="img/nut.png" alt=""><div><b>Over 25 years of experience</b><span>repairing and maintaining vehicles</span></div></div>
+</div></section>
+
+<section class="help"><div class="wrap">
+  <div>
+    <h2 class="nut"><img src="img/nut.png" alt="">How We Can Help:</h2>
+    <p>Korey's Auto Kare is a full service, automotive repair and maintenance shop serving the Delavan area with over 25 years of experience repairing and maintaining vehicles. We use quality NAPA® auto parts during repairs. We run a clean, efficient, and friendly shop.</p>
+    <p>As an ASE-certified shop, we will provide you with the highest level of professional, quality, and friendly service. We understand that sometimes car repair can be stressful and will do everything possible to make our customers feel welcome, comfortable and satisfied with their service experience. Visit us for all of your maintenance and repair needs.</p>
+    <img class="plug" src="img/sparkplug.png" alt="" width="309" height="121">
+  </div>
+  <div class="provide">
+    <h3>At Korey's Auto Kare we provide you with:</h3>
+    <ul>
+      <li><img src="img/nut.png" alt="">Professional, courteous staff</li>
+      <li><img src="img/nut.png" alt="">ASE-certified master technicians</li>
+      <li><img src="img/nut.png" alt="">Guaranteed parts and labor</li>
+      <li><img src="img/nut.png" alt="">Preventative maintenance services</li>
+      <li><img src="img/nut.png" alt="">Free courtesy inspections</li>
+      <li><img src="img/nut.png" alt="">Same day service while-you-wait</li>
+      <li><img src="img/nut.png" alt="">Free local shuttle</li>
+      <li><img src="img/nut.png" alt="">Comfortable customer lounge</li>
+      <li><img src="img/nut.png" alt="">Free WI-FI Internet wireless access</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="call" id="contact"><div class="wrap">
+  <div>
+    <h2 class="nut"><img src="img/nut.png" alt="">Call Us Today!</h2>
+    <p>Please contact us anytime! We look forward to hearing from you.</p>
+    <a class="bigphone" href="tel:2627282886">262-728-2886</a>
+    <p class="hrs">Hours: 8am - 5 pm M-F</p>
+    <dl class="c">
+      <div><dt>Address</dt><dd><a href="https://www.google.com/maps/dir/?api=1&amp;destination=416+S+7th+St,+Delavan,+WI+53115" target="_blank" rel="noopener">416 S 7th St, Delavan, WI 53115</a></dd></div>
+      <div><dt>Fax · Email</dt><dd>262-728-3045 · <a href="mailto:Korey@koreysautokare.com">Korey@koreysautokare.com</a></dd></div>
+    </dl>
+  </div>
+  <div class="area">
+    <h3>Proudly Serving all of Walworth County Including:</h3>
+    <div class="chips"><span>Delavan</span><span>Darien</span><span>Walworth</span><span>Williams Bay</span><span>Elkhorn</span><span>Lake Geneva</span><span>East Troy</span><span>Fontana</span><span>Sharon</span><span>Lynn</span></div>
+    <a class="reviews" href="https://local.demandforce.com/b/koreysautokare" target="_blank" rel="noopener">Read Our Reviews ★★★★★</a>
+  </div>
+</div></section>
+
+<footer>
+  <div class="tread"></div>
+  <div class="wrap">
+    <span>Copyright 2026 Korey's Auto Kare. All rights reserved.</span>
+    <span>416 S 7th St, Delavan, WI 53115 · ph: <a href="tel:2627282886">262-728-2886</a></span>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:2627282886"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 262-728-2886</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
