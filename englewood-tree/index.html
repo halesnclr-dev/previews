@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nothing But Land Clearing Inc, Premiere Land Clearing Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#006633; --forest-d:#004a25; --forest-dd:#0d2a1a; --lime:#74a200; --lime-l:#9ccc1f; --gold:#b8860b; --gold-l:#e8b440;
+  --ink:#1d241f; --muted:#5a645c; --line:#dfe5dc; --paper:#f3f5ee;
+  --f:"Archivo", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);color:var(--ink);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1010px;margin:0 auto;padding:0 26px}
+svg.i{width:18px;height:18px;fill:currentColor;flex:none}
+.cond{font-stretch:75%}
+
+/* top strip */
+.strip{background:#5c8200;color:#fff;font:700 15px var(--f)}
+.strip .wrap{display:flex;justify-content:center;align-items:center;gap:8px;min-height:36px;letter-spacing:.02em}
+.strip a{color:#fff;text-decoration:none;border-bottom:1.5px solid rgba(255,255,255,.6)}
+
+header.site{background:var(--forest);position:sticky;top:0;z-index:20;box-shadow:0 2px 0 var(--forest-d)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px;position:relative}
+.brand{font:800 24px/1.05 var(--f);font-stretch:80%;color:#fff;text-decoration:none;letter-spacing:-.005em;white-space:nowrap}
+.brand span{color:var(--lime-l)}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;padding:9px 8px;font:700 13px var(--f);font-stretch:90%;letter-spacing:.05em;text-transform:uppercase;color:#cfe3c8;text-decoration:none;white-space:nowrap;border-bottom:3px solid transparent}
+nav.main a:hover{color:#fff}
+nav.main a.current{color:#fff;border-bottom-color:var(--lime-l)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:linear-gradient(var(--forest) 0 150px,#fff 150px);padding:26px 0 0}
+.banner{border-radius:10px;overflow:hidden;box-shadow:0 18px 36px -22px rgba(0,30,10,.6);max-width:958px;margin:0 auto}
+.banner img{width:100%}
+.hero-body{padding:46px 0 54px;display:grid;grid-template-columns:1.35fr 1fr;gap:44px;align-items:start}
+.hero h1{font:900 clamp(34px,4.6vw,50px)/1.02 var(--f);font-stretch:78%;text-transform:uppercase;color:var(--forest);letter-spacing:-.005em}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero .call{display:inline-flex;align-items:center;gap:12px;margin:26px 0 16px;background:var(--forest);color:#fff;text-decoration:none;border-radius:8px;padding:12px 20px 12px 16px;transition:background .15s}
+.hero .call:hover{background:var(--forest-d)}
+.hero .call svg{width:30px;height:30px;padding:6px;background:var(--lime);border-radius:50%;fill:#fff}
+.hero .call small{display:block;font:600 13px var(--f);color:#cfe3c8;letter-spacing:.02em}
+.hero .call strong{display:block;font:800 25px/1.1 var(--f);font-stretch:85%}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:15px;color:var(--muted)}
+.stars{color:#f2b705;letter-spacing:2px}
+.rating strong{color:var(--ink)}
+.facts{list-style:none;display:grid;gap:12px}
+.facts li{border:1px solid var(--line);border-left:5px solid var(--lime);border-radius:6px;padding:14px 16px;background:var(--paper)}
+.facts li b{display:block;font:800 14px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--forest)}
+.facts li span{display:block;font-size:16.5px;font-weight:500;line-height:1.4;margin-top:2px}
+.facts li.pay{border-left-color:var(--gold)}
+.facts li.pay b{color:var(--gold)}
+
+/* hello */
+.hello{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:64px 0}
+.hello .wrap{display:grid;grid-template-columns:200px 1fr;gap:44px;align-items:start}
+.hello .tree{width:185px;justify-self:center}
+.hello .letter p{font-size:18px;color:#2b332d;margin-bottom:14px;max-width:38em}
+.hello .letter p:first-child{font:800 30px var(--f);font-stretch:80%;color:var(--forest);margin-bottom:8px}
+.hello .sig{font-weight:700;color:var(--forest)}
+
+/* services */
+.services{padding:64px 0}
+h2{font:900 clamp(28px,3.4vw,38px)/1.05 var(--f);font-stretch:78%;text-transform:uppercase;color:var(--forest);margin-bottom:22px}
+h2 span{color:var(--lime)}
+.svc{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.svc li{background:var(--forest);color:#fff;border-radius:8px;padding:20px 18px 22px;font:700 18px/1.3 var(--f);position:relative;overflow:hidden;min-height:132px}
+.svc li::before{content:"";display:block;width:34px;height:4px;background:var(--lime-l);margin-bottom:16px}
+.svc li small{display:block;font:500 14.5px/1.4 var(--f);color:#cfe3c8;margin-top:6px}
+.svc-call{margin-top:24px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;font-weight:700;font-size:19px}
+.svc-call a{color:var(--forest);font-weight:800;text-decoration:none;border-bottom:2px solid var(--lime)}
+.svc-call span{color:var(--muted);font-weight:600;font-size:16px}
+
+/* reviews */
+.reviews{background:var(--forest-dd);color:#dbe6d6;padding:68px 0}
+.reviews h2{color:#fff}
+.reviews h2 span{color:var(--lime-l)}
+.rv{columns:2;column-gap:18px}
+.rv figure{break-inside:avoid;background:#fff;color:var(--ink);border-radius:8px;padding:20px 22px;margin-bottom:18px}
+.rv .stars{font-size:15px}
+.rv .meta{font-size:13.5px;color:var(--muted);line-height:1.45;margin:4px 0 10px}
+.rv .meta b{color:var(--forest)}
+.rv blockquote{font-size:16.5px;line-height:1.55}
+.rv figcaption{margin-top:10px;font-size:14px;font-weight:700;color:var(--forest)}
+.rv figcaption span{font-weight:500;color:var(--muted)}
+.post{display:inline-flex;align-items:center;gap:10px;margin-top:8px;background:#fff;color:var(--ink);text-decoration:none;border-radius:999px;padding:11px 20px;font-weight:700;font-size:15.5px}
+.post b{font-weight:800;letter-spacing:-.01em}
+.post b i{font-style:normal}
+.post:hover{background:#eef6e6}
+
+/* contact */
+.contact{padding:66px 0 70px}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:44px;align-items:start}
+.cbox{background:#5c8200;color:#fff;border-radius:10px;padding:28px 28px 30px}
+.cbox h3{font:900 26px/1.1 var(--f);font-stretch:80%;margin-bottom:16px}
+.cbox p{font-weight:600;margin-bottom:10px}
+.cbox a{color:#fff;font-weight:800;text-decoration:none}
+.cbox .ph{font:800 26px var(--f);font-stretch:85%;display:block;margin:6px 0}
+.cbox .em{border-bottom:1.5px solid rgba(255,255,255,.6);word-break:break-all}
+.areas h3{font:800 14px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chips span{border:1.5px solid var(--line);border-radius:6px;padding:6px 13px;font-weight:600;font-size:15px;background:#fff}
+.chips span.home{background:var(--forest);border-color:var(--forest);color:#fff}
+.areas p{color:#2b332d}
+
+footer{background:var(--forest);color:#cfe3c8;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;padding-top:22px;padding-bottom:24px}
+footer a{color:#fff;font-weight:700;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1040px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--forest-d);box-shadow:0 16px 24px -14px rgba(0,0,0,.6)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:8px 26px 14px;gap:0}
+  nav.main a{padding:15px 2px;border-bottom:1px solid rgba(255,255,255,.12)}
+  nav.main a.current{border-bottom-color:rgba(255,255,255,.12);color:var(--lime-l)}
+  .burger{display:block}
+}
+@media (max-width:860px){
+  .hero-body,.contact .wrap{grid-template-columns:1fr;gap:30px}
+  .svc{grid-template-columns:1fr 1fr}
+  .rv{columns:1}
+  .hello .wrap{grid-template-columns:1fr;gap:20px}
+  .hello .tree{width:130px;justify-self:start}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:62px}
+  .wrap{padding:0 16px}
+  .strip{font-size:14px}
+  header.site .wrap{min-height:62px}
+  .brand{font-size:21px;white-space:normal}
+  .hero{background:linear-gradient(var(--forest) 0 70px,#fff 70px);padding-top:14px}
+  .banner{border-radius:8px}
+  .banner img{height:150px;object-fit:cover;object-position:60% 50%}
+  .hero-body{padding:30px 0 44px}
+  .hero .call{display:flex;width:100%}
+  .hello,.services,.reviews,.contact{padding:48px 0}
+  .hello .letter p{font-size:16.5px}
+  .svc{grid-template-columns:1fr}
+  .svc li{min-height:0}
+  .rv figure{padding:18px}
+  .cbox{padding:24px 20px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--forest);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--f);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--lime)}
+  .callbar svg{width:20px;height:20px;fill:var(--lime-l)}
+}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute"><symbol id="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></symbol></svg>
+
+<div class="strip"><div class="wrap">Free Estimate! <a href="tel:9413237339">(941)-323-7339</a></div></div>
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top">Nothing But Land Clearing <span>Inc.</span></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top" onclick="document.getElementById('nav').classList.remove('open')">Home</a></li>
+    <li><a href="#" onclick="return false">Land Clearing Services</a></li>
+    <li><a href="#" onclick="return false">Stump Grinding</a></li>
+    <li><a href="#" onclick="return false">About SWT</a></li>
+    <li><a href="#" onclick="return false">Payment Methods</a></li>
+  </ul></nav>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="banner"><img src="img/banner.jpg" width="958" height="251" alt=""></div>
+  <div class="hero-body">
+    <div>
+      <h1>Serious on Safety <em>-</em> Focused on Customers!</h1>
+      <a class="call" href="tel:9413237339"><svg><use href="#ph"/></svg><span><small>Click Phone # to Call - Contact Us:</small><strong>(941)-323-7339</strong></span></a>
+      <div class="rating"><span class="stars">★★★★★</span><span><strong>4.8</strong> on HomeAdvisor · 30+ reviews</span></div>
+    </div>
+    <ul class="facts">
+      <li><b>Licensed &amp; Insured</b><span>Proof of Insurance emailed in 1 day</span></li>
+      <li class="pay"><b>Payment Options</b><span>We receive all forms of payment!</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="hello"><div class="wrap">
+  <img class="tree" src="img/tree.png" width="185" height="188" alt="">
+  <div class="letter">
+    <p>Hello,</p>
+    <p>My name is Rex Reid founder of Nothing But Land Clearing Inc. The company is over 10 years old. I'm happy to say that Nothing But Land Clearing Inc. is building a good, honest, &amp; trustworthy reputation in our area of Southwest Florida. You can find us on Thumbtack.com, Homeadvisor.com, Angies List, Google Plus, Facebook &amp; Yelp. All reviews are positive and positive reviews are our goal!</p>
+    <p>When Business is too busy I refer you to Hard working Friends or Family who may be more ready to do the type of job you need done.</p>
+  </div>
+</div></section>
+
+<section class="services"><div class="wrap">
+  <h2>Services</h2>
+  <ul class="svc">
+    <li>Land Clearing</li>
+    <li>Land Mulching<small>Forestry Grinding, Out of Control Brush Management</small></li>
+    <li>Stump Grinding</li>
+    <li>Skid steer services<small>Call and Ask</small></li>
+  </ul>
+  <p class="svc-call">Contact Us Today <a href="tel:9413237339">(941)-323-7339</a> <span>Nothing But Land Clearing Inc.</span></p>
+</div></section>
+
+<section class="reviews"><div class="wrap">
+  <h2>Customer <span>Reviews</span></h2>
+  <div class="rv">
+    <figure><div class="stars">★★★★★</div><div class="meta">2-09-2022 · <b>Home Advisor Review</b> · Job Type: Stump Grinding</div>
+      <blockquote>"Very fast response, great price, and excellent work. I would highly recommend this company."</blockquote>
+      <figcaption>Cliff M. <span>· Port Charlotte, FL 33981</span></figcaption></figure>
+    <figure><div class="stars">★★★★★</div><div class="meta">2021 · <b>Google.com Review</b> · Job Type: Brush Clearing and Stump Grinding</div>
+      <blockquote>"Rex and his helper were terrific. They did my yard about a month ago. They cleared a very large stretch of Palmettos for my fence to be installed along with other bushes and a few trees. I highly recommend them very professional at a reasonable price."</blockquote>
+      <figcaption>Andrea D <span>· North Port, FL 34287</span></figcaption></figure>
+    <figure><div class="stars">★★★★★</div><div class="meta">1-28-2022 · <b>HomeAdvisor.com Review</b></div>
+      <blockquote>"Quick response, same day service"</blockquote>
+      <figcaption>James K. <span>· Rotonda, FL 33947</span></figcaption></figure>
+    <figure><div class="stars">★★★★★</div><div class="meta">11-07-2019 · <b>Better Business BBB.ORG Review</b> · Job Type: Brush Removal/Land Clearing and Stump Grinding</div>
+      <blockquote>"Rex R., the owner, does a fine job at a fair price. He comes when he said that he will, works hard, and does a nice job with the clean up. I would recommend him to others"</blockquote>
+      <figcaption>Robert C. <span>· Venice, FL 34293</span></figcaption></figure>
+    <figure><div class="stars">★★★★★</div><div class="meta">01-2019 · <b>Google.Com Review</b> · Job Type: Stump Grinding</div>
+      <blockquote>"Rex is a consummate professional. I've hired his company twice to grind stumps (at least one very large stump whose roots were lifting up a driveway). His prices are fair and his work is excellent. It's a pleasure to deal with an honest, straightforward, reliable person in this business."</blockquote>
+      <figcaption>Jack Short <span>· Arborist Company Climbing Green in Sarasota, FL · Job located in North Port, FL 34286</span></figcaption></figure>
+    <figure><div class="stars">★★★★★</div><div class="meta">03-10-2018 · <b>HomeAdvisor.Com Review</b> · Job Type: Stump Grinding</div>
+      <blockquote>"They were very professional. We were not home when the job was done and to be honest quite surprised that they did it without being paid upfront. Left the bill in front of home. Truly a surprise in this day and age. Great Job."</blockquote>
+      <figcaption>Brian M. <span>· Port Charlotte, FL 33981</span></figcaption></figure>
+    <figure><div class="stars">★★★★★</div><div class="meta">02-23-2018 · <b>HomeAdvisor.Com review</b> · Job Type: Stump Grinding</div>
+      <blockquote>"I have been doing a lot around my house lately and this was by far the best experience with any company. The price, the customer service, and the time it took them to not only show up but to get the job done. A+ company I use them again and have no problem referring them to anyone else."</blockquote>
+      <figcaption>Cherice L. <span>· Port Charlotte, FL 33938</span></figcaption></figure>
+    <figure><div class="stars">★★★★★</div><div class="meta">03-2018 · <b>Google review</b> · Job Type: Stump Grinding</div>
+      <blockquote>"Outstanding customer service and very prompt. Great communicator. Highly recommend."</blockquote>
+      <figcaption>Bob Schlegel <span>· Tangerine Woods Englewood, FL 34223</span></figcaption></figure>
+  </div>
+  <a class="post" href="https://www.google.com/search?q=southwest+trees+englewood+fl&amp;source=lnms&amp;sa=X&amp;ved=0ahUKEwjTgIm-ievSAhVGSCYKHSB0AsMQ_AUIBSgA&amp;biw=1920&amp;bih=963&amp;dpr=1#q=southwest+tree+service+land+clearing++brush+mowing+englewood+fl&amp;*&amp;lrd=0x88c4a9bee2bffbd7:0xc4d4a4874ac5e65a,1," target="_blank" rel="noopener">Click here to post your review on <b><i style="color:#3369e8">G</i><i style="color:#d50f25">o</i><i style="color:#eeb211">o</i><i style="color:#3369e8">g</i><i style="color:#009925">l</i><i style="color:#d50f25">e</i></b></a>
+</div></section>
+
+<section class="contact"><div class="wrap">
+  <div class="cbox">
+    <h3>Contact Us : Information</h3>
+    <p>Englewood, FL 34224</p>
+    <a class="ph" href="tel:9413237339">Phone: (941)-323-7339</a>
+    <p>Email: <a class="em" href="mailto:rexreid1111@yahoo.com">rexreid1111@yahoo.com</a></p>
+  </div>
+  <div class="areas">
+    <h3>Cities in our Region Serviced</h3>
+    <div class="chips"><span class="home">Englewood (Home Base)</span><span>Rotonda</span><span>Grove City</span><span>Placida</span><span>Boca Grande</span><span>Gulf Cove</span><span>El Jobean</span><span>Port Charlotte</span><span>North Port</span><span>Venice</span><span>Nokomis</span><span>Sarasota</span><span>Punta Gorda</span></div>
+    <h3>Brush Removal Service Areas Served</h3>
+    <p>Englewood, Venice, Sarasota, Rotonda, North Port, Port Charlotte, Punta Gorda.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Copyright 2026. Nothing But Land Clearing Inc.</span>
+  <span>Free Estimate! <a href="tel:9413237339">(941)-323-7339</a></span>
+</div></footer>
+
+<a class="callbar" href="tel:9413237339"><svg><use href="#ph"/></svg>Call (941)-323-7339</a>
+</body>
+</html>
