@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kelly and Stan's Automotive Service and Repair - Roswell, GA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600&family=Source+Serif+4:ital,opsz,wght@1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1b1261; --navy-2:#2a2180; --night:#120c45; --lav:#efedf8; --lav-2:#e2dff2;
+  --ase:#0a62b3; --ink:#18162b; --muted:#5d5a72; --line:#dcd9ea;
+  --sans:"Source Sans 3", "Myriad Pro", system-ui, sans-serif; --serif:"Source Serif 4", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font:700 17px/1 var(--sans);text-decoration:none}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-ghost{border:2px solid var(--line);color:var(--navy)}
+.btn-ghost:hover{border-color:var(--navy)}
+
+/* header */
+header.site{background:#fff;position:relative;z-index:20}
+header.site .wrap{display:flex;align-items:center;gap:30px;min-height:132px}
+.brand img{width:301px;height:auto}
+.head-info{margin-left:auto;display:flex;align-items:center;gap:34px}
+.head-call{text-decoration:none;color:var(--navy);line-height:1.3;text-align:right}
+.head-call strong{display:block;font:700 24px/1.2 var(--sans)}
+.head-call span{display:block;font-size:16px;color:var(--muted)}
+.head-addr{line-height:1.35;color:var(--navy);font-size:17px;border-left:1px solid var(--line);padding-left:30px;display:flex;align-items:center;gap:16px}
+.head-addr img{width:62px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:auto}
+.burger span{display:block;width:26px;height:3px;background:var(--navy);margin:5px auto;border-radius:2px}
+
+nav.main{background:linear-gradient(180deg,var(--navy-2),var(--navy) 55%,var(--night));position:sticky;top:0;z-index:19}
+nav.main ul{display:flex;list-style:none;max-width:1140px;margin:0 auto;padding:0 24px}
+nav.main a{display:block;padding:15px 22px;color:#e6e3f7;text-decoration:none;font-weight:600;font-size:16.5px}
+nav.main a:hover{color:#fff;background:rgba(255,255,255,.07)}
+nav.main a.current{background:rgba(255,255,255,.13);color:#fff}
+
+/* hero */
+.hero{background:var(--lav);padding:56px 0 64px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:618px 1fr;gap:54px;align-items:center}
+.hero figure img{width:618px;border-radius:10px;box-shadow:0 26px 50px -26px rgba(27,18,97,.55)}
+.hero .tag{font:600 italic 18px/1.35 var(--serif);color:var(--muted);margin-bottom:12px}
+.hero h1{font:800 clamp(38px,4.4vw,54px)/1.05 var(--sans);color:var(--navy);letter-spacing:-.01em;margin-bottom:18px}
+.hero .quote{font:500 italic 20px/1.55 var(--serif);color:#2a2740;border-left:4px solid var(--navy);padding-left:20px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.rating{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:16px;color:var(--muted)}
+.rating .stars{color:#e3a316;letter-spacing:2px}
+.rating strong{color:var(--ink)}
+
+/* stop by */
+.visit{padding:70px 0}
+.visit .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{border:1px solid var(--line);border-radius:12px;padding:28px 28px 30px;background:#fff;display:flex;flex-direction:column;justify-content:center}
+.card .lbl{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.card .big{font:700 28px/1.2 var(--sans);color:var(--navy);text-decoration:none;display:block}
+.card p{color:#3b3852}
+.card a{color:var(--navy);font-weight:600}
+.card.ase{flex-direction:row;justify-content:flex-start;gap:20px;align-items:center}
+.card.ase img{width:88px;flex:none}
+
+/* call band */
+.callband{background:var(--navy);color:#fff;padding:54px 0;position:relative;overflow:hidden}
+.callband .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}
+.callband h2{font:700 clamp(26px,3.2vw,38px)/1.15 var(--sans)}
+.callband h2 a{color:#fff;text-decoration:none;white-space:nowrap;border-bottom:3px solid rgba(255,255,255,.35)}
+.callband p{color:#c9c4ea;font-size:17px;margin-top:6px}
+.btn-white{background:#fff;color:var(--navy)}
+.btn-white:hover{background:var(--lav)}
+
+footer{background:var(--night);color:#a7a2cd;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 28px;padding-top:26px;padding-bottom:28px}
+footer ul{display:flex;flex-wrap:wrap;list-style:none;gap:4px 20px}
+footer a{color:#e6e3f7;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  .hero .wrap{grid-template-columns:1.1fr 1fr;gap:40px}
+  .hero figure img{width:100%}
+}
+@media (max-width:1060px){
+  .head-addr{display:none}
+}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero figure{max-width:618px}
+  .visit .wrap{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  header.site{position:sticky;top:0;box-shadow:0 1px 0 var(--line)}
+  header.site .wrap{min-height:84px}
+  .brand img{width:200px}
+  .head-info{display:none}
+  .burger{display:block}
+  nav.main{display:none;position:fixed;top:84px;left:0;right:0;background:var(--navy);box-shadow:0 16px 26px -14px rgba(0,0,0,.5)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:6px 20px 12px}
+  nav.main a{padding:15px 4px;border-bottom:1px solid rgba(255,255,255,.12)}
+  nav.main a.current{background:none}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  .hero{padding:30px 0 44px}
+  .hero .wrap{gap:28px}
+  .hero .quote{font-size:18px}
+  .hero .ctas .btn{width:100%;justify-content:center}
+  .visit{padding:46px 0}
+  .card{padding:22px 20px 24px}
+  .callband{padding:44px 0}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--navy);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.2)}
+  .callbar svg{width:20px;height:20px;fill:#fff}
+}
+</style>
+</head>
+<body id="top">
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top"><img src="img/logo.png" alt="Kelly &amp; Stan's Automotive Service and Repair" width="301" height="120"></a>
+  <div class="head-info">
+    <a class="head-call" href="tel:7709927184"><strong>Call: 770-992-7184</strong><span>or you can stop by · Mon-Fri 7:30 - 5:00</span></a>
+    <div class="head-addr"><img src="img/ase.png" alt="ASE Certified" width="88" height="88"><span>784 Old Roswell Road<br>Roswell, GA, 30076</span></div>
+  </div>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+<nav class="main" id="nav"><ul>
+  <li><a class="current" href="#top">Home</a></li>
+  <li><a href="#" onclick="return false">About</a></li>
+  <li><a href="#" onclick="return false">Services</a></li>
+  <li><a href="#" onclick="return false">Directions</a></li>
+  <li><a href="#" onclick="return false">Contact</a></li>
+</ul></nav>
+
+<section class="hero"><div class="wrap">
+  <figure>
+    <img src="img/shop.jpg" alt="Kelly &amp; Stan's shop at 784 Old Roswell Road" width="618" height="324">
+  </figure>
+  <div>
+    <p class="tag">Over 40 years experience specializing in European and Japanese</p>
+    <h1>Welcome!</h1>
+    <p class="quote">“If you are looking for a quality automotive shop to service or repair your automobile, you’ve found it! We work on most European and Japanese vehicles (Mercedes, BMW, Toyota, Honda, etc.) Give us a call. We are confident you will be glad you did.”</p>
+    <div class="ctas">
+      <a class="btn btn-navy" href="tel:7709927184"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 770-992-7184</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on Birdeye · 200+ reviews</span></p>
+  </div>
+</div></section>
+
+<section class="visit"><div class="wrap">
+  <div class="card">
+    <p class="lbl">Call:</p>
+    <a class="big" href="tel:7709927184">770-992-7184</a>
+  </div>
+  <div class="card">
+    <p class="lbl">or you can stop by</p>
+    <p class="big">Mon-Fri 7:30 - 5:00</p>
+    <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=784+Old+Roswell+Road,+Roswell,+GA+30076" target="_blank" rel="noopener">784 Old Roswell Road, Roswell, GA, 30076</a></p>
+  </div>
+  <div class="card ase">
+    <img src="img/ase.png" alt="ASE Certified" width="88" height="88">
+    <div>
+      <p class="lbl">ASE Certified</p>
+      <p><a href="https://www.ase.com/" target="_blank" rel="noopener">What's ASE Certified?</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="callband" id="contact"><div class="wrap">
+  <div>
+    <h2>Give us a call: <a href="tel:7709927184">770-992-7184</a></h2>
+    <p>Mon-Fri 7:30 - 5:00 · 784 Old Roswell Road, Roswell, GA, 30076</p>
+  </div>
+  <a class="btn btn-white" href="tel:7709927184"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 770-992-7184</a>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Copyright 2026 Kelly &amp; Stan's Automotive Service and Repair · <a href="tel:7709927184">770-992-7184</a></span>
+  <ul>
+    <li><a href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Directions</a></li>
+    <li><a href="#" onclick="return false">Contact</a></li>
+  </ul>
+</div></footer>
+
+<a class="callbar" href="tel:7709927184"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 770-992-7184</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
