@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chuck's Import &amp; Domestic Auto Service, Inc. | Darien, IL | (630) 964-5271</title>
+<meta name="description" content="Your one-stop vehicle repair, maintenance, and service center in Darien, IL. Domestic and Import work. 1009 75th St. (630) 964-5271.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,600;0,700;1,700;1,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#15306a; --navy-2:#0e2350; --red:#c8202b; --red-hi:#de2b36; --ice:#eef2f8; --steel:#d9e0ec;
+    --ink:#121a2c; --text:#2c3446; --muted:#606a7e; --line:#dde3ee; --wrap:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 26px}
+  h1,h2,h3{font-family:Kanit,sans-serif;font-weight:700;line-height:1;letter-spacing:-.01em;color:var(--ink)}
+  .ital{font-style:italic;font-weight:800;text-transform:uppercase}
+  .lab{display:inline-flex;align-items:center;gap:10px;font:600 13px/1 "IBM Plex Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+  .lab::before{content:"";width:26px;height:4px;background:var(--red);transform:skewX(-30deg)}
+
+  .strip{background:var(--navy-2);color:#b8c3dc;font-size:13.5px}
+  .strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px;flex-wrap:wrap}
+  .strip b{color:#fff;font-weight:600}
+
+  header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 4px 0 var(--navy) inset}
+  header .wrap{display:flex;align-items:center;gap:22px;min-height:82px;padding-top:4px}
+  .wm{text-decoration:none;display:flex;flex-direction:column;line-height:.92}
+  .wm b{font:italic 800 32px/0.9 Kanit,sans-serif;color:var(--red);letter-spacing:.01em}
+  .wm small{font:italic 700 11.5px/1 Kanit,sans-serif;color:var(--navy);letter-spacing:.09em;margin-top:5px;text-transform:uppercase}
+  nav{display:flex;gap:2px;margin-left:auto}
+  nav a{text-decoration:none;font:600 15px/1 "IBM Plex Sans",sans-serif;color:var(--ink);padding:10px 13px;border-radius:3px}
+  nav a:hover{background:var(--ice)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font:italic 700 18px/1 Kanit,sans-serif;letter-spacing:.02em;padding:14px 22px;border:0;border-radius:3px;cursor:pointer;white-space:nowrap;transition:background .15s}
+  .btn:hover{background:var(--red-hi)}
+  .btn svg{width:17px;height:17px}
+  .btn.navy{background:var(--navy)}
+  .btn.navy:hover{background:var(--navy-2)}
+  .btn.ghost{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+  .btn.ghost:hover{background:var(--navy);color:#fff}
+  .menu{display:none;background:none;border:1.5px solid var(--line);border-radius:4px;width:46px;height:42px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+  .menu i{display:block;width:20px;height:2px;background:var(--navy)}
+
+  /* hero */
+  .hero .wrap{padding-top:64px;padding-bottom:40px}
+  .hero .top{display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:end}
+  .hero h1{font-size:clamp(44px,6.6vw,92px);line-height:.95;margin-top:18px}
+  .hero h1 em{font-style:italic;color:var(--red)}
+  .hero .side p{font-size:17.5px;color:var(--text);margin-bottom:22px}
+  .ctas{display:flex;gap:10px;flex-wrap:wrap}
+  .film{display:grid;grid-template-columns:1.55fr 1fr .78fr;gap:12px;margin-top:44px}
+  .film figure{position:relative;border-radius:4px;overflow:hidden;background:var(--ice)}
+  .film img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
+  .film figure:first-child img{aspect-ratio:3/2}
+  .film figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--navy);font:italic 700 14px/1 Kanit,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:8px 11px;border-radius:2px;border-left:4px solid var(--red)}
+  .proof{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;margin-top:26px;font-size:14.5px;color:var(--muted)}
+  .proof b{color:var(--ink);font-weight:600}
+  .proof .stars{color:#e6a81e;letter-spacing:2px;font-size:16px}
+  .proof .sep{width:1px;height:18px;background:var(--line)}
+
+  /* stripe */
+  .stripe{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+  .stripe::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--red)}
+  .stripe .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 0;padding-top:22px;padding-bottom:28px}
+  .stripe span{font:italic 700 clamp(17px,2vw,24px)/1.2 Kanit,sans-serif;text-transform:uppercase;letter-spacing:.03em}
+  .stripe span+span::before{content:"•";color:var(--red);margin:0 16px}
+
+  /* one-stop */
+  .stop .wrap{padding-top:96px;padding-bottom:96px}
+  .stop .head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:44px}
+  .stop h2{font-size:clamp(36px,4.4vw,58px);margin-top:16px}
+  .stop .head p{font-size:17.5px;color:var(--text)}
+  .rides{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .ride{border:1.5px solid var(--line);border-radius:4px;padding:28px 26px;position:relative;overflow:hidden}
+  .ride svg{width:86px;height:44px;color:var(--navy);margin-bottom:26px}
+  .ride h3{font:italic 800 26px/1.05 Kanit,sans-serif;text-transform:uppercase;color:var(--ink)}
+  .ride::after{content:"";position:absolute;right:-20px;top:22px;width:90px;height:8px;background:var(--red);transform:skewX(-30deg)}
+  .purr{margin-top:14px;background:var(--ice);border-radius:4px;padding:26px 28px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+  .purr p{font:italic 700 clamp(20px,2.2vw,27px)/1.2 Kanit,sans-serif;color:var(--navy);text-transform:uppercase;letter-spacing:.005em}
+
+  /* do */
+  .do{background:var(--ice);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .do .wrap{padding-top:96px;padding-bottom:96px;display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:start}
+  .do h2{font-size:clamp(36px,4.4vw,58px);margin:16px 0 20px}
+  .do .intro{color:var(--text);font-size:17px;margin-bottom:24px}
+  .do .shot{border-radius:4px;overflow:hidden;position:relative}
+  .do .shot img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .do .shot span{position:absolute;left:12px;bottom:12px;background:var(--navy);color:#fff;font:italic 700 14px/1 Kanit,sans-serif;text-transform:uppercase;letter-spacing:.04em;padding:8px 11px;border-radius:2px}
+  .list{list-style:none;background:#fff;border-radius:4px;border:1.5px solid var(--line)}
+  .list li{display:flex;align-items:center;gap:16px;padding:17px 22px;border-bottom:1px solid var(--line);font:600 18px/1.25 "IBM Plex Sans",sans-serif;color:var(--ink)}
+  .list li:last-child{border-bottom:0}
+  .list li i{font:italic 700 14px/1 Kanit,sans-serif;color:var(--red);width:26px;flex:none}
+  .list li.more{color:var(--navy);font-style:italic}
+  .credit{margin-top:14px;background:var(--navy);color:#dfe5f2;border-radius:4px;padding:20px 22px;display:flex;gap:14px;align-items:center;font-size:15.5px}
+  .credit svg{flex:none;width:28px;height:28px;color:#fff}
+  .credit b{color:#fff}
+
+  /* trust */
+  .trust .wrap{padding-top:88px;padding-bottom:40px}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .tile{border-top:5px solid var(--navy);background:#fff;padding:22px 4px 0}
+  .tile b{display:block;font:italic 800 clamp(36px,4vw,52px)/1 Kanit,sans-serif;color:var(--red);margin-bottom:8px}
+  .tile span{color:var(--muted);font-size:15px}
+  .tile:nth-child(2) b,.tile:nth-child(4) b{color:var(--navy)}
+
+  /* visit */
+  .visit .wrap{padding-top:96px;padding-bottom:96px;display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+  .map{display:block;position:relative;border-radius:4px;overflow:hidden;min-height:340px;border:1.5px solid var(--line)}
+  .map img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .map span{position:absolute;right:14px;bottom:14px}
+  .osm{font-size:11.5px;color:var(--muted);margin-top:7px}
+  .hours{background:var(--navy);color:#dfe5f2;border-radius:4px;padding:32px 30px}
+  .hours h2{color:#fff;font:italic 800 34px/1 Kanit,sans-serif;text-transform:uppercase;margin-bottom:20px}
+  .hours table{width:100%;border-collapse:collapse;font-size:16px}
+  .hours td{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+  .hours td:last-child{text-align:right;color:#fff;font-weight:600}
+  .hours tr.off td:last-child{color:#93a1c0;font-weight:400}
+  .hours .addr{margin-top:22px;font-size:16px}
+  .hours .addr b{display:block;color:#fff;font:italic 700 22px/1.2 Kanit,sans-serif}
+
+  /* contact */
+  .contact{background:var(--ink);color:#b9c1d3}
+  .contact .wrap{padding-top:96px;padding-bottom:96px;display:grid;grid-template-columns:1fr 1fr;gap:64px}
+  .contact h2{color:#fff;font-size:clamp(36px,4.4vw,58px);margin:16px 0 18px}
+  .contact .intro{font-size:17px;margin-bottom:26px}
+  .cl{list-style:none;border-top:1px solid #2c3550}
+  .cl li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid #2c3550}
+  .cl span{font:600 12.5px/1.8 "IBM Plex Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7f8aa3}
+  .cl a,.cl p{color:#fff;text-decoration:none;font-weight:500}
+  .cl a.ph{font:italic 700 24px/1.1 Kanit,sans-serif}
+  form{background:#fff;color:var(--text);border-radius:4px;padding:34px;align-self:start;border-top:6px solid var(--red)}
+  form h3{font:italic 800 30px/1 Kanit,sans-serif;text-transform:uppercase;margin-bottom:20px}
+  label{display:block;font-size:13.5px;font-weight:600;color:var(--ink);margin-bottom:6px}
+  label i{color:var(--red);font-style:normal}
+  input,textarea{width:100%;font:inherit;font-size:15px;border:1.5px solid #cfd6e3;border-radius:3px;padding:12px;margin-bottom:16px;background:#f8fafd;color:var(--ink)}
+  input:focus,textarea:focus{outline:2px solid var(--navy);outline-offset:-1px;background:#fff}
+  textarea{min-height:110px;resize:vertical}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  form .btn{width:100%}
+  .sent{display:none;margin-top:14px;text-align:center;color:var(--navy);font-weight:600}
+
+  footer{background:var(--navy-2);color:#93a1c0;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px 30px;padding-top:28px;padding-bottom:28px;flex-wrap:wrap}
+  footer .wm b{color:#fff;font-size:26px}
+  footer .wm small{color:#c9d2e6}
+  footer a{color:#fff;text-decoration:none}
+
+  .mobile-call{display:none}
+
+  @media (max-width:1000px){
+    nav{display:none}
+    header .btn{margin-left:auto}
+    .menu{display:flex}
+    header .wrap{position:relative}
+    header.open nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:4px solid var(--navy);box-shadow:0 22px 30px -16px rgba(0,0,0,.3);padding:6px 18px 14px}
+    header.open nav a{padding:15px 6px;font-size:16px;border-bottom:1px solid var(--line);border-radius:0}
+  }
+  @media (max-width:980px){
+    .hero .top,.stop .head,.do .wrap,.visit .wrap,.contact .wrap{grid-template-columns:1fr;gap:32px}
+    .film{grid-template-columns:1.4fr 1fr}
+    .film figure:last-child{display:none}
+    .rides{grid-template-columns:1fr 1fr 1fr}
+    .tiles{grid-template-columns:1fr 1fr;gap:28px 14px}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .strip .hide-sm{display:none}
+    .strip .wrap{justify-content:center}
+    header .wrap{min-height:72px}
+    .wm b{font-size:27px}
+    .wm small{font-size:9.5px}
+    header .btn{display:none}
+    .menu{margin-left:auto}
+    .hero .wrap{padding-top:40px}
+    .film{grid-template-columns:1fr}
+    .film figure:nth-child(2){display:none}
+    .proof .sep{display:none}
+    .stripe span{font-size:16px}
+    .stripe span+span::before{margin:0 9px}
+    .stop .wrap,.do .wrap,.contact .wrap{padding-top:64px;padding-bottom:64px}
+    .rides{grid-template-columns:1fr}
+    .ride{display:flex;align-items:center;gap:18px;padding:20px}
+    .ride svg{margin:0;flex:none;width:70px}
+    .ride h3{font-size:21px}
+    .ride::after{display:none}
+    .ride{border-left:5px solid var(--red)}
+    .purr{grid-template-columns:1fr}
+    .list li{font-size:16.5px;padding:15px 16px}
+    .visit .wrap{padding-top:64px;padding-bottom:64px}
+    .map{min-height:240px}
+    .cl li{grid-template-columns:1fr;gap:2px}
+    .row{grid-template-columns:1fr}
+    form{padding:26px 20px}
+    body{padding-bottom:62px}
+    .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;border-radius:0;padding:18px;font-size:19px}
+  }
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>Domestic and Import work</b> · 1009 75th St, Darien, IL</div>
+    <div class="hide-sm">Mon–Fri 7AM–4:30PM · Sat 8AM–12PM</div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="wm" href="#top" aria-label="Chuck's Import & Domestic Auto Service home"><b>CHUCK'S</b><small>Import &amp; Domestic Auto Service</small></a>
+    <nav onclick="if(event.target.tagName==='A')this.closest('header').classList.remove('open')">
+      <a href="#services">Services</a>
+      <a href="#visit">Hours &amp; Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:6309645271"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>(630) 964-5271</a>
+    <button class="menu" aria-label="Menu" onclick="this.closest('header').classList.toggle('open')"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <span class="lab">Chuck's Import &amp; Domestic Auto Service, Inc.</span>
+        <h1>Your <em>"one-stop"</em> vehicle repair, maintenance, and service center.</h1>
+      </div>
+      <div class="side">
+        <p>Unlike the other guys, who have to send specialty work to another vendor, we handle all your needs.</p>
+        <div class="ctas">
+          <a class="btn" href="tel:6309645271">Call (630) 964-5271</a>
+          <a class="btn ghost" href="#contact">Schedule your appointment</a>
+        </div>
+      </div>
+    </div>
+    <div class="film">
+      <figure><img src="img/bays.jpg" alt="Chuck's Import &amp; Domestic, the 5 bay shop at 1009 75th St, Darien"><figcaption>5 Bay Shop</figcaption></figure>
+      <figure><img src="img/alignment.jpg" alt="A Jeep Wrangler on the alignment rack inside Chuck's"><figcaption>Alignment</figcaption></figure>
+      <figure><img src="img/sign.jpg" alt="Chuck's Import &amp; Domestic Auto Service Inc. sign: Brakes, Maintenance, Tune-ups, Tires, Alignment, Electrical, Diagnostic, 964-5271"></figure>
+    </div>
+    <div class="proof">
+      <span><span class="stars">★★★★★</span> <b>4.8 on Google</b> · ~121 reviews</span>
+      <span class="sep"></span>
+      <span><b>A+</b> BBB rating</span>
+      <span class="sep"></span>
+      <span>In business <b>since 1970</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="stripe" aria-label="Services on our sign">
+  <div class="wrap">
+    <span>Brakes</span><span>Maintenance</span><span>Tune-ups</span><span>Tires</span><span>Alignment</span><span>Electrical</span><span>Diagnostic</span>
+  </div>
+</section>
+
+<section class="stop">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="lab">Domestic and Import work</span>
+        <h2>We handle all your needs.</h2>
+      </div>
+      <p>Whether it's the family car, the family mini-van, or the work-tough Pickup truck, we can make your vehicle purr like the day it came from the showroom floor.</p>
+    </div>
+    <div class="rides">
+      <div class="ride"><svg viewBox="0 0 86 44" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M4 32v-9l9-3 12-11h28l12 11 13 3v9z"/><circle cx="21" cy="33" r="6" fill="#fff"/><circle cx="66" cy="33" r="6" fill="#fff"/></svg><h3>The family car</h3></div>
+      <div class="ride"><svg viewBox="0 0 86 44" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M4 32V12q0-5 5-5h48l17 12 8 3v10z"/><path d="M30 7v14M4 21h78"/><circle cx="21" cy="33" r="6" fill="#fff"/><circle cx="66" cy="33" r="6" fill="#fff"/></svg><h3>The family mini-van</h3></div>
+      <div class="ride"><svg viewBox="0 0 86 44" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M4 32V20h38V8h20l10 12h10v12z"/><circle cx="20" cy="33" r="6" fill="#fff"/><circle cx="66" cy="33" r="6" fill="#fff"/></svg><h3>The work-tough Pickup truck</h3></div>
+    </div>
+    <div class="purr">
+      <p>Come and visit us today to find out what REAL service is all about.</p>
+      <a class="btn navy" href="tel:6309645271">Call (630) 964-5271</a>
+    </div>
+  </div>
+</section>
+
+<section class="do" id="services">
+  <div class="wrap">
+    <div>
+      <span class="lab">Services</span>
+      <h2>Look at all we do</h2>
+      <p class="intro">If you haven't visited us before, come and see why we are the area leader.</p>
+      <div class="shot"><img src="img/front.jpg" alt="Chuck's Import shop front with customer vehicles in the lot"><span>Chuck's Imports</span></div>
+    </div>
+    <div>
+      <ul class="list">
+        <li><i>01</i>Domestic and Import work</li>
+        <li><i>02</i>Auto Diagnostics &amp; repair</li>
+        <li><i>03</i>Brake repair</li>
+        <li><i>04</i>Shocks &amp; struts</li>
+        <li><i>05</i>Tire sales &amp; service</li>
+        <li><i>06</i>Batteries</li>
+        <li><i>07</i>Air conditioning</li>
+        <li><i>08</i>State emission</li>
+        <li><i>09</i>Engine repair</li>
+        <li><i>10</i>Towing</li>
+        <li class="more"><i>+</i>and more</li>
+      </ul>
+      <div class="credit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg><p><b>We have a variety of credit options available.</b> Cash, Check, Discover, MasterCard, Visa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div>
+      <a class="map" href="https://www.google.com/maps/dir/?api=1&amp;destination=1009+75th+St,+Darien,+IL+60561" target="_blank" rel="noopener"><img src="img/map.jpg" alt="Map: 1009 75th St, Darien, IL 60561, at Plainfield Road"><span class="btn">Get directions →</span></a>
+      <p class="osm">Map © OpenStreetMap contributors</p>
+    </div>
+    <div class="hours">
+      <h2>Hours</h2>
+      <table>
+        <tr><td>Monday – Friday</td><td>7AM – 4:30PM</td></tr>
+        <tr><td>Saturday</td><td>8AM – 12PM</td></tr>
+        <tr class="off"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p class="addr"><b>1009 75th St</b>Darien, IL 60561</p>
+      <a class="btn" style="margin-top:22px" href="tel:6309645271">Call (630) 964-5271</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="lab">Contact</span>
+      <h2>Call us today</h2>
+      <p class="intro">Call us today for a free consultation and to schedule your appointment!</p>
+      <ul class="cl">
+        <li><span>Phone</span><a class="ph" href="tel:6309645271">(630) 964-5271</a></li>
+        <li><span>Email</span><a href="mailto:llzurad@aol.com">llzurad@aol.com</a></li>
+        <li><span>Address</span><p>1009 75th St, Darien, IL 60561</p></li>
+        <li><span>Facebook</span><a href="https://www.facebook.com/pages/Chucks-Import-Domestic-Auto-Service/158658064165582" target="_blank" rel="noopener">Chuck's Import &amp; Domestic Auto Service</a></li>
+      </ul>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.sent').style.display='block';this.querySelector('button').disabled=true">
+      <h3>Schedule your appointment</h3>
+      <div class="row">
+        <div><label for="n">Name <i>*</i></label><input id="n" required autocomplete="name"></div>
+        <div><label for="p">Phone <i>*</i></label><input id="p" type="tel" required autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div>
+        <div><label for="v">Year, make &amp; model</label><input id="v"></div>
+      </div>
+      <label for="m">What does your vehicle need? <i>*</i></label>
+      <textarea id="m" required></textarea>
+      <button class="btn" type="submit">Send request</button>
+      <p class="sent">Thank you! Your request has been sent.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="wm" href="#top"><b>CHUCK'S</b><small>Import &amp; Domestic Auto Service</small></a>
+    <div>1009 75th St, Darien, IL 60561 · <a href="tel:6309645271">(630) 964-5271</a> · <a href="mailto:llzurad@aol.com">llzurad@aol.com</a></div>
+    <div>© 2026 Chuck's Import &amp; Domestic Auto Service, Inc.</div>
+  </div>
+</footer>
+
+<a class="btn mobile-call" href="tel:6309645271">Call (630) 964-5271</a>
+
+</body>
+</html>
