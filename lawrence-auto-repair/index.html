@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lawrence's Auto Repair in Disneyland area</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1b3fd0; --blue-deep:#0b1c6e; --night:#071247; --yellow:#ffd60a; --amber:#f59e0b;
+  --ink:#0f1630; --muted:#55607d; --line:#dde3f2; --mist:#f3f5fb;
+  --f:"Archivo", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);color:var(--ink);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.08;letter-spacing:-.01em}
+.kicker{font-stretch:118%;font-weight:700;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:6px;font:700 16px/1 var(--f);font-stretch:108%;text-decoration:none;transition:transform .12s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-yellow{background:var(--yellow);color:var(--night)}
+.btn-yellow:hover{background:#ffe34d}
+.btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+
+/* top + header */
+.topbar{background:var(--night);color:#b9c3ec;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:38px;gap:16px}
+.topbar a{color:var(--yellow);font-weight:700;text-decoration:none}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;min-height:78px;gap:24px;position:relative}
+.brand{text-decoration:none;color:var(--blue-deep);display:flex;align-items:center;gap:12px}
+.brand .mark{width:40px;height:40px;border-radius:8px;background:var(--blue);color:var(--yellow);display:grid;place-items:center;font-weight:900;font-stretch:125%;font-size:20px}
+.brand b{display:block;font-weight:900;font-stretch:118%;font-size:21px;line-height:1;letter-spacing:-.01em}
+.brand small{display:block;font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main a{display:block;padding:10px 12px;font-weight:600;font-size:15.5px;color:var(--ink);text-decoration:none;border-radius:6px;white-space:nowrap}
+nav.main a:hover{background:var(--mist);color:var(--blue)}
+nav.main a.current{color:var(--blue);box-shadow:inset 0 -3px 0 var(--yellow);border-radius:0}
+.head-call{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--blue-deep);font-weight:800;font-stretch:110%;font-size:19px;white-space:nowrap}
+.head-call span{width:38px;height:38px;border-radius:50%;background:var(--yellow);display:grid;place-items:center}
+.head-call svg{width:17px;height:17px;fill:var(--night)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto}
+
+/* hero */
+.hero{background:radial-gradient(120% 140% at 85% 20%,#2c56f0 0%,var(--blue) 35%,var(--blue-deep) 100%);color:#fff;padding:70px 0 78px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.35fr .85fr;gap:48px;align-items:center}
+.hero .kicker{color:var(--yellow)}
+.hero h1{font-size:clamp(38px,5.6vw,68px);margin:16px 0 8px}
+.hero .sub{font-size:clamp(22px,2.6vw,30px);font-weight:600;font-stretch:108%;color:#cdd8ff;margin-bottom:22px}
+.hero .napa{display:flex;gap:12px;align-items:flex-start;max-width:34em;font-size:17px;color:#e6ebff;border-left:3px solid var(--yellow);padding-left:14px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 22px}
+.rating{font-size:15px;color:#cdd8ff}
+.rating .stars{color:var(--yellow);letter-spacing:2px;margin-right:6px}
+.rating strong{color:#fff}
+.seal{justify-self:center;position:relative}
+.seal img{width:250px;height:auto;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35))}
+.seal:before{content:"";position:absolute;inset:-40px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,10,.22),transparent);z-index:-1}
+
+/* facts */
+.facts{background:var(--night);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.facts .wrap>div{padding:26px 24px;border-left:1px solid rgba(255,255,255,.12)}
+.facts .wrap>div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font-weight:800;font-stretch:115%;font-size:22px;color:var(--yellow);line-height:1.15}
+.facts span{display:block;color:#b9c3ec;font-size:15px;margin-top:4px}
+
+/* services */
+.services{padding:86px 0}
+.services .head{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-bottom:38px}
+.services .kicker{color:var(--blue)}
+.services .car{width:190px;height:auto;filter:drop-shadow(0 14px 14px rgba(11,28,110,.18))}
+.services h2{font-size:clamp(30px,3.8vw,46px);color:var(--blue-deep);margin-top:12px;max-width:15em}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.list li{list-style:none;display:flex;align-items:center;gap:14px;padding:20px 20px;border:1px solid var(--line);border-radius:8px;font-weight:600;font-size:17px;background:#fff}
+.list li i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--mist);display:grid;place-items:center}
+.list li i svg{width:15px;height:15px;fill:var(--blue)}
+.smog{margin-top:18px;display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;background:var(--mist);border:1px solid var(--line);border-left:6px solid var(--amber);border-radius:8px;padding:22px 26px}
+.smog img{width:92px;height:auto;border-radius:4px}
+.smog b{display:block;font-weight:900;font-stretch:118%;font-size:28px;color:var(--amber);line-height:1}
+.smog span{display:block;font-weight:700;font-size:19px;color:var(--blue-deep);margin-top:6px}
+
+/* badges */
+.badges{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0}
+.badges .wrap{display:flex;flex-wrap:wrap;justify-content:space-around;align-items:center;gap:28px}
+.badges img{height:72px;width:auto}
+
+/* visit */
+.visit{padding:86px 0;background:var(--mist)}
+.visit .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.visit .kicker{color:var(--blue)}
+.visit h2{font-size:clamp(30px,3.6vw,44px);color:var(--blue-deep);margin:12px 0 26px}
+.shopcard{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:24px}
+.shopcard img{width:160px;height:120px;border-radius:4px}
+.shopcard b{display:block;font-weight:800;font-size:19px;line-height:1.3}
+.shopcard a{color:var(--blue);font-weight:700;text-decoration:none;font-size:15px}
+dl.rows{display:grid;gap:16px}
+dl.rows dt{font-stretch:118%;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+dl.rows dd{font-size:18px;font-weight:600}
+dl.rows dd a{color:var(--blue-deep);text-decoration:none}
+.hours{display:grid;grid-template-columns:auto auto;gap:2px 22px;justify-content:start;font-weight:500 !important}
+.hours span:nth-child(odd){color:var(--muted)}
+.map{display:block;border-radius:8px;overflow:hidden;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:#fff}
+.map img{width:100%;height:auto}
+.map p{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;font-weight:700;font-size:15px}
+.map p small{font-weight:400;color:var(--muted);font-size:12.5px}
+
+footer{background:var(--night);color:#9aa6d6;padding:34px 0;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+footer b{color:#fff;font-weight:800;font-stretch:115%;font-size:17px}
+footer a{color:var(--yellow);text-decoration:none;font-weight:700}
+
+.callbar{display:none}
+
+@media (max-width:1040px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 24px -14px rgba(0,0,0,.25)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:8px 24px 16px;gap:0}
+  nav.main a{padding:14px 0;border-bottom:1px solid var(--line);border-radius:0}
+  nav.main a.current{box-shadow:none}
+  .burger{display:block}
+  .head-call{margin-left:auto}
+}
+@media (max-width:900px){
+  .hero .wrap,.visit .wrap{grid-template-columns:1fr}
+  .seal{justify-self:start}
+  .seal img{width:190px}
+  .services .head{grid-template-columns:1fr}
+  .services .car{width:150px;order:-1}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  .topbar{display:none}
+  header.site .wrap{min-height:66px}
+  .head-call{display:none}
+  .brand b{font-size:18px}
+  .hero{padding:40px 0 52px}
+  .hero .ctas{flex-direction:column}
+  .hero .ctas .btn{justify-content:center}
+  .seal img{width:150px}
+  .facts .wrap{grid-template-columns:1fr}
+  .facts .wrap>div{border-left:0;padding:16px 0;border-top:1px solid rgba(255,255,255,.12)}
+  .facts .wrap>div:first-child{border-top:0}
+  .services,.visit{padding:60px 0}
+  .list{grid-template-columns:1fr}
+  .list li{padding:15px 16px}
+  .smog{grid-template-columns:auto 1fr;gap:16px;padding:18px}
+  .smog .btn{grid-column:1/-1;justify-content:center}
+  .smog img{width:70px}
+  .smog b{font-size:23px}
+  .smog span{font-size:16px}
+  .badges .wrap{gap:18px 26px;justify-content:center}
+  .badges img{height:54px}
+  .shopcard img{width:120px;height:90px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--yellow);color:var(--night);justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--f);font-stretch:110%;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.18)}
+  .callbar svg{width:20px;height:20px;fill:var(--night)}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="topbar"><div class="wrap">
+  <span>460 W. Wilken Way, Anaheim · One Block from Disneyland</span>
+  <span>Tel : <a href="tel:7149714624">714-971-4624</a> / <a href="tel:7149714628">4628</a></span>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top"><span><b>Lawrence Auto Repair</b><small>Anaheim, CA</small></span></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Knowledge Base</a></li>
+    <li><a href="#" onclick="return false">Testimonials</a></li>
+    <li><a href="#" onclick="return false">Contact us</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:7149714624"><span><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>714-971-4624</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="kicker">Lawrence Auto Repair</span>
+    <h1>Complete service in Anaheim</h1>
+    <p class="sub">One Block from Disneyland</p>
+    <p class="napa">NAPA Auto Repair approved facility with nationwide warranty in US &amp; CANADA</p>
+    <div class="ctas">
+      <a class="btn btn-yellow" href="tel:7149714624"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 714-971-4624</a>
+      <a class="btn btn-ghost" href="#visit">Map &amp; directions</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><strong>4.9</strong> on Google · 270+ reviews</p>
+  </div>
+  <div class="seal"><img src="img/b-napa24.png" alt="NAPA AutoCare Peace of Mind Warranty: 24 months, 24,000 miles, nationwide" width="250" height="248"></div>
+</div></section>
+
+<section class="facts"><div class="wrap">
+  <div><b>Over 40 years</b><span>of automotive experience</span></div>
+  <div><b>24 Months / 24,000 Miles</b><span>Nationwide warranty</span></div>
+  <div><b>NAPA Auto Repair</b><span>approved facility</span></div>
+</div></section>
+
+<section class="services"><div class="wrap">
+  <div class="head">
+    <div>
+      <span class="kicker">Services</span>
+      <h2>All cars repaired, Domestic, Imports and European cars</h2>
+    </div>
+    <img class="car" src="img/car.png" alt="Silver Mercedes SL" width="190" height="132">
+  </div>
+  <ul class="list">
+    <li><i><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></i>Computer diagnostic &amp; troubleshooting</li>
+    <li><i><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></i>Check Engine Light problems</li>
+    <li><i><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></i>Fuel injection</li>
+    <li><i><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></i>Air conditioning</li>
+    <li><i><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></i>Brakes</li>
+    <li><i><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></i>Electrical &amp; Electronic Systems</li>
+    <li><i><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></i>Advanced Engine Performance</li>
+    <li><i><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></i>Maintenance and Oil Lube</li>
+  </ul>
+  <div class="smog">
+    <img src="img/b-smog.jpg" alt="State of California Licensed Smog Check Inspection &amp; Repair Station" width="150" height="194">
+    <div><b>SMOG CHECK</b><span>for vehicles 2000 and up</span></div>
+    <a class="btn btn-yellow" href="tel:7149714624">Call 714-971-4624</a>
+  </div>
+</div></section>
+
+<section class="badges"><div class="wrap">
+  <img src="img/b-ase.png" alt="ASE: National Institute for Automotive Service Excellence" width="200" height="75">
+  <img src="img/b-napa-autocare.png" alt="NAPA AutoCare Center" width="150" height="118">
+  <img src="img/b-napa-pom.jpg" alt="NAPA Peace of Mind Warranty" width="200" height="52">
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div>
+    <span class="kicker">Map &amp; directions</span>
+    <h2>One Block from Disneyland</h2>
+    <div class="shopcard">
+      <img src="img/shop.jpg" alt="The Lawrence Auto Repair shop" width="160" height="120">
+      <div><b>460 W. Wilken Way<br>Anaheim, CA 92802</b><a href="https://www.google.com/maps/dir/?api=1&amp;destination=460+W+Wilken+Way,+Anaheim,+CA+92802" target="_blank" rel="noopener">Get directions →</a></div>
+    </div>
+    <dl class="rows">
+      <div><dt>Tel</dt><dd><a href="tel:7149714624">714-971-4624</a> / <a href="tel:7149714628">4628</a></dd></div>
+      <div><dt>Business Hours</dt><dd class="hours"><span>Monday – Friday</span><span>8:00AM – 5:00PM</span><span>Saturday</span><span>8:00AM – 2:00PM</span><span>Sunday</span><span>closed</span></dd></div>
+      <div><dt>We accept</dt><dd>Visa · MasterCard</dd></div>
+    </dl>
+  </div>
+  <a class="map" href="https://www.google.com/maps/dir/?api=1&amp;destination=460+W+Wilken+Way,+Anaheim,+CA+92802" target="_blank" rel="noopener">
+    <img src="img/map.jpg" alt="Map: 460 W. Wilken Way, Anaheim" width="1120" height="520" loading="lazy">
+    <p>460 W. Wilken Way, Anaheim, CA 92802 <small>Map © OpenStreetMap contributors</small></p>
+  </a>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>Lawrence Auto Repair</b> · 460 W. Wilken Way, Anaheim, CA 92802</div>
+  <div>Tel : <a href="tel:7149714624">714-971-4624</a> / <a href="tel:7149714628">4628</a></div>
+  <div>Content copyright 2026. Lawrence Auto Repair. All rights reserved.</div>
+</div></footer>
+
+<a class="callbar" href="tel:7149714624"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 714-971-4624</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
