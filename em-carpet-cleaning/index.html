@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Acworth Carpet Cleaning - E&amp;M Carpet Cleaning</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Kalam:wght@400;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#25aae1; --sky-dk:#0f93c4; --sky-lt:#e6f6fd; --sky-pale:#f3fafe;
+  --orange:#e99646; --orange-dk:#b5611a;
+  --ink:#24323b; --muted:#5e6b73; --line:#d9e8ef;
+  --cond:"Fjalla One","Arial Narrow",sans-serif; --script:"Kalam",cursive; --sans:"Nunito Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:40px;font:800 16.5px/1 var(--sans);text-decoration:none}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:var(--orange-dk)}
+.btn-ghost{border:2px solid var(--sky);color:var(--sky-dk);background:#fff}
+.btn-ghost:hover{background:var(--sky-lt)}
+h2{font:800 32px/1.2 var(--sans);color:var(--sky-dk);letter-spacing:-.01em}
+
+/* top */
+.top{background:var(--sky-dk);color:#e7f6fd;font-size:14px}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:38px;flex-wrap:wrap}
+.top a{color:#fff;text-decoration:none;font-weight:700}
+.top .soc a{margin-left:16px}
+header.site{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 1px 0 var(--line),0 8px 22px -18px rgba(15,147,196,.5)}
+header.site .wrap{display:flex;align-items:center;gap:26px;min-height:96px;position:relative}
+.brand img{width:300px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;padding:10px 14px;font:800 15px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-radius:30px}
+nav.main a:hover{color:var(--sky-dk)}
+nav.main a.current{background:var(--sky);color:#fff}
+.head-call{text-decoration:none;text-align:right;line-height:1.1;white-space:nowrap}
+.head-call strong{display:block;font:800 23px var(--sans);color:var(--orange)}
+.head-call small{display:block;font:15px var(--cond);color:var(--sky-dk);letter-spacing:.03em;margin-top:3px}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:3px;border-radius:2px;background:var(--sky-dk);margin:5px auto}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--sky-pale),#fff 80%);padding:56px 0 30px;overflow:hidden}
+.hero>.wrap{display:grid;grid-template-columns:1fr 1.08fr;gap:48px;align-items:center}
+.hero h1{font:800 clamp(36px,4.3vw,54px)/1.08 var(--sans);color:var(--ink);letter-spacing:-.02em;margin-bottom:18px}
+.hero h1 span{color:var(--sky)}
+.hero .lead{font-size:19.5px;color:#3c4a53;max-width:30em}
+.hero .script{font:700 clamp(24px,2.6vw,31px)/1.2 var(--script);color:var(--orange);margin:26px 0 16px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero figure{position:relative}
+.hero figure img{width:100%;border-radius:22px;box-shadow:0 30px 50px -30px rgba(15,100,140,.55)}
+.hours{margin-top:42px}
+.hours .wrap>div{background:var(--sky);color:#fff;border-radius:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 18px;padding:18px 26px;text-align:center}
+.hours b{font:700 25px/1.2 var(--script)}
+.hours span{font-size:17px;color:#eaf8ff}
+
+/* welcome */
+.welcome{padding:68px 0 64px}
+.welcome .wrap{display:grid;grid-template-columns:1.45fr 1fr;gap:56px;align-items:start}
+.welcome p{color:#3c4a53;margin-bottom:16px}
+.welcome .van{float:left;width:325px;margin:6px 26px 12px -6px}
+.welcome .text::after{content:"";display:block;clear:both}
+.svc{background:var(--sky-pale);border:1px solid var(--line);border-radius:18px;padding:16px 24px 18px}
+.svc ul{list-style:none}
+.svc li{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:2px solid #f3d8bd;font:22px/1.2 var(--cond);color:var(--orange)}
+.svc li:last-child{border-bottom:0}
+.svc li svg{width:28px;height:28px;flex:none}
+
+/* benefits */
+.benefits{background:var(--sky-pale);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:68px 0}
+.benefits .intro{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin:18px 0 30px;color:#3c4a53}
+.stars{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stars li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px 11px 40px;position:relative;font-weight:700;font-size:15.5px;line-height:1.35;color:var(--orange-dk)}
+.stars li::before{content:"\2606";position:absolute;left:14px;top:9px;font-size:19px;color:var(--ink);line-height:1.2}
+
+/* coupons */
+.coupons{padding:68px 0}
+.coupons .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center}
+.coupons p{color:#3c4a53;margin-top:16px}
+.coupons .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.coupons .row img{width:100%;max-width:358px}
+
+/* form */
+.estimate{background:#fff;padding:30px 0 72px;border-bottom:1px solid var(--line)}
+.estimate .wrap{display:grid;grid-template-columns:260px 1fr 330px;gap:36px;align-items:end}
+.estimate .agent img{width:260px}
+form.box{background:#fff;border:2px solid var(--sky);border-radius:18px;overflow:hidden;box-shadow:0 24px 40px -30px rgba(15,100,140,.6)}
+form.box .hd{background:var(--sky);color:#fff;padding:16px 24px;display:flex;align-items:center;gap:14px}
+form.box .hd svg{width:34px;height:34px;flex:none}
+form.box .hd h2{color:#fff;font:31px/1.1 var(--cond);letter-spacing:.01em}
+form.box .bd{padding:20px 24px 24px}
+form.box .bd>p{font-style:italic;color:var(--muted);margin-bottom:14px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.fgrid label{display:block;font-weight:700;font-size:14.5px;color:var(--sky-dk)}
+.fgrid .full{grid-column:1/-1}
+.fgrid input,.fgrid select,.fgrid textarea{width:100%;margin-top:5px;font:16px var(--sans);padding:11px 12px;border:1px solid #b9d9e7;border-radius:10px;background:#fff;color:var(--ink)}
+.fgrid textarea{min-height:110px;resize:vertical}
+form.box button{margin-top:16px;background:var(--sky);color:#fff;border:0;border-radius:40px;padding:14px 32px;font:800 17px var(--sans);cursor:pointer}
+form.box button:hover{background:var(--sky-dk)}
+.thanks{display:none;margin-top:14px;font-weight:700;color:var(--sky-dk)}
+.info{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.info h3{font:700 26px/1.1 var(--script);color:var(--orange);margin-bottom:8px}
+.info h3+p{color:#3c4a53;margin-bottom:12px}
+.info .tel{display:flex;align-items:center;gap:10px;font:800 24px var(--sans);color:var(--sky-dk);text-decoration:none;margin-bottom:8px}
+.info .tel svg{width:22px;height:22px;fill:var(--sky-dk)}
+.info .sup{color:var(--sky-dk);font-weight:800;font-size:18px}
+.info .hrs{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.info em{color:#3c4a53}
+
+footer{background:var(--sky-dk);color:#dff3fc;font-size:14.5px;padding:26px 0 30px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;align-items:center}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer nav span{margin:0 7px;color:#8fd3f0}
+footer .tel{color:#fff;font-weight:800;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1120px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 16px 24px -14px rgba(15,100,140,.45)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:6px 28px 16px;gap:0}
+  nav.main a{padding:14px 0;border-bottom:1px solid var(--line);border-radius:0}
+  nav.main a.current{background:none;color:var(--sky-dk)}
+  .head-call{margin-left:auto}
+  .burger{display:block}
+  .estimate .wrap{grid-template-columns:1fr 1fr;align-items:start}
+  .estimate .agent{display:none}
+}
+@media (max-width:900px){
+  .hero>.wrap,.welcome .wrap,.coupons .wrap,.estimate .wrap{grid-template-columns:1fr;gap:34px}
+  .benefits .intro{grid-template-columns:1fr;gap:0}
+  .stars{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  .top{display:none}
+  header.site .wrap{min-height:72px;gap:10px}
+  .brand img{width:210px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  .hero{padding:32px 0 20px}
+  .hero .lead{font-size:17.5px}
+  .ctas{flex-direction:column}
+  .ctas .btn{justify-content:center}
+  .hours{margin-top:30px}
+  .hours b{font-size:22px}
+  h2{font-size:27px}
+  .welcome,.benefits,.coupons{padding:50px 0}
+  .welcome .van{float:none;width:100%;max-width:325px;margin:4px auto 16px}
+  .svc li{font-size:20px}
+  .stars{grid-template-columns:1fr}
+  .coupons .row{grid-template-columns:1fr;justify-items:center}
+  .coupons .row img+img{display:none}
+  .estimate{padding:10px 0 50px}
+  .fgrid{grid-template-columns:1fr}
+  form.box .hd h2{font-size:27px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--orange);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.18)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+<div class="top"><div class="wrap">
+  <span>Customer Support · We are always open 24 hours a day, 7 days a week</span>
+  <span class="soc"><a href="http://www.facebook.com/eandmcarpetcleaning" target="_blank" rel="noopener">Facebook</a><a href="http://www.twitter.com/emcarpetclean" target="_blank" rel="noopener">Twitter</a><a href="http://www.instagram.com/eandmcarpetcleaning" target="_blank" rel="noopener">Instagram</a><a href="http://eandmcarpetcleaning.tumblr.com/" target="_blank" rel="noopener">Tumblr</a></span>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top"><img src="img/logo.png" alt="E&amp;M Carpet Cleaning" width="552" height="150"></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Our Service</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:6784295649"><strong>(678) 429-5649</strong><small>FAST FREE ESTIMATE!</small></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Welcome To <span>E&amp;M Carpet Cleaning!</span></h1>
+      <p class="lead">E&amp;M Carpet Cleaning, an IICRC certified company, will keep your carpets looking and smelling fresh all year long!</p>
+      <p class="script">Call Now For Your Fast Free Estimate!</p>
+      <div class="ctas">
+        <a class="btn btn-orange" href="tel:6784295649"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (678) 429-5649</a>
+        <a class="btn btn-ghost" href="#estimate">Get your free estimate</a>
+      </div>
+    </div>
+    <figure><img src="img/hero-carpet.jpg" alt="Girl relaxing on a clean white carpet" width="981" height="520"></figure>
+  </div>
+  <div class="hours"><div class="wrap"><div><b>Call us day or night!</b><span>We are always open 24 hours a day, 7 days a week</span></div></div></div>
+</section>
+
+<section class="welcome"><div class="wrap">
+  <div class="text">
+    <p>We know that you can't always ask family, friends, employees, clients or visitors to remove their shoes without weird looks to ensure that your carpets stay clean at times. Although, we know we can make them clean once again!</p>
+    <img class="van" src="img/van.jpg" alt="Carpet cleaning van at a home" width="325" height="228">
+    <p>Since carpeted flooring is normally one of the first noticed opinions of your home or business, we know it's always important for them to look their best at any time. Carpets with normal daily usage will accumulate lots of stains caused by dirt, beverages, gum, oil, medicines, hair care products, foods, fertilizer, tar, vomit, and much more.</p>
+    <p>Unfortunately, if some of these stains are not addressed and resolved quickly they are often more difficult to remove later. Regular carpet cleanings are essential in protecting your carpets. Our personnel are prepared to give you back those clean carpets your family or office staff will appreciate!</p>
+    <p>E&amp;M Carpet Cleaning excels above the rest in the Acworth community when it comes to residential and commercial carpet cleaning services. We provide both homeowners and business owners with the highest quality cleaning and satisfaction guaranteed service. Whether your need is for a regularly scheduled service or emergency carpet cleaning, our existing or new clients know they can rely on E&amp;M Carpet Cleaning to schedule and complete their services within their time frames. We are a reliable, trustworthy, and dedicated company providing courteous, quality, value, and solid results with every service!</p>
+    <p>If you are a business, we can easily prepare your company with a customized "Carpet Maintenance Program" to ensure your facility carpets stay clean throughout the year. Contact E&amp;M Carpet Cleaning for all your carpet cleaning needs and give us a try today!</p>
+  </div>
+  <div class="svc">
+    <ul>
+      <li><svg viewBox="0 0 28 28"><rect x="2" y="5" width="21" height="21" rx="3" fill="none" stroke="#24323b" stroke-width="2.4"/><path d="M7 15l5 5L26 3" fill="none" stroke="#24323b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Residential Carpet Cleaning</li>
+      <li><svg viewBox="0 0 28 28"><rect x="2" y="5" width="21" height="21" rx="3" fill="none" stroke="#24323b" stroke-width="2.4"/><path d="M7 15l5 5L26 3" fill="none" stroke="#24323b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Tile &amp; Grout Cleaning</li>
+      <li><svg viewBox="0 0 28 28"><rect x="2" y="5" width="21" height="21" rx="3" fill="none" stroke="#24323b" stroke-width="2.4"/><path d="M7 15l5 5L26 3" fill="none" stroke="#24323b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Pet Odor &amp; Stain Removal</li>
+      <li><svg viewBox="0 0 28 28"><rect x="2" y="5" width="21" height="21" rx="3" fill="none" stroke="#24323b" stroke-width="2.4"/><path d="M7 15l5 5L26 3" fill="none" stroke="#24323b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Oriental/Area Rug Cleaning</li>
+      <li><svg viewBox="0 0 28 28"><rect x="2" y="5" width="21" height="21" rx="3" fill="none" stroke="#24323b" stroke-width="2.4"/><path d="M7 15l5 5L26 3" fill="none" stroke="#24323b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Upholstery Cleaning</li>
+      <li><svg viewBox="0 0 28 28"><rect x="2" y="5" width="21" height="21" rx="3" fill="none" stroke="#24323b" stroke-width="2.4"/><path d="M7 15l5 5L26 3" fill="none" stroke="#24323b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mattress Steam Cleaning</li>
+      <li><svg viewBox="0 0 28 28"><rect x="2" y="5" width="21" height="21" rx="3" fill="none" stroke="#24323b" stroke-width="2.4"/><path d="M7 15l5 5L26 3" fill="none" stroke="#24323b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Carpet Stretching &amp; Repair</li>
+      <li><svg viewBox="0 0 28 28"><rect x="2" y="5" width="21" height="21" rx="3" fill="none" stroke="#24323b" stroke-width="2.4"/><path d="M7 15l5 5L26 3" fill="none" stroke="#24323b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Commercial Carpet Cleaning</li>
+      <li><svg viewBox="0 0 28 28"><rect x="2" y="5" width="21" height="21" rx="3" fill="none" stroke="#24323b" stroke-width="2.4"/><path d="M7 15l5 5L26 3" fill="none" stroke="#24323b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Water Damage Restoration</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="benefits"><div class="wrap">
+  <h2>Benefits Of Using Our Services</h2>
+  <div class="intro">
+    <p>E&amp;M Carpet Cleaning has helped near every industry in or around the Atlanta area. Some of those industries include: night clubs, corporate offices, retail stores, churches, movie theatres, motels, hotels, sports clubs, restaurants, car dealerships, drug stores, military bases, nursing homes, government facilities, animal hospitals, banks, factories, museums, airports, supermarkets, universities and colleges, schools, academies, shopping centers, hair salons, warehouses, gyms, convenient stores, and even home construction sites.</p>
+    <p>Wondering what benefits you would have in using our services? Here's a few that come to mind to set your mind at ease ...</p>
+  </div>
+  <ul class="stars">
+    <li>High quality appearance.</li><li>Affects office morale.</li><li>Continuous spot attention.</li><li>Cleanings increases carpet life.</li>
+    <li>Presents image to clients.</li><li>Reduces replacement costs.</li><li>Healthier work environment.</li><li>Fixed, manageable payments.</li>
+    <li>Maximum investment return.</li><li>Licensed, Bonded &amp; Insured.</li><li>Custom commercial programs.</li><li>Professionally trained technicians.</li>
+    <li>Cleanings for your schedule.</li><li>Environmentally friendly.</li><li>Non-toxic cleaning solutions.</li><li>Superior Cleaning Technology.</li>
+    <li>Low moisture process.</li><li>Service multiple company locations.</li><li>Consistently reliable.</li><li>Timely Service.</li>
+    <li>Consolidated monthly billing.</li><li>Reasonable Rates.</li><li>Same day service available.</li><li>Independently owned &amp; operated.</li>
+    <li>Satisfaction Guaranteed!</li><li>No sticky or dirt attracting residue.</li><li>No obligation proposal.</li><li>All major credit cards accepted.</li>
+  </ul>
+</div></section>
+
+<section class="coupons"><div class="wrap">
+  <div>
+    <h2>Money Saving Coupons!</h2>
+    <p>E&amp;M Carpet Cleaning would like to extend our gratitude to new and existing customers with the below money saving coupons. Coupons may be redeemed during your scheduled cleaning service. Limit one (1) per customer. Coupons may not be combined.</p>
+  </div>
+  <div class="row">
+    <img src="img/coupon.jpg" alt="E&amp;M Carpet Cleaning coupon: 10% off your next carpet cleaning service, (678) 429-5649" width="716" height="508">
+    <img src="img/coupon.jpg" alt="E&amp;M Carpet Cleaning coupon: 10% off your next carpet cleaning service, (678) 429-5649" width="716" height="508">
+  </div>
+</div></section>
+
+<section class="estimate" id="estimate"><div class="wrap">
+  <div class="agent"><img src="img/support.jpg" alt="Customer support representative" width="341" height="513"></div>
+  <form class="box" onsubmit="this.querySelector('.thanks').style.display='block';this.querySelector('button').style.display='none';return false;">
+    <div class="hd"><svg viewBox="0 0 34 34"><rect x="2" y="7" width="30" height="21" rx="2" fill="#d8f1fb" stroke="#fff" stroke-width="1.5"/><path d="M3 8l14 11L31 8" fill="none" stroke="#25aae1" stroke-width="2"/></svg><h2>Need A Service?</h2></div>
+    <div class="bd">
+      <p>Please fill out the form below for immediate cleaning services or a fast free estimate!</p>
+      <div class="fgrid">
+        <label>Your Name<input type="text" name="name" autocomplete="name"></label>
+        <label>Your Email Address<input type="email" name="email" autocomplete="email"></label>
+        <label>Your Phone Number<input type="tel" name="phone" autocomplete="tel"></label>
+        <label>Type of Service?<select name="reason"><option>Select One</option><option>Residential Carpet Cleaning</option><option>Tile &amp; Grout Cleaning</option><option>Pet Odor &amp; Stain Removal</option><option>Oriental &amp; Area Rug Cleaning</option><option>Upholstery Cleaning</option><option>Mattress Steam Cleaning</option><option>Carpet Stretching &amp; Repair</option><option>Commercial Carpet Cleaning</option><option>Water Damage Restoration</option></select></label>
+        <label class="full">How Can We Help?<textarea name="message"></textarea></label>
+      </div>
+      <button type="submit">Submit</button>
+      <p class="thanks">Thank you!</p>
+    </div>
+  </form>
+  <div class="info">
+    <h3>Company Information</h3>
+    <p>E&amp;M Carpet Cleaning<br>Acworth, Georgia 30102</p>
+    <a class="tel" href="tel:6784295649"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(678) 429-5649</a>
+    <a class="sup" href="#" onclick="return false">Customer Support</a>
+    <div class="hrs"><h3>Business Hours</h3><em>We are always open 24 hours a day, 7 days a week ... Call us day or night!</em></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav><a href="#top">Home</a><span>|</span><a href="#" onclick="return false">About Us</a><span>|</span><a href="#" onclick="return false">Our Services</a><span>|</span><a href="#" onclick="return false">Contact Us</a><span>|</span><a href="#" onclick="return false">Our Partners</a><span>|</span><a href="#" onclick="return false">Privacy</a><span>|</span><a href="#" onclick="return false">Copyright Info</a><span>|</span><a href="#" onclick="return false">Sitemap</a></nav>
+  <span>© 2013-2026 E&amp;M Carpet Cleaning. All rights reserved. · Phone: <a class="tel" href="tel:6784295649">(678) 429-5649</a></span>
+</div></footer>
+
+<a class="callbar" href="tel:6784295649"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (678) 429-5649</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
