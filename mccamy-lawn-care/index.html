@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>McCamy Lawn Care Service | New Bern, NC 28560</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Domine:wght@400;600;700&family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#1d4a1b; --forest-deep:#11300f; --leaf:#3f9c2d; --leaf-soft:#e9f3d6; --pale:#f6faec;
+  --gold:#b8902c; --orange:#e2591f; --ink:#1c2a19; --muted:#55654f; --line:#dbe7c8; --white:#fff;
+  --serif:"Domine", Georgia, serif; --sans:"Cabin", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);font-size:17.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15;color:var(--forest-deep)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+.eyebrow{display:inline-block;font:700 13px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--leaf)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:40px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:#c0460f}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.6)}
+.btn-ghost:hover{background:#fff;color:var(--forest)}
+
+/* header */
+header.site{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:26px;min-height:78px}
+.name{font:700 23px/1.1 var(--serif);color:var(--forest);text-decoration:none;white-space:nowrap}
+.name span{color:var(--leaf)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;white-space:nowrap;padding:10px 12px;font:500 16px var(--sans);color:var(--muted);text-decoration:none;border-radius:4px}
+nav.main a:hover{color:var(--forest);background:var(--leaf-soft)}
+nav.main a.current{color:var(--forest);font-weight:700;box-shadow:inset 0 -3px 0 var(--leaf);border-radius:0}
+.head-call{white-space:nowrap;text-decoration:none;background:var(--leaf-soft);border-radius:30px;padding:9px 16px;font:600 15px var(--sans);color:var(--forest)}
+.head-call b{color:var(--forest-deep)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--forest);margin:5px auto}
+
+/* hero */
+.hero{position:relative;background:var(--forest) url(img/grass.jpg) center/cover;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,38,11,.86) 0%,rgba(13,38,11,.62) 48%,rgba(13,38,11,.18) 100%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 520px;gap:40px;align-items:center;padding-top:64px;padding-bottom:70px}
+.hero .eyebrow{color:#cfe9a6}
+.hero h1{color:#fff;font-size:clamp(34px,4.4vw,52px);margin:16px 0 18px}
+.hero h1 em{font-style:normal;color:#f2cf6b}
+.hero p.lead{font-size:19px;color:#e6f0dc;max-width:31em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 22px}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:15.5px;color:#dce8d2}
+.rating .stars{color:#f4c430;letter-spacing:2px;font-size:17px}
+.rating strong{color:#fff}
+.logo-card{background:#fff;border-radius:14px;padding:24px 22px;box-shadow:0 26px 50px -24px rgba(0,0,0,.6)}
+.logo-card img{margin:0 auto}
+
+/* welcome */
+.welcome{padding:84px 0;background:var(--pale)}
+.welcome .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
+.welcome h2{margin:14px 0 22px}
+.welcome p{margin-bottom:16px;color:#33442f}
+.welcome .side{display:flex;flex-direction:column;align-items:center;gap:26px}
+.free{display:flex;align-items:center;gap:20px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 22px 16px 16px;width:100%}
+.free img{width:118px;flex:none}
+.free b{display:block;font:700 22px/1.2 var(--serif);color:var(--forest-deep)}
+.free span{color:var(--muted);font-size:16px}
+.video{display:block;position:relative;width:100%;border-radius:12px;overflow:hidden;text-decoration:none;background:#000;box-shadow:0 18px 40px -22px rgba(17,48,15,.6)}
+.video img{opacity:.92}
+.video .play{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:74px;height:52px;border-radius:14px;background:#e0251b;display:flex;align-items:center;justify-content:center}
+.video .play:after{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.video figcaption{position:absolute;left:0;right:0;bottom:0;padding:12px 16px;background:linear-gradient(0deg,rgba(0,0,0,.75),rgba(0,0,0,0));color:#fff;font:700 15px var(--sans);letter-spacing:.08em;text-transform:uppercase}
+
+/* services */
+.services{padding:84px 0}
+.services .head{max-width:46em;margin-bottom:34px}
+.services h2{margin:14px 0 14px}
+.services .head p{color:var(--muted)}
+.tiles{display:grid;grid-template-columns:300px 300px 1fr;gap:20px;align-items:start}
+.tile{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);text-decoration:none;display:block;transition:box-shadow .15s}
+.tile:hover{box-shadow:0 14px 30px -18px rgba(17,48,15,.6)}
+.tile h3{font-size:21px;padding:15px 18px 17px;border-top:4px solid var(--leaf)}
+.list{list-style:none;padding:0 0 0 12px}
+.list li{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line);font-weight:500;font-size:18px}
+.list li:before{content:"";flex:none;width:10px;height:10px;border-radius:50% 0;background:var(--leaf);transform:translateY(-1px) rotate(-10deg)}
+.programs{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:var(--forest);color:#fff;border-radius:12px;padding:30px 34px;text-decoration:none}
+.programs b{display:block;font:italic 700 clamp(26px,3vw,34px)/1.1 var(--serif);color:#fff}
+.programs span{color:#d5e6c7}
+.programs .arrow{font:700 15px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#f2cf6b;white-space:nowrap}
+.programs:hover{background:var(--forest-deep)}
+
+/* contact */
+.contact{padding:84px 0;background:var(--leaf-soft)}
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.contact h2{margin:14px 0 22px}
+.contact .intro{color:#33442f;margin-bottom:26px}
+.info dl{display:grid;gap:18px}
+.info dt{font:700 12.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--leaf)}
+.info dd{font-size:18px}
+.info dd a{font-weight:700;color:var(--forest-deep);text-decoration:none}
+.info dd a:hover{text-decoration:underline}
+form{background:#fff;border-radius:12px;padding:32px;box-shadow:0 20px 40px -28px rgba(17,48,15,.5)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:14.5px;font-weight:600;margin-bottom:6px;color:#33442f}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:12px 13px;border:1px solid #c6d6b2;border-radius:6px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:2px solid var(--leaf);border-color:var(--leaf)}
+.field{margin-bottom:16px}
+textarea{min-height:120px;resize:vertical}
+form .btn{border:0;cursor:pointer;width:100%;justify-content:center;padding:16px}
+.thanks{display:none;padding:14px;background:var(--leaf-soft);border-radius:6px;margin-top:14px;font-weight:600;color:var(--forest)}
+
+footer{background:var(--forest-deep);color:#b5c9aa;padding:40px 0 34px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+footer strong{font:700 19px var(--serif);color:#fff;display:block}
+footer a{color:#fff;text-decoration:none;font-weight:600}
+.callbar{display:none}
+
+@media (max-width:1080px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 24px -14px rgba(0,0,0,.25)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:8px 24px 16px;gap:0}
+  nav.main a{padding:14px 4px;border-radius:0;border-bottom:1px solid var(--line)}
+  nav.main a.current{box-shadow:none;color:var(--leaf)}
+  .burger{display:block}
+  header.site .wrap{position:relative}
+  .head-call{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr 420px}
+}
+@media (max-width:900px){
+  .hero .wrap,.welcome .wrap,.contact .wrap{grid-template-columns:1fr;gap:36px}
+  .hero:before{background:linear-gradient(180deg,rgba(13,38,11,.55),rgba(13,38,11,.88))}
+  .logo-card{max-width:440px}
+  .welcome .side{max-width:520px}
+  .tiles{grid-template-columns:repeat(2,minmax(0,300px));justify-content:start}
+  .list{grid-column:1/-1;padding:0;columns:2;column-gap:28px}
+  .list li{break-inside:avoid}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:64px}
+  .wrap{padding:0 18px}
+  header.site .wrap{min-height:66px;gap:10px}
+  .name{font-size:19px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  .hero .wrap{padding-top:34px;padding-bottom:48px;gap:28px}
+  .logo-card{padding:14px}
+  .hero p.lead{font-size:17px}
+  .hero .ctas{flex-direction:column}
+  .hero .ctas .btn{justify-content:center}
+  .welcome,.services,.contact{padding:60px 0}
+  .free img{width:92px}
+  .free b{font-size:19px}
+  .tiles{grid-template-columns:1fr;justify-items:center}
+  .tile{width:100%;max-width:302px}
+  .tile img{width:100%}
+  .list{columns:1;width:100%}
+  .programs{padding:24px 22px}
+  .row{grid-template-columns:1fr;gap:0}
+  form{padding:22px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--orange);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.2)}
+  .callbar svg{width:20px;height:20px;fill:#fff}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site"><div class="wrap">
+  <a class="name" href="#top">McCamy <span>Lawn Care Service</span></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Photo Gallery</a></li>
+    <li><a href="#" onclick="return false">Clients</a></li>
+    <li><a href="#" onclick="return false">News</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:2526715512">Give Us a Call <b>252-671-5512</b></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">New Bern, NC</span>
+    <h1>Serving Havelock and New Bern area, McCamy Lawn Care <em>aims to please.</em></h1>
+    <p class="lead">We offer special one-on-one attention to our customers, because it's all about relationships and we couldn't be in business without you.</p>
+    <div class="ctas">
+      <a class="btn btn-orange" href="tel:2526715512"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Give Us a Call 252-671-5512</a>
+      <a class="btn btn-ghost" href="#contact">Free estimates</a>
+    </div>
+    <div class="rating"><span class="stars">★★★★★</span><span><strong>4.9</strong> on Angi · 30+ reviews</span></div>
+  </div>
+  <div class="logo-card"><img src="img/logo.png" alt="McCamy Lawn Care Service" width="473" height="229"></div>
+</div></section>
+
+<section class="welcome"><div class="wrap">
+  <div>
+    <span class="eyebrow">Welcome!</span>
+    <h2>We look forward to meeting you.</h2>
+    <p>Feel free to contact us by phone or email. Free estimates are available.</p>
+    <a class="btn btn-orange" href="tel:2526715512" style="margin-top:8px">Give Us a Call 252-671-5512</a>
+  </div>
+  <div class="side">
+    <div class="free"><img src="img/free-estimates.jpg" alt="Free Estimates" width="225" height="225"><div><b>Free estimates are available.</b><span>Give Us a Call 252-671-5512</span></div></div>
+    <a class="video" href="https://www.youtube.com/watch?v=Zl_aGx7mUOc" target="_blank" rel="noopener"><img src="img/video.jpg" alt="McCamy Lawn Care video: the McCamy name being drawn in green marker" width="960" height="540"><span class="play"></span><figcaption>McCamy Lawn Care Video</figcaption></a>
+  </div>
+</div></section>
+
+<section class="services"><div class="wrap">
+  <div class="head">
+    <span class="eyebrow">At affordable prices</span>
+    <h2>Lawn Care Services</h2>
+    <p>We offer a range of services to both residential and commercial clients at affordable prices:</p>
+  </div>
+  <div class="tiles">
+    <a class="tile" href="#" onclick="return false"><img src="img/t-lawncare.jpg" alt="A mowed lawn edged by flower beds" width="300" height="164"><h3>Lawn Care</h3></a>
+    <a class="tile" href="#" onclick="return false"><img src="img/t-services.jpg" alt="Grass blades with dew" width="300" height="164"><h3>Lawn Care Services</h3></a>
+    <ul class="list">
+      <li>Mowing</li><li>Trimming</li><li>Edging</li><li>Trimming bushes</li><li>Leaf removal</li><li>Purchase and spreading of mulch</li><li>Cleaning out flower beds</li>
+    </ul>
+    <a class="programs" href="#" onclick="return false"><div><b>Lawn Care Programs</b><span>Get a great lawn and save money with our full-year lawn care programs.</span></div><span class="arrow">Lawn Care Programs →</span></a>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="info">
+    <span class="eyebrow">Free estimates</span>
+    <h2>Give Us a Call</h2>
+    <dl>
+      <div><dt>Owner</dt><dd>Jeff McCamy</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:2526715512">252-671-5512</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:mccamylawn@yahoo.com">mccamylawn@yahoo.com</a></dd></div>
+      <div><dt>Follow us</dt><dd><a href="http://www.facebook.com/pages/McCamy-Lawn-Care-Service/347577975335161" target="_blank" rel="noopener">Like Us On Facebook</a> · <a href="http://www.twitter.com/mccamylawn" target="_blank" rel="noopener">Twitter</a></dd></div>
+    </dl>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.thanks').style.display='block';this.querySelector('button').disabled=true;">
+    <div class="row">
+      <div class="field"><label for="f1">Name</label><input id="f1" required></div>
+      <div class="field"><label for="f2">Phone</label><input id="f2" type="tel"></div>
+    </div>
+    <div class="field"><label for="f3">Email</label><input id="f3" type="email" required></div>
+    <div class="field"><label for="f4">Message</label><textarea id="f4"></textarea></div>
+    <button class="btn btn-orange" type="submit">Send message</button>
+    <p class="thanks">Thank you. Your message has been sent.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><strong>McCamy Lawn Care Service</strong>New Bern, NC 28560</div>
+  <div><a href="tel:2526715512">252-671-5512</a> · <a href="mailto:mccamylawn@yahoo.com">mccamylawn@yahoo.com</a></div>
+  <div>© 2026 McCamy Lawn Care Service</div>
+</div></footer>
+
+<a class="callbar" href="tel:2526715512"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 252-671-5512</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
