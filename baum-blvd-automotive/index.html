@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Baum Blvd Automotive · 4741 Baum Blvd., Pittsburgh, PA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gray:#323232; --gray-2:#262626; --red:#c8161e; --red-2:#a81118; --sun:#ffe600; --sky:#7f9ab0;
+  --ink:#222; --muted:#666158; --line:#e4dfd4; --paper:#faf7f0; --cream:#f2ede2;
+  --serif:"Libre Caslon Text", Georgia, serif; --f:"Public Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1180px;margin:0 auto;padding:0 26px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15}
+.eyebrow{font:700 13px/1.3 var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:40px;font:700 16.5px/1 var(--f);text-decoration:none;transition:background .15s}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-2)}
+.btn-out{border:2px solid var(--gray);color:var(--gray)}
+.btn-out:hover{background:var(--gray);color:#fff}
+
+/* header */
+header.site{background:var(--gray);color:#fff;position:relative;overflow:hidden}
+header.site:before{content:"";position:absolute;left:-60px;top:0;bottom:0;width:230px;background:linear-gradient(90deg,var(--red) 0 33%,#f0b400 33% 58%,#b9b9b9 58% 100%);transform:skewX(-24deg);opacity:.95}
+header.site .wrap{position:relative;display:flex;align-items:center;gap:30px;min-height:150px;padding-top:20px;padding-bottom:20px}
+.logo{flex:none;margin-left:170px}
+.logo img{width:266px}
+.addr{margin-left:auto;text-align:right;font-size:15.5px;color:#d6d6d6;line-height:1.5}
+.addr b{display:block;font:700 22px/1.25 var(--serif);color:#fff;margin-bottom:4px}
+.addr a{color:#fff;text-decoration:none;font-weight:600}
+.addr .tel{display:inline-block;font:800 24px/1.2 var(--f);color:var(--sun);margin:2px 0}
+.fb{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:13.5px;color:#d6d6d6 !important;font-weight:600}
+.fb svg{width:16px;height:16px;fill:#8aa6ff}
+nav.main{background:var(--gray-2);border-top:2px solid #555;border-bottom:3px solid var(--red);position:sticky;top:0;z-index:20}
+nav.main .wrap{display:flex;align-items:center;min-height:50px}
+nav.main ul{display:flex;list-style:none;flex-wrap:nowrap}
+nav.main a{display:block;padding:15px 10px;font:700 13.5px/1 var(--f);color:#eee;text-decoration:none;white-space:nowrap}
+nav.main a:hover{color:var(--sun)}
+nav.main a.current{color:var(--sun);box-shadow:inset 0 -3px 0 var(--sun)}
+.burger{display:none;background:none;border:0;height:50px;cursor:pointer;color:#fff;font:700 15px var(--f);align-items:center;gap:12px}
+.burger i{display:block;width:24px}
+.burger i span{display:block;height:2px;background:#fff;margin:5px 0}
+nav.main .navcall{display:none;margin-left:auto;color:var(--sun);font-weight:800;font-size:16px;text-decoration:none;border:0;padding:0}
+
+/* hero */
+.hero{padding:76px 0 70px;background:radial-gradient(60% 90% at 90% 0%,rgba(255,230,0,.16),transparent 70%),var(--paper)}
+.hero .wrap{display:grid;grid-template-columns:1.35fr .8fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(34px,4.2vw,54px);margin:16px 0 22px;color:var(--gray-2)}
+.hero h1 em{font-style:italic;color:var(--red);font-weight:400}
+.hero .sub{font-size:19px;color:#444;max-width:30em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 20px}
+.rating{font-size:15px;color:var(--muted)}
+.rating .stars{color:#e0a800;letter-spacing:2px;margin-right:6px}
+.rating strong{color:var(--ink)}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 22px 40px -26px rgba(0,0,0,.35)}
+.card .row{padding:22px 24px}
+.card .row+.row{border-top:1px solid var(--line)}
+.card h3{font:700 13px var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.card .big{font:700 24px/1.25 var(--serif)}
+.card .big small{display:block;font:600 19px var(--f);color:var(--ink);margin-top:4px}
+.card p{color:#444}
+
+/* about */
+.about{padding:86px 0;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:start}
+.about figure{background:var(--gray);padding:12px;border-radius:8px;transform:rotate(-1.5deg);box-shadow:0 18px 30px -18px rgba(0,0,0,.5)}
+.about figure img{width:246px;border-radius:3px}
+.about h2{font-size:clamp(30px,3.4vw,42px);margin:10px 0 22px;color:var(--gray-2)}
+.about p{font-size:18.5px;color:#333;max-width:40em}
+.about p .nope{font-style:italic;color:var(--muted)}
+
+/* press */
+.press{padding:80px 0 18px}
+.press .items{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.press article{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gray);border-radius:8px;padding:26px 24px}
+.press article:nth-child(2){border-top-color:var(--sun)}
+.press article:nth-child(3){border-top-color:var(--red)}
+.press .src{font:italic 400 22px/1.2 var(--serif);color:var(--gray-2);margin-bottom:12px}
+.press p{font-size:16px;color:#444}
+.press p a{color:var(--red);font-weight:700}
+
+/* mission */
+.mission{background:var(--gray);color:#fff;padding:74px 0;text-align:center;position:relative;overflow:hidden}
+.mission:after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:var(--sun);opacity:.9;box-shadow:0 0 0 18px rgba(255,230,0,.18),0 0 0 36px rgba(255,230,0,.08)}
+.mission .wrap{position:relative;z-index:1}
+.mission .eyebrow{color:#ff6b70}
+.mission blockquote{font:700 clamp(28px,3.4vw,42px)/1.25 var(--serif);max-width:24em;margin:14px auto 0}
+
+/* contact */
+.contact{padding:0 0 80px}
+.contact .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.contact .box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:26px 24px}
+.contact h3{font:700 13px var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.contact .box p{font-size:18px}
+.contact a{color:var(--ink);font-weight:700;text-decoration:none}
+.contact .tel{font:800 26px/1.2 var(--f);color:var(--red)}
+
+footer{background:var(--gray-2);color:#aaa;padding:32px 0;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 30px}
+footer b{color:#fff;font-family:var(--serif)}
+footer a{color:#fff;text-decoration:none;font-weight:600}
+.callbar{display:none}
+
+@media (max-width:1320px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;background:var(--gray-2);flex-direction:column;padding:4px 26px 14px;border-bottom:3px solid var(--red)}
+  nav.main.open ul{display:flex}
+  nav.main a{padding:14px 0;border-bottom:1px solid #3d3d3d;font-size:16px}
+  nav.main a.current{box-shadow:none}
+  .burger{display:flex}
+  nav.main .navcall{display:block}
+}
+@media (max-width:960px){
+  .hero .wrap,.about .wrap{grid-template-columns:1fr}
+  .card{max-width:460px}
+  .press .items,.contact .wrap{grid-template-columns:1fr}
+  .about figure{justify-self:start}
+}
+@media (max-width:760px){
+  header.site:before{left:0;right:0;top:0;bottom:auto;width:auto;height:8px;transform:none;background:linear-gradient(90deg,var(--red) 0 33%,#f0b400 33% 66%,#b9b9b9 66% 100%)}
+  header.site .wrap{flex-direction:column;align-items:flex-start;gap:12px;padding-top:22px;padding-bottom:22px;min-height:0}
+  .logo{margin-left:0}
+  .logo img{width:220px}
+  .addr{margin-left:0;text-align:left}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  .logo{margin-left:0}
+  .logo img{width:200px}
+  .addr{font-size:14.5px}
+  .addr b{font-size:19px}
+  .addr .tel{font-size:21px}
+  nav.main ul{padding:4px 18px 14px}
+  nav.main .navcall{display:none}
+  .hero{padding:44px 0 50px}
+  .hero .sub{font-size:17.5px}
+  .hero .ctas{flex-direction:column}
+  .hero .ctas .btn{justify-content:center}
+  .about,.press,.contact{padding:58px 0}
+  .about p{font-size:17px}
+  .mission{padding:56px 0}
+  .mission:after{width:120px;height:120px;right:-50px;top:-50px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 19px var(--f);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.2)}
+  .callbar svg{width:20px;height:20px;fill:#fff}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top"><img src="img/logo.png" alt="Baum Blvd Automotive" width="266" height="118"></a>
+  <div class="addr">
+    <b>Baum Blvd Automotive</b>
+    4741 Baum Blvd.<br>Pittsburgh, PA 15213<br>
+    <a class="tel" href="tel:4126821866">412-682-1866</a><br>
+    <a href="mailto:service@bbapgh.com">service@bbapgh.com</a><br>
+    <a class="fb" href="http://www.facebook.com/pages/Baum-Blvd-Automotive/139133696137840" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>facebook page</a>
+  </div>
+</div></header>
+
+<nav class="main" id="nav"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><i><span></span><span></span><span></span></i>Menu</button>
+  <ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Promotions &amp; Specials</a></li>
+    <li><a href="#" onclick="return false">Green Auto Repair</a></li>
+    <li><a href="#" onclick="return false">About B. B. A.</a></li>
+    <li><a href="#" onclick="return false">Contact Us &amp; Directions</a></li>
+    <li><a href="#" onclick="return false">B. B. A. Newsletters</a></li>
+    <li><a href="#" onclick="return false">Articles &amp; Press Releases</a></li>
+    <li><a href="#" onclick="return false">Schedule An Appointment</a></li>
+    <li><a href="#" onclick="return false">Helpful Links</a></li>
+  </ul>
+  <a class="navcall" href="tel:4126821866">412-682-1866</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Mission Statement:</span>
+    <h1>Our goal is to help you maintain a <em>safe and reliable car</em> at a reasonable price.</h1>
+    <p class="sub">We also try to be easy to reach, through phone, e-mail, or text message.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:4126821866"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 412-682-1866</a>
+      <a class="btn btn-out" href="mailto:service@bbapgh.com">service@bbapgh.com</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><strong>4.9</strong> on Carfax · 240+ reviews</p>
+  </div>
+  <aside class="card">
+    <div class="row"><h3>Hours of Operation:</h3><p class="big">Monday through Friday<small>7:00 AM - 5:30 PM</small></p></div>
+    <div class="row"><h3>We Accept:</h3><p>Visa, Master Card, American Express, Discover, Cash, or Checks.</p></div>
+  </aside>
+</div></section>
+
+<section class="about"><div class="wrap">
+  <figure><img src="img/shop.jpg" alt="Cars on lifts in the service bay" width="246" height="164"></figure>
+  <div>
+    <span class="eyebrow">About Our Services:</span>
+    <h2>Auto service is really about solving problems.</h2>
+    <p>Here at Baum Blvd Automotive, we realize that auto service is really about solving problems. We understand that state inspections and car maintenance are an inconvenience with which most people would rather not have to deal. Since we all have to face this from time to time, we will try to make this as easy as possible. We have wi-fi in our waiting room so you can stay in touch and we can give you a ride home or to work provided it is nearby. <span class="nope">Sorry, no trips to Harrisburg.</span></p>
+  </div>
+</div></section>
+
+<section class="press"><div class="wrap">
+  <span class="eyebrow">Articles &amp; Press Releases · B. B. A. Newsletters</span>
+  <div class="items">
+    <article><p class="src">The New York Times</p><p>Click <a href="#" onclick="return false">here</a> to access the New York Times article (06/09/10) discussing BBA's involvement with the Charge Car project at Carnegie Mellon University.</p></article>
+    <article><p class="src">B. B. A. Newsletters</p><p>Click <a href="#" onclick="return false">here</a> to access Our Current and Past Newsletters.</p></article>
+    <article><p class="src">Pittsburgh City Paper</p><p>Click <a href="#" onclick="return false">here</a> to access the Pittsburgh City Paper's article (July 22, 2010) about the Charge Car project at Carnegie Mellon University and BBA's involvement with the project.</p></article>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="box"><h3>Baum Blvd Automotive</h3><p>4741 Baum Blvd.<br>Pittsburgh, PA 15213</p></div>
+  <div class="box"><h3>Phone · E-mail</h3><p><a class="tel" href="tel:4126821866">412-682-1866</a><br><a href="mailto:service@bbapgh.com">service@bbapgh.com</a></p></div>
+  <div class="box"><h3>Hours of Operation:</h3><p>Monday through Friday<br>7:00 AM - 5:30 PM</p></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>Baum Blvd Automotive</b> · 4741 Baum Blvd., Pittsburgh, PA 15213 · <a href="tel:4126821866">412-682-1866</a></div>
+  <div>Copyright 2026, Baum Blvd. Automotive · All Rights Reserved.</div>
+</div></footer>
+
+<a class="callbar" href="tel:4126821866"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 412-682-1866</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
