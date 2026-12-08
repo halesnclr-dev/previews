@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Shawn's Mobile Mechanic | Auto Repair That Comes to You, Sherman Oaks</title>
+<meta name="description" content="Auto repair that comes to you in Sherman Oaks, Studio City, Van Nuys, Encino and North Hollywood. Certified mechanic, 10+ years. Call/Text (424) 303-0241.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,700;1,800;1,900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0d0d0f; --ink-2:#1b1b1e; --red:#d8140f; --red-hi:#f0221b; --red-soft:#fdeceb;
+    --paper:#f5f3f0; --line:#e4e0da; --text:#28282c; --muted:#66666e; --wrap:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:16.5px/1.6 "DM Sans",system-ui,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  h1,h2,h3,.ital{font-family:"Exo 2",sans-serif;font-style:italic;font-weight:800;line-height:1.02;color:var(--ink);text-transform:uppercase;letter-spacing:-.005em}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font:700 12.5px/1 "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+  .kicker::before{content:"";flex:none;width:26px;height:3px;background:var(--red);transform:skewX(-20deg)}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;gap:22px;min-height:78px}
+  .logo{display:block;background:#000;border-radius:8px;padding:4px 8px}
+  .logo img{height:50px;width:auto}
+  nav{display:flex;margin-left:auto}
+  nav a{text-decoration:none;font:700 14.5px/1 "DM Sans",sans-serif;color:var(--ink);padding:10px 14px;border-radius:6px;background:var(--paper)}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--red);color:#fff;text-decoration:none;font:800 italic 17px/1 "Exo 2",sans-serif;text-transform:uppercase;letter-spacing:.02em;padding:14px 20px;border-radius:6px;white-space:nowrap;border:0;cursor:pointer;transition:background .15s,transform .15s}
+  .btn:hover{background:var(--red-hi)}
+  .btn svg{width:17px;height:17px}
+  .btn.dark{background:var(--ink)}
+  .btn.dark:hover{background:#333}
+  .btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+  .btn.line:hover{background:var(--ink);color:#fff}
+
+  /* hero */
+  .hero{background:var(--paper);position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-8%;top:0;bottom:0;width:46%;background:var(--ink);transform:skewX(-12deg);transform-origin:top}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center;padding-top:70px;padding-bottom:80px}
+  .hero h1{font-size:clamp(46px,6.4vw,86px);margin:18px 0 14px}
+  .hero h1 em{font-style:inherit;color:var(--red)}
+  .hero .sub{font:800 italic clamp(20px,2.3vw,27px)/1.2 "Exo 2",sans-serif;text-transform:uppercase;color:var(--ink-2)}
+  .hero .lede{color:var(--muted);font-size:18px;margin-top:16px;max-width:540px}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .rating{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:15px;color:var(--muted)}
+  .stars{color:#f2a514;letter-spacing:2px;font-size:17px}
+  .rating b{color:var(--ink)}
+
+  .route{background:#000;border-radius:14px;padding:26px 28px 24px;color:#d9d9de;box-shadow:0 40px 60px -30px rgba(0,0,0,.7);outline:1px solid #2a2a2e}
+  .route .badge{display:block;width:100%;max-width:330px;margin:0 auto 18px}
+  .route h3{color:#fff;font-size:20px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .route h3 small{font:500 12.5px/1 "DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.14em;color:#8d8d96;font-style:normal}
+  .stops{list-style:none;position:relative;padding-left:30px}
+  .stops::before{content:"";position:absolute;left:8px;top:12px;bottom:12px;border-left:3px dashed #4a4a50}
+  .stops li{position:relative;padding:7px 0;font-weight:500;color:#fff;font-size:16.5px}
+  .stops li::before{content:"";position:absolute;left:-28px;top:50%;width:13px;height:13px;margin-top:-7px;border-radius:50%;background:#000;border:3px solid #8d8d96}
+  .stops li.base{font:800 italic 19px/1.2 "Exo 2",sans-serif;text-transform:uppercase}
+  .stops li.base::before{background:var(--red);border-color:var(--red);box-shadow:0 0 0 5px rgba(216,20,15,.25)}
+  .stops li.base span{display:block;font:500 12.5px/1.4 "DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.14em;color:#8d8d96;font-style:normal}
+  .stops li.more{color:#8d8d96}
+  .route .county{margin-top:16px;padding-top:14px;border-top:1px solid #2a2a2e;font-size:13.5px;color:#8d8d96}
+
+  /* why band */
+  .why{background:var(--ink);color:#fff}
+  .why ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+  .why li{display:flex;align-items:center;gap:14px;padding:26px 22px;font:800 italic 19px/1.15 "Exo 2",sans-serif;text-transform:uppercase;border-left:1px solid #2c2c31}
+  .why li:first-child{border-left:0;padding-left:0}
+  .why li b{flex:none;display:grid;place-items:center;width:34px;height:34px;background:var(--red);border-radius:6px;transform:skewX(-10deg);font-size:18px}
+
+  /* about */
+  .about .wrap{display:grid;grid-template-columns:.72fr 1.28fr;gap:64px;padding-top:92px;padding-bottom:92px;align-items:center}
+  .tenplus{position:relative;text-align:center;padding:36px 20px;border:2px solid var(--ink);border-radius:14px}
+  .tenplus .n{font:900 italic 130px/0.9 "Exo 2",sans-serif;color:var(--ink)}
+  .tenplus .n span{color:var(--red)}
+  .tenplus p{font:800 italic 20px/1.15 "Exo 2",sans-serif;text-transform:uppercase;margin-top:10px}
+  .tenplus small{display:block;margin-top:10px;font-size:14px;color:var(--muted)}
+  .about h2{font-size:clamp(34px,4.2vw,52px);margin:14px 0 20px}
+  .about .hi{font-size:20px;line-height:1.6;color:var(--ink-2)}
+  .about .fff{margin-top:26px;padding:20px 22px;background:var(--paper);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+  .about .fff b{display:block;font:800 italic 24px/1.1 "Exo 2",sans-serif;text-transform:uppercase;color:var(--ink)}
+  .about .fff p{color:var(--muted)}
+
+  /* services */
+  .services{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .services .wrap{padding-top:88px;padding-bottom:88px}
+  .head{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:34px}
+  .head h2{font-size:clamp(34px,4.2vw,52px);margin-top:14px}
+  .svc{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;counter-reset:s}
+  .svc li{counter-increment:s;display:flex;align-items:center;gap:18px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 22px;font-weight:700;font-size:17.5px;color:var(--ink);transition:border-color .15s,transform .15s}
+  .svc li:hover{border-color:var(--red);transform:translateX(3px)}
+  .svc li::before{content:counter(s,decimal-leading-zero);font:900 italic 26px/1 "Exo 2",sans-serif;color:var(--red);min-width:38px}
+  .svc li.road{background:var(--ink);border-color:var(--ink);color:#fff}
+
+  /* reviews */
+  .reviews .wrap{padding-top:88px;padding-bottom:88px}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .quotes figure{border:1px solid var(--line);border-radius:12px;padding:58px 26px 28px;position:relative;background:#fff}
+  .quotes figure::before{content:"“";position:absolute;left:24px;top:8px;font:900 italic 72px/1 "Exo 2",sans-serif;color:var(--red)}
+  .quotes blockquote{position:relative;font-size:18px;line-height:1.5;color:var(--ink-2);font-weight:500}
+  .quotes figcaption{margin-top:18px;font-size:14px;color:var(--muted)}
+  .quotes figcaption b{color:var(--ink)}
+  .gscore{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--muted)}
+  .gscore b{color:var(--ink);font:800 italic 30px/1 "Exo 2",sans-serif}
+
+  /* faq */
+  .faq{background:var(--ink);color:#c9c9cf}
+  .faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;padding-top:88px;padding-bottom:88px}
+  .faq h2{color:#fff;font-size:clamp(34px,4.2vw,52px);margin-top:14px}
+  .faq .warranty{margin-top:30px;display:flex;gap:16px;align-items:center}
+  .faq .warranty b{font:900 italic 64px/1 "Exo 2",sans-serif;color:var(--red)}
+  .faq .warranty span{font:800 italic 19px/1.15 "Exo 2",sans-serif;text-transform:uppercase;color:#fff}
+  details{border-bottom:1px solid #2c2c31}
+  details:first-child{border-top:1px solid #2c2c31}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 0;font:800 italic 21px/1.2 "Exo 2",sans-serif;text-transform:uppercase;color:#fff}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:6px;background:#2a2a2e;color:#fff;font-size:20px;font-style:normal}
+  details[open] summary::after{content:"–";background:var(--red)}
+  details p{padding:0 50px 22px 0;font-size:17px}
+
+  /* contact */
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding-top:88px;padding-bottom:88px}
+  .contact h2{font-size:clamp(34px,4.2vw,52px);margin:14px 0 16px}
+  .contact .intro{color:var(--muted);font-size:17.5px}
+  .big{display:flex;flex-direction:column;gap:12px;margin:28px 0}
+  .big a{display:flex;align-items:center;gap:16px;text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:18px 20px;transition:border-color .15s}
+  .big a:hover{border-color:var(--red)}
+  .big svg{flex:none;width:44px;height:44px;padding:11px;border-radius:9px;background:var(--red);color:#fff}
+  .big small{display:block;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .big b{font:800 italic 24px/1.15 "Exo 2",sans-serif;color:var(--ink);word-break:break-word}
+  .big a.mail b{font-size:19px;text-transform:none}
+  .note{font-size:15px;color:var(--muted)}
+  form{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:32px;align-self:start}
+  form h3{font-size:28px;margin-bottom:20px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:6px}
+  label i{color:var(--red);font-style:normal}
+  input,textarea{width:100%;font:inherit;font-size:15.5px;border:1px solid #d6d1c9;border-radius:7px;padding:11px 12px;margin-bottom:16px;background:#fff}
+  input:focus,textarea:focus{outline:2px solid var(--red);outline-offset:-1px}
+  textarea{min-height:120px;resize:vertical}
+  form .btn{width:100%;justify-content:center;padding:17px;font-size:19px}
+  .sent{display:none;margin-top:14px;font-size:15px;color:var(--ink);font-weight:700;text-align:center}
+
+  footer{background:#000;color:#8d8d96;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:26px;padding-bottom:26px;flex-wrap:wrap}
+  footer img{height:46px;width:auto}
+  footer a{text-decoration:none;color:#e6e6ea;white-space:nowrap}
+
+  .mobile-call{display:none}
+
+  @media (max-width:1000px){
+    .hero .wrap{gap:36px}
+    .hero h1{font-size:54px}
+    .faq .wrap,.contact .wrap{grid-template-columns:1fr;gap:48px}
+    .about .wrap{gap:40px}
+    .tenplus .n{font-size:104px}
+    .why li{font-size:16.5px;padding:22px 14px}
+  }
+  @media (max-width:860px){
+    .hero::after{display:none}
+    .hero .wrap{grid-template-columns:1fr;gap:48px;padding-top:50px}
+    .hero h1{font-size:clamp(46px,9vw,72px)}
+    .route{max-width:520px}
+    .why ul{grid-template-columns:1fr 1fr}
+    .why li:nth-child(3){border-left:0;padding-left:0}
+    .why li{border-top:1px solid #2c2c31}
+    .why li:nth-child(-n+2){border-top:0}
+    .quotes{grid-template-columns:1fr}
+    .about .wrap{grid-template-columns:1fr}
+    .tenplus{max-width:360px}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    header .wrap{min-height:68px}
+    .logo img{height:42px}
+    header .btn{display:none}
+    .svc{grid-template-columns:1fr}
+    .why ul{grid-template-columns:1fr}
+    .why li{border-left:0!important;padding:18px 0!important;border-top:1px solid #2c2c31!important}
+    .why li:first-child{border-top:0!important}
+    .row{grid-template-columns:1fr}
+    .route{padding:22px 20px}
+    .tenplus .n{font-size:104px}
+    details p{padding-right:0}
+    .big a.mail b{font-size:15.5px}
+    .big a{padding:16px}
+    form{padding:24px}
+    body{padding-bottom:64px}
+    .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;justify-content:center;border-radius:0;padding:19px;font-size:19px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Shawn's Mobile Mechanic home"><img src="img/logo.png" alt="Shawn's Mobile Mechanic"></a>
+    <nav>
+      <a href="#top">Home</a>
+    </nav>
+    <a class="btn" href="tel:4243030241"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>(424) 303-0241</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Shawn's Mobile Mechanic</div>
+      <h1>Auto Repair That <em>Comes to You</em></h1>
+      <p class="sub">Sherman Oaks &amp; Nearby You!</p>
+      <p class="lede">Reliable, local, and fully equipped — Shawn’s Mobile Mechanic keeps your car running without the hassle of a shop visit. Let me come to you.</p>
+      <div class="ctas">
+        <a class="btn" href="tel:4243030241"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call (424) 303-0241</a>
+        <a class="btn dark" href="sms:4243030241">Text Shawn</a>
+        <a class="btn line" href="#book">Book a Repair Now</a>
+      </div>
+      <div class="rating"><span class="stars">★★★★★</span><span><b>4.9 on Google</b> · 61 reviews</span></div>
+    </div>
+    <aside class="route" aria-label="Service area">
+      <img class="badge" src="img/logo.png" alt="Shawn's Mobile Mechanic logo">
+      <h3>Service Area <small>Mobile</small></h3>
+      <ul class="stops">
+        <li class="base"><span>Based in</span>Sherman Oaks</li>
+        <li>Studio City</li>
+        <li>Van Nuys</li>
+        <li>Encino</li>
+        <li>North Hollywood</li>
+        <li class="more">and more</li>
+      </ul>
+      <p class="county">Serving Los Angeles County</p>
+    </aside>
+  </div>
+</section>
+
+<section class="why" aria-label="Why choose me">
+  <div class="wrap">
+    <ul>
+      <li><b>✓</b>Certified &amp; Experienced</li>
+      <li><b>✓</b>Mobile Convenience</li>
+      <li><b>✓</b>Transparent Pricing</li>
+      <li><b>✓</b>Same-Day Service (When Available)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="tenplus">
+      <div class="n">10<span>+</span></div>
+      <p>Years of hands-on experience</p>
+      <small>Certified mechanic</small>
+    </div>
+    <div>
+      <div class="kicker">About Shawn</div>
+      <h2>Hi, I’m Shawn</h2>
+      <p class="hi">Hi, I’m Shawn — a certified mechanic with over 10 years of hands-on experience. I started this mobile service to save you time, money, and stress. Whether it’s your daily driver or weekend project car, I bring the tools and skills to get you back on the road quickly and reliably.</p>
+      <div class="fff"><b>Fast. Friendly. Mobile.</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kicker">Services Offered</div>
+        <h2>I bring the tools and skills</h2>
+      </div>
+    </div>
+    <ul class="svc">
+      <li>Check Engine Light Diagnostics</li>
+      <li>Brake Pads &amp; Rotor Replacement</li>
+      <li>Oil Changes</li>
+      <li>Battery &amp; Alternator Replacement</li>
+      <li>Belts &amp; Hoses</li>
+      <li>Aftermarket Installations</li>
+      <li class="road">Roadside Rescue (Flat Tire Help, etc.)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kicker">What Customers Are Saying</div>
+        <h2>Fast, honest, professional</h2>
+      </div>
+      <div class="gscore"><b>4.9</b><span class="stars">★★★★★</span><span>61 reviews on Google</span></div>
+    </div>
+    <div class="quotes">
+      <figure><blockquote>Shawn was fast, honest, and professional. He saved me from a $300 tow bill.</blockquote><figcaption><b>Jasmine P.</b> · Sherman Oaks</figcaption></figure>
+      <figure><blockquote>He changed my brake pads at my office parking lot. Super convenient!</blockquote><figcaption><b>Marcus T.</b> · Burbank</figcaption></figure>
+      <figure><blockquote>Great service and fair pricing. He’s my go-to mechanic now.</blockquote><figcaption><b>Rachel G.</b> · Studio City</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Frequently Asked Questions</div>
+      <h2>Transparent Pricing</h2>
+      <div class="warranty"><b>30</b><span>Day workmanship<br>warranty on all repairs</span></div>
+    </div>
+    <div>
+      <details open><summary>Do you work weekends?</summary><p>Yes, I offer weekend and evening appointments upon request.</p></details>
+      <details><summary>What are your rates?</summary><p>Most diagnostics start at $150. Labor starts at $125/hour. Parts and your location priced separately.</p></details>
+      <details><summary>Do you offer a warranty?</summary><p>Yes! All repairs include a 30 Day workmanship warranty.</p></details>
+      <details><summary>Can I supply my own parts?</summary><p>Sure. I’ll install customer-supplied parts after inspection.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="book">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Book a Repair Now</div>
+      <h2>Let me come to you</h2>
+      <p class="intro">Based in Sherman Oaks — proudly serving Studio City, Van Nuys, Encino, North Hollywood, and more.</p>
+      <div class="big">
+        <a href="tel:4243030241"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span><small>Call/Text</small><b>(424) 303-0241</b></span></a>
+        <a class="mail" href="mailto:Shawnmobilemechanic@outlook.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Email</small><b>Shawnmobilemechanic@outlook.com</b></span></a>
+      </div>
+      <p class="note">Yes, I offer weekend and evening appointments upon request.</p>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.sent').style.display='block';this.querySelector('button').disabled=true">
+      <h3>Book a Repair Now</h3>
+      <div class="row">
+        <div><label for="n">Name <i>*</i></label><input id="n" required autocomplete="name"></div>
+        <div><label for="p">Phone <i>*</i></label><input id="p" type="tel" required autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div>
+        <div><label for="l">Your location <i>*</i></label><input id="l" required placeholder="e.g. Studio City"></div>
+      </div>
+      <label for="m">Vehicle &amp; what's going on <i>*</i></label>
+      <textarea id="m" required></textarea>
+      <button class="btn" type="submit">Send message</button>
+      <p class="sent">Thanks! I'll get back to you shortly.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.png" alt="Shawn's Mobile Mechanic">
+    <div><a href="tel:4243030241">(424) 303-0241</a> · <a href="mailto:Shawnmobilemechanic@outlook.com">Shawnmobilemechanic@outlook.com</a></div>
+    <div>© 2026 Shawn’s Mobile Mechanic | Serving Los Angeles County</div>
+  </div>
+</footer>
+
+<a class="btn mobile-call" href="tel:4243030241">Call (424) 303-0241</a>
+
+</body>
+</html>
