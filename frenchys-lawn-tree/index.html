@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Frenchy's Lawn &amp; Tree Service | Denton, Texas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --orange:#fc6303; --orange-deep:#d84f00; --peach:#ffe7d7; --navy:#1f2f8f; --navy-deep:#141d5c;
+  --green:#2f7d1f; --green-deep:#1d4f12; --ink:#1f1b16; --muted:#5f574d; --line:#eadfd3; --cream:#fffaf5; --white:#fff;
+  --cond:"Oswald", "Arial Narrow", sans-serif; --serif:"Lora", Georgia, serif; --sans:"Nunito Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15}
+h2{font-size:clamp(28px,3.4vw,40px);color:var(--navy-deep)}
+.tag{display:inline-block;font:600 14px/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:6px;font:800 16px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s}
+.btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-deep)}
+.btn-white{background:var(--navy-deep);color:#fff}
+.btn-white:hover{background:var(--navy)}
+.btn-ghost{border:2px solid var(--navy-deep);color:var(--navy-deep)}
+.btn-ghost:hover{background:var(--navy-deep);color:#fff}
+
+/* sign wordmark (their truck/yard sign, set in type) */
+.sign{display:inline-block;background:#fff;color:var(--navy);transform:rotate(-3deg);padding:6px 12px 5px;box-shadow:3px 4px 0 rgba(0,0,0,.18);text-decoration:none;line-height:.92;font-family:var(--cond);font-weight:700;text-transform:uppercase;flex:none}
+.sign b{display:block;font-size:27px;letter-spacing:.01em}
+.sign i{display:block;font-style:normal;font-size:15.5px;letter-spacing:.12em}
+.sign u{display:block;text-decoration:none;font-size:24px;letter-spacing:.005em;margin-top:2px}
+
+header.site{background:var(--orange);position:sticky;top:0;z-index:20;box-shadow:0 2px 0 var(--orange-deep)}
+header.site .wrap{display:flex;align-items:center;gap:26px;min-height:96px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;white-space:nowrap;padding:9px 11px;font:700 15px/1.2 var(--sans);color:#fff;text-decoration:none;border-radius:4px}
+nav.main a:hover{background:rgba(0,0,0,.1)}
+nav.main a.current{background:#fff;color:var(--orange-deep)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;margin-left:auto}
+.burger span{display:block;width:26px;height:3px;background:#fff;margin:5px auto;border-radius:2px}
+
+/* hero */
+.hero{background:var(--orange);color:#fff;padding:58px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:end}
+.hero .tag{color:var(--navy-deep)}
+.hero h1{font-size:clamp(36px,4.9vw,60px);margin:14px 0 20px;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.08)}
+.hero p.lead{font-size:19px;max-width:33em;color:var(--navy-deep);font-weight:600}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 58px}
+.troops{align-self:center;text-align:center;padding-bottom:20px}
+.troops p{color:var(--navy-deep);font:700 25px/1 var(--serif);letter-spacing:.06em;text-transform:uppercase}
+.troops p b{color:#fff;display:block;font:700 clamp(54px,6vw,78px)/1 var(--serif);letter-spacing:.02em;margin-top:4px}
+.troops img{width:190px;margin:14px auto 0}
+
+/* about */
+.about{padding:84px 0}
+.about .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:start}
+.about h2{margin:12px 0 22px}
+.about p{margin-bottom:18px;color:#3b352d}
+.about p.van{font:italic 500 21px/1.5 var(--serif);color:var(--navy-deep);border-left:4px solid var(--orange);padding-left:20px;margin-top:26px}
+.testi{background:var(--peach);border-radius:10px;padding:32px 30px}
+.testi .tag{margin-bottom:18px}
+.testi blockquote{padding:0 0 22px;margin-bottom:22px;border-bottom:1px solid #f3cdb3}
+.testi blockquote:last-child{border:0;margin:0;padding:0}
+.testi blockquote p{font:italic 500 19px/1.5 var(--serif);color:var(--ink)}
+.testi cite{display:block;margin-top:10px;font:700 14.5px var(--sans);font-style:normal;color:var(--orange-deep)}
+.testi cite span{font-weight:600;color:var(--muted)}
+
+/* services */
+.services{background:var(--cream);padding:84px 0;border-top:1px solid var(--line)}
+.services h2{margin:12px 0 34px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;padding:22px}
+.tile img{width:182px;height:122px;object-fit:cover;border-radius:6px;box-shadow:0 0 0 4px var(--peach)}
+.tile div{padding-top:20px}
+.tile{border-top:5px solid var(--orange)}
+.tile h3{font-size:21px;color:var(--navy-deep);margin-bottom:8px}
+.tile p{font-size:15.5px;color:#4a443b}
+.tile a{display:inline-block;margin-top:10px;font:700 14px var(--sans);color:var(--orange-deep);text-decoration:none}
+.tile a:hover{text-decoration:underline}
+
+/* complete list */
+.complete{background:url(img/grass.jpg) repeat;padding:84px 0}
+.complete .card{background:#fff;border-radius:12px;padding:44px 46px;box-shadow:0 26px 50px -28px rgba(0,0,0,.6);display:grid;grid-template-columns:.9fr 1.1fr;gap:48px}
+.complete h2{margin:12px 0 16px}
+.complete p{color:#4a443b}
+.complete p a{color:var(--navy);font-weight:700}
+.list{list-style:none;columns:2;column-gap:28px}
+.list li{break-inside:avoid;padding:11px 0 11px 30px;border-bottom:1px solid var(--line);position:relative;font-weight:600}
+.list li:before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;border-radius:50%;background:var(--green)}
+
+/* contact */
+.contact{padding:84px 0;background:var(--navy-deep);color:#dfe3ff}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:center}
+.contact h2{color:#fff;margin:12px 0 0}
+.contact .tag{color:#ffb27f}
+.contact dl{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:26px 24px}
+.contact dt{font:600 13px/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:#ffb27f;margin-bottom:8px}
+.contact dd{font-size:18px;line-height:1.45}
+.contact dd a{color:#fff;font-weight:700;text-decoration:none}
+.contact dd.mail{grid-column:span 2}
+
+footer{background:#0d1340;color:#a9b0dc;padding:30px 0;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+footer a{color:#fff;text-decoration:none;font-weight:700}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;box-shadow:0 14px 24px -12px rgba(0,0,0,.3);border-bottom:3px solid var(--orange);margin:0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:8px 28px 16px;gap:0}
+  nav.main a{color:var(--ink);padding:14px 4px;border-bottom:1px solid var(--line);border-radius:0}
+  nav.main a.current{background:none;color:var(--orange-deep)}
+  .burger{display:block}
+  header.site .wrap{position:relative}
+}
+@media (max-width:900px){
+  .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr;gap:36px}
+  .hero .ctas{margin-bottom:10px}
+  .troops{display:flex;align-items:center;gap:18px;text-align:left;padding-bottom:0}
+  .troops img{margin:0;width:150px}
+  .complete .card{grid-template-columns:1fr;gap:28px}
+  .tiles{grid-template-columns:1fr}
+  .tile{display:grid;grid-template-columns:182px 1fr;gap:24px;align-items:center}
+  .tile div{padding-top:0}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  header.site .wrap{min-height:84px}
+  .sign b{font-size:23px}.sign i{font-size:13px}.sign u{font-size:20px}
+  .hero{padding:38px 0 0}
+  .hero p.lead{font-size:17px}
+  .hero .ctas{flex-direction:column}
+  .troops p{font-size:19px}
+  .troops p b{font-size:46px}
+  .troops img{width:120px}
+  .about,.services,.complete,.contact{padding:58px 0}
+  .testi{padding:26px 22px}
+  .complete .card{padding:28px 22px}
+  .tile{display:block}
+  .tile div{padding-top:18px}
+  .list{columns:1}
+  .contact dl{grid-template-columns:1fr;gap:20px}
+  .contact dd.mail{grid-column:auto}
+  .contact dd{font-size:16.5px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--navy);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.22);border-top:3px solid var(--orange)}
+  .callbar svg{width:20px;height:20px;fill:#fff}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site"><div class="wrap">
+  <a class="sign" href="#top" aria-label="Frenchy's Lawn &amp; Tree, 940-387-3164"><b>Frenchy's</b><i>Lawn &amp; Tree</i><u>940-387-3164</u></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services &amp; Estimates</a></li>
+    <li><a href="#" onclick="return false">About Frenchy's</a></li>
+    <li><a href="#" onclick="return false">Yards of Fame</a></li>
+    <li><a href="#" onclick="return false">Photo Gallery</a></li>
+    <li><a href="#" onclick="return false">Community Involvement</a></li>
+    <li><a href="#" onclick="return false">Pay My Bill</a></li>
+  </ul></nav>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="tag">Denton, Texas</span>
+    <h1>Welcome to Frenchy's Lawn &amp; Tree Service!</h1>
+    <p class="lead">Frenchy's professional staff is truly dedicated to serving their customers and providing the finest Lawn &amp; Tree service in the business. They have learned from one of the hardest working and most caring people in Denton, Texas &ndash; Frenchy, himself!</p>
+    <div class="ctas">
+      <a class="btn btn-white" href="tel:9403873164"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 940-387-3164</a>
+      <a class="btn btn-ghost" href="#" onclick="return false">Request an estimate</a>
+    </div>
+  </div>
+  <div class="troops">
+    <p>Support our <b>Troops</b></p>
+    <img src="img/mascot.jpg" alt="Frenchy mowing under the American flag" width="190" height="150">
+  </div>
+</div></section>
+
+<section class="about"><div class="wrap">
+  <div>
+    <span class="tag">A true pillar of the Denton community</span>
+    <h2>Frenchy has a true passion for taking care of others.</h2>
+    <p>A true pillar of the Denton community for over 35 years, Frenchy has a true passion for taking care of others. He parks his &ldquo;Van of Fame&rdquo; around Denton to recognize Denton people, places and events.</p>
+    <p>Frenchy is loyal and true to his word, rarely missing a community event.</p>
+    <p class="van">So, when you see the orange vans around town, just know that they are going to or returning from a day of serving the people of Denton.</p>
+  </div>
+  <aside class="testi">
+    <span class="tag">Customer Testimonials</span>
+    <blockquote><p>&ldquo;I'm telling you, the service we got was unbelievable! Frenchy's took care of us like we were family.&rdquo;</p><cite>Greg Altuna <span>· Denton, TX</span></cite></blockquote>
+    <blockquote><p>&ldquo;What can I say? I asked Frenchy to help me with my yard. It was a mess! Now it's a haven for my family. Thanks Frenchy!&rdquo;</p><cite>Darren Petersen <span>· Denton, TX</span></cite></blockquote>
+  </aside>
+</div></section>
+
+<section class="services"><div class="wrap">
+  <span class="tag">Services</span>
+  <h2>Lawn, tree and landscaping services.</h2>
+  <div class="tiles">
+    <div class="tile"><img src="img/icon-lawn.jpg" alt="" width="182" height="122"><div><h3>Lawn Care Services</h3><p>Frenchy's is the premiere lawn care service in the North Texas area. Ask us about our maintenance contracts!</p><a href="#" onclick="return false">Learn more &raquo;</a></div></div>
+    <div class="tile"><img src="img/icon-tree.jpg" alt="" width="182" height="122"><div><h3>Tree Services</h3><p>Frenchy's provides quick same-day tree services; including pruning, planting, removal and haul-away. No job is too big!</p><a href="#" onclick="return false">Learn more &raquo;</a></div></div>
+    <div class="tile"><img src="img/icon-other.jpg" alt="" width="182" height="122"><div><h3>Landscaping Services</h3><p>Frenchy's is definitely more than just mowing and pruning services. Frenchy's offers a complete line of landscaping services.</p><a href="#" onclick="return false">Learn more &raquo;</a></div></div>
+  </div>
+</div></section>
+
+<section class="complete"><div class="wrap">
+  <div class="card">
+    <div>
+      <span class="tag">Complete lawn, tree and landscaping services</span>
+      <h2>No job is too big!</h2>
+      <p>If you don't see the service you're looking for in the list below, give us a call at <a href="tel:9403873164">940-387-3164</a>, email us at <a href="mailto:frenchy@frenchyslawns.com">frenchy@frenchyslawns.com</a>, or <a href="#" onclick="return false">request an estimate</a>.</p>
+    </div>
+    <ul class="list">
+      <li>Mowing</li><li>Edging</li><li>Metal edging or Adding Mulch</li><li>Plant and/or clear out flower beds</li><li>Weed eating</li><li>Plant shrubs &amp; trees</li><li>Fertilize</li>
+      <li>Trim or remove trees</li><li>Trim bushes</li><li>Complete clean-up</li><li>All debris hauled off</li><li>Tilling</li><li>Aerating yards</li><li>Fall leaf clean up</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="contact"><div class="wrap">
+  <div>
+    <span class="tag">Contact Us</span>
+    <h2>Frenchy's Lawn &amp; Tree Service</h2>
+  </div>
+  <dl>
+    <div><dt>Address</dt><dd>600 South Elm Street<br>Denton, Texas 76201</dd></div>
+    <div><dt>Tel</dt><dd><a href="tel:9403873164">(940) 387-3164</a></dd></div>
+    <div><dt>Cell</dt><dd><a href="tel:9403903182">(940) 390-3182</a></dd></div>
+    <div><dt>Fax</dt><dd>(940) 382-4580</dd></div>
+    <div class="mail"><dt>Email</dt><dd><a href="mailto:frenchy@frenchyslawns.com">frenchy@frenchyslawns.com</a></dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <div>Copyright 2026 © Frenchy's Lawn &amp; Tree Service. All Rights Reserved.</div>
+  <div><a href="tel:9403873164">940-387-3164</a></div>
+</div></footer>
+
+<a class="callbar" href="tel:9403873164"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 940-387-3164</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
