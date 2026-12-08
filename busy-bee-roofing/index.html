@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Busy Bee Roofing LLC | Wolcott, Connecticut</title>
+<meta name="description" content="Busy Bee Roofing LLC — Affordable Quality. Fully licensed and insured serving all of Connecticut for over 20 years. 203-206-6157.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#12110f; --coal:#1d1b18; --coal-2:#2a2723; --honey:#f6c419; --honey-hi:#ffd43b; --honey-deep:#d9a400;
+    --cream:#fbf7ea; --wax:#f3ead0; --line:#e6dcc0; --text:#2b2822; --muted:#6c665a; --wrap:1180px;
+    --comb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 66 0 50V18L28 2l28 16v32zM28 97V66M0 18 28 2' fill='none' stroke='%23f6c419' stroke-opacity='.07' stroke-width='1.5'/%3E%3C/svg%3E");
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:17px/1.6 "Source Sans 3",system-ui,sans-serif;color:var(--text);background:var(--cream);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 26px}
+  h1,h2,h3,.bg{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em}
+  .tag{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 "Source Sans 3",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--honey-deep)}
+  .tag::before{content:"";width:12px;height:14px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+
+  header{position:sticky;top:0;z-index:20;background:var(--black)}
+  .top .wrap{display:flex;align-items:center;gap:24px;min-height:76px}
+  .brand{text-decoration:none;color:#fff;line-height:1}
+  .brand b{display:block;font:800 27px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;color:var(--honey)}
+  .brand b small{font-size:13px;letter-spacing:.06em;color:#fff;margin-left:4px;vertical-align:4px}
+  .brand span{display:block;font:600 12px/1 "Source Sans 3",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#cfc8b6;margin-top:6px}
+  .top .mail{margin-left:auto;color:#cfc8b6;text-decoration:none;font-size:15px}
+  .top .mail:hover{color:var(--honey)}
+  .call{display:inline-flex;align-items:center;gap:9px;background:var(--honey);color:var(--black);text-decoration:none;font:800 18px/1 "Bricolage Grotesque",sans-serif;padding:13px 18px;border-radius:999px;white-space:nowrap;transition:background .15s}
+  .call:hover{background:var(--honey-hi)}
+  .call svg{width:17px;height:17px}
+  nav{background:var(--honey)}
+  nav .wrap{display:flex;gap:2px;flex-wrap:wrap}
+  nav a{color:var(--black);text-decoration:none;font:700 15px/1 "Source Sans 3",sans-serif;padding:13px 12px}
+  nav a:hover{background:rgba(0,0,0,.08)}
+  .menu{display:none;background:none;border:1.5px solid #4a463e;border-radius:8px;width:46px;height:42px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+  .menu i{display:block;width:20px;height:2px;background:var(--honey)}
+
+  .hero{background:var(--comb),var(--coal);color:#e9e3d2}
+  .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding-top:76px;padding-bottom:88px}
+  .hero h1{font-size:clamp(46px,6vw,82px);color:#fff;margin:18px 0 14px}
+  .hero h1 em{font-style:normal;color:var(--honey)}
+  .hero .aq{font:600 clamp(20px,2vw,24px)/1.2 "Bricolage Grotesque",sans-serif;color:var(--honey);letter-spacing:.02em;margin-bottom:18px}
+  .hero .lede{max-width:500px;color:#d4cdba;font-size:18px}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .ghost{display:inline-flex;align-items:center;color:#fff;text-decoration:none;font:700 16px/1 "Source Sans 3",sans-serif;padding:15px 20px;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+  .ghost:hover{box-shadow:inset 0 0 0 1.5px var(--honey);color:var(--honey)}
+  .proof{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .proof li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:7px 14px;font-size:14.5px;color:#eee7d4}
+  .proof b{color:var(--honey)}
+  .pic{position:relative}
+  .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;box-shadow:16px 16px 0 var(--honey)}
+  .hic{position:absolute;left:-30px;top:-30px;width:122px;height:140px;background:var(--black);color:#fff;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .hic small{font:700 11px/1 "Source Sans 3",sans-serif;letter-spacing:.14em;color:var(--honey)}
+  .hic b{font:800 17px/1.1 "Bricolage Grotesque",sans-serif;margin-top:5px}
+
+  .pano img{width:100%;height:clamp(180px,26vw,340px);object-fit:cover;object-position:50% 40%}
+
+  .about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;padding-top:96px;padding-bottom:96px;align-items:start}
+  .about figure{position:sticky;top:150px}
+  .about figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+  .about h2{font-size:clamp(34px,4vw,50px);color:var(--black);margin:14px 0 18px}
+  .about p{margin-bottom:14px}
+  .trust{margin-top:22px;background:var(--black);color:#fff;border-radius:6px;padding:24px 26px;font:700 clamp(20px,2vw,24px)/1.3 "Bricolage Grotesque",sans-serif}
+  .trust span{color:var(--honey)}
+
+  .installs{background:var(--honey);color:var(--black)}
+  .installs .wrap{padding-top:96px;padding-bottom:96px}
+  .installs .tag{color:var(--black)}
+  .installs h2{font-size:clamp(36px,4.4vw,58px);margin:14px 0 16px}
+  .ihead{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+  .ihead p{font-size:18px}
+  .kinds{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;list-style:none}
+  .kinds li{background:var(--black);color:var(--honey);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14.5px}
+  .checks{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:12px 36px}
+  .checks li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1.5px solid rgba(0,0,0,.14);font-weight:600;font-size:17.5px}
+  .checks li::before{content:"";flex:none;width:16px;height:18px;margin-top:4px;background:var(--black);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+  .norisk{margin-top:34px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;background:var(--black);color:#eee7d4;border-radius:8px;padding:28px 32px}
+  .norisk b{font:800 30px/1 "Bricolage Grotesque",sans-serif;color:var(--honey);white-space:nowrap}
+  .norisk p{font-size:18px}
+
+  .svc .wrap{padding-top:96px;padding-bottom:40px}
+  .shead{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:30px}
+  .shead h2{font-size:clamp(32px,4vw,48px);color:var(--black);margin-top:12px}
+  .shead p{max-width:460px;color:var(--muted)}
+  .block{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;padding:44px 0;border-top:1px solid var(--line);align-items:start}
+  .block h3{font-size:30px;color:var(--black);margin-bottom:6px}
+  .block h3 + .sub{font:600 16px/1.3 "Source Sans 3",sans-serif;color:var(--honey-deep);text-transform:uppercase;letter-spacing:.1em;margin-bottom:14px}
+  .block p{margin-bottom:12px}
+  .block ul.small{list-style:none;display:grid;gap:8px;margin-top:6px}
+  .block ul.small li{padding-left:22px;position:relative}
+  .block ul.small li::before{content:"";position:absolute;left:0;top:7px;width:11px;height:12px;background:var(--honey-deep);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+  .pics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .pics figure{margin:0}
+  .pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+  .pics figcaption{font-size:14.5px;font-weight:600;color:var(--text);margin-top:7px;line-height:1.35}
+  .pics figcaption span{display:block;font-weight:400;color:var(--muted)}
+  .pics.one{grid-template-columns:1fr}
+  .block ul.remlist{display:block;columns:2;column-gap:24px}
+  .remlist li{margin-bottom:8px;break-inside:avoid}
+
+  .album{background:var(--comb),var(--black);color:#d4cdba}
+  .album .wrap{padding-top:96px;padding-bottom:96px}
+  .album .shead h2{color:#fff}
+  .album .tag{color:var(--honey)}
+  .album .shead p{color:#b9b19c}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .grid figure{position:relative;border-radius:6px;overflow:hidden;background:#000}
+  .grid img{width:100%;aspect-ratio:1;object-fit:cover}
+  .grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font-weight:600;font-size:14.5px;line-height:1.3}
+
+  .letters .wrap{padding-top:96px;padding-bottom:96px}
+  .lgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:4px;padding:34px 34px 28px;box-shadow:0 22px 40px -30px rgba(40,30,0,.5);position:relative}
+  .letter::before{content:"";position:absolute;top:-1px;left:34px;width:44px;height:6px;background:var(--honey)}
+  .letter .date{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .letter p{font-size:16.5px;margin-bottom:10px}
+  .letter .sig{margin-top:18px;font-weight:700;color:var(--black)}
+  .letter .sig span{display:block;font-weight:400;color:var(--muted);font-size:14.5px}
+  .stars{color:var(--honey-deep);letter-spacing:2px}
+  .rate{display:flex;gap:10px;align-items:center;font-size:15px;color:var(--muted)}
+  .rate b{color:var(--black)}
+
+  .warranty{background:var(--wax);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .warranty .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;padding-top:46px;padding-bottom:46px}
+  .seal{width:150px;height:150px;border-radius:50%;background:var(--black);color:var(--honey);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 6px var(--wax),0 0 0 8px var(--honey-deep)}
+  .seal b{font:800 40px/1 "Bricolage Grotesque",sans-serif}
+  .seal small{font:700 11px/1.25 "Source Sans 3",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-top:4px}
+  .warranty h3{font-size:clamp(24px,2.6vw,32px);color:var(--black);margin-bottom:8px}
+  .warranty p{color:var(--muted)}
+  .brands{list-style:none;display:grid;gap:8px;text-align:right}
+  .brands li{font-weight:700;color:var(--black);font-size:15px}
+
+  .contact{background:var(--coal);color:#d4cdba}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding-top:96px;padding-bottom:96px}
+  .contact .tag{color:var(--honey)}
+  .contact h2{font-size:clamp(34px,4vw,52px);color:#fff;margin:14px 0 16px}
+  .lines{list-style:none;margin:28px 0}
+  .lines li{display:flex;gap:14px;align-items:center;padding:15px 0;border-top:1px solid rgba(255,255,255,.12);font-size:17px;color:#fff}
+  .lines li:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
+  .lines svg{flex:none;width:20px;height:20px;color:var(--honey)}
+  .lines a{text-decoration:none;font-weight:700}
+  .area{display:flex;gap:8px;flex-wrap:wrap;list-style:none}
+  .area li{background:var(--honey);color:var(--black);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14.5px}
+  form{background:var(--cream);color:var(--text);border-radius:10px;padding:32px}
+  form h3{font-size:28px;color:var(--black);margin-bottom:20px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-size:14px;font-weight:700;color:var(--black);margin-bottom:6px}
+  label i{color:var(--honey-deep);font-style:normal}
+  input,textarea{width:100%;font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:6px;padding:11px 12px;margin-bottom:16px;background:#fff}
+  input:focus,textarea:focus{outline:2px solid var(--honey-deep);outline-offset:-1px}
+  textarea{min-height:120px;resize:vertical}
+  form button{width:100%;border:0;cursor:pointer;background:var(--black);color:var(--honey);font:800 19px/1 "Bricolage Grotesque",sans-serif;padding:17px;border-radius:999px}
+  form button:hover{background:var(--coal-2)}
+  .sent{display:none;margin-top:14px;font-weight:700;color:var(--black);text-align:center}
+
+  footer{background:var(--black);color:#9d968a;font-size:15px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:28px;padding-bottom:28px;flex-wrap:wrap}
+  footer b{font:800 21px/1 "Bricolage Grotesque",sans-serif;color:var(--honey)}
+  footer a{text-decoration:none;color:#eee7d4}
+
+  .mobile-call{display:none}
+
+  @media (max-width:1040px){
+    nav{display:none}
+    .top .mail{display:none}
+    .top .call{margin-left:auto}
+    .menu{display:flex}
+    header.open nav{display:block;position:absolute;left:0;right:0;top:100%;box-shadow:0 22px 30px -14px rgba(0,0,0,.5)}
+    header.open nav .wrap{flex-direction:column;padding-top:6px;padding-bottom:10px}
+    header.open nav a{padding:15px 4px;border-bottom:1px solid rgba(0,0,0,.12)}
+    .ihead,.contact .wrap{grid-template-columns:1fr;gap:40px}
+    .hero .wrap,.about .wrap,.block{gap:36px}
+    .hic{left:-16px;top:-34px;width:104px;height:120px}
+    .grid{grid-template-columns:repeat(3,1fr)}
+    .grid figure:nth-child(n+7){display:none}
+  }
+  @media (max-width:820px){
+    .hero .wrap,.about .wrap,.block{grid-template-columns:1fr;gap:40px}
+    .hero .wrap{padding-top:56px}
+    .about figure{position:static}
+    .hic{left:auto;right:-6px;top:-34px}
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .grid figure:nth-child(n+7){display:block}
+    .lgrid{grid-template-columns:1fr}
+    .warranty .wrap{grid-template-columns:auto 1fr}
+    .brands{grid-column:1/-1;text-align:left;display:flex;flex-wrap:wrap;gap:6px 18px}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .top .wrap{min-height:66px;gap:12px}
+    .brand b{font-size:22px}
+    .brand span{font-size:10px;letter-spacing:.18em}
+    .top .call{display:none}
+    .menu{margin-left:auto}
+    .ctas .call,.ghost{width:100%;justify-content:center}
+    .pic img{box-shadow:10px 10px 0 var(--honey)}
+    .hic{width:96px;height:110px;top:-26px}
+    .hic b{font-size:14px}
+    .checks,.row{grid-template-columns:1fr}
+    .norisk{grid-template-columns:1fr;gap:12px;padding:24px}
+    .hero .wrap,.about .wrap,.installs .wrap,.album .wrap,.letters .wrap,.contact .wrap{padding-top:64px;padding-bottom:64px}
+    .svc .wrap{padding-top:64px}
+    .pics{gap:8px}
+    .block ul.remlist{columns:1}
+    .letter{padding:28px 22px 22px}
+    .warranty .wrap{grid-template-columns:1fr;justify-items:start}
+    .seal{width:124px;height:124px}
+    .seal b{font-size:30px}
+    form{padding:24px}
+    body{padding-bottom:62px}
+    .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;justify-content:center;border-radius:0;padding:19px;font-size:19px;box-shadow:0 -8px 20px -8px rgba(0,0,0,.45)}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <div class="wrap">
+      <a class="brand" href="#top"><b>Busy Bee Roofing<small>LLC</small></b><span>Affordable Quality</span></a>
+      <a class="mail" href="mailto:busybeeroofingllc@yahoo.com">BusyBeeRoofingLLC@yahoo.com</a>
+      <a class="call" href="tel:2032066157"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>203-206-6157</a>
+      <button class="menu" aria-label="Menu" onclick="this.closest('header').classList.toggle('open')"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+  <nav onclick="if(event.target.tagName==='A')this.closest('header').classList.remove('open')">
+    <div class="wrap">
+      <a href="#" onclick="return false">About Me</a>
+      <a href="#" onclick="return false">Roof Installs</a>
+      <a href="#" onclick="return false">Skylight Installation and Repair</a>
+      <a href="#" onclick="return false">Chimney Specialists</a>
+      <a href="#" onclick="return false">Roof Repairs</a>
+      <a href="#" onclick="return false">Photo Album</a>
+      <a href="#" onclick="return false">Remodeling</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="tag">Busy Bee Roofing LLC</div>
+      <h1>Let us Get <em>Busy</em> for you!</h1>
+      <p class="aq">Affordable Quality</p>
+      <p class="lede">Fully licensed and insured serving all of Connecticut for over 20 years. All estimates are free and come with a detailed proposal, as well as local references.</p>
+      <div class="ctas">
+        <a class="call" href="tel:2032066157">Call 203-206-6157</a>
+        <a class="ghost" href="#contact">Get your free estimate →</a>
+      </div>
+      <ul class="proof">
+        <li><b>★ 4.8</b> on Google · ~24 reviews</li>
+        <li>BBB accredited business with <b>A+</b> rating</li>
+        <li>Fully Licensed &amp; Insured</li>
+      </ul>
+    </div>
+    <div class="pic">
+      <img src="img/hero.jpg" alt="New shingle roof with three skylights by Busy Bee Roofing">
+      <div class="hic"><small>HIC. #</small><b>0628690</b></div>
+    </div>
+  </div>
+</section>
+
+<div class="pano"><img src="img/pano.jpg" alt="Finished roof on a Connecticut cape with a brick chimney"></div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <figure><img src="img/bill.jpg" alt="Busy Bee Roofing at work nailing shingles on a roof"></figure>
+    <div>
+      <div class="tag">About Me</div>
+      <h2>I am a working owner and take great pride in my work.</h2>
+      <p>Hello, my name is Bill Stroh. I am the proprietor of BusyBee Roofing llc, an experienced fully licensed and insured residential roofing contractor. Born and raised in Connecticut with a passion to build that soon turned into a skilled craftsman. Out of High School I became a sheet metal mechanic using these skills today in aluminum and lead work.</p>
+      <p>My Brother Scott and I established Stroh Development LLC in 1989. By 1991 we developed a ten house subdivision in Wolcott. With our do it yourself attitude we soon mastered the skills of carpentry, asphalt shingling, flooring and engineered septic systems. Along with our development business we opened a retail store specializing in customer service for 20 years.</p>
+      <p>The most important quality was instilled by my parents, to care for and treat people with respect. My attention to detail is second to none and I do not expect payment until my customer is completely satisfied with the job.</p>
+      <p class="trust">In today's business trust has been lost with good reason, if you decide to use my company, not only will we give you affordable quality, <span>I will prove to you that trust can still be given.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="installs" id="installs">
+  <div class="wrap">
+    <div class="ihead">
+      <div>
+        <div class="tag">Roof Installs</div>
+        <h2>Quality workmanship using only the best materials</h2>
+        <ul class="kinds"><li>New Construction</li><li>Tearoffs</li><li>Layovers</li></ul>
+      </div>
+      <p>We take pride in providing quality workmanship using only the best materials — Timberline HD and Ultra HD Architectural shingles by GAF with a limited lifetime warranty.</p>
+    </div>
+    <ul class="checks">
+      <li>Our prices will beat most reputable roofing contractors without compromising the quality of work.</li>
+      <li>Absolutely no hidden charges.</li>
+      <li>We specialize in roofing installs and work exclusively on your roof until it is finished.</li>
+      <li>Most jobs are completed in one – two days.</li>
+      <li>We are professional, courteous and honest about our work.</li>
+      <li>We do not allow smoking, drinking, loud music, or offensive language.</li>
+      <li>Work is performed in a neat manner.</li>
+      <li>Care is taken to respect you and your neighbor's property.</li>
+    </ul>
+    <div class="norisk">
+      <b>"No risk" policy</b>
+      <p>Our "no risk" policy means you pay nothing until the job is 100% completed and you are satisfied. (with a signed contract)</p>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <div class="tag">Skylights · Chimneys · Repairs · Remodeling</div>
+        <h2>Busy Bee Roofing will give you superior quality for your hard-earned money.</h2>
+      </div>
+    </div>
+
+    <div class="block">
+      <div>
+        <h3>Skylight Installation</h3>
+        <p class="sub">Installation and Repair</p>
+        <p>Skylight repairs and new installations are available. If you are having leak problems around your skylights, chances are you are in need of a new flashing kit.</p>
+        <p>All our skylight installs and repairs are sealed with Ice and Water Barrier.</p>
+      </div>
+      <div class="pics one"><figure><img src="img/sky.jpg" alt="Three new skylights in a shingle roof"><figcaption>Beautiful skylight work!</figcaption></figure></div>
+    </div>
+
+    <div class="block">
+      <div>
+        <h3>Chimney Specialists</h3>
+        <p class="sub">Custom Lead Work</p>
+        <p>Out of High School I became a sheet metal mechanic using these skills today in aluminum and lead work.</p>
+      </div>
+      <div class="pics">
+        <figure><img src="img/c1.jpg" alt="Custom lead flashing around a brick chimney"><figcaption>Custom lead design</figcaption></figure>
+        <figure><img src="img/c3.jpg" alt="Chimney saddle covered with ice and water barrier"><figcaption>Saddle with Ice &amp; Water</figcaption></figure>
+        <figure><img src="img/c4.jpg" alt="Custom lead applied along a chimney"><figcaption>Custom lead applied</figcaption></figure>
+        <figure><img src="img/c2.jpg" alt="Chimney in snow after the work"><figcaption>Busybee chimney protected in Winter 2011!</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="block">
+      <div>
+        <h3>Roof Repairs</h3>
+        <p>Proper attic air flow eliminates moisture and protects your wood.</p>
+        <ul class="small">
+          <li><b>Valley and Ice &amp; Water Repair</b> — All heavy water areas are protected with Ice and Water Barrier.</li>
+          <li><b>Pipe Boot Replacement and Vent Kit installation</b> — Installations come with a barrier of Ice &amp; Water.</li>
+          <li><b>Fascia Repair &amp; Soffit Vent Installation</b> — Damaged fascia replacement and soffit vent installs.</li>
+        </ul>
+      </div>
+      <div class="pics">
+        <figure><img src="img/r1.jpg" alt="Roof deck with damaged boards being replaced"><figcaption>Wood replacement Before<span>Damaged or Moldy wood should be replaced immediately.</span></figcaption></figure>
+        <figure><img src="img/r2.jpg" alt="New sheathing installed on the roof deck"><figcaption>After</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="block">
+      <div>
+        <h3>Remodeling</h3>
+        <ul class="small remlist">
+          <li>New Construction</li><li>Deck &amp; Patio</li><li>Custom Decking and Railings</li><li>Granite Countertops</li><li>Tile Floors</li><li>New Stairs</li><li>Custom Molding</li><li>Hardwood Floors</li><li>Bathroom Remodeling</li><li>Kitchen Remodeling</li>
+        </ul>
+      </div>
+      <div class="pics">
+        <figure><img src="img/m1.jpg" alt="Remodeled kitchen with wood cabinets and stainless appliances"><figcaption>Kitchen Remodeling</figcaption></figure>
+        <figure><img src="img/m2.jpg" alt="New deck with white railings"><figcaption>Custom Decking and Railings</figcaption></figure>
+        <figure><img src="img/m3.jpg" alt="Tiled bathroom floor"><figcaption>Tile Floors</figcaption></figure>
+        <figure><img src="img/m4.jpg" alt="Hardwood floor in a living room"><figcaption>Hardwood Floors</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="album" id="album">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <div class="tag">Photo Album</div>
+        <h2>Most jobs are completed in one – two days.</h2>
+      </div>
+      <p>Work is performed in a neat manner. Care is taken to respect you and your neighbor's property.</p>
+    </div>
+    <div class="grid">
+      <figure><img src="img/a1.jpg" alt="Colonial house with a new hickory shingle roof"><figcaption>Hickory on a Colonial</figcaption></figure>
+      <figure><img src="img/a3.jpg" alt="House covered with blue tarps before the tear-off"><figcaption>Protecting your home …</figcaption></figure>
+      <figure><img src="img/a2.jpg" alt="Roof edge above a covered pool"><figcaption>Protecting yard, pool, decks, etc.</figcaption></figure>
+      <figure><img src="img/a7.jpg" alt="Ice and water barrier laid in the valleys"><figcaption>Ice &amp; Water in valleys</figcaption></figure>
+      <figure><img src="img/a4.jpg" alt="Cape house with new pewter grey shingles"><figcaption>Pewter Grey shingles</figcaption></figure>
+      <figure><img src="img/a6.jpg" alt="Biscayne blue shingle roof with a brick chimney"><figcaption>Biscayne Blue Shingles</figcaption></figure>
+      <figure><img src="img/a8.jpg" alt="Chimney flashing finished on a hickory shingle roof"><figcaption>Completed (Hickory shingles)</figcaption></figure>
+      <figure><img src="img/a5.jpg" alt="Colonial home with a new barkwood shingle roof"><figcaption>Barkwood Shingles</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="letters" id="testimonials">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <div class="tag">Testimonials</div>
+        <h2>"It was a pleasure dealing with you in all aspects of this job."</h2>
+      </div>
+      <div class="rate"><span class="stars">★★★★★</span><span><b>4.8 on Google</b> · ~24 reviews</span></div>
+    </div>
+    <div class="lgrid">
+      <article class="letter">
+        <p class="date">August 20, 2010</p>
+        <p>Dear Bill,</p>
+        <p>I would like to take this opportunity to personally thank you for the great job you did on the roof at my house. You returned my calls in a very timely manner and you stopped by the house the very next day then mailed me the detailed estimate.</p>
+        <p>I am very happy with how fast you got the roof done and your attention to detail is impressive. I feel I got a very good job for my money. I appreciate all your hard work and it is nice to see a company owner work alongside his crew. It was a pleasure dealing with you in all aspects of this job.</p>
+        <p class="sig">Michael J. Zombar<span>Watertown, CT</span></p>
+      </article>
+      <article class="letter">
+        <p class="date">Oct. 3, 2012</p>
+        <p>I would highly recommend Busy Bee Roofing!</p>
+        <p>As a homeowner and as a business person in real estate for many years, I have met many contractors. Bill, the company's owner, is not only a good roofer but a nice and caring businessman.</p>
+        <p>When my Watertown home was hit by hail, I talked to a few roofers to get an idea of what to do. When I met Bill, I felt as though I could trust him. Bill met with the adjuster and called him many times. With his help we went from a 1 ¼ roof installation to the entire roof and countless other adjustments in my favor.</p>
+        <p>I am very happy right now!</p>
+        <p class="sig">Carla Malagutti<span>Weichert Realtors</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="warranty">
+  <div class="wrap">
+    <div class="seal"><b>5-Year</b><small>Workmanship<br>Warranties</small></div>
+    <div>
+      <h3>Five-Year Workmanship Warranties &amp; Product Warranties Honored!</h3>
+      <p>Written details of the labor warranty are available upon request.</p>
+    </div>
+    <ul class="brands"><li>GAF Timberline HD</li><li>GAF Timberline Ultra HD</li><li>Owens Corning</li><li>Cobra RigidVent 3</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="tag">Free Estimates</div>
+      <h2>I look forward to hearing from you soon.</h2>
+      <p>All estimates are free and come with a detailed proposal, as well as local references.</p>
+      <ul class="lines">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><a href="tel:2032066157">203-206-6157</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:busybeeroofingllc@yahoo.com">BusyBeeRoofingLLC@yahoo.com</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Wolcott, CT 06716</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>HIC. # 0628690 · Fully Licensed &amp; Insured</li>
+      </ul>
+      <ul class="area"><li>Serving all of Connecticut</li></ul>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.sent').style.display='block';this.querySelector('button').disabled=true">
+      <h3>Get your free estimate</h3>
+      <div class="row">
+        <div><label for="n">Name <i>*</i></label><input id="n" required autocomplete="name"></div>
+        <div><label for="p">Phone <i>*</i></label><input id="p" type="tel" required autocomplete="tel"></div>
+      </div>
+      <label for="e">Email</label>
+      <input id="e" type="email" autocomplete="email">
+      <label for="m">Message <i>*</i></label>
+      <textarea id="m" required></textarea>
+      <button type="submit">Send message</button>
+      <p class="sent">Thank you! I look forward to hearing from you soon.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Busy Bee Roofing LLC</b>
+    <div>Wolcott, CT · <a href="tel:2032066157">203-206-6157</a> · <a href="mailto:busybeeroofingllc@yahoo.com">BusyBeeRoofingLLC@yahoo.com</a> · HIC. # 0628690</div>
+    <div>© 2026 Busy Bee Roofing LLC</div>
+  </div>
+</footer>
+
+<a class="call mobile-call" href="tel:2032066157">Call 203-206-6157</a>
+
+</body>
+</html>
