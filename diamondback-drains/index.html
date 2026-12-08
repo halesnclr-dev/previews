@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Diamondback Drains - Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0e0e0e; --coal:#171716; --coal-2:#20201e; --line:#2f2e2b;
+  --turq:#74d8d8; --turq-dark:#3fb3b5; --copper:#b8693a; --tan:#cba68a; --cream:#f0e6d8;
+  --text:#d9d4cc; --muted:#9a948b;
+  --font:"Titillium Web", "Segoe UI", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--text);background:var(--black);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:3px;font:700 17px/1 var(--font);text-decoration:none;letter-spacing:.02em;transition:background .15s,border-color .15s,color .15s}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-turq{background:var(--turq);color:#0b1a1a}
+.btn-turq:hover{background:#94e6e6}
+.btn-line{border:1.5px solid #4a4741;color:var(--cream)}
+.btn-line:hover{border-color:var(--tan)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font:700 13px/1 var(--font);letter-spacing:.2em;text-transform:uppercase;color:var(--tan)}
+.kicker::before{content:"";width:9px;height:9px;background:var(--turq);transform:rotate(45deg)}
+
+/* topbar + header */
+.topbar{background:#080808;border-bottom:1px solid #1d1c1a;font-size:14px;color:var(--muted)}
+.topbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:18px;min-height:36px}
+.topbar a{color:var(--text);text-decoration:none;font-weight:600}
+.topbar a:hover{color:var(--turq)}
+header.site{background:rgba(14,14,14,.96);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+header.site .wrap{display:flex;align-items:center;gap:26px;min-height:84px;position:relative}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.brand .snake{width:40px}
+.brand .word{width:250px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:6px}
+nav.main a{display:block;padding:10px 14px;font-size:17px;font-weight:600;color:#bdb7ad;text-decoration:none;border-bottom:2px solid transparent}
+nav.main a:hover{color:#fff}
+nav.main a.current{color:#fff;border-bottom-color:var(--turq)}
+.head-call{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.1;white-space:nowrap;padding-left:22px;border-left:1px solid var(--line)}
+.head-call small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--tan);font-weight:700}
+.head-call strong{font-size:23px;color:#fff;font-weight:700}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;margin-left:auto}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{position:relative;padding:64px 0 70px;overflow:hidden;
+  background:
+    linear-gradient(90deg,var(--black) 30%,rgba(14,14,14,.75)),
+    repeating-linear-gradient(45deg,transparent 0 22px,rgba(184,105,58,.07) 22px 23px),
+    repeating-linear-gradient(-45deg,transparent 0 22px,rgba(184,105,58,.07) 22px 23px),
+    var(--black)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font:900 clamp(38px,4.6vw,58px)/1.04 var(--font);color:#fff;margin:16px 0 8px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--turq)}
+.hero .thanks{font-size:20px;color:var(--tan);font-weight:600;margin-bottom:18px}
+.hero p.lead{font-size:19px;color:var(--text);max-width:32em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 0}
+.hero figure{position:relative}
+.hero figure img{width:100%;border-radius:4px;border:1px solid #3a3833;box-shadow:0 30px 60px -28px #000}
+.hero figure::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid rgba(116,216,216,.35);border-radius:4px;z-index:-1}
+.hero figcaption{position:absolute;left:0;bottom:18px;background:var(--turq);color:#0b1a1a;font-size:14px;font-weight:700;padding:7px 14px;letter-spacing:.04em}
+
+/* facts */
+.facts{background:var(--coal);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts .wrap>div{padding:24px 22px;border-left:1px solid var(--line);font-weight:700;color:var(--cream);font-size:17px;line-height:1.3;display:flex;gap:12px;align-items:center}
+.facts .wrap>div:first-child{border-left:0;padding-left:0}
+.facts .wrap>div::before{content:"";flex:none;width:10px;height:10px;background:var(--copper);transform:rotate(45deg)}
+
+/* welcome + services */
+.welcome{padding:84px 0}
+.welcome .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.welcome h2,.clog h2,.call h2{font:700 clamp(28px,3vw,36px)/1.15 var(--font);color:#fff;margin:14px 0 18px}
+.welcome p{font-size:18.5px;margin-bottom:16px}
+.welcome p strong{color:var(--turq)}
+.svc{background:var(--coal);border:1px solid var(--line);border-top:3px solid var(--turq);padding:32px 30px}
+.svc ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 26px;margin-top:6px}
+.svc li{display:flex;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:17px;color:var(--cream);line-height:1.35}
+.svc li::before{content:"";flex:none;width:7px;height:7px;background:var(--turq);transform:rotate(45deg) translateY(-2px)}
+.svc li.more{color:var(--muted);font-weight:400}
+.svc li.more::before{background:var(--muted)}
+
+/* clog */
+.clog{background:var(--coal);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:84px 0}
+.clog .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.clog figure{position:relative}
+.clog figure img{width:100%;border-radius:4px;border:1px solid #3a3833}
+.clog figcaption{position:absolute;left:0;bottom:18px;background:var(--copper);color:#fff;font-size:14px;font-weight:700;padding:7px 14px;letter-spacing:.04em}
+.clog p{font-size:21px;line-height:1.55;color:var(--text)}
+.clog p b{color:#fff}
+.clog .btn{margin-top:28px}
+
+/* call */
+.call{padding:88px 0 80px;text-align:center}
+.call .wrench{margin:0 auto 6px;width:233px}
+.call .big{display:inline-block;font:900 clamp(46px,7vw,84px)/1 var(--font);color:#fff;text-decoration:none;letter-spacing:.01em;margin:10px 0 14px}
+.call .big:hover{color:var(--turq)}
+.call .mail{display:inline-block;font-size:20px;color:var(--turq);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(116,216,216,.4)}
+.call .area{margin:56px auto 0;max-width:840px;border-top:1px solid var(--line);padding-top:44px}
+.call .area h3{font:700 clamp(24px,2.8vw,32px)/1.25 var(--font);color:var(--cream)}
+.call .area small{display:block;margin-top:12px;font-size:15px;color:var(--muted)}
+.pay{margin:44px auto 0;display:flex;flex-direction:column;align-items:center;gap:16px}
+.pay p{font-size:18px;color:var(--text)}
+.pay p b{color:var(--tan)}
+.pay img{width:294px;border:1px solid #3a3833}
+
+footer{background:#080808;border-top:1px solid #1d1c1a}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-top:28px;padding-bottom:30px;font-size:15px;color:var(--muted)}
+footer a{color:var(--text);text-decoration:none;font-weight:600}
+footer a:hover{color:var(--turq)}
+footer .fb{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+footer .fb img{width:18px}
+
+.callbar{display:none}
+
+@media (max-width:1000px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;margin:0;background:var(--coal);border-bottom:1px solid var(--line);box-shadow:0 16px 26px -14px #000}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:6px 28px 14px;gap:0}
+  nav.main a{padding:14px 0;border-bottom:1px solid var(--line)}
+  nav.main a.current{border-bottom-color:var(--line);color:var(--turq)}
+  .burger{display:block;margin-left:0}
+  .head-call{margin-left:auto}
+}
+@media (max-width:900px){
+  .hero .wrap,.welcome .wrap,.clog .wrap{grid-template-columns:1fr;gap:44px}
+  .hero figure{max-width:560px}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .facts .wrap>div{padding:18px 16px}
+  .facts .wrap>div:nth-child(3){border-left:0;padding-left:0}
+  .facts .wrap>div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  .topbar{display:none}
+  header.site .wrap{min-height:66px;gap:12px}
+  .brand .snake{width:26px}
+  .brand .word{width:200px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  nav.main ul{padding:4px 20px 12px}
+  .hero{padding:40px 0 48px}
+  .hero .thanks{font-size:18px}
+  .hero p.lead{font-size:17.5px}
+  .hero .ctas{flex-direction:column}
+  .hero .ctas .btn{justify-content:center}
+  .hero figure::before{display:none}
+  .facts .wrap{grid-template-columns:1fr}
+  .facts .wrap>div{padding:14px 0;border-left:0!important;border-top:1px solid var(--line)}
+  .facts .wrap>div:first-child{border-top:0}
+  .welcome,.clog{padding:56px 0}
+  .welcome p{font-size:17.5px}
+  .svc{padding:24px 20px}
+  .svc ul{grid-template-columns:1fr}
+  .clog p{font-size:19px}
+  .clog .btn{width:100%;justify-content:center}
+  .call{padding:60px 0 56px}
+  .call .mail{font-size:18px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--turq);color:#0b1a1a;justify-content:center;align-items:center;gap:10px;height:60px;font:700 19px var(--font);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.5)}
+  .callbar svg{width:20px;height:20px;fill:#0b1a1a}
+}
+</style>
+</head>
+<body id="top">
+<div class="topbar"><div class="wrap">
+  <span>Social media</span>
+  <a href="https://www.facebook.com/pages/Diamondback-Drains/218928778137382" target="_blank" rel="noopener">Facebook</a>
+  <a href="mailto:contact@diamondbackdrains.com">contact@diamondbackdrains.com</a>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Diamondback Drains"><img class="snake" src="img/snake.png" alt="" width="106" height="227"><img class="word" src="img/wordmark.png" alt="Diamondback Drains" width="671" height="86"></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Contact</a></li>
+    <li><a href="#" onclick="return false">Tips</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:3036502903"><small>Call today!</small><strong>303-650-2903</strong></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="kicker">Denver, Colorado</span>
+    <h1>Welcome to <em>Diamondback Drains!</em></h1>
+    <p class="thanks">Thank you for visiting us!</p>
+    <p class="lead">We are a local drain cleaning company based out of Denver, Colorado. Diamondback Drains is a fully licensed and insured drain cleaning company that has been in business since 2011.</p>
+    <div class="ctas">
+      <a class="btn btn-turq" href="tel:3036502903"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 303-650-2903</a>
+      <a class="btn btn-line" href="mailto:contact@diamondbackdrains.com">contact@diamondbackdrains.com</a>
+    </div>
+  </div>
+  <figure>
+    <img src="img/tree-roots.jpg" alt="Tree roots pulled from a drain line by Diamondback Drains" width="899" height="800">
+    <figcaption>example of tree roots</figcaption>
+  </figure>
+</div></section>
+
+<section class="facts"><div class="wrap">
+  <div>Fully licensed and insured</div>
+  <div>In business since 2011</div>
+  <div>No up-selling and unnecessary costs</div>
+  <div>Senior discounts available</div>
+</div></section>
+
+<section class="welcome"><div class="wrap">
+  <div>
+    <span class="kicker">Residential drain cleaning</span>
+    <h2>No up-selling and unnecessary costs. Guaranteed!</h2>
+    <p>Specializing in residential drain cleaning with full aspects of all drain cleaning needs for your home. From main sewer line blockages, toilet clogs, kitchen lines or any secondary lines in your home, Diamondback Drains can provide you with the service you need.</p>
+    <p>With ethical practices and skilled technicians only performing what the customer needs, you can be assured of no up-selling and unnecessary costs with quality service. <strong>Guaranteed!</strong></p>
+  </div>
+  <div class="svc">
+    <span class="kicker">Services we offer</span>
+    <ul>
+      <li>Main sewer line cleaning</li>
+      <li>Toilet clogs and repair</li>
+      <li>Kitchen lines</li>
+      <li>Floor drains</li>
+      <li>Bathroom sinks</li>
+      <li>Storm drains</li>
+      <li>Laundry lines</li>
+      <li>Utility sinks</li>
+      <li>Sewage and sump pits</li>
+      <li>Camera inspections w/DVD</li>
+      <li>Garbage disposal jams and replacement</li>
+      <li class="more">and more...</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="clog"><div class="wrap">
+  <figure>
+    <img src="img/hair-sludge.jpg" alt="Hair and sludge pulled from a bathtub drain" width="1066" height="800">
+    <figcaption>example of hair and sludge</figcaption>
+  </figure>
+  <div>
+    <span class="kicker">Call today!</span>
+    <h2>Don't let a clogged drain bring you down.</h2>
+    <p>A clogged drain can come from a variety of sources. From tree roots, hair, grease to kids toys and more... <b>Don't let a clogged drain bring you down. Call today!</b></p>
+    <a class="btn btn-turq" href="tel:3036502903"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 303-650-2903</a>
+  </div>
+</div></section>
+
+<section class="call" id="contact"><div class="wrap">
+  <img class="wrench" src="img/wrench.png" alt="" width="233" height="67">
+  <a class="big" href="tel:3036502903">303-650-2903</a><br>
+  <a class="mail" href="mailto:contact@diamondbackdrains.com">contact@diamondbackdrains.com</a>
+  <div class="area">
+    <h3>Servicing the Denver metro and surrounding areas.</h3>
+    <small>*trip charge may occur for Boulder, Elbert, Douglas and other regions further out of the metro area</small>
+  </div>
+  <div class="pay">
+    <p>We accept cash, checks or credit. <b>Senior discounts available.</b></p>
+    <img src="img/cards.jpg" alt="Discover, MasterCard, Visa, American Express" width="294" height="56">
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Copyright 2026. All rights reserved</span>
+  <span class="fb"><a href="https://www.facebook.com/pages/Diamondback-Drains/218928778137382" target="_blank" rel="noopener">Facebook</a><a href="mailto:contact@diamondbackdrains.com">contact@diamondbackdrains.com</a><a href="tel:3036502903">303-650-2903</a></span>
+</div></footer>
+
+<a class="callbar" href="tel:3036502903"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 303-650-2903</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
