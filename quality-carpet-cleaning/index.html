@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Quality Carpet Cleaning | Bryan College Station</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#173a7a; --navy-deep:#0f2654; --red:#a3182d; --red-soft:#f6e7e9;
+  --ink:#16213a; --muted:#56627a; --line:#dfe4ee; --mist:#f3f5f9; --white:#fff;
+  --serif:"Libre Caslon Text", Georgia, serif; --sans:"Source Sans 3", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.18;color:var(--navy-deep)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+.eyebrow{font:700 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:4px;font:700 16px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#86101f}
+.btn-line{border:2px solid var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+.btn svg{width:18px;height:18px;fill:currentColor}
+
+/* top bar + header */
+.topbar{background:var(--navy-deep);color:#cfd8ea;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:38px;gap:16px}
+.topbar a{color:#fff;font-weight:700;text-decoration:none}
+.topbar .tb-left{letter-spacing:.06em;text-transform:uppercase;font-size:12.5px}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;min-height:84px;gap:20px}
+.logo img{height:46px;width:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;white-space:nowrap;padding:10px 9px;font-size:14.5px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+nav.main a:hover{color:var(--navy);border-bottom-color:var(--red)}
+nav.main a.current{color:var(--navy);border-bottom-color:var(--red)}
+.head-call{white-space:nowrap;display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.15}
+.head-call small{font:italic 400 14px var(--serif);color:var(--navy)}
+.head-call strong{font:700 22px var(--serif);color:var(--red)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--navy-deep);margin:5px auto}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--mist),#fff 70%);padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,54px);margin:16px 0 18px}
+.hero h1 em{font-style:italic;color:var(--red)}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:30em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 22px}
+.rating{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--muted)}
+.rating .stars{color:#e0a100;letter-spacing:2px;font-size:17px}
+.rating strong{color:var(--ink)}
+.hero figure{position:relative}
+.hero figure img{width:100%;border-radius:6px;box-shadow:0 18px 40px -18px rgba(15,38,84,.45)}
+.hero figure figcaption{position:absolute;left:-14px;bottom:-18px;background:var(--red);color:#fff;font:700 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:12px 16px;border-radius:3px}
+
+
+/* welcome */
+.welcome{padding:84px 0}
+.welcome .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:64px;align-items:start}
+.welcome h2{margin:14px 0 22px}
+.welcome p{margin-bottom:16px;color:#2b3750}
+blockquote.pull{background:var(--navy-deep);color:#fff;padding:38px 36px;border-radius:6px;position:relative;margin-top:8px}
+blockquote.pull:before{content:"\201C";font:400 92px/1 var(--serif);color:var(--red);position:absolute;top:10px;left:26px}
+blockquote.pull p{font:italic 400 23px/1.45 var(--serif);margin-top:40px;color:#fff}
+blockquote.pull cite{display:block;margin-top:18px;font:400 16px/1.5 var(--sans);color:#d5ddee;font-style:normal}
+
+/* services */
+.services{background:var(--mist);padding:84px 0}
+
+
+/* badges */
+.badges{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;padding:26px 0}
+.badges .wrap{display:flex;flex-wrap:wrap;justify-content:space-around;align-items:center;gap:24px}
+.badges img{height:96px;width:auto}
+.bbb{display:flex;flex-direction:column;align-items:center;justify-content:center;width:96px;height:96px;border-radius:50%;background:#005a78;color:#fff;text-decoration:none;line-height:1.1}
+.bbb b{font:700 26px var(--sans);letter-spacing:.04em}
+.bbb span{font-size:11px;font-weight:600;text-align:center;padding:0 8px;margin-top:3px}
+/* tiles */
+.services .eyebrow{display:block;margin-bottom:22px}
+.tiles{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}
+.tiles a{display:block;background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.tiles a:hover{border-color:var(--navy);box-shadow:0 8px 20px -12px rgba(15,38,84,.5)}
+.tiles img{width:100%;max-width:180px;height:auto;aspect-ratio:139/90;object-fit:cover;margin:0 auto}
+.tiles span{display:block;padding:10px 10px 12px;font:400 15.5px/1.25 var(--serif);color:var(--navy-deep);border-top:3px solid var(--navy)}
+.callline{display:block;margin-top:44px;text-align:center;font:400 clamp(26px,3.4vw,40px) var(--serif);color:var(--navy-deep);text-decoration:none}
+.callline strong{font-weight:700;color:var(--red)}
+.work{padding:84px 0}
+
+/* emergency */
+.emergency{background:var(--red);color:#fff;padding:70px 0}
+.emergency .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;align-items:center}
+.emergency h2{max-width:16em}
+.emergency .eyebrow{color:#ffd5db}
+.emergency h2{color:#fff;margin:14px 0 18px}
+.emergency p{color:#fbe3e6;margin-bottom:12px}
+.emergency .box{background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:30px}
+.emergency .box b{display:block;font:400 48px/1 var(--serif)}
+.emergency .box span{display:block;margin:8px 0 22px;color:#fbe3e6}
+.emergency .btn{background:#fff;color:var(--red)}
+.emergency .btn:hover{background:var(--navy-deep);color:#fff}
+
+
+
+/* contact */
+.contact{padding:84px 0;background:var(--mist)}
+.contact .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px}
+.contact h2{margin:14px 0 24px}
+.info dl{display:grid;gap:18px}
+.info dt{font:700 12.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.info dd{font-size:18px}
+.info dd a{text-decoration:none;font-weight:600;color:var(--navy-deep)}
+.info dd small{display:block;color:var(--muted);font-size:15px}
+form{background:#fff;border:1px solid var(--line);border-radius:6px;padding:32px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:#2b3750}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 13px;border:1px solid #c9d1df;border-radius:4px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--navy);border-color:var(--navy)}
+.field{margin-bottom:16px}
+textarea{min-height:110px;resize:vertical}
+form .btn{border:0;cursor:pointer;width:100%;justify-content:center;font-size:17px;padding:16px}
+.thanks{display:none;padding:14px;background:var(--red-soft);border-radius:4px;margin-top:14px;font-weight:600;color:var(--red)}
+
+footer{background:#0b1d42;color:#aebbd6;padding:40px 0 34px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+footer strong{font:400 20px var(--serif);color:#fff;display:block}
+footer a{color:#fff;text-decoration:none;font-weight:600}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px -12px rgba(0,0,0,.2)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:8px 24px 16px}
+  nav.main a{padding:13px 0;border-bottom:1px solid var(--line)}
+  .burger{display:block}
+  header.site .wrap{position:relative}
+  .head-call{margin-left:auto}
+}
+@media (max-width:900px){
+  .hero .wrap,.welcome .wrap,.contact .wrap{grid-template-columns:1fr;gap:36px}
+  .tiles{grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:64px}
+  .wrap{padding:0 18px}
+  .topbar{display:none}
+  header.site .wrap{min-height:70px}
+  .logo img{height:40px}
+  .head-call{display:none}
+  .hero{padding:36px 0 52px}
+  .hero p.lead{font-size:17px}
+  .hero .ctas{flex-direction:column}
+  .hero .ctas .btn{justify-content:center}
+  .hero figure figcaption{left:12px;bottom:-14px}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .badges .wrap{flex-wrap:nowrap;gap:10px;justify-content:space-between}
+  .badges img,.bbb{height:62px}
+  .bbb{width:62px;flex:none}
+  .bbb b{font-size:17px}
+  .bbb span{font-size:8px;padding:0 4px}
+  .welcome,.services,.contact{padding:60px 0}
+  blockquote.pull{padding:30px 24px}
+  blockquote.pull p{font-size:20px}
+  .row{grid-template-columns:1fr;gap:0}
+  form{padding:22px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.18)}
+  .callbar svg{width:20px;height:20px;fill:#fff}
+  .callbar small{font:700 10.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;opacity:.85;border-right:1px solid rgba(255,255,255,.4);padding-right:10px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="topbar"><div class="wrap">
+  <span class="tb-left">Aggie Owned &amp; Operated</span>
+  <span>24hr Emergency Service · <a href="tel:9796907760">979-690-7760</a></span>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Quality Carpet &amp; Upholstery Cleaning"><img src="img/logo.png" alt="Quality Carpet &amp; Upholstery Cleaning" width="564" height="128"></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Carpet Cleaning College Station</a></li>
+    <li><a href="#" onclick="return false">About</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Service Areas</a></li>
+    <li><a href="#" onclick="return false">Gallery</a></li>
+    <li><a href="#" onclick="return false">Specials</a></li>
+    <li><a href="#" onclick="return false">Contact</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:9796907760"><small>Give Us A Call!</small><strong>979-690-7760</strong></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">24hr Emergency Service</span>
+    <h1>Proudly Serving Bryan College Station for <em>Over 40 Years!</em></h1>
+    <p class="lead">We offer a 100% Satisfaction Guarantee to our customers. We will do what it takes to achieve this guarantee.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:9796907760"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 979-690-7760</a>
+      <a class="btn btn-line" href="#quote">Get a free online quote</a>
+    </div>
+    <div class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on Birdeye · 550+ reviews</span></div>
+  </div>
+  <figure>
+    <img src="img/fleet.jpg" alt="The Quality Carpet Cleaning vans and trailers" width="960" height="207">
+  </figure>
+</div></section>
+
+<section class="badges"><div class="wrap">
+  <img src="img/b-voted.jpg" alt="Readers' Choice Award: Voted the Best, 5 years in a row" width="176" height="136">
+  <img src="img/b-aggie.png" alt="Aggie Owned, Aggie Operated" width="150" height="150">
+  <img src="img/b-emergency.jpg" alt="24hr Emergency Service" width="129" height="110">
+</div></section>
+
+<section class="welcome"><div class="wrap">
+  <div>
+    <span class="eyebrow">Best Carpet Cleaner in the Brazos Valley</span>
+    <h2>Our customers come first.</h2>
+    <p>We believe that complete customer satisfaction is the forefront and the only reason of our company. For the last forty years in Bryan College Station we have lived up to this commandment and it has been proved to be the right way for our company. We have been awarded for the last 5 years winner of the Best Carpet Cleaner in the Brazos Valley. We are absolutely overjoyed to receive this award voted for by our loyal customers.</p>
+    <p>Quality Carpet believes that our customers come first. We aim to provide our clients with superior service because they are the reason behind our success. We want to leave them happy, with complete peace of mind; I feel the same about the employees. We always encourage them to work smart, hard and honestly because sooner or later their efforts will be rewarded.</p>
+  </div>
+  <blockquote class="pull">
+    <p>I can trust your company to provide prompt and professional service every time.</p>
+    <cite>— The best compliment we have received from a customer. We are truly thrilled that our customers value our service so highly.</cite>
+  </blockquote>
+</div></section>
+
+<section class="services"><div class="wrap">
+  <span class="eyebrow">Services</span>
+  <div class="tiles">
+    <a href="#" onclick="return false"><img src="img/t-carpet.jpg" alt="" width="139" height="90"><span>Carpet Cleaning</span></a>
+    <a href="#" onclick="return false"><img src="img/t-tile.jpg" alt="" width="139" height="90"><span>Tile &amp; Grout Cleaning</span></a>
+    <a href="#" onclick="return false"><img src="img/t-air.jpg" alt="" width="139" height="90"><span>Air Duct Cleaning</span></a>
+    <a href="#" onclick="return false"><img src="img/t-water.jpg" alt="" width="139" height="90"><span>Water Damage Restoration</span></a>
+    <a href="#" onclick="return false"><img src="img/t-dryer.jpg" alt="" width="139" height="90"><span>Dryer Vent Cleaning</span></a>
+    <a href="#" onclick="return false"><img src="img/t-stone.jpg" alt="" width="139" height="90"><span>Natural Stone Cleaning</span></a>
+    <a href="#" onclick="return false"><img src="img/t-rug.jpg" alt="" width="139" height="90"><span>Oriental Rug Cleaning</span></a>
+    <a href="#" onclick="return false"><img src="img/t-uph.jpg" alt="" width="139" height="90"><span>Upholstery Cleaning</span></a>
+  </div>
+  <a class="callline" href="tel:9796907760">Call us today <strong>979-690-7760</strong></a>
+</div></section>
+
+<section class="emergency"><div class="wrap">
+  <div>
+    <span class="eyebrow">24hr Emergency Service</span>
+    <h2>Quality Carpet Cleaning will be there when you need us most.</h2>
+    <p>We offer Water Damage Repair and Clean-up.</p>
+  </div>
+  <a class="btn" href="tel:9796907760"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 979-690-7760</a>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap">
+  <div class="info">
+    <span class="eyebrow">Contact</span>
+    <h2>Contact us for a free online quote.</h2>
+    <dl>
+      <div><dt>Phone</dt><dd><a href="tel:9796907760">979-690-7760</a></dd></div>
+      <div><dt>Hours</dt><dd>Monday – Friday<small>8:00am – 5:00pm</small></dd><dd style="margin-top:8px">Saturday<small>8:00am – 11:00pm</small></dd></div>
+      <div><dt>Methods of payment</dt><dd>Visa · MasterCard · Cash</dd></div>
+      <div><dt>Join our social networks</dt><dd><a href="https://www.facebook.com/QualityBCS" target="_blank" rel="noopener">Facebook</a></dd></div>
+      <div><dt>Better Business Bureau</dt><dd><a href="https://www.bbb.org/central-texas/business-reviews/carpet-and-rug-cleaners/quality-carpet-upholstery-air-duct-water-damage-restoration-tile-cleaning-in-college-station-tx-5710/#sealclick" target="_blank" rel="noopener">BBB Business Review</a></dd></div>
+    </dl>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.thanks').style.display='block';this.querySelector('button').disabled=true;">
+    <div class="row">
+      <div class="field"><label for="f1">Your Name (required)</label><input id="f1" required></div>
+      <div class="field"><label for="f2">Your Email (required)</label><input id="f2" type="email" required></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="f3">Phone</label><input id="f3" type="tel"></div>
+      <div class="field"><label for="f4">City</label><input id="f4"></div>
+    </div>
+    <div class="field"><label for="f5">Street Address</label><input id="f5"></div>
+    <div class="field"><label for="f6">Areas That Need Cleaning</label><textarea id="f6"></textarea></div>
+    <div class="row">
+      <div class="field"><label for="f7">When</label><select id="f7"><option>I want to schedule this week.</option><option>I want to schedule next week.</option><option>I want to schedule this month.</option></select></div>
+      <div class="field"><label for="f8">Additional Info</label><input id="f8"></div>
+    </div>
+    <button class="btn btn-red" type="submit">Send</button>
+    <p class="thanks">Thank you for your message. It has been sent.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><strong>Quality Carpet Cleaning</strong>Bryan College Station · Aggie Owned &amp; Operated</div>
+  <div><a href="tel:9796907760">979-690-7760</a></div>
+  <div>Copyright © 2026 Quality Carpet Cleaning</div>
+</div></footer>
+
+<a class="callbar" href="tel:9796907760"><small>24hr Emergency Service</small><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 979-690-7760</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
