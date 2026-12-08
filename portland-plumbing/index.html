@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Portland Plumbing Co. | Setting the Standard for our Industry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rust:#892a0b; --rust-deep:#5e1c06; --tan:#a59476; --sand:#e0dbcb; --sand-soft:#f4f1e8; --slate:#4c5560; --slate-deep:#2e343b;
+  --ink:#2a211c; --muted:#6a5e54; --line:#e2dccd; --white:#fff;
+  --geo:"Questrial", "Century Gothic", sans-serif; --serif:"Source Serif 4", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif);color:var(--ink);background:var(--white);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--geo);font-weight:400;line-height:1.12;color:var(--rust)}
+h2{font-size:clamp(30px,3.6vw,42px)}
+.eyebrow{font:400 13px/1 var(--geo);letter-spacing:.2em;text-transform:uppercase;color:var(--tan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:40px;font:400 17px/1 var(--geo);letter-spacing:.02em;text-decoration:none;transition:background .15s,color .15s}
+.btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+.btn-rust{background:var(--rust);color:#fff}
+.btn-rust:hover{background:var(--rust-deep)}
+.btn-line{border:1.5px solid var(--rust);color:var(--rust)}
+.btn-line:hover{background:var(--rust);color:#fff}
+.tile-rule{height:18px;background:url(img/tile.jpg) repeat-x center/auto 18px}
+
+/* header */
+header.site{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 1px 0 var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:84px}
+.logo img{width:232px}
+.head-call{text-align:right;text-decoration:none;line-height:1.2}
+.head-call small{display:block;font:italic 400 15px var(--serif);color:var(--muted)}
+.head-call strong{font:400 25px var(--geo);color:var(--rust);letter-spacing:.02em}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--rust);margin:5px auto}
+
+/* icon nav (their picture menu) */
+nav.main{background:var(--slate-deep) url(img/tile.jpg) repeat-x top/auto 6px;border-bottom:1px solid #1f2328}
+nav.main ul{display:flex;justify-content:space-between;list-style:none;max-width:1140px;margin:0 auto;padding:14px 20px 12px}
+nav.main a{display:flex;flex-direction:column;align-items:center;gap:7px;width:118px;text-align:center;text-decoration:none;font:400 13.5px/1.2 var(--geo);color:#e9e4d6;letter-spacing:.02em;padding:4px 0;border-radius:6px}
+nav.main a img{width:51px;height:53px;transition:transform .15s}
+nav.main a:hover img{transform:translateY(-2px)}
+nav.main a:hover{color:#fff}
+nav.main a.current{color:#fff}
+nav.main a.current img{box-shadow:0 0 0 3px var(--tan);border-radius:50%}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--sand-soft),#fff);padding:66px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center}
+.hero h1{font-size:clamp(36px,4.6vw,56px);margin:16px 0 22px}
+.hero h1 small{display:block;font-size:.5em;color:var(--slate-deep);margin-bottom:10px}
+.hero p.lead{font-size:20px;color:#4a3f37;max-width:30em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0}
+.pair{display:flex;gap:10px;padding:10px;background:#fff;border-radius:4px;box-shadow:0 22px 44px -26px rgba(46,52,59,.55)}
+.pair img{height:171px;width:auto;border-radius:2px}
+
+/* about */
+.about{padding:84px 0}
+.about .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:64px;align-items:start}
+.about .body{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:start}
+.about .body img{width:89px}
+.about p{margin-bottom:16px;color:#3f3530}
+.about p.love{font:italic 400 23px/1.45 var(--serif);color:var(--rust);margin-top:6px}
+.testi{background:var(--slate-deep);color:#ebe6da;padding:36px 32px;border-radius:4px;position:relative}
+.testi:before{content:"\201C";position:absolute;top:8px;right:24px;font:400 100px/1 var(--serif);color:var(--tan);opacity:.5}
+.testi h3{font-size:24px;color:#fff;margin-bottom:16px}
+.about .testi p{font-size:16.5px;line-height:1.6;color:#ebe6da;margin:0}
+.testi cite{display:block;margin-top:14px;font:400 15px var(--geo);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--tan)}
+
+/* fixtures */
+.fixtures{background:var(--sand-soft);padding:84px 0;border-top:1px solid var(--line)}
+.fixtures .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:56px;align-items:center}
+.fixtures .shot{background:#fff;border-radius:4px;padding:22px 26px;box-shadow:0 0 0 1px var(--line)}
+.fixtures .shot img{width:157px}
+.fixtures h2{margin:12px 0 14px}
+.fixtures p{color:#4a3f37}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px;list-style:none}
+.brands li{font:400 16px/1 var(--geo);letter-spacing:.04em;padding:10px 14px;background:#fff;border:1px solid var(--line);border-radius:30px;color:var(--slate-deep)}
+.fixtures a.in{color:var(--rust);font-weight:600}
+.cards{display:flex;flex-direction:column;align-items:center;gap:6px;font:400 13px var(--geo);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.cards img{width:71px;background:#fff;padding:10px;box-sizing:content-box;border:1px solid var(--line);border-radius:4px}
+
+/* free estimate */
+.free{background:var(--sand);padding:62px 0}
+.free .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:22px 34px;text-align:left}
+.free .seal{background:#fff;border-radius:50%;width:116px;height:116px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -14px rgba(0,0,0,.4)}
+.free img{width:82px}
+.free h2{font-size:clamp(30px,3.6vw,42px)}
+.free p{font-size:19px;color:#4a3f37}
+.free a.num{font:400 clamp(30px,3.6vw,42px)/1 var(--geo);color:var(--rust);text-decoration:none;letter-spacing:.02em}
+
+footer{background:var(--slate-deep);color:#b9b3a6;padding:30px 0 34px;font:400 14px/1.6 var(--geo)}
+footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0;margin-bottom:12px}
+footer .links a{color:#e3dccb;text-decoration:none;padding:0 10px;font-size:13.5px;border-left:1px solid #59616b}
+footer .links a:first-child{border-left:0}
+footer p{text-align:center}
+footer p a{color:#fff;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1060px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;box-shadow:0 14px 24px -12px rgba(0,0,0,.3);border-bottom:3px solid var(--tan)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:6px 28px 14px}
+  nav.main a{flex-direction:row;width:auto;gap:14px;font-size:16px;color:var(--ink);padding:9px 0;border-bottom:1px solid var(--line);border-radius:0;text-align:left}
+  nav.main a br{display:none}
+  nav.main a img{width:36px;height:auto}
+  nav.main a.current{color:var(--rust)}
+  nav.main a.current img{box-shadow:0 0 0 2px var(--tan)}
+  nav.main a:hover{color:var(--rust)}
+  .burger{display:block}
+  header.site .wrap{position:relative}
+  .head-call{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .pair{justify-self:start}
+  .about .wrap{grid-template-columns:1fr;gap:40px}
+  .fixtures .wrap{grid-template-columns:auto 1fr;gap:36px}
+  .fixtures .cards{grid-column:2;align-items:flex-start}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  header.site .wrap{min-height:72px}
+  .logo img{width:190px}
+  .head-call{display:none}
+  .hero{padding:40px 0 50px}
+  .hero p.lead{font-size:18px}
+  .hero .ctas{flex-direction:column}
+  .pair{padding:6px;gap:6px;width:100%}
+  .pair img{height:auto;min-width:0}
+  .pair img:first-child{width:56.2%}
+  .pair img:last-child{width:43.8%}
+  .about,.fixtures{padding:58px 0}
+  .about .body{grid-template-columns:1fr;gap:12px}
+  .about .body img{width:70px}
+  .testi{padding:30px 24px}
+  .fixtures .wrap{grid-template-columns:1fr}
+  .fixtures .cards{grid-column:auto}
+  .free .wrap{flex-direction:column;align-items:flex-start}
+  footer .links a{padding:0 8px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--rust);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:400 19px var(--geo);letter-spacing:.03em;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.2)}
+  .callbar svg{width:20px;height:20px;fill:#fff}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Portland Plumbing Co."><img src="img/logo.gif" alt="Portland Plumbing Co." width="232" height="63"></a>
+  <a class="head-call" href="tel:5037238800"><small>Contact Us for a free estimate!</small><strong>503-723-8800</strong></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top"><img src="img/1.png" alt="" width="51" height="53">Home</a></li>
+    <li><a href="#" onclick="return false"><img src="img/2.png" alt="" width="51" height="53">Remodeling<br> Services</a></li>
+    <li><a href="#" onclick="return false"><img src="img/3.png" alt="" width="51" height="53">Repair<br> Services</a></li>
+    <li><a href="#" onclick="return false"><img src="img/4.png" alt="" width="51" height="53">Green<br> Solutions</a></li>
+    <li><a href="#" onclick="return false"><img src="img/5.png" alt="" width="51" height="53">Commercial<br> Services</a></li>
+    <li><a href="#" onclick="return false"><img src="img/6.png" alt="" width="51" height="53">New<br> Construction</a></li>
+    <li><a href="#" onclick="return false"><img src="img/7.png" alt="" width="51" height="53">Recommended<br> Fixtures</a></li>
+    <li><a href="#" onclick="return false"><img src="img/8.png" alt="" width="51" height="53">Contact Us</a></li>
+  </ul></nav>
+</header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Family owned business · CCB#162139</span>
+    <h1><small>Portland Plumbing Co. ~</small> Setting the Standard for our Industry</h1>
+    <p class="lead">Our customers love us and we stand behind our work.</p>
+    <div class="ctas">
+      <a class="btn btn-rust" href="tel:5037238800"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 503-723-8800</a>
+      <a class="btn btn-line" href="#estimate">Free Estimate</a>
+    </div>
+  </div>
+  <div class="pair">
+    <img src="img/tree.jpg" alt="" width="255" height="171">
+    <img src="img/bath.jpg" alt="" width="199" height="171">
+  </div>
+</div></section>
+<div class="tile-rule"></div>
+
+<section class="about"><div class="wrap">
+  <div>
+    <span class="eyebrow">Family owned</span>
+    <h2 style="margin:12px 0 24px">Exceptional customer service and innovative plumbing systems.</h2>
+    <div class="body">
+      <img src="img/homeDrip.gif" alt="" width="89" height="164">
+      <div>
+        <p>Portland Plumbing Co. is a Family owned business with over 35 years of experience. We are setting the standard for our industry with exceptional customer service and innovative plumbing systems. Our service professionals are experienced, providing superior quality and craftsmanship at affordable prices.</p>
+        <p>We offer a variety of services including residential and commercial repairs, new construction projects, tenant improvements, and green plumbing solutions.</p>
+      </div>
+    </div>
+  </div>
+  <aside class="testi">
+    <h3>Testimonials</h3>
+    <p>&ldquo;We used Portland Plumbing to redo all of our existing plumbing in our home plus add a bathroom. Everything went smooth and on time from start to finish. Dan was a great help on selecting quality items, that would last and be cost effective for our budget. We recommend Portland Plumbing to all of our friends and family that need a plumber because we know that they will be treated with the same exceptional quality of service.&rdquo;</p>
+    <cite>Deon</cite>
+  </aside>
+</div></section>
+
+<section class="fixtures"><div class="wrap">
+  <div class="shot"><img src="img/homeFIxtures.gif" alt="" width="157" height="108"></div>
+  <div>
+    <span class="eyebrow">Recommended Fixtures</span>
+    <h2>We use only the best manufacturers.</h2>
+    <ul class="brands"><li>Moen</li><li>American Standard</li><li>Kohler</li><li>Delta</li><li>Noritz</li><li>Uponor</li></ul>
+    <p>Call us today to learn how we bring <a class="in" href="#" onclick="return false">these top of the line fixtures</a> into your home!</p>
+  </div>
+  <div class="cards"><img src="img/visa.gif" alt="Visa and MasterCard" width="71" height="73"></div>
+</div></section>
+
+<section class="free" id="estimate"><div class="wrap">
+  <span class="seal"><img src="img/free.png" alt="Free" width="82" height="85"></span>
+  <div>
+    <h2>Free Estimate</h2>
+    <p>Contact Us for a free estimate!</p>
+  </div>
+  <a class="num" href="tel:5037238800">503-723-8800</a>
+</div></section>
+
+<div class="tile-rule"></div>
+<footer><div class="wrap">
+  <div class="links">
+    <a href="#top">Home</a><a href="#" onclick="return false">Remodel</a><a href="#" onclick="return false">Repair Services</a><a href="#" onclick="return false">Green Plumbing Solutions</a><a href="#" onclick="return false">Commercial Service</a><a href="#" onclick="return false">New Construction</a><a href="#" onclick="return false">Recommended Fixtures</a><a href="#" onclick="return false">About Us</a><a href="#" onclick="return false">Contact Us</a>
+  </div>
+  <p><a href="tel:5037238800">503-723-8800</a> · Copyright 2026 | CCB#162139</p>
+</div></footer>
+
+<a class="callbar" href="tel:5037238800"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 503-723-8800</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
