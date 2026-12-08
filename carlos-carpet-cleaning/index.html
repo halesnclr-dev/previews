@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Carlo's Carpet Cleaning, LLC | Lee's Summit, MO | 816-590-5073</title>
+<meta name="description" content="Lee's Summit area carpet cleaning company that is dependable, punctual, honest, and family owned &amp; operated. Call 816-590-5073 for affordable carpet cleaning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0d3554; --ink-2:#14496f; --sky:#2b95dc; --sky-hi:#4aa9ea; --sky-soft:#eaf5fd; --sky-line:#cfe6f8;
+    --orange:#ff600f; --orange-hi:#ff7a33; --green:#2f8f3a; --text:#2a3a47; --muted:#5f7180; --wrap:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:16.5px/1.65 "Nunito Sans",system-ui,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 26px}
+  h1,h2,h3,.rnd{font-family:Nunito,sans-serif;font-weight:900;line-height:1.08;letter-spacing:-.015em;color:var(--ink)}
+  .pill{display:inline-flex;align-items:center;gap:8px;font:800 12.5px/1 Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);background:var(--sky-soft);border-radius:999px;padding:8px 14px}
+  .pill.o{color:var(--orange);background:#fff1e8}
+  .ph{width:18px;height:18px;flex:none}
+  /* vacuum-line stripes: the look of a freshly cleaned carpet */
+  .lines-bg{background:repeating-linear-gradient(90deg,#f3f9fe 0 46px,#e8f3fc 46px 92px)}
+
+  .strip{background:var(--ink);color:#bcd3e6;font-size:14px}
+  .strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px}
+  .strip b{color:#fff}
+  .strip a{color:#fff;font-weight:700;text-decoration:none}
+
+  header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 0 var(--sky-line),0 10px 24px -20px rgba(13,53,84,.5)}
+  header .wrap{display:flex;align-items:center;gap:22px;min-height:84px}
+  .logo img{height:64px;width:auto}
+  nav{display:flex;margin-left:auto}
+  nav a{text-decoration:none;color:var(--ink);font:700 14.5px/1 Nunito,sans-serif;padding:10px 10px;border-radius:999px;white-space:nowrap}
+  nav a:hover{background:var(--sky-soft);color:var(--sky)}
+  nav a.on{color:var(--orange)}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--orange);color:#fff;text-decoration:none;font:800 16px/1 Nunito,sans-serif;padding:15px 22px;border-radius:999px;white-space:nowrap;border:0;cursor:pointer;transition:background .15s,transform .15s}
+  .btn:hover{background:var(--orange-hi)}
+  .btn.blue{background:var(--sky)}
+  .btn.blue:hover{background:var(--sky-hi)}
+  .btn.ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--sky-line)}
+  .btn.ghost:hover{box-shadow:inset 0 0 0 2px var(--sky)}
+  .menu{display:none;background:var(--sky-soft);border:0;border-radius:12px;width:48px;height:46px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+  .menu i{display:block;width:20px;height:2.5px;border-radius:2px;background:var(--ink)}
+
+  /* hero */
+  .hero{border-bottom:1px solid var(--sky-line)}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:70px;padding-bottom:78px}
+  .hero h1{font-size:clamp(40px,5vw,62px);margin:18px 0 18px}
+  .hero h1 em{font-style:normal;color:var(--sky)}
+  .hero .q{font:800 clamp(19px,2vw,22px)/1.35 Nunito,sans-serif;color:var(--orange);margin-bottom:14px}
+  .hero .lede{font-size:18px;color:var(--muted);max-width:540px}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .rate{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:26px;font-size:15px;color:var(--muted)}
+  .rate b{color:var(--ink)}
+  .stars{color:#f5a623;letter-spacing:2px;font-size:17px;margin-right:6px}
+  .free{font:900 15px/1 Nunito,sans-serif;color:var(--green);letter-spacing:.02em}
+  .shot{position:relative}
+  .shot .frame{background:#fff;border-radius:28px;padding:12px;box-shadow:0 30px 60px -30px rgba(13,53,84,.55)}
+  .shot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+  .shot .sticker{position:absolute;left:-22px;top:28px;background:var(--orange);color:#fff;border-radius:16px;padding:14px 18px;font:900 22px/1 Nunito,sans-serif;transform:rotate(-4deg);box-shadow:0 14px 24px -12px rgba(200,70,0,.7)}
+  .shot .sticker small{display:block;font:700 12px/1.2 "Nunito Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;opacity:.9;margin-top:5px}
+  .shot .badge{position:absolute;right:-14px;bottom:-22px;background:var(--ink);color:#fff;border-radius:16px;padding:14px 18px;font:800 15px/1.3 Nunito,sans-serif;max-width:250px;box-shadow:0 14px 24px -12px rgba(0,0,0,.5)}
+  .shot .badge span{color:#8fd0ff}
+
+  /* nothing to lose */
+  .lose .wrap{padding-top:90px;padding-bottom:40px;text-align:center}
+  .lose h2{font-size:clamp(30px,3.8vw,46px);max-width:900px;margin:18px auto 0;line-height:1.2}
+  .lose h2 s{text-decoration:none;position:relative;color:var(--muted);white-space:nowrap}
+  .lose h2 s::after{content:"";position:absolute;left:-3px;right:-3px;top:54%;height:5px;border-radius:3px;background:var(--orange);transform:rotate(-2deg)}
+  .lose p{color:var(--muted);font-size:17px;max-width:720px;margin:20px auto 0}
+
+  .ba .wrap{padding-top:40px;padding-bottom:90px}
+  .pairs{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .pair{background:var(--sky-soft);border-radius:22px;padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .pair figure{position:relative;overflow:hidden;border-radius:12px}
+  .pair img{width:100%;aspect-ratio:16/11;object-fit:cover}
+  .pair figcaption{position:absolute;left:10px;top:10px;font:900 13px/1 Nunito,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:7px 11px;border-radius:999px;background:#fff;color:var(--ink)}
+  .pair figure.after figcaption{background:var(--green);color:#fff}
+  .halves{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+  .halves img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+
+  /* methods */
+  .methods{border-top:1px solid var(--sky-line);border-bottom:1px solid var(--sky-line)}
+  .methods .wrap{padding-top:90px;padding-bottom:90px}
+  .mhead{text-align:center;max-width:780px;margin:0 auto 46px}
+  .mhead h2{font-size:clamp(32px,4vw,48px);margin:16px 0 14px}
+  .mhead p{color:var(--text);font-size:17px}
+  .mcards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .mcard{background:#fff;border-radius:24px;padding:34px;box-shadow:0 20px 40px -30px rgba(13,53,84,.45);border:1px solid var(--sky-line);display:flex;flex-direction:column}
+  .mcard .tag{font:800 12px/1 Nunito,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--orange)}
+  .mcard h3{font-size:30px;margin:10px 0 10px}
+  .mcard > p{color:var(--muted)}
+  .chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .chips li{background:var(--sky-soft);color:var(--ink);border-radius:999px;padding:6px 13px;font-size:14px;font-weight:700}
+  .chips li.x{background:#fff1e8;color:var(--orange)}
+  .rv{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:start;margin-top:22px}
+  .rv img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+  .checks{list-style:none}
+  .checks li{display:flex;gap:10px;padding:6px 0;font-weight:600;color:var(--ink);font-size:15.5px;line-height:1.4}
+  .checks li::before{content:"";flex:none;width:18px;height:18px;margin-top:1px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/12px no-repeat}
+  .mcard .best{margin-top:auto;padding-top:20px;font:900 15px/1.3 Nunito,sans-serif;color:var(--sky)}
+
+  /* we clean */
+  .clean .wrap{padding-top:90px;padding-bottom:90px}
+  .clean h2{font-size:clamp(32px,4vw,48px);margin:16px 0 34px}
+  .cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .cc{border-radius:20px;padding:26px 24px;background:var(--sky-soft)}
+  .cc .ic{width:48px;height:48px;border-radius:14px;background:#fff;display:grid;place-items:center;color:var(--sky);margin-bottom:16px}
+  .cc .ic svg{width:26px;height:26px}
+  .cc h3{font-size:21px;margin-bottom:8px}
+  .cc p{font-size:15px;color:var(--muted)}
+  .who2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+  .who2 div{border:2px solid var(--sky-line);border-radius:20px;padding:24px 26px}
+  .who2 h3{font-size:19px;margin-bottom:6px}
+  .who2 p{font-size:15.5px;color:var(--muted)}
+
+  /* process */
+  .process{background:var(--ink);color:#c5d8e8}
+  .process .wrap{padding-top:84px;padding-bottom:84px}
+  .process h2{color:#fff;font-size:clamp(30px,3.8vw,44px);margin:16px 0 14px;max-width:760px}
+  .process .intro{max-width:760px;font-size:17px}
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:44px;counter-reset:s;position:relative}
+  .steps::before{content:"";position:absolute;left:26px;right:26px;top:26px;height:2px;background:repeating-linear-gradient(90deg,#4aa9ea 0 10px,transparent 10px 18px)}
+  .steps li{counter-increment:s;position:relative;padding-right:16px}
+  .steps li::before{content:counter(s);display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--sky);color:#fff;font:900 22px/1 Nunito,sans-serif;margin-bottom:16px;position:relative;box-shadow:0 0 0 6px var(--ink)}
+  .steps b{display:block;font:800 19px/1.25 Nunito,sans-serif;color:#fff}
+  .process .note{margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .process .note p{font:800 19px/1.4 Nunito,sans-serif;color:#fff;max-width:640px}
+  .process .note p span{color:#8fd0ff}
+  .pill.dk{background:rgba(255,255,255,.08);color:#8fd0ff}
+
+  /* carlo */
+  .carlo .wrap{padding-top:92px;padding-bottom:60px;display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+  .duo{position:relative;height:440px}
+  .duo .p1{position:absolute;left:0;top:0;width:255px;border-radius:20px;overflow:hidden;box-shadow:0 24px 44px -26px rgba(13,53,84,.6);border:8px solid #fff}
+  .duo .p2{position:absolute;right:0;bottom:0;width:330px;border-radius:20px;overflow:hidden;box-shadow:0 24px 44px -26px rgba(13,53,84,.6);border:8px solid #fff}
+  .duo .yrs{position:absolute;right:30px;top:20px;width:150px;height:150px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;text-align:center;font:900 15px/1.15 Nunito,sans-serif;transform:rotate(6deg);padding:16px}
+  .duo .yrs b{display:block;font-size:40px;line-height:1}
+  .carlo h2{font-size:clamp(34px,4.2vw,52px);margin:16px 0 6px}
+  .carlo .role{font:800 14px/1 Nunito,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sky);margin-bottom:20px}
+  .carlo p{font-size:17px;margin-bottom:14px}
+  blockquote{margin-top:24px;background:var(--sky-soft);border-radius:20px;padding:24px 26px;font:800 19px/1.45 Nunito,sans-serif;color:var(--ink);position:relative}
+  blockquote::before{content:"\201C";position:absolute;left:18px;top:-24px;font:900 80px/1 Nunito,sans-serif;color:var(--orange)}
+  blockquote cite{display:block;font:700 14px/1 "Nunito Sans",sans-serif;font-style:normal;color:var(--muted);margin-top:12px}
+
+  /* reviews */
+  .reviews .wrap{padding-top:50px;padding-bottom:90px}
+  .rhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+  .rhead h2{font-size:clamp(30px,3.6vw,42px);margin-top:14px}
+  .rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .rc{border:2px solid var(--sky-line);border-radius:22px;padding:26px}
+  .rc .stars{display:block;margin-bottom:10px}
+  .rc p{font-size:16px;color:var(--text)}
+  .rc cite{display:block;margin-top:14px;font:800 14.5px/1.3 Nunito,sans-serif;font-style:normal;color:var(--ink)}
+
+  /* area */
+  .area .wrap{padding-top:84px;padding-bottom:84px;display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .area h2{font-size:clamp(30px,3.6vw,42px);margin:16px 0 14px}
+  .area p{color:var(--muted)}
+  .towns{list-style:none;display:flex;flex-wrap:wrap;gap:9px}
+  .towns li{background:#fff;border-radius:999px;padding:8px 15px;font-weight:700;font-size:15px;color:var(--ink);box-shadow:0 0 0 1.5px var(--sky-line)}
+  .towns li.home{background:var(--orange);color:#fff;box-shadow:none}
+  .towns li.ks{box-shadow:0 0 0 1.5px #f3c9b1}
+  .towns li.hd{background:none;box-shadow:none;padding:0;border-radius:0;width:100%;font:800 12.5px/1 Nunito,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:14px 0 2px}
+  .towns li.hd:first-child{margin-top:0}
+
+  /* contact */
+  .contact .wrap{padding-top:92px;padding-bottom:92px;display:grid;grid-template-columns:1fr 1fr;gap:60px}
+  .contact h2{font-size:clamp(32px,4vw,46px);margin:16px 0 18px}
+  .clist{list-style:none;margin:26px 0}
+  .clist li{display:flex;align-items:center;gap:16px;padding:14px 0;border-bottom:1.5px dashed var(--sky-line);font-size:17px}
+  .clist .ic{width:44px;height:44px;border-radius:14px;background:var(--sky-soft);color:var(--sky);display:grid;place-items:center;flex:none}
+  .clist .ic svg{width:20px;height:20px}
+  .clist small{display:block;font:800 11.5px/1 Nunito,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+  .clist a{text-decoration:none;font-weight:700;color:var(--ink)}
+  .van{background:var(--sky-soft);border-radius:20px;padding:20px 22px}
+  .van img{width:170px;border-radius:12px}
+  .van p{font:800 16px/1.4 Nunito,sans-serif;color:var(--ink)}
+  form{background:#fff;border-radius:26px;padding:34px;box-shadow:0 30px 60px -34px rgba(13,53,84,.55);border:1px solid var(--sky-line);align-self:start}
+  form h3{font-size:28px;margin-bottom:20px}
+  label{display:block;font:800 13.5px/1 Nunito,sans-serif;color:var(--ink);margin-bottom:8px}
+  label i{color:var(--orange);font-style:normal}
+  input,textarea{width:100%;font:inherit;font-size:15.5px;border:2px solid var(--sky-line);border-radius:14px;padding:12px 14px;margin-bottom:16px;background:#fbfdff}
+  input:focus,textarea:focus{outline:none;border-color:var(--sky)}
+  textarea{min-height:130px;resize:vertical}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  form .btn{width:100%;justify-content:center;font-size:17px;padding:17px}
+  .sent{display:none;margin-top:14px;font-weight:700;color:var(--green);text-align:center}
+
+  footer{background:var(--ink);color:#9fbad0;font-size:14.5px}
+  footer .wrap{padding-top:34px;padding-bottom:34px;display:flex;justify-content:space-between;align-items:center;gap:18px 30px;flex-wrap:wrap}
+  footer .fq{font:800 17px/1.35 Nunito,sans-serif;color:#fff;max-width:420px}
+  footer a{color:#fff;text-decoration:none;white-space:nowrap}
+
+  .mobile-call{display:none}
+
+  @media (max-width:1180px){
+    nav{display:none}
+    header .btn{margin-left:auto}
+    .menu{display:flex}
+    header .wrap{position:relative}
+    header.open nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:#fff;padding:8px 18px 16px;box-shadow:0 24px 30px -18px rgba(13,53,84,.4);border-top:1px solid var(--sky-line)}
+    header.open nav a{padding:15px 8px;border-radius:0;border-bottom:1px solid var(--sky-line)}
+  }
+  @media (max-width:980px){
+    .hero .wrap,.carlo .wrap,.area .wrap,.contact .wrap{grid-template-columns:1fr;gap:56px}
+    .hero .wrap{padding-top:48px}
+    .shot{max-width:600px}
+    .pairs,.mcards{grid-template-columns:1fr}
+    .halves{grid-template-columns:repeat(2,1fr)}
+    .cgrid{grid-template-columns:repeat(2,1fr)}
+    .rgrid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr;gap:18px}
+    .steps::before{left:26px;right:auto;top:26px;bottom:26px;width:2px;height:auto;background:repeating-linear-gradient(180deg,#4aa9ea 0 10px,transparent 10px 18px)}
+    .steps li{display:flex;align-items:center;gap:18px}
+    .steps li::before{margin:0;flex:none}
+    .duo{max-width:560px}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .strip .say{display:none}
+    .strip .wrap{justify-content:center}
+    .logo img{height:52px}
+    header .wrap{min-height:72px}
+    header .btn{display:none}
+    .menu{margin-left:auto}
+    .hero h1{font-size:38px}
+    .shot .sticker{left:-6px;top:-16px;font-size:19px}
+    .shot .badge{right:8px;bottom:-30px;font-size:14px}
+    .pair{padding:10px;border-radius:18px}
+    .halves{gap:10px}
+    .cgrid,.who2,.row{grid-template-columns:1fr}
+    .rv{grid-template-columns:110px 1fr;gap:16px}
+    .mcard{padding:24px 22px}
+    .duo{height:360px}
+    .duo .p1{width:190px}
+    .duo .p2{width:240px}
+    .duo .yrs{width:120px;height:120px;right:6px;top:30px;font-size:13px}
+    .duo .yrs b{font-size:32px}
+    .van{flex-direction:column;align-items:flex-start}
+    .van img{width:100%}
+    form{padding:24px 20px}
+    body{padding-bottom:64px}
+    .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;justify-content:center;border-radius:0;padding:19px;font-size:18px}
+  }
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="say">Carlo's Carpet Cleaning will take the time needed to speak with you, concerning your specific carpet cleaning job.</div>
+    <div>Call us at <a href="tel:8165905073">816-590-5073</a></div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Carlo's Carpet Cleaning home"><img src="img/logo.png" alt="Carlo's Carpet Cleaning — Your professional carpet cleaning service"></a>
+    <nav onclick="if(event.target.tagName==='A')this.closest('header').classList.remove('open')">
+      <a class="on" href="#top">Home</a>
+      <a href="#" onclick="return false">Carpet Cleaning</a>
+      <a href="#" onclick="return false">Rotovac</a>
+      <a href="#" onclick="return false">FAQ's</a>
+      <a href="#" onclick="return false">Tile/Grout</a>
+      <a href="#" onclick="return false">Links</a>
+      <a href="#" onclick="return false">Contact</a>
+      <a href="#" onclick="return false">Service Areas</a>
+    </nav>
+    <a class="btn" href="tel:8165905073"><svg class="ph" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>816-590-5073</a>
+    <button class="menu" aria-label="Menu" onclick="this.closest('header').classList.toggle('open')"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero lines-bg">
+  <div class="wrap">
+    <div>
+      <span class="pill">Lee's Summit, MO · Family owned &amp; operated</span>
+      <h1>Carpet Cleaning Service, rugs, and <em>Upholstery Cleaning</em></h1>
+      <p class="q">Special Low Pricing with Professional Results!</p>
+      <p class="lede">Lee's Summit area carpet cleaning company that is dependable, punctual, honest, and family owned &amp; operated. Affordable carpet cleaning service for Lees Summit, MO, and surrounding areas.</p>
+      <div class="ctas">
+        <a class="btn" href="tel:8165905073"><svg class="ph" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call 816-590-5073</a>
+        <a class="btn ghost" href="#contact">Get your free estimate</a>
+      </div>
+      <div class="rate">
+        <span><span class="stars">★★★★☆</span><b>4.3 on Google</b> · 76 reviews</span>
+        <span class="free">FREE ESTIMATES – CLEAN RESULTS!</span>
+      </div>
+    </div>
+    <div class="shot">
+      <div class="frame"><img src="img/chair.jpg" alt="Armchair half cleaned by Carlo's Carpet Cleaning, showing the clean side next to the dirty side"></div>
+      <div class="sticker">Deep Down Clean<small>Carpets · Rugs · Upholstery</small></div>
+      <div class="badge">Sanitizes, deodorizes, and brightens</div>
+    </div>
+  </div>
+</section>
+
+<section class="lose">
+  <div class="wrap">
+    <span class="pill o">Deep Down Clean</span>
+    <h2>When you have your carpet and furniture cleaned by Carlo's Carpet Cleaning, you have nothing to lose – except <s>carpet stains</s>, <s>spots</s>, <s>odors</s>, and <s>ground-in dirt and grime!</s></h2>
+    <p>A Clean carpet is not only appealing to the eye, but is also much healthier for your family and pets.</p>
+  </div>
+</section>
+
+<section class="ba">
+  <div class="wrap">
+    <div class="pairs">
+      <div class="pair">
+        <figure><img src="img/room-before.jpg" alt="Heavily stained carpet in a room, before cleaning"><figcaption>Before</figcaption></figure>
+        <figure class="after"><img src="img/room-after.jpg" alt="The same room after cleaning"><figcaption>After</figcaption></figure>
+      </div>
+      <div class="pair">
+        <figure><img src="img/stain-before.jpg" alt="Close-up of carpet with orange stains, before cleaning"><figcaption>Before</figcaption></figure>
+        <figure class="after"><img src="img/stain-after.jpg" alt="The same carpet after the stains were removed"><figcaption>After</figcaption></figure>
+      </div>
+    </div>
+    <div class="halves">
+      <img src="img/stairs.jpg" alt="Carpeted staircase being cleaned, clean steps below and soiled steps above">
+      <img src="img/cushion.jpg" alt="Upholstered cushion with a cleaned stripe through the middle">
+      <img src="img/tile.jpg" alt="Tile floor being cleaned, clean grout beside dirty grout">
+      <img src="img/tile-clean.jpg" alt="Cleaned tile and grout floor">
+    </div>
+  </div>
+</section>
+
+<section class="methods lines-bg">
+  <div class="wrap">
+    <div class="mhead">
+      <span class="pill">Dry Foam · Hot Water Extraction</span>
+      <h2>We offer two types of Methods for Carpet Cleaning</h2>
+      <p>We will evaluate your special carpet restoration needs and use the best carpet cleaning method at an affordable rate that will fit any budget!</p>
+    </div>
+    <div class="mcards">
+      <div class="mcard">
+        <div class="tag">For delicate carpets that need custom cleaning</div>
+        <h3>Dry Foam Method</h3>
+        <p>Carlo's Carpet Cleaning Dry-foam shampoo includes;</p>
+        <ul class="checks" style="margin-top:12px">
+          <li>Extremely high level of soil removal</li>
+          <li>Dries in 1-2 hours</li>
+          <li>Sanitizes, deodorizes, and brightens</li>
+          <li>Fluffs up heavy traffic areas</li>
+        </ul>
+        <ul class="chips">
+          <li>Water Softener</li><li>Fabric Softener</li><li>Degreaser</li><li>Deruster</li><li>Six Cleaners</li><li>Color Brighteners</li><li>Silicone Protectant</li><li>Deodorizer</li><li>Disinfectant</li><li>Crystalline Agent</li><li class="x">No LYE, No BLEACH</li>
+        </ul>
+      </div>
+      <div class="mcard">
+        <div class="tag">For hard to clean carpets &amp; industrial carpets</div>
+        <h3>Hot Water Extraction Method</h3>
+        <p>Powerful truck mount – hot water extractor! Why is hot water extraction the best way to clean your carpet?</p>
+        <div class="rv">
+          <img src="img/truckmount.jpg" alt="Carlo's truck-mounted hot water extraction unit inside the van">
+          <ul class="checks">
+            <li>Pulverizes dirt trapped beneath carpet fibers.</li>
+            <li>Dissolves most every type of carpet stain.</li>
+            <li>Deep cleans down to the backing.</li>
+            <li>Removes allergens, dust mites, chemicals, etc.</li>
+            <li>Restores your carpet to like new appearance!</li>
+          </ul>
+        </div>
+        <p class="best">The best equipment for your carpet cleaning needs!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="clean">
+  <div class="wrap">
+    <span class="pill">What kind of carpet do you have? We can clean it!</span>
+    <h2>We Clean Carpets, Area Rugs and Upholstery Furniture</h2>
+    <div class="cgrid">
+      <div class="cc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M3 13h18M3 17h18" opacity=".45"/></svg></div><h3>Carpets</h3><p>Commercial carpet cleaning, Residential carpet cleaning.</p></div>
+      <div class="cc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M3 6h2M3 10h2M3 14h2M3 18h2M19 6h2M19 10h2M19 14h2M19 18h2"/><path d="m12 8 3 4-3 4-3-4z"/></svg></div><h3>Area Rugs</h3><p>We specialize in hard to treat fabrics, impossible stains and pesky pet odors.</p></div>
+      <div class="cc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2z"/><path d="M5 18v2M19 18v2"/></svg></div><h3>Upholstery</h3><p>We clean sofas, loveseats, chairs, stools, ottomans, large or small, fabric, leather, or vinyl. We do it all.</p></div>
+      <div class="cc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M12 3v18M3 12h18"/></svg></div><h3>Tile &amp; Grout</h3><p>We also now clean tile and grout, plus polish and wax your Hardwood floors.</p></div>
+    </div>
+    <div class="who2">
+      <div><h3>Home Owners</h3><p>Protect your carpet and upholstery investment by scheduling regular carpet cleaning as often as once a month. Ask about our affordable monthly discount rate.</p></div>
+      <div><h3>Commercial Businesses</h3><p>Carlo's Carpet Cleaning can help keep a clean environment for your employees and customers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <span class="pill dk">Circular Dry Foam method</span>
+    <h2>Carlo's Carpet Cleaning will take the time needed to speak with you, concerning your specific carpet cleaning job.</h2>
+    <p class="intro">We pre- inspect your carpet, looking for trouble areas, and then pre-vacuum, pre treat stains as needed. We will talk to you about what you can expect from us, and let you know what you can or cannot expect. We will do everything we can to take care of all your problem areas.</p>
+    <ol class="steps">
+      <li><b>Rake carpet</b></li>
+      <li><b>Vacuuming</b></li>
+      <li><b>Shampooing</b></li>
+      <li><b>Quick Drying Time</b></li>
+      <li><b>Vacuum after so no soap residue</b></li>
+    </ol>
+    <div class="note">
+      <p>Let us know a convenient time that would be best to have your carpets cleaned. <span>Personalized carpet cleaning, dependable, punctual, and honest.</span></p>
+      <a class="btn" href="tel:8165905073">Call 816-590-5073</a>
+    </div>
+  </div>
+</section>
+
+<section class="carlo">
+  <div class="wrap">
+    <div class="duo">
+      <div class="p1"><img src="img/carlo.jpg" alt="Carlo Marselli, owner of Carlo's Carpet Cleaning"></div>
+      <div class="p2"><img src="img/van.jpg" alt="Carlo's Carpet Cleaning van with 816-590-5073 on the side"></div>
+      <div class="yrs"><span><b>15+</b>years experience</span></div>
+    </div>
+    <div>
+      <span class="pill o">Family owned &amp; operated</span>
+      <h2>Carlo Marselli</h2>
+      <div class="role">Owns and operates Carlo's Carpet Cleaning, LLC.</div>
+      <p>Our company is located in Lee's Summit, Missouri. Offering your business or home professional quality carpet cleaning at very affordable rates. With over 15 years experience!</p>
+      <blockquote>I'm looking for people who want to improve the quality of their home or business, whether it is a little dirty or a lot… You'll be happy when I am finished!<cite>— Carlo Marselli</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="rhead">
+      <div>
+        <span class="pill">Our carpet testimonies</span>
+        <h2>A small sample of our valued clients' reviews</h2>
+      </div>
+      <div class="rate" style="margin:0"><span><span class="stars">★★★★☆</span><b>4.3 on Google</b> · 76 reviews</span></div>
+    </div>
+    <div class="rgrid">
+      <div class="rc"><p>“Not only does Carlo know what he is doing, he is honest, flexible, hard working, and the nicest guy you will ever meet. My carpets look great, my house smells good, and my spirits are high because of Carlo. Thank you!”</p><cite>Isela, Lee's Summit, Missouri</cite></div>
+      <div class="rc"><p>“Carlo arrived on time and the service was quick. We had several stains he worked out and now our carpets look great! His work is quality and his prices are outstanding. I will definitely call him again!”</p><cite>Brandon</cite></div>
+      <div class="rc"><p>“When I had Carlo shampoo my carpet, I thought he could never get those old stains out – But he sure did! I would definitely recommend Carlo's Carpet Cleaning service!”</p><cite>K. Scott, Olathe, Ks.</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="area lines-bg">
+  <div class="wrap">
+    <div>
+      <span class="pill">Service Areas</span>
+      <h2>We have expanded our carpet cleaning service</h2>
+      <p>For your home or business located in Lee's Summit and surrounding areas in Kansas City, Missouri.</p>
+    </div>
+    <ul class="towns">
+      <li class="hd">Kansas City areas</li>
+      <li class="home">Lee's Summit</li><li>Pleasant Hill</li><li>Greenwood</li><li>Harrisonville</li><li>Grandview</li><li>Raytown</li><li>Blue Springs</li><li>Grain Valley</li><li>Lake Lotawana</li><li>Independence</li><li>KCMO</li>
+      <li class="hd">Also Johnson County areas</li>
+      <li class="ks">Overland Park KS</li><li class="ks">Leawood KS</li><li class="ks">Olathe KS</li><li class="ks">Shawnee Mission KS</li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="pill o">Free estimates</span>
+      <h2>Contact us today to set up an appointment, we look forward to serving you!</h2>
+      <ul class="clist">
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span><div><small>Phone</small><a href="tel:8165905073">1-816-590-5073</a></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><small>Email Carlo at</small><a href="mailto:carlo7550@aol.com">Carlo7550@aol.com</a></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg></span><div><small>Fax</small>816-554-1016</div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2C16.7 2.1 15.7 2 14.6 2 12.2 2 10.6 3.4 10.6 6.1V8H8v3.3h2.6V22H14V11.3h2.7l.4-3.3z"/></svg></span><div><small>Facebook</small><a href="https://www.facebook.com/CarlosCarpetCleaning" target="_blank" rel="noopener">CarlosCarpetCleaning</a></div></li>
+      </ul>
+      <div class="van">
+        <p>We can schedule your carpet cleaning as soon as possible, Call Today <a href="tel:8165905073" style="color:var(--orange);text-decoration:none;white-space:nowrap">1-816-590-5073</a>.</p>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.sent').style.display='block';this.querySelector('button').disabled=true">
+      <h3>Contact</h3>
+      <div class="row">
+        <div><label for="n">Your Name <i>*</i></label><input id="n" required autocomplete="name"></div>
+        <div><label for="e">Your Email <i>*</i></label><input id="e" type="email" required autocomplete="email"></div>
+      </div>
+      <label for="s">Subject</label>
+      <input id="s">
+      <label for="m">Your Message <i>*</i></label>
+      <textarea id="m" required></textarea>
+      <button class="btn" type="submit">Send</button>
+      <p class="sent">Thank you for your message. It has been sent.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fq">“Carpet Cleaning for Lee's Summit - Low Pricing with Professional Results!”</div>
+    <div>Phone: <a href="tel:8165905073">1-816-590-5073</a> · Fax: 816-554-1016 · <a href="mailto:carlo7550@aol.com">Carlo7550@aol.com</a></div>
+    <div>© 2026 Carlo's Carpet Cleaning, LLC. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="btn mobile-call" href="tel:8165905073"><svg class="ph" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call 816-590-5073</a>
+
+</body>
+</html>
