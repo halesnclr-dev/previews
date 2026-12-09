@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tim Daniels Plumbing &amp; Heating | 516-594-1509</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b1d45; --navy-2:#13295c; --royal:#1d4fd0; --royal-2:#163fae; --teal:#006699;
+  --ice:#d6e7f7; --ice-2:#eef5fc; --red:#cf2328; --red-2:#a9181d; --gold:#f2b51c; --gold-l:#ffd76a;
+  --ink:#172238; --muted:#52607a; --line:#d9e2ee; --paper:#f6f8fb; --slip:#fffdf7;
+  --serif:"Libre Baskerville",Georgia,"Times New Roman",serif;
+  --sans:"Public Sans","Helvetica Neue",Arial,sans-serif;
+  --r:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* signature: the service ticket (perforated top and bottom edges) */
+.ticket{background:var(--slip);position:relative;
+  -webkit-mask:radial-gradient(circle 6px at 9px 0,#0000 97%,#000) top/18px 51% repeat-x,radial-gradient(circle 6px at 9px 100%,#0000 97%,#000) bottom/18px 51% repeat-x;
+  mask:radial-gradient(circle 6px at 9px 0,#0000 97%,#000) top/18px 51% repeat-x,radial-gradient(circle 6px at 9px 100%,#0000 97%,#000) bottom/18px 51% repeat-x}
+.ticket-sh{filter:drop-shadow(0 22px 26px rgba(4,12,32,.42)) drop-shadow(0 2px 2px rgba(4,12,32,.18))}
+.tear{border:0;border-top:2px dashed #c9d3e2;margin:0}
+
+/* header */
+.masthead{position:relative;background:#fff;z-index:20}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:94px;padding-top:10px;padding-bottom:10px}
+.wm{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.wm b{font:italic 700 33px/1 var(--serif);color:var(--navy);letter-spacing:-.015em}
+.wm span{display:flex;align-items:center;gap:10px;font:800 12.5px/1 var(--sans);letter-spacing:.27em;text-transform:uppercase;color:var(--royal);margin-top:9px}
+.wm span::after{content:"";height:2px;width:34px;background:var(--gold)}
+.head-phones{display:flex;gap:30px;align-items:center}
+.head-phones a{text-decoration:none;line-height:1.1}
+.head-phones small{display:block;font:700 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.head-phones strong{font:700 24px/1 var(--serif);color:var(--navy)}
+.head-phones a.mob strong{color:var(--red)}
+nav.bar{background:var(--royal-2);border-top:3px solid var(--navy)}
+nav.bar ul{display:flex;list-style:none;flex-wrap:nowrap}
+nav.bar li a{display:block;padding:15px 15px;font:600 15px/1 var(--sans);color:#e6edfb;text-decoration:none;white-space:nowrap}
+nav.bar li:first-child a{padding-left:0}
+nav.bar li a:hover{color:#fff}
+nav.bar li a.current{color:#fff;box-shadow:inset 0 -3px 0 var(--gold)}
+.burger{display:none;background:none;border:0;width:48px;height:48px;cursor:pointer;margin-right:-8px}
+.burger span{display:block;width:26px;height:3px;border-radius:2px;background:var(--navy);margin:5px auto}
+
+/* hero */
+.hero{background:repeating-linear-gradient(45deg,rgba(255,255,255,.022) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.022) 0 2px,transparent 2px 9px),radial-gradient(120% 140% at 100% 0%,#2a5aa8 0%,#163a78 34%,var(--navy) 70%);color:#fff;padding:54px 0 58px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 500px;gap:56px;align-items:center}
+.eyebrow{display:inline-block;font:700 13.5px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ice);border-bottom:2px solid var(--gold);padding-bottom:6px;margin-bottom:22px}
+.hero h1{font:700 clamp(32px,3.9vw,48px)/1.12 var(--serif);letter-spacing:-.015em;margin-bottom:16px}
+.hero h1 em{font-style:italic;font-weight:400;color:#bcd6f6;display:block}
+.hero .free{font:italic 400 21px/1.4 var(--serif);color:var(--gold-l);margin-bottom:12px}
+.hero .lead{font-size:17px;color:#d3dff2;max-width:33em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 22px;border-radius:4px;font:800 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s}
+.btn small{font-weight:600;font-size:13px;opacity:.85;letter-spacing:.04em;text-transform:uppercase}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 24px -12px rgba(207,35,40,.9)}
+.btn-red:hover{background:var(--red-2)}
+.btn-line{border:2px solid rgba(255,255,255,.45);color:#fff}
+.btn-line:hover{border-color:#fff}
+.creds{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.16);padding-top:22px;max-width:560px}
+.creds div{flex:1;display:flex;gap:13px;align-items:center}
+.creds div+div{border-left:1px solid rgba(255,255,255,.16);padding-left:22px;margin-left:22px}
+.creds i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(242,181,28,.55);flex:none}
+.creds i svg{width:21px;height:21px;fill:var(--gold-l)}
+.creds small{display:block;font:700 11.5px/1.3 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:#9fb6da}
+.creds strong{display:block;font:700 17px/1.3 var(--serif);color:#fff}
+
+.stage{position:relative;padding-bottom:150px}
+.van{position:relative;background:#fff;padding:9px;border-radius:4px;box-shadow:0 26px 50px -26px rgba(0,0,0,.85);width:456px;margin-left:auto}
+.van img{border-radius:2px;width:100%;aspect-ratio:456/300;object-fit:cover;object-position:center 62%}
+.seal{position:absolute;top:-30px;right:-26px;width:112px;transform:rotate(9deg);filter:drop-shadow(0 10px 12px rgba(0,0,0,.35));z-index:3}
+.stage .ticket-sh{position:absolute;left:0;bottom:0;width:340px;z-index:2}
+.guar{padding:24px 24px 20px;color:var(--ink)}
+.guar .top{font:700 19px/1.3 var(--serif);color:var(--navy);padding-bottom:14px}
+.guar .top small{display:block;font:800 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:9px}
+.guar ul{list-style:none;padding-top:8px}
+.guar li{display:flex;gap:11px;align-items:center;padding:7px 0;font:700 15.5px/1.3 var(--sans);color:var(--navy-2)}
+.box{width:18px;height:18px;border:2px solid var(--royal);border-radius:3px;display:grid;place-items:center;flex:none}
+.box svg{width:13px;height:13px;fill:var(--royal)}
+
+/* live person band */
+.live{background:var(--ice);border-bottom:1px solid #c4d7ec}
+.live .wrap{padding-top:28px;padding-bottom:28px;display:flex;align-items:center;justify-content:center;gap:16px 28px;flex-wrap:wrap;text-align:center}
+.live b{font:700 13px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.live p{font:400 19px/1.5 var(--serif);color:var(--navy)}
+
+/* customer first */
+.sec{padding:88px 0}
+.first .wrap{display:grid;grid-template-columns:420px 1fr;gap:80px;align-items:start}
+.first .wrap>div{max-width:40em}
+h2.h{font:700 clamp(27px,3vw,36px)/1.2 var(--serif);color:var(--navy);margin-bottom:22px}
+h2.goalh{font:italic 400 clamp(25px,2.7vw,33px)/1.38 var(--serif);color:var(--navy);position:sticky;top:28px}
+h2.goalh::before{content:"";display:block;width:56px;height:4px;background:var(--gold);margin-bottom:22px}
+.first p{margin-bottom:18px;color:#2b3650}
+.first p .ps{font:700 15px/1 var(--sans);color:var(--red);letter-spacing:.08em;margin-right:6px}
+.sign{font:italic 400 18px/1.4 var(--serif);color:var(--teal)}
+/* look forward: a work-order sheet */
+.forward{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.forward .wrap{max-width:1040px}
+.sheet{padding:44px 52px 34px}
+.sheet h2.h{margin-bottom:24px;text-align:center}
+.sheet ol{list-style:none;counter-reset:n}
+.sheet li{counter-increment:n;display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:baseline;padding:20px 0;border-top:2px dashed #d6dde9;font-size:17.5px;line-height:1.6;color:#2b3650}
+.sheet li::before{content:counter(n,decimal-leading-zero);font:italic 700 28px/1 var(--serif);color:var(--royal)}
+.sheet li strong{color:var(--navy)}
+
+/* emergency */
+.emergency{background:var(--red);color:#fff;padding:70px 0}
+.emergency .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.emergency .label{display:inline-block;background:#fff;color:var(--red);font:800 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:9px 12px;border-radius:3px;margin-bottom:20px}
+.emergency p.big{font:400 24px/1.5 var(--serif)}
+.emergency .shut{background:var(--red-2);border-radius:var(--r);padding:24px 26px 22px;font:700 18px/1.45 var(--sans);border-left:5px solid #fff}
+.emergency .btn{background:#fff;color:var(--red);margin-top:18px;font-size:19px;padding:19px 24px}
+.emergency .btn:hover{background:var(--ice-2)}
+
+/* pricing: the estimate slip */
+.pricing{background:#fff}
+.pricing .wrap{max-width:980px;text-align:center}
+.pricing .stories{font:400 21px/1.55 var(--serif);color:#2b3650;max-width:36em;margin:0 auto}
+.pricing .notso{font:700 clamp(28px,3.2vw,38px)/1.2 var(--serif);color:var(--red);margin:22px 0 34px}
+.slipwrap{max-width:720px;margin:0 auto 36px}
+.slip{background:var(--slip);border:0;padding:34px 40px 36px;text-align:left;position:relative}
+.slip .upf{font:italic 400 22px/1.45 var(--serif);color:var(--navy);padding-bottom:22px;max-width:23em}
+.slip .startline{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;flex-wrap:wrap}
+.slip .startline .lbl{font:600 16px/1.45 var(--sans);color:var(--muted);max-width:15em}
+.slip .stamp{display:inline-block;transform:rotate(-6deg);border:3px solid var(--red);border-radius:6px;padding:10px 18px 8px;font:italic 700 clamp(24px,2.7vw,31px)/1.1 var(--serif);color:var(--red);box-shadow:inset 0 0 0 3px var(--slip),inset 0 0 0 4.5px var(--red);opacity:.93;white-space:nowrap}
+.pricing .enjoy{color:#2b3650;max-width:44em;margin:0 auto}
+.pricing .enjoy strong{color:var(--navy)}
+
+/* contact */
+.contact{background:var(--navy);color:#dfe8f6;padding:84px 0}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact h2.h{color:#fff}
+.lines{display:grid;gap:12px}
+.lines a,.lines div{display:flex;justify-content:space-between;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:17px 20px;text-decoration:none;color:#fff}
+.lines a:hover{background:rgba(255,255,255,.11)}
+.lines small{font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#9fb6da}
+.lines strong{font:700 23px/1.1 var(--serif)}
+.lines .mail strong{font:600 17px/1.3 var(--sans);word-break:break-all;text-align:right}
+.logo-card{background:#fff;border-radius:var(--r);padding:38px 34px 32px;color:var(--ink);align-self:center;box-shadow:0 30px 50px -30px rgba(0,0,0,.8)}
+.logo-card img{width:100%;max-width:328px}
+.logo-card p{margin-top:14px;font:600 15px/1.5 var(--sans);color:var(--muted)}
+.logo-card .pay{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font:500 15px/1.5 var(--sans);color:var(--ink);display:flex;align-items:center;gap:12px}
+.logo-card .pay svg{width:26px;height:26px;fill:var(--royal);flex:none}
+
+footer{background:#081534;color:#9fb0cc;font:500 14px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:22px;padding-bottom:24px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer a{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr) 440px;gap:40px}
+  .van{width:400px}
+  .stage .ticket-sh{width:310px}
+}
+@media (max-width:1100px){
+  nav.bar li a{padding:15px 11px;font-size:14.5px}
+  .head-phones{gap:18px}
+}
+@media (max-width:980px){
+  nav.bar{border-top:0;height:0}
+  nav.bar ul{display:none;position:absolute;left:0;right:0;top:100%;z-index:30;flex-direction:column;background:var(--navy);padding:6px 28px 16px;box-shadow:0 18px 28px -18px rgba(0,0,0,.6)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a,nav.bar li:first-child a{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:16px}
+  nav.bar li a.current{box-shadow:none;color:var(--gold)}
+  .burger{display:block}
+  .head-phones{margin-left:auto}
+  .hero .wrap,.first .wrap,.emergency .wrap,.contact .wrap{grid-template-columns:1fr;gap:44px}
+  .stage{max-width:560px;padding-bottom:120px}
+  .van{margin-left:0;width:100%;max-width:456px}
+  h2.goalh{position:static}
+}
+@media (max-width:760px){
+  .head-phones{display:none}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  header.site .wrap{min-height:72px;padding-top:8px;padding-bottom:8px}
+  .wm b{font-size:26px}
+  .wm span{font-size:10.5px;letter-spacing:.24em;margin-top:7px}
+  nav.bar ul{padding:6px 18px 16px}
+  .hero{padding:0 0 40px}
+  .hero .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0}
+  .hero .copy{display:contents}
+  .stage{display:contents}
+  .van{order:-2;width:100%;max-width:none;padding:0;border-radius:0;box-shadow:none}
+  .van img{border-radius:0;aspect-ratio:390/214;object-position:center 64%}
+  .seal{position:absolute;top:12px;left:12px;right:auto;width:74px;transform:rotate(-7deg)}
+  .eyebrow,.hero h1,.hero .free,.hero .lead,.ctas,.creds,.stage .ticket-sh{margin-left:18px;margin-right:18px}
+  .eyebrow{font-size:11.5px;letter-spacing:.09em;margin-top:22px;margin-bottom:14px;align-self:flex-start}
+  .hero h1{font-size:30px;margin-bottom:10px}
+  .hero .free{font-size:18px;margin-bottom:0}
+  .ctas{flex-direction:column;margin-top:16px;margin-bottom:20px;gap:10px}
+  .creds{order:1;padding-top:16px;flex-direction:column;gap:12px}
+  .creds div+div{padding-left:0;margin-left:0;border-left:0}
+  .creds i{width:36px;height:36px}
+  .creds i svg{width:18px;height:18px}
+  .creds strong{font-size:15px}
+  .creds small{font-size:10.5px}
+  .hero .lead{order:2;font-size:16px;margin-top:22px}
+  .stage .ticket-sh{order:3;position:relative;width:auto;margin-top:28px}
+  .live p{font-size:17.5px}
+  .sec,.contact{padding:58px 0}
+  .first .wrap{gap:36px}
+  .sheet{padding:30px 22px 20px}
+  .sheet li{grid-template-columns:44px 1fr;gap:10px;font-size:16.5px;padding:16px 0}
+  .sheet li::before{font-size:22px}
+  .emergency{padding:52px 0}
+  .emergency p.big{font-size:19.5px}
+  .emergency .btn{width:100%;font-size:17px}
+  .pricing .stories{font-size:18.5px}
+  .slip{padding:26px 22px 28px}
+  .slip .upf{font-size:19px}
+  .lines strong{font-size:19px}
+  .lines .mail{display:block}
+  .lines .mail small{display:block;margin-bottom:8px}
+  .lines .mail strong{text-align:left;font-size:16px;word-break:normal;overflow-wrap:anywhere}
+  .logo-card{padding:24px 20px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--navy)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="masthead">
+<header class="site"><div class="wrap">
+  <a class="wm" href="#top" aria-label="Tim Daniels Plumbing &amp; Heating, home"><b>Tim Daniels</b><span>Plumbing &amp; Heating</span></a>
+  <div class="head-phones">
+    <a href="tel:5165941509"><small>Office</small><strong>516-594-1509</strong></a>
+    <a class="mob" href="tel:5165431768"><small>Mobile</small><strong>516-543-1768</strong></a>
+  </div>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Products</a></li>
+    <li><a href="#" onclick="return false">News and Events</a></li>
+    <li><a href="#" onclick="return false">Testimonials</a></li>
+    <li><a href="#" onclick="return false">Driving Directions</a></li>
+  </ul>
+</div></nav>
+</div>
+
+<section class="hero"><div class="wrap">
+  <div class="copy">
+    <span class="eyebrow">Serving Rockville Centre and vicinity</span>
+    <h1>A Rockville Centre plumber <em>for all your plumbing needs!</em></h1>
+    <p class="free">Call us today for a free estimate</p>
+    <p class="lead">We are a true 24 hours a day 7 days a week emergency plumbing, heating &amp; A/C company and we take care of all your plumbing needs!</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:5165941509"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 516-594-1509 <small>Office</small></a>
+      <a class="btn btn-line" href="tel:5165431768">516-543-1768 <small>Mobile</small></a>
+    </div>
+    <div class="creds">
+      <div><i><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.8-4.8 1.4 1.4z"/></svg></i><span><small>For normal problems</small><strong>“Bonded and Insured”</strong></span></div>
+      <div><i><svg viewBox="0 0 24 24"><path d="M3 15.5c1.2 0 1.8-.6 2.6-1.2.8-.6 1.7-1.3 3.4-1.3s2.6.7 3.4 1.3c.8.6 1.4 1.2 2.6 1.2s1.8-.6 2.6-1.2c.8-.6 1.7-1.3 3.4-1.3v2c-1 0-1.6.5-2.4 1.1-.9.7-1.9 1.4-3.6 1.4s-2.7-.7-3.6-1.4C10.6 15.5 10 15 9 15s-1.6.5-2.4 1.1C5.7 16.8 4.7 17.5 3 17.5zm0 4c1.2 0 1.8-.6 2.6-1.2.8-.6 1.7-1.3 3.4-1.3s2.6.7 3.4 1.3c.8.6 1.4 1.2 2.6 1.2s1.8-.6 2.6-1.2c.8-.6 1.7-1.3 3.4-1.3v2c-1 0-1.6.5-2.4 1.1-.9.7-1.9 1.4-3.6 1.4s-2.7-.7-3.6-1.4C10.6 19.5 10 19 9 19s-1.6.5-2.4 1.1C5.7 20.8 4.7 21.5 3 21.5zM12 2c2.8 3.2 4.2 5.6 4.2 7.4a4.2 4.2 0 0 1-8.4 0C7.8 7.6 9.2 5.2 12 2z"/></svg></i><span><small>For serious problems</small><strong>“Scuba-Certified”</strong></span></div>
+    </div>
+  </div>
+  <div class="stage">
+    <figure class="van"><img src="img/van.jpg" alt="The Tim Daniels Plumbing &amp; Heating van" width="456" height="342"></figure>
+    <img class="seal" src="img/money-back.jpg" alt="Satisfaction guaranteed or your money back" width="159" height="175">
+    <div class="ticket-sh"><div class="ticket guar">
+      <p class="top"><small>No 800/900 numbers</small>Live person 24/7</p>
+      <hr class="tear">
+      <ul>
+        <li><span class="box"><svg viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6 11-11-1.4-1.4z"/></svg></span>100% Guaranteed - Same Day Service</li>
+        <li><span class="box"><svg viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6 11-11-1.4-1.4z"/></svg></span>Never Any Overtime Charges</li>
+        <li><span class="box"><svg viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6 11-11-1.4-1.4z"/></svg></span>Referral Rewards Program</li>
+        <li><span class="box"><svg viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6 11-11-1.4-1.4z"/></svg></span>Green Home Certified</li>
+      </ul>
+    </div></div>
+  </div>
+</div></section>
+
+<section class="live"><div class="wrap">
+  <b>Our licensed plumbers are available around the clock</b>
+  <p>If you need a plumber call us and you will get a live person on the other end of the line.</p>
+</div></section>
+
+<section class="sec first"><div class="wrap">
+  <h2 class="goalh">Our goal is to make you so happy with our service that you’ll tell all your friends about us!</h2>
+  <div>
+    <p>Tim Daniels Plumbing &amp; Heating specializes in providing plumbing repairs for residential and commercial properties just like yours… honestly, quickly, with no hassles. When you work with us you will discover we specialize in streamlining the entire job process! Contact us now to schedule a convenient time to meet about your plumbing issues.</p>
+    <p>Tim Daniels Plumbing and Heating is a “Customer First” plumbing, heating and A/C service and repair company. You will be happy in the end and we look forward to having you join our referral program that will save you and your friends money.</p>
+    <p><span class="ps">PS:</span>If you should have some special projects, we have special custom kitchen and bath remodel services available to you our customers. Should you require extra detail or custom plumbing fixture installations; pull chain (tank overhead) toilets, claw-foot tubs, special faucet and finishes, also any other plumbing items that the other plumbers and plumbing companies usually run from, or talk their clients out of.</p>
+    <p class="sign">Tim Daniels Plumbing, Heating and A/C</p>
+  </div>
+</div></section>
+
+<section class="sec forward"><div class="wrap">
+  <div class="ticket-sh"><div class="ticket sheet">
+    <h2 class="h">By calling Tim Daniels Plumbing you can look forward to:</h2>
+    <ol>
+      <li><span>Being contacted quickly by reputable professional plumbers currently servicing your area to review your needs and provide you with a <strong>FREE estimate</strong>.</span></li>
+      <li><span>Our courteous, professional plumbers are experienced at servicing old and the latest plumbing solutions and always taking pride in their work.</span></li>
+      <li><span>Convenient appointments arranged to fit your busy schedule, including weekend appointments 24/7.</span></li>
+      <li><span>Extra attention will be paid to deep troubled areas. <strong>SCUBA CERTIFIED!</strong></span></li>
+      <li><span>No hidden charges. You will know right at the start.</span></li>
+    </ol>
+  </div></div>
+</div></section>
+
+<section class="emergency"><div class="wrap">
+  <div>
+    <span class="label">Emergency Service</span>
+    <p class="big">If you have an emergency and in need of a friendly neighborhood plumber, call us! We’ll be there within 60 minutes 24 hours a day 365 days a year. We have plumbers on standby.</p>
+  </div>
+  <div>
+    <div class="shut">If you have a leak that could damage your property, turn off your main water supply immediately.</div>
+    <a class="btn" href="tel:5165431768"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Emergency # Tim-516-543-1768</a>
+  </div>
+</div></section>
+
+<section class="sec pricing"><div class="wrap">
+  <p class="stories">We’ve all heard the stories, about how other plumbers turn a simple plumbing problem into a virtual ATM machine.</p>
+  <p class="notso">Not so with Tim Daniels!</p>
+  <div class="slipwrap ticket-sh"><div class="ticket slip">
+    <p class="upf">Up-front Pricing. Know the price of all your options, before the work is started!</p>
+    <hr class="tear">
+    <div class="startline"><span class="lbl">We won’t even start the work until you give us the</span><span class="stamp">“Go Ahead Tim”.</span></div>
+  </div></div>
+  <p class="enjoy">We truly enjoy providing premium home plumbing services for those clients who just don’t have the time, or do not want to risk being uncomfortable in their home. Most plumbers say it, <strong>but we back it with our 100% customer satisfaction guarantee.</strong></p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2 class="h">Call us today</h2>
+    <div class="lines">
+      <a href="tel:5165941509"><small>Office</small><strong>516-594-1509</strong></a>
+      <a href="tel:5165431768"><small>Tim Daniels Cell</small><strong>(516) 543-1768</strong></a>
+      <div><small>Fax</small><strong>516-594-1509</strong></div>
+      <a class="mail" href="mailto:tim@arockvillecentreplumber.com"><small>E-mail us</small><strong>tim@arockvillecentreplumber.com</strong></a>
+    </div>
+  </div>
+  <div class="logo-card">
+    <img src="img/logo.png" alt="Tim Daniels Plumbing &amp; Heating, Rockville Centre NY" width="656" height="88" loading="lazy">
+    <p>Plumber in Rockville Centre, NY</p>
+    <p class="pay"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 14H4v-6h16zm0-10H4V6h16z"/></svg>We gladly accept Visa, MasterCard &amp; Discover.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Products</a>
+    <a href="#" onclick="return false">News &amp; Events</a>
+    <a href="#" onclick="return false">Testimonials</a>
+    <a href="#" onclick="return false">Driving Directions</a>
+    <a href="#" onclick="return false">Employment</a>
+  </nav>
+  <span>Copyright 2026 Tim Daniels Plumbing &amp; Heating. All rights reserved. · <a href="tel:5165941509">516-594-1509</a></span>
+</div></footer>
+
+<a class="callbar" href="tel:5165941509"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 516-594-1509</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
