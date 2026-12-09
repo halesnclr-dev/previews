@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yolo County Arborist | Quality Tree Care | Davis &amp; Woodland</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0b100b; --forest:#131a13; --moss:#1b271b; --green:#284228; --leaf:#3f7d4f; --fern:#6fb07a;
+  --mint:#c3e1c3; --gold:#cbb873; --pollen:#e2c55c;
+  --paper:#f3f1e8; --bark:#22251f; --muted:#4f5548; --line:#d9d6c8;
+  --sans:Arimo, Arial, Helvetica, sans-serif;
+  --serif:"Source Serif 4", Georgia, serif;
+  --r:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif);color:var(--bark);background:var(--paper);font-size:20px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+p,blockquote p{text-wrap:pretty}
+h1,h2,.kit .big{text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.ring{width:22px;height:22px;flex:none}
+.kick{display:flex;align-items:center;gap:10px;font:700 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+
+/* header: their wordmark, redrawn in type */
+header.top{background:var(--night);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 rgba(195,225,195,.12)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:80px;position:relative}
+.mark{display:inline-flex;flex-direction:column;align-items:flex-end;text-decoration:none;color:#fff;line-height:1}
+.mark .n{font:400 30px/1 var(--sans);letter-spacing:-.015em;white-space:nowrap}
+.mark .t{font:700 13px/1 var(--sans);margin-top:4px;margin-right:2px}
+nav.main ul{display:flex;list-style:none;gap:6px}
+nav.main a{display:block;padding:10px 14px;font:400 17px/1 var(--sans);color:#fff;text-decoration:none;border-radius:var(--r)}
+nav.main a:hover{color:var(--gold)}
+nav.main a.current{color:var(--mint);box-shadow:inset 0 -2px 0 var(--mint);border-radius:0}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#dbe4d7;background:radial-gradient(90% 120% at 82% 40%,#1e2d1e 0%,#141c14 46%,var(--night) 100%)}
+.hero:before{content:"";position:absolute;width:1180px;height:1180px;right:-210px;top:50%;margin-top:-590px;background:url(img/rings.svg) center/contain no-repeat;opacity:.075;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 491px;gap:56px;align-items:center;padding-top:62px;padding-bottom:70px}
+.hero .kick{color:var(--mint)}
+.hero h1{margin-top:26px;color:#fff}
+.hero h1 .w{display:block;font:italic 400 27px/1.2 var(--serif);color:var(--mint);margin-bottom:6px}
+.hero h1 .b{display:block;font:600 74px/1 var(--serif);letter-spacing:-.022em}
+.hero .lead{margin-top:26px;max-width:29em;font-size:20px;line-height:1.6;color:#d4ddd0}
+.calls{display:flex;gap:14px;margin-top:22px}
+.calls a{display:flex;align-items:center;gap:14px;text-decoration:none;background:var(--pollen);color:var(--night);border-radius:var(--r);padding:13px 22px 13px 16px;box-shadow:0 10px 24px -14px rgba(226,197,92,.7);transition:background .15s,transform .15s}
+.calls a:hover{background:#ecd47a;transform:translateY(-1px)}
+.calls .ic{width:38px;height:38px;border-radius:50%;background:var(--night);color:var(--pollen);display:flex;align-items:center;justify-content:center}
+.calls small{display:block;font:700 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-bottom:5px}
+.calls b{display:block;font:700 23px/1 var(--sans);letter-spacing:.01em}
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:22px;font:400 15.5px/1.35 var(--sans);color:#aebba9}
+.trust .stars{color:var(--pollen);letter-spacing:2px;font-size:16px;margin-right:6px}
+.trust strong{color:#fff}
+.hero .free{margin-top:18px;display:inline-flex;align-items:center;gap:10px;font:400 18px/1.35 var(--serif);color:#e6ede2;padding:9px 16px 9px 12px;border:1px solid rgba(226,197,92,.35);border-radius:999px;background:rgba(226,197,92,.07)}
+.hero .free:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pollen);box-shadow:0 0 0 4px rgba(226,197,92,.18)}
+.hero .free strong{color:var(--pollen);font-weight:600}
+
+/* their banner pictures, recomposed as a plate (all at or below native size) */
+.plate{position:relative;display:grid;gap:7px}
+.plate:after{content:"";position:absolute;inset:-14px;border:1px solid rgba(195,225,195,.2);border-radius:10px;pointer-events:none}
+.plate .row{display:flex;gap:7px}
+.plate figure{overflow:hidden;border-radius:4px;background:#000;box-shadow:0 18px 30px -20px rgba(0,0,0,.9)}
+.plate img{width:100%;height:100%;object-fit:cover}
+.plate{--k:1}
+.plate .tree{width:calc(313px*var(--k));height:calc(265px*var(--k))}
+.plate .blade{width:calc(171px*var(--k));height:calc(265px*var(--k))}
+.plate .spot{width:calc(188px*var(--k));height:calc(162px*var(--k))}
+.plate .vein{width:calc(186px*var(--k));height:calc(162px*var(--k))}
+.plate .rtile{width:calc(103px*var(--k));height:calc(162px*var(--k));border-radius:4px;background:linear-gradient(170deg,#2c4a2c,#1d311d);display:flex;align-items:center;justify-content:center;color:var(--pollen);box-shadow:inset 0 0 0 1px rgba(195,225,195,.14)}
+.plate .rtile svg{width:52px;height:52px}
+.strip{display:none}
+
+/* credentials: tags hung on a wire */
+.creds{padding:96px 0 92px}
+.creds .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:center}
+h2{font:600 46px/1.08 var(--serif);color:var(--green);letter-spacing:-.018em}
+.creds .kick{color:var(--leaf);margin-bottom:18px}
+.creds p{margin-top:16px;font-size:21px;color:var(--muted)}
+.wire{position:relative;padding-top:34px}
+.wire:before{content:"";position:absolute;left:-12px;right:-12px;top:6px;height:2px;border-radius:2px;background:linear-gradient(90deg,rgba(90,94,80,0),#7c7f70 8%,#7c7f70 92%,rgba(90,94,80,0))}
+.tags{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tag{position:relative;background:linear-gradient(160deg,#f1f3f1 0%,#cdd1cd 46%,#e7eae7 58%,#bcc1bc 100%);border-radius:10px;padding:38px 14px 22px;text-align:center;color:#33382f;box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(0,0,0,.12),0 14px 22px -14px rgba(0,0,0,.5);transform-origin:50% -28px;transform:rotate(-2deg)}
+.tag:nth-child(2){transform:rotate(1.4deg)}
+.tag:nth-child(3){transform:rotate(-.8deg)}
+.tag:before{content:"";position:absolute;top:12px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--paper);box-shadow:inset 0 2px 2px rgba(0,0,0,.35)}
+.tag:after{content:"";position:absolute;left:50%;top:-29px;height:47px;width:14px;margin-left:-7px;border:2px solid #7c7f70;border-bottom:0;border-radius:7px 7px 0 0}
+.tag small{display:block;font:700 12.5px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#4c5248;min-height:2.6em;display:flex;align-items:center;justify-content:center}
+.tag b{display:block;margin-top:8px;font:700 29px/1 var(--sans);letter-spacing:.04em;color:#2b3029;text-shadow:0 1px 0 rgba(255,255,255,.7)}
+
+/* mission + practice */
+.mission{background:#fff;border-top:1px solid var(--line);padding:104px 0 96px}
+.mission blockquote{display:grid;grid-template-columns:64px 1fr;gap:28px;align-items:start;max-width:1000px}
+.mission blockquote svg{width:64px;height:64px;margin-top:6px}
+.mission blockquote p{font:500 40px/1.28 var(--serif);color:var(--green);letter-spacing:-.012em}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:64px;padding-top:44px;border-top:1px solid var(--line)}
+.cols h3{font:700 13px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--leaf);margin-bottom:14px}
+.cols p{font-size:20px;line-height:1.7;color:var(--bark)}
+
+/* equipment */
+.kit{position:relative;overflow:hidden;background:var(--forest);color:#d4ddd0;padding:96px 0}
+.kit:before{content:"";position:absolute;width:900px;height:900px;left:-420px;top:50%;margin-top:-450px;background:url(img/rings.svg) center/contain no-repeat;opacity:.08}
+.kit .wrap{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.kit .big{font:600 120px/.9 var(--serif);color:#fff;letter-spacing:-.03em}
+.kit .big span{display:block;margin-top:16px;font:700 15px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mint)}
+.kit p.tx{font-size:22px;line-height:1.65}
+
+/* contact */
+.contact{padding:100px 0}
+.contact .head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.contact .head p{font-size:21px;color:var(--muted);max-width:24em}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--green);border-radius:var(--r);padding:24px 24px 26px}
+.card .k{display:block;font:700 12.5px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.card a{font:700 24px/1.25 var(--sans);color:var(--bark);text-decoration:none;border-bottom:2px solid var(--fern);overflow-wrap:anywhere}
+.card a.em{font-size:19px}
+.card a:hover{color:var(--leaf)}
+.card .addr{display:block;font:400 20px/1.45 var(--serif)}
+
+/* links */
+.links{background:var(--moss);color:#d4ddd0;padding:84px 0 88px}
+.links h2{color:#fff;margin-bottom:30px}
+.orgs{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.orgs a{display:block;height:100%;text-decoration:none;border:1px solid rgba(195,225,195,.24);border-radius:var(--r);padding:20px 18px 18px;transition:border-color .15s,background .15s}
+.orgs a:hover{border-color:var(--mint);background:rgba(195,225,195,.06)}
+.orgs b{display:block;font:700 26px/1 var(--sans);color:#fff;letter-spacing:.02em}
+.orgs span{display:block;margin-top:10px;font:400 15px/1.35 var(--sans);color:var(--mint)}
+
+footer{background:var(--night);color:#8f9b8c;font:400 14px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:26px;padding-bottom:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+footer a{color:#fff;text-decoration:none}
+footer a:hover{color:var(--gold)}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:1fr auto;gap:48px}
+  .plate{--k:.76}
+  .hero h1 .b{font-size:64px}
+  .orgs{grid-template-columns:repeat(3,1fr)}
+  .cards{grid-template-columns:1fr 1fr}
+  .creds .wrap{grid-template-columns:1fr;gap:48px}
+  .wire{max-width:760px}
+}
+@media (max-width:1000px){
+  .hero .wrap{grid-template-columns:1fr;gap:56px}
+  .plate{--k:1;justify-self:center}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--night);border-top:1px solid #1e2a1e;box-shadow:0 16px 24px -16px rgba(0,0,0,.7)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:4px 40px 14px}
+  nav.main a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);border-radius:0}
+  nav.main a.current{box-shadow:none}
+  .burger{display:block}
+}
+@media (max-width:900px){
+  .wrap{padding:0 28px}
+  nav.main ul{padding:4px 28px 14px}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--night);border-top:1px solid #1e2a1e;box-shadow:0 16px 24px -16px rgba(0,0,0,.7)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:4px 28px 14px}
+  nav.main a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);border-radius:0}
+  nav.main a.current{box-shadow:none}
+  .burger{display:block}
+  .hero .wrap{grid-template-columns:1fr;gap:56px}
+  .plate{--k:1;justify-self:center}
+  .hero h1 .b{font-size:62px}
+  .cols{grid-template-columns:1fr;gap:40px}
+  .kit .wrap{grid-template-columns:1fr;gap:36px}
+  .mission blockquote p{font-size:34px}
+}
+@media (max-width:600px){
+  body{font-size:18.5px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:66px}
+  .mark .n{font-size:21.5px}
+  .mark .t{font-size:10.5px;margin-top:3px}
+  nav.main ul{padding:4px 20px 14px}
+  .strip{display:flex;gap:3px;height:104px;background:#000}
+  .strip figure{flex-grow:var(--w);flex-basis:0;min-width:0;overflow:hidden}
+  .strip img{width:100%;height:100%;object-fit:cover}
+  .plate{display:none}
+  .hero:before{width:760px;height:760px;right:-380px;margin-top:-260px}
+  .hero .wrap{padding-top:24px;padding-bottom:40px;gap:0}
+  .hero .kick{font-size:11.5px}
+  .ring{width:18px;height:18px}
+  .hero h1{margin-top:16px}
+  .hero h1 .w{font-size:20px;margin-bottom:2px}
+  .hero h1 .b{font-size:42px;line-height:1.02}
+  .hero .lead{font-size:17.5px;line-height:1.55;margin-top:14px}
+  .calls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+  .calls a{padding:12px 12px;gap:0}
+  .calls .ic{display:none}
+  .calls small{font-size:10px;margin-bottom:5px}
+  .calls b{font-size:19px}
+  .trust{gap:8px 14px;margin-top:14px;font-size:14px}
+  .hero .free{font-size:15.5px;margin-top:16px;padding:0;border:0;background:none;gap:9px;align-items:baseline}
+  .hero .free:before{flex:none;transform:translateY(-2px);margin-left:4px}
+  .creds{padding:64px 0 60px}
+  h2{font-size:36px}
+  .creds p{font-size:18.5px}
+  .tags{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .tag{padding:32px 6px 16px}
+  .tag small{font-size:9.5px;letter-spacing:.06em}
+  .tag b{font-size:17px;letter-spacing:.02em}
+  .mission{padding:64px 0}
+  .mission blockquote{grid-template-columns:1fr;gap:16px}
+  .mission blockquote svg{width:44px;height:44px}
+  .mission blockquote p{font-size:27px;line-height:1.3}
+  .cols{margin-top:40px;padding-top:32px}
+  .cols p{font-size:18.5px}
+  .kit{padding:64px 0}
+  .kit .big{font-size:84px}
+  .kit p.tx{font-size:19px}
+  .contact{padding:64px 0}
+  .contact .head p{font-size:18.5px}
+  .cards{grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+  .card{padding:16px 16px 18px}
+  .card:nth-child(n+3){grid-column:1/-1}
+  .card .k{font-size:11px;margin-bottom:10px}
+  .card a{font-size:19px}
+  .card a.em{font-size:19px}
+  .links{padding:60px 0 64px}
+  .orgs{grid-template-columns:1fr 1fr;gap:10px}
+  .orgs a{padding:15px 14px}
+  .orgs b{font-size:22px}
+  .orgs span{font-size:14px}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:62px;background:var(--night);border-top:2px solid var(--pollen);box-shadow:0 -6px 18px rgba(0,0,0,.3)}
+  .callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;color:#fff;text-decoration:none;font:700 16.5px/1 var(--sans)}
+  .callbar a+a{border-left:1px solid rgba(195,225,195,.25)}
+  .callbar small{display:block;font:700 10px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin-bottom:4px}
+  .callbar .ph{width:18px;height:18px;color:var(--pollen)}
+}
+@media (max-width:370px){
+  .mark .n{font-size:19.5px}
+  .hero h1 .b{font-size:38px}
+  .calls b{font-size:17px}
+}
+</style>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="ring" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="12" rx="10.5" ry="10"/><ellipse cx="12.3" cy="12.2" rx="7" ry="6.6"/><ellipse cx="12.5" cy="12.3" rx="3.6" ry="3.3"/><circle cx="12.6" cy="12.4" r=".9" fill="currentColor" stroke="none"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="mark" href="#top" aria-label="Yolo County Arborist, home"><span class="n">YOLO COUNTY ARBORIST</span><span class="t">Quality Tree Care</span></a>
+  <nav class="main" id="nav"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Our Services</a></li>
+    <li><a href="#" onclick="return false">Testimonials</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul></nav>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero">
+  <div class="strip" aria-hidden="true">
+    <figure style="--w:209"><img src="img/leaf-spot.jpg" alt="" width="209" height="294"></figure>
+    <figure style="--w:207"><img src="img/leaf-vein.jpg" alt="" width="207" height="294"></figure>
+    <figure style="--w:348"><img src="img/tree.jpg" alt="" width="348" height="294"></figure>
+    <figure style="--w:190"><img src="img/leaf-blade.jpg" alt="" width="190" height="294"></figure>
+  </div>
+  <div class="wrap">
+    <div>
+      <p class="kick"><svg class="ring"><use href="#ring"/></svg>Certified Arborist</p>
+      <h1><span class="w">Welcome to</span><span class="b">Yolo County Arborist</span></h1>
+      <p class="lead">Yolo County Arborist was established by Sean Cookman in 2001 and provides arboricultural services to residential, commercial and municipalities in Yolo County and surrounding communities.</p>
+      <p class="free"><span>We offer <strong>Free Estimates</strong> for all of our clients.</span></p>
+      <div class="calls">
+        <a href="tel:5307533123"><span class="ic"><svg class="ph"><use href="#ph"/></svg></span><span><small>Davis Phone</small><b>530.753.3123</b></span></a>
+        <a href="tel:5306625375"><span class="ic"><svg class="ph"><use href="#ph"/></svg></span><span><small>Woodland Phone</small><b>530.662.5375</b></span></a>
+      </div>
+      <div class="trust">
+        <span><span class="stars">★★★★★</span><strong>4.8</strong> on Angi · 9 reviews</span>
+      </div>
+    </div>
+    <div class="plate">
+      <div class="row">
+        <figure class="tree"><img src="img/tree.jpg" alt="Silhouette of a spreading tree" width="348" height="294"></figure>
+        <figure class="blade"><img src="img/leaf-blade.jpg" alt="Long green leaf blade" width="190" height="294"></figure>
+      </div>
+      <div class="row">
+        <figure class="spot"><img src="img/leaf-spot.jpg" alt="Leaf with fungal leaf spot" width="209" height="294"></figure>
+        <figure class="vein"><img src="img/leaf-vein.jpg" alt="Green leaf, veins backlit" width="207" height="294"></figure>
+        <div class="rtile" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ring"/></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="creds"><div class="wrap">
+  <div>
+    <h2>Certified Arborist</h2>
+    <p>We carry general liability and workmen's comp</p>
+  </div>
+  <div class="wire">
+    <div class="tags">
+      <div class="tag"><small>Sean Cookman</small><b>WE-5895</b></div>
+      <div class="tag"><small>Cathy Little</small><b>WE-6419</b></div>
+      <div class="tag"><small>State Contractor License</small><b>799573</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="mission"><div class="wrap">
+  <blockquote>
+    <svg viewBox="0 0 24 24" style="color:var(--leaf)"><use href="#ring"/></svg>
+    <p>Our mission is to provide the highest quality tree services using the best techniques by Certified Arborists and tree workers.</p>
+  </blockquote>
+  <div class="cols">
+    <div>
+      <h3>ISA · ANSI · Cal-OSHA</h3>
+      <p>All pruning is done using guidelines set forth by the International Society of Arboriculture (ISA) and American National Standards Institute (ANSI). We keep up to date with the latest techniques and information, and adhere to the safety standards set by our industry (ISA and ANSI), as well as Cal-OSHA.</p>
+    </div>
+    <div>
+      <h3>Local expertise and objective honest advice</h3>
+      <p>We are committed to full customer satisfaction with all aspects of our services. Yolo County Arborist strives to provide local expertise and objective honest advice in regards to your trees and landscapes. We are dedicated to being good environmental stewards and when possible we eliminate, reduce, or reuse our waste.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="kit"><div class="wrap">
+  <p class="big">60 foot<span>aerial lift</span></p>
+  <p class="tx">Yolo County Arborist has the equipment to get your job done safely and efficiently. All equipment is California Air Resource Board Compliant, including a 60 foot aerial lift, wood chipper, chipper dump trucks and trailers, and stump grinders.</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="head">
+    <h2>Contact Us</h2>
+    <p>If you have any question please feel free to contact us.</p>
+  </div>
+  <div class="cards">
+    <div class="card"><span class="k">Davis Phone</span><a href="tel:5307533123">530.753.3123</a></div>
+    <div class="card"><span class="k">Woodland Phone</span><a href="tel:5306625375">530.662.5375</a></div>
+    <div class="card"><span class="k">Email</span><a class="em" href="mailto:ycarborist@gmail.com">ycarborist@gmail.com</a></div>
+    <div class="card"><span class="k">Mailing Address</span><span class="addr">P.O. Box 4098<br>Davis, CA 95617</span></div>
+  </div>
+</div></section>
+
+<section class="links"><div class="wrap">
+  <h2>Links</h2>
+  <ul class="orgs">
+    <li><a href="http://www.bbb.org/northeast-california/business-reviews/tree-service/yolo-county-arborist-in-woodland-ca-33018213" target="_blank" rel="noopener"><b>BBB</b><span>Better Business Bureau</span></a></li>
+    <li><a href="http://www.cslb.ca.gov/" target="_blank" rel="noopener"><b>CSLB</b><span>California State License Board</span></a></li>
+    <li><a href="http://www.isa-arbor.com/" target="_blank" rel="noopener"><b>ISA</b><span>International Society of Arboriculture</span></a></li>
+    <li><a href="http://www.cal-arb-association.com/" target="_blank" rel="noopener"><b>CAA</b><span>California Arborist Association</span></a></li>
+    <li><a href="http://www.treecareindustry.org/index.aspx" target="_blank" rel="noopener"><b>TCIA</b><span>Tree Care Industry Association</span></a></li>
+    <li><a href="http://www.treesaregood.com" target="_blank" rel="noopener"><b>ISA</b><span>TreesAreGood.com</span></a></li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Our Services</a>
+    <a href="#" onclick="return false">Testimonials</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <span>Copyright 2026 Yolo County Arborist. All Rights Reserved</span>
+</div></footer>
+
+<div class="callbar">
+  <a href="tel:5307533123"><svg class="ph"><use href="#ph"/></svg><span><small>Davis</small>530.753.3123</span></a>
+  <a href="tel:5306625375"><svg class="ph"><use href="#ph"/></svg><span><small>Woodland</small>530.662.5375</span></a>
+</div>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
