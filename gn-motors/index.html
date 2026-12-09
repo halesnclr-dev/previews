@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>G&amp;N Motors | Mercedes Service &amp; Repair Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0a0b0d; --graphite:#141619; --carbon:#1c1f23; --steel:#2a2e34; --rule:#33383f;
+  --silver:#b9c0c9; --silver-2:#d9dde2; --silver-3:#eceef1; --paper:#f6f7f8; --ink:#121418; --mute:#5a616b; --line:#dcdfe3;
+  --yellow:#ffd60a; --red:#d3191f;
+  --sans:"Archivo", "Helvetica Neue", Arial, sans-serif;
+  --serif:"Source Serif 4", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif);color:var(--ink);background:#fff;font-size:18px;line-height:1.68;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.x{font-stretch:118%}
+
+/* strip + header */
+.strip{background:var(--black);color:var(--silver);font:600 12px/1 var(--sans);letter-spacing:.2em;font-stretch:112%}
+.strip .wrap{display:flex;justify-content:center;align-items:center;gap:12px;min-height:34px}
+.strip i{width:6px;height:6px;border-radius:50%;background:var(--yellow);flex:none}
+header.top{background:var(--graphite);color:#fff;position:relative;z-index:30;border-bottom:1px solid var(--rule)}
+header.top>.wrap{display:flex;align-items:center;gap:28px;min-height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:16px;flex:none}
+.brand .gn{font:800 34px/1 var(--sans);font-stretch:115%;letter-spacing:-.01em;color:#fff}
+.brand .gn .amp{font:italic 600 1.08em/1 var(--serif);color:var(--silver);margin:0 .03em}
+.brand .sub{font:600 10.5px/1.35 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--silver);border-left:1px solid var(--rule);padding-left:16px;max-width:190px}
+.head-tel{margin-left:auto;display:inline-flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.head-tel .lbl{font:600 10.5px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--silver);text-align:right}
+.head-tel .num{font:800 25px/1 var(--sans);font-stretch:108%;letter-spacing:.01em}
+.head-tel .ico{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;color:var(--yellow)}
+nav.main{background:var(--carbon);border-bottom:1px solid var(--rule)}
+nav.main ul{display:flex;justify-content:space-between;list-style:none}
+nav.main a{display:block;padding:15px 2px 14px;font:500 14.5px/1.1 var(--sans);letter-spacing:.02em;color:#cfd4da;text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent}
+nav.main a:hover{color:#fff}
+nav.main a.current{color:#fff;font-weight:700;border-bottom-color:var(--yellow)}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--rule);border-radius:4px;width:46px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:radial-gradient(1100px 420px at 30% -10%,#2a2f36 0%,rgba(42,47,54,0) 70%),linear-gradient(180deg,#16181c 0%,#0e0f12 100%);color:#fff;padding-top:36px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 120px);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;align-items:end}
+.plate{display:inline-flex;align-items:stretch;border:1px solid #4a5058;border-radius:3px;margin-bottom:16px;background:linear-gradient(180deg,#24282e,#181a1e)}
+.plate>span{padding:7px 14px;font:700 10.5px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--silver-2)}
+.plate>span+span{border-left:1px solid #4a5058}
+.plate .d{padding:0;border:0}
+.plate br.m{display:none}
+.hero h1{font:800 clamp(38px,4.6vw,60px)/1.0 var(--sans);font-stretch:112%;letter-spacing:-.022em;margin-bottom:16px;background:linear-gradient(180deg,#ffffff 30%,#c9ced6 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .cert{font:italic 400 clamp(20px,2vw,24px)/1.3 var(--serif);color:var(--silver-2);margin-bottom:16px}
+.guar{display:flex;align-items:center;gap:18px}
+.guar .seal-s{width:88px;flex:none;filter:drop-shadow(0 8px 16px rgba(0,0,0,.45))}
+.guar p{font:500 17px/1.3 var(--sans);color:var(--silver-2)}
+.guar strong{display:block;font:800 clamp(22px,2.3vw,29px)/1.1 var(--sans);font-stretch:110%;color:#fff;letter-spacing:-.01em;margin-top:3px}
+.guar strong em{font-style:normal;color:var(--yellow)}
+.free{display:block;text-decoration:none;background:var(--yellow);color:#0d0d0d;border-radius:4px;padding:20px 24px 22px;box-shadow:0 22px 40px -18px rgba(0,0,0,.7);position:relative}
+.free::after{content:"";position:absolute;inset:6px;border:1.5px solid rgba(0,0,0,.85);border-radius:2px;pointer-events:none}
+.free .t{display:block;font:600 21px/1.1 var(--sans);text-align:center}
+.free .t b{font-weight:900;font-size:1.75em;font-stretch:112%;letter-spacing:-.01em;vertical-align:-.08em;margin:0 2px}
+.free .num{white-space:nowrap;display:flex;justify-content:center;align-items:center;gap:10px;margin-top:8px;padding-top:10px;border-top:1.5px solid rgba(0,0,0,.85);font:900 25px/1.05 var(--sans);font-stretch:100%}
+.free .num .ph{width:22px;height:22px}
+.free:hover{background:#ffe03d}
+.hero-side .where{display:flex;gap:10px;align-items:flex-start;margin-top:20px;font:500 15px/1.4 var(--sans);color:var(--silver-2)}
+.hero-side .where svg{width:16px;height:16px;fill:var(--yellow);flex:none;margin-top:2px}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin-top:10px;font:500 15px/1.35 var(--sans);color:var(--silver)}
+.rating .lbl{color:var(--silver-2);font-weight:600}
+.rating .stars{color:var(--yellow);letter-spacing:2px;font-size:16px}
+.rating strong{color:#fff}
+.floor{position:relative;margin-top:26px;background:linear-gradient(90deg,#d9d9d6 0%,#cfcfcd 50%,#b0b1b2 100%);border-top:1px solid #55595f}
+.floor::before{content:"";position:absolute;left:0;right:0;top:0;height:26px;background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,0));z-index:1;pointer-events:none}
+.floor::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--yellow)}
+.cars{max-width:950px;margin:0 auto;position:relative}
+.cars img{width:950px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 70px,#000 calc(100% - 70px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 70px,#000 calc(100% - 70px),transparent 100%)}
+
+/* letter + rail */
+.body{padding:84px 0 88px;background:#fff}
+.body>.wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:auto 1fr;grid-template-areas:"letter rail1" "letter rail2";gap:0 72px}
+.letter{grid-area:letter;max-width:720px}
+.rail1{grid-area:rail1}
+.rail2{grid-area:rail2;align-self:stretch}
+.stick{position:sticky;top:24px}
+.kicker{display:flex;align-items:center;gap:12px;font:700 11.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
+.kicker::before{content:"";width:34px;height:2px;background:var(--yellow)}
+.letter h2{font:800 clamp(30px,3.3vw,44px)/1.06 var(--sans);font-stretch:110%;letter-spacing:-.02em;color:var(--ink);margin-bottom:16px}
+.letter .h2sub{font:400 22px/1.45 var(--serif);color:var(--mute);margin-bottom:38px;padding-bottom:34px;border-bottom:1px solid var(--line)}
+.letter p{margin-bottom:20px}
+.letter .salute{font-style:italic;font-size:19px}
+blockquote{position:relative;margin:32px 0 34px;padding:22px 26px 22px 28px;background:var(--paper);border-radius:0 6px 6px 0;font:italic 400 17px/1.62 var(--serif);color:#2b2f35;box-shadow:inset 3px 0 0 var(--ink)}
+blockquote cite{display:flex;align-items:center;gap:8px;margin-top:12px;font:normal 700 13px/1.3 var(--sans);color:var(--ink);letter-spacing:.08em;text-transform:uppercase}
+blockquote cite::before{content:"";width:18px;height:1.5px;background:var(--mute)}
+blockquote cite span{color:var(--mute);font-weight:500;letter-spacing:.04em;text-transform:none}
+blockquote.lead-q{font-size:21px;line-height:1.5;background:none;padding:6px 0 6px 30px;box-shadow:inset 3px 0 0 var(--yellow);color:var(--ink)}
+.reasons{background:var(--graphite);color:#e7eaee;border-radius:8px;padding:38px 40px 34px;margin:44px 0 40px;position:relative;overflow:hidden}
+.reasons::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--yellow) 0 64px,#454b53 64px)}
+.reasons h3{font:800 24px/1.22 var(--sans);font-stretch:108%;color:#fff;margin-bottom:24px;max-width:26em;letter-spacing:-.005em}
+.reasons ul{list-style:none;display:grid;gap:0}
+.reasons li{position:relative;padding:14px 0 14px 44px;border-top:1px solid var(--rule);font:400 17.5px/1.5 var(--serif)}
+.reasons li::before{content:"";position:absolute;left:0;top:16px;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--yellow)}
+.reasons li::after{content:"";position:absolute;left:10px;top:21px;width:6px;height:11px;border:solid var(--yellow);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.reasons strong{color:var(--yellow);font-weight:600}
+.letter .call-in{font-weight:600}
+.letter .call-in a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--yellow)}
+
+/* rail */
+.card{border-radius:8px;margin-bottom:22px;overflow:hidden}
+.visit{background:var(--graphite);color:#fff}
+.visit .in{padding:28px 28px 24px}
+.visit h3{font:700 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--silver);margin-bottom:12px}
+.visit address{font:500 17px/1.45 var(--sans);font-style:normal}
+.visit .maplink{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font:700 14px/1.3 var(--sans);color:var(--yellow);text-decoration:none}
+.visit .maplink:hover{text-decoration:underline}
+.visit .tel{display:block;margin:20px 0 2px;font:800 28px/1.1 var(--sans);font-stretch:106%;color:#fff;text-decoration:none}
+.visit .web{font:500 14.5px var(--sans);color:var(--silver);text-decoration:none}
+.visit .blk{margin-top:22px;padding-top:20px;border-top:1px solid var(--rule)}
+.hrs{list-style:none;font:500 15.5px/1.75 var(--sans)}
+.hrs li{display:flex;justify-content:space-between;gap:12px}
+.hrs li span:first-child{color:var(--silver)}
+.hrs li.closed span:last-child{color:#8a919b}
+.tow-lbl{font:700 15px/1.35 var(--sans);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font:500 13px/1 var(--sans);padding:7px 10px;border-radius:3px;background:var(--steel);color:#e7eaee}
+.chips span.more{background:none;border:1px dashed #4a5058;color:var(--silver)}
+.quick{display:flex;flex-direction:column;background:var(--carbon)}
+.quick a{padding:13px 28px;font:600 14px/1.2 var(--sans);letter-spacing:.02em;color:#e7eaee;text-decoration:none;border-top:1px solid var(--rule);display:flex;justify-content:space-between}
+.quick a::after{content:"\203A";color:var(--yellow);font-size:18px;line-height:.8}
+.promo{border:1px solid var(--line);background:#fff}
+.promo figure{background:linear-gradient(180deg,#f3f4f6,#e6e8eb);display:flex;justify-content:center;padding:18px 0 10px}
+.promo.dark figure{background:#2b2b2b;padding:0}
+.promo .in{padding:20px 24px 24px}
+.promo h4{font:700 16.5px/1.38 var(--sans);color:var(--ink)}
+.promo p{font:400 16px/1.55 var(--sans);color:#30353b}
+.promo .more-btn{display:inline-block;margin-top:16px;padding:11px 16px;border-radius:4px;background:var(--ink);color:#fff;font:700 13.5px/1 var(--sans);letter-spacing:.03em;text-decoration:none}
+.promo small{display:block;margin-top:12px;font:600 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.lsid{background:var(--paper);border:1px solid var(--line);box-shadow:inset 0 3px 0 var(--ink)}
+.lsid .in{padding:24px 24px 26px}
+.lsid p{font:500 15.5px/1.55 var(--sans);color:var(--ink)}
+.lsid mark{background:linear-gradient(180deg,transparent 55%,#ffe766 55%);padding:0 1px}
+.lsid ul{list-style:none;margin:16px 0;display:grid;gap:0}
+.lsid li{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font:700 14.5px/1.25 var(--sans);color:#1b1b1b}
+.lsid li::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.4l2.6 2.6L12 5.6' fill='none' stroke='%23ffd60a' stroke-width='2.2'/%3E%3C/svg%3E") center/12px no-repeat;flex:none}
+.lsid .nolonger{font:800 16.5px/1.35 var(--sans);text-align:center;margin-top:4px}
+.lsid .ltel{display:block;text-align:center;font:700 17px/1.3 var(--sans);color:var(--ink);text-decoration:none;margin-top:8px}
+.lsid .more-btn{display:block;text-align:center;margin-top:16px;padding:12px;border-radius:4px;background:var(--yellow);color:#111;font:800 14px/1 var(--sans);letter-spacing:.03em;text-decoration:none}
+.social{display:flex;gap:10px}
+.social a{flex:1;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;border-radius:6px;font:600 14px/1 var(--sans);color:var(--ink);text-decoration:none;border:1px solid var(--line);background:#fff}
+.social svg{width:18px;height:18px}
+.social .fb svg{fill:#1877f2}
+.social .yt svg{fill:#e01e1e}
+
+/* services: spec sheet */
+.services{background:var(--graphite);color:#e7eaee;padding:88px 0 92px;position:relative}
+.services::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.022) 0 1px,transparent 1px 120px);pointer-events:none}
+.services .wrap{position:relative}
+.svc-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end;margin-bottom:44px;padding-bottom:34px;border-bottom:1px solid var(--rule)}
+.services h2{font:800 clamp(28px,3.1vw,42px)/1.06 var(--sans);font-stretch:110%;letter-spacing:-.02em;color:#fff}
+.services .kicker{color:var(--silver)}
+.services .intro{font:400 19px/1.6 var(--serif);color:var(--silver-2)}
+.svc{list-style:none;columns:3;column-gap:40px}
+.svc li{break-inside:avoid;padding:10px 0 10px 22px;border-bottom:1px solid var(--rule);font:500 15.5px/1.38 var(--sans);color:#fff;position:relative}
+.svc li::before{content:"";position:absolute;left:1px;top:17px;width:7px;height:7px;border:1.5px solid var(--yellow);transform:rotate(45deg)}
+.svc li i{font-style:normal;color:#8d949e}
+.notes{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;margin-top:44px}
+.notes p{background:var(--carbon);border:1px solid var(--rule);border-radius:6px;padding:20px 24px 20px 26px;font:500 16.5px/1.5 var(--sans);color:#e7eaee;box-shadow:inset 3px 0 0 var(--yellow)}
+.notes strong{color:var(--yellow)}
+
+/* sign-off */
+.signoff{padding:92px 0;background:var(--paper)}
+.signoff .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.close{position:sticky;top:30px}
+.bigcall{display:block;font:800 clamp(30px,3.4vw,44px)/1.1 var(--sans);font-stretch:110%;letter-spacing:-.02em;color:var(--ink);margin-bottom:20px}
+.bigcall a{color:var(--ink);text-decoration:none;white-space:nowrap;box-shadow:inset 0 -.32em 0 var(--yellow)}
+.signoff p{margin-bottom:16px}
+.sig{font:italic 400 34px/1.1 var(--serif);color:var(--ink);margin-top:4px;white-space:nowrap}
+.george{display:grid;grid-template-columns:200px 1fr;gap:28px;margin-top:34px;align-items:end}
+.george img{border-radius:6px;box-shadow:0 20px 36px -20px rgba(0,0,0,.55)}
+.trio blockquote{margin:0 0 18px;background:#fff}
+.trio blockquote:last-child{margin-bottom:0}
+
+/* guarantee */
+.guarantee{background:var(--black);color:#e7eaee;padding:72px 0}
+.guarantee .wrap{display:grid;grid-template-columns:auto 1fr;gap:28px 48px;align-items:center}
+.seal{width:184px;height:184px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#2a2e34 0%,#15171a 70%);border:1px solid var(--rule)}
+.seal img{filter:drop-shadow(0 10px 18px rgba(0,0,0,.6))}
+.guarantee .gtext{font:600 20px/1.55 var(--sans);color:#fff;max-width:46em}
+.guarantee .gtext a{color:var(--yellow);text-decoration:none;white-space:nowrap}
+.mm{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;margin-top:18px;padding-top:32px;border-top:1px solid var(--rule)}
+.mm .warn{background:#fff;border-radius:6px;padding:8px}
+.mm p{font:400 15.5px/1.6 var(--sans);color:var(--silver)}
+.mm b{color:#fff}
+.appt{background:var(--yellow);padding:22px 0}
+.appt .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+.appt .btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;padding:15px 24px;border-radius:4px;text-decoration:none;font:700 16px/1.2 var(--sans);letter-spacing:.02em}
+.top-link{color:#111;font:700 15px/1.2 var(--sans);text-decoration:none;letter-spacing:.04em}
+
+footer{background:var(--graphite);color:var(--silver);font:400 14.5px/1.6 var(--sans)}
+footer .wrap{padding-top:40px;padding-bottom:36px;display:grid;grid-template-columns:1fr auto;gap:22px 40px;align-items:start}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 26px;grid-column:1/-1;padding-bottom:22px;border-bottom:1px solid var(--rule)}
+footer nav a{color:#fff;font-weight:600;text-decoration:none}
+.vcard{font-style:normal}
+.vcard .org{color:#fff;font-weight:700}
+.vcard a{color:#fff}
+footer .copy{align-self:end;text-align:right}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main a{font-size:13.5px}
+  .brand .sub{display:none}
+}
+@media (max-width:980px){
+  header.top{position:sticky;top:0}
+  .burger{display:block;margin-left:18px}
+  .head-tel .lbl{display:none}
+  nav.main{position:absolute;top:100%;left:0;right:0;background:none;border:0}
+  nav.main .wrap{padding:0}
+  nav.main ul{display:none;flex-direction:column;background:var(--carbon);border-bottom:3px solid var(--yellow);padding:4px 40px 16px;box-shadow:0 24px 30px -20px rgba(0,0,0,.6)}
+  nav.main ul.open{display:flex}
+  nav.main a{padding:15px 0;font-size:16px;border-bottom:1px solid var(--rule)}
+  nav.main a.current{border-bottom-color:var(--rule);color:var(--yellow)}
+  .hero-grid{grid-template-columns:minmax(0,1fr) 300px;gap:32px}
+  .body>.wrap{grid-template-columns:minmax(0,1fr) 300px;gap:0 44px}
+  .svc{columns:2}
+  .svc-head{grid-template-columns:1fr;gap:16px}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-side{display:grid;grid-template-columns:auto 1fr;gap:6px 28px;align-items:center}
+  .hero-side .free{grid-row:span 2}
+  .hero-side .where{margin-top:0}
+  .body>.wrap{grid-template-columns:1fr;grid-template-rows:auto;grid-template-areas:"rail1" "letter" "rail2";gap:0}
+  .rail1{margin-bottom:48px}
+  .rail2{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;margin-top:34px}
+  .rail2 .stick{grid-column:1/-1;position:static}
+  .visit{display:grid;grid-template-columns:1fr 1fr}
+  .visit .in{grid-row:span 2}
+  .quick{justify-content:center}
+  .signoff .wrap{grid-template-columns:1fr;gap:28px}
+  .close{position:static}
+  .notes{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  .strip{font-size:10px;letter-spacing:.14em}
+  .strip .wrap{min-height:30px}
+  header.top>.wrap{min-height:66px}
+  .brand .gn{font-size:28px}
+  .head-tel{display:none}
+  .burger{margin-left:auto}
+  nav.main ul{padding:4px 20px 14px}
+  .hero{padding-top:26px}
+  .plate{margin-bottom:14px}
+  .plate>span{font-size:9.5px;padding:6px 10px;letter-spacing:.12em}
+  .plate br.m{display:inline}
+  .plate .d{display:none}
+  .hero h1{font-size:37px;margin-bottom:12px}
+  .hero .cert{font-size:18.5px;margin-bottom:16px}
+  .guar{gap:14px}
+  .guar .seal-s{width:72px}
+  .guar p{font-size:15px}
+  .guar strong{font-size:21px}
+  .hero-side{display:block}
+  .hero-side .free{display:none}
+  .hero-side .where{font-size:14px;margin-top:0}
+  .rating{font-size:14px;margin-top:6px}
+  .floor{margin-top:22px}
+  .cars img{width:100%;-webkit-mask-image:none;mask-image:none}
+  .body{padding:48px 0 60px}
+  .visit{display:block}
+  .rail2{grid-template-columns:1fr}
+  .letter .h2sub{font-size:19px;margin-bottom:28px;padding-bottom:26px}
+  blockquote{padding:18px 18px 18px 20px;font-size:16px}
+  blockquote.lead-q{font-size:18.5px;padding-left:20px}
+  .reasons{padding:30px 22px 24px;margin-left:-6px;margin-right:-6px}
+  .reasons h3{font-size:20px}
+  .reasons li{font-size:16.5px;padding-left:40px}
+  .services{padding:60px 0}
+  .services .intro{font-size:17px}
+  .svc{columns:1}
+  .signoff{padding:60px 0}
+  .george{grid-template-columns:150px 1fr;gap:18px}
+  .sig{font-size:27px;white-space:normal}
+  .guarantee{padding:52px 0}
+  .guarantee .wrap{grid-template-columns:1fr;justify-items:start}
+  .seal{width:150px;height:150px}
+  .seal img{width:120px}
+  .guarantee .gtext{font-size:17px}
+  .mm{grid-template-columns:1fr;gap:14px}
+  footer .wrap{grid-template-columns:1fr}
+  footer .copy{text-align:left}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--yellow);color:#111;justify-content:center;align-items:center;gap:10px;height:60px;font:800 17px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3);border-top:1px solid #111}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="strip"><div class="wrap"><i></i>SCN CODING, ME &amp; ETC CODING AVAILABLE<i></i></div></div>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="G&amp;N Motors, home"><span class="gn">G<span class="amp">&amp;</span>N Motors</span><span class="sub">MBZ Certified Mercedes-Benz Service &amp; Repair</span></a>
+  <a class="head-tel" href="tel:3104411956"><span class="lbl">Call</span><span class="num">(310) 441-1956</span><span class="ico"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="main" aria-label="Main"><div class="wrap">
+    <ul id="menu">
+      <li><a class="current" href="#top">Mercedes Technicians</a></li>
+      <li><a href="#" onclick="return false">Mercedes Repair</a></li>
+      <li><a href="#" onclick="return false">Mercedes Service</a></li>
+      <li><a href="#" onclick="return false">Customer Reviews</a></li>
+      <li><a href="#" onclick="return false">About G&amp;N Motors</a></li>
+      <li><a href="#" onclick="return false">Map &amp; Directions</a></li>
+      <li><a href="#" onclick="return false">Mercedes Tips</a></li>
+    </ul>
+  </div></nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="plate"><span>Mercedes Benz <br class="m">AMG Tuning</span><span>All Control Units<span class="d"> · </span><br class="m">SCN Coding Available</span></p>
+      <h1>Specializing In Mercedes-Benz Cars</h1>
+      <p class="cert">Certified Service &amp; Repair, Technician</p>
+      <div class="guar">
+        <img class="seal-s" src="img/unlimited-mileage-seal.png" alt="G&amp;N Motors Inc. Unlimited Mileage Guarantee seal" width="144" height="143">
+        <p>Backed by G&amp;N Motors exclusive <strong>Unlimited Mileage Guarantee!<em>*</em></strong></p>
+      </div>
+    </div>
+    <aside class="hero-side">
+      <a class="free" href="tel:3104411956"><span class="t">For <b>FREE</b> Diagnostic</span><span class="num"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (310) 441-1956</span></a>
+      <p class="where"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>10699 Santa Monica Blvd<br>Los Angeles, CA 90025</span></p>
+      <p class="rating"><span class="lbl">Average Customer Rating</span><span class="stars">★★★★★</span><span><strong>5 stars</strong> · based on 154 reviews</span></p>
+    </aside>
+  </div>
+  <div class="floor">
+    <figure class="cars"><picture><source media="(max-width:600px)" srcset="img/shop-cars-m.jpg"><img src="img/shop-cars.jpg" alt="Mercedes-Benz cars in front of the G&amp;N Motors shop" width="950" height="234"></picture></figure>
+  </div>
+</section>
+
+<section class="body"><div class="wrap">
+
+  <article class="letter">
+    <h2>End The Frustration Once And For All!</h2>
+    <p class="h2sub">Get Your Mercedes Benz Repaired and Serviced the Right Way, The First Time For A Fair Price.</p>
+
+    <blockquote class="lead-q">I've been to 4 other Mercedes Benz repair facilities and the dealers before discovering G&amp;N Motors and I will never go anywhere else.<cite>Jimmy, <span>Google Reviews</span></cite></blockquote>
+
+    <p class="salute">Dear Mercedes Benz owner,</p>
+    <p>You are not alone. It is not easy to find a good Mercedes Benz Technician. To understand why you need to know a little about the Mercedes Benz repair business. How many are run, and why so many people hate going to the Mechanic.</p>
+
+    <blockquote>It gets a bit grueling to find a decent not to mention honorable Auto Technician... STOP RIGHT NOW... call George at G&amp;N Motors... you have found a real live 'ring bearer'... Mercedes Master Technicians... sharp, polite and personable... George is also very savvy and an intelligently positioned Mercedes technician.<cite>Johnny, <span>Google Reviews</span></cite></blockquote>
+
+    <p>First I want to tell you a little about the shop I run and why customers are leaving so many great reviews online.</p>
+
+    <blockquote>What you will undoubtedly read as you scan through these reviews is a similar story told again and again<cite>Dan, <span>Google Reviews</span></cite></blockquote>
+
+    <p>I guess you can say that passion for Mercedes Benz is in my blood. I was only nine years old when I worked on my first Mercedes Benz. My appreciation for these exceptional vehicles has grown ever since. I was factory trained and certified as a Master Technician by both Mercedes Benz and Bosch.</p>
+    <p>I also insist that all my technicians be certified as well. Over the years I have had the joy and privilege of working on every model of Mercedes Benz. I am not bragging when I say, I know Mercedes Benz inside and out, but that is not the most important thing.</p>
+
+    <blockquote>He knows his staff and I mean really knows Mercedes Benz from top to bottom, they service only Mercedes Benz and they are the best of the best in Los Angeles.<cite>Jessica, <span>Google Reviews</span></cite></blockquote>
+
+    <p>Caring about people and treating them right is even more important. It’s the Golden rule and I feel this is especially true when it comes to customers. I know that every customer who leaves the keys to their Mercedes Benz with me trusts me with an important part of their life. You love your Mercedes-Benz and depend on it. I understand this and that is where many other repair shops go wrong.</p>
+
+    <blockquote>My wife and I both have to drive long distances for work, we drive from Newport Beach to Ventura, and if our Mercedes Benz aren't running well, we are in big trouble. We can't afford to have a less than great auto repair shop when we need one. We absolutely trust G&amp;N Motors to take the best of care of our Mercedes Benz Cars, and to charge us a fair price.<cite>Zach, <span>Google Reviews</span></cite></blockquote>
+
+    <p>Of course there are some excellent shops out there. Honest professionals that do a good job, they are hard to find. The problem is some shops get too focused on the dollar bill and forget about their passion for Mercedes-Benz and their customers. These shops pay mechanics on commission and pressure them to bring in more money in less time. The end result is poor diagnosis, unnecessary repairs, poor workmanship, and overpriced repairs.</p>
+
+    <blockquote>I had just returned from the Mercedes Benz dealer who failed to figure out my problem with my air conditioner and ripped me off for about $1500 … I took my Mercedes to G&amp;N Motors. I was instantly won over with what I recognized as a fair, honest and reliable Mercedes Benz Technicians<cite>Marcie, <span>Google Reviews</span></cite></blockquote>
+
+    <p>At G&amp;N Motors we feel that every customer is entitled to an accurate diagnosis, outstanding customer service and getting the problem fixed right the first time. The heart of G&amp;N Motors is its customers. That is why I make sure everyone here takes exceptional care of the Mercedes Benz we service and the people who drive them.</p>
+
+    <blockquote>They repaired my car the same day I took my Mercedes to the shop. They exceeded all of my expectations. They are honest, provide fast service, and more importantly, reasonably priced. They also provide a clear explanation of what is wrong and what needs to be done to fix the problem.<cite>Maria, <span>Google Reviews</span></cite></blockquote>
+
+    <div class="reasons">
+      <h3>Here are just a few of the reasons why you should bring your Mercedes Benz to G&amp;N Motors</h3>
+      <ul>
+        <li>Free diagnosis by factory trained and certified Mercedes-Benz and Bosch mechanics.</li>
+        <li>Peace of mind knowing that your repair is backed by an <strong>Unlimited Mileage Guarantee</strong>*.</li>
+        <li>Manufacturers warranty is protected and can be used to pay for many repairs.</li>
+        <li>Fast turnaround and outstanding service. We’ll even drive you to do your shopping while we repair your Mercedes-Benz.</li>
+        <li>White glove treatment to ensure your car comes out of the shop cleaner than when you dropped it off.</li>
+      </ul>
+    </div>
+
+    <p>I am confident that once you visit us at G&amp;N Motors you will feel the same way our other customers felt when they are motivated to write a review. We have copied these reviews to this site for your convenience.</p>
+    <p>The choice is yours. You could roll the dice and take your Mercedes-Benz to the dealer or another repair shop. Maybe they will fix your Mercedes-Benz right, the first time, without overcharging you. Maybe they will be honest and not try to add in unnecessary repairs. Maybe they will explain everything to you and make you feel 100% comfortable with the service they are offering. That is a possibility. Your other alternative is…</p>
+    <p class="call-in">Pick up the phone, give me a call at <a href="tel:3104411956">(310) 441-1956</a>. Hear the difference right away. Bring your car in for a free diagnosis. Talk with my other customers at the shop. Talk with me and my mechanics. Experience what it is like to take your Mercedes Benz to a shop that is run the right way.</p>
+
+    <blockquote>They care about me and my Mercedes Benz. You should absolutely do business if you have a Mercedes Benz vehicle with these people it doesn’t even matter which city you live in it is worth coming to G&amp;N Motors to maintain and service your Mercedes Benz. They run their business the right way, and you won't get a better Mercedes Benz service experience anywhere else.<cite>Rachael, <span>Google Reviews</span></cite></blockquote>
+
+    <p>Get a complete explanation of the needed repair and service. Understand all your options. Never overpay. Get the job done quickly and get it done right the first time. Feel confident that the work done on your Mercedes Benz is backed by our exclusive <strong>Unlimited Mileage Guarantee*.</strong></p>
+
+    <blockquote>I actually saved approximately $2200 over the quote from the Mercedes Benz dealer's service department. G&amp;N Motors manager let me come in before the work was done and showed me what the problems were and explained why some things were mandatory repairs and other items did not need to be repaired<cite>Veronica, <span>Google Reviews</span></cite></blockquote>
+
+    <p>I hope you decide to take the safe option and end your frustration once and for all. Pick up the phone and give me a call. I am confident that once you experience how well we take care of you and your Mercedes Benz you will never want to go anywhere else.</p>
+  </article>
+
+  <aside class="rail1">
+    <div class="card visit">
+      <div class="in">
+        <address>10699 Santa Monica Blvd<br>Los Angeles, CA 90025-4807</address>
+        <a class="maplink" href="https://www.google.com/maps/place/G%26N+Motors+MBZ+Certified+Mercedes-Benz+Service%26Repair/@34.0528139,-118.4337601,17z/data=!3m1!4b1!4m5!3m4!1s0x80c2bb0cce16a68b:0x42b8cdae0914d80e!8m2!3d34.0528095!4d-118.4315714" target="_blank" rel="noopener">Find us on Google Maps ›</a>
+        <a class="tel" href="tel:3104411956">(310) 441-1956</a>
+        <a class="web" href="#top">www.gnnmotors.com</a>
+        <div class="blk">
+          <h3>Hours:</h3>
+          <ul class="hrs">
+            <li><span>M-F</span><span>7:30AM–6:00PM</span></li>
+            <li><span>Sat.</span><span>8:00AM–2:00PM</span></li>
+            <li class="closed"><span>Sunday</span><span>Closed</span></li>
+          </ul>
+        </div>
+        <div class="blk">
+          <p class="tow-lbl">Towing Available for:</p>
+          <div class="chips"><span>Los Angeles County</span><span>Malibu</span><span>Santa Monica</span><span>Beverly Hills</span><span>Westwood</span><span>Marina del Rey</span><span class="more">and more.</span></div>
+        </div>
+      </div>
+      <nav class="quick" aria-label="Shop links">
+        <a href="#" onclick="return false">Expedite Service</a>
+        <a href="#" onclick="return false">Driving Directions</a>
+        <a href="#" onclick="return false">Services Performed</a>
+      </nav>
+    </div>
+  </aside>
+
+  <aside class="rail2">
+    <div class="card promo">
+      <figure><img src="img/7g-tronic-units.jpg" alt="Mercedes 7G Tronic transmission control unit and servo module" width="187" height="120"></figure>
+      <div class="in">
+        <h4>Mercedes 7G Tronic Automatic Transmission Electronic Control Unit &amp; Intelligent Servo Module 722.9 TCM/TCU Complete Repair and Reprogramming</h4>
+        <a class="more-btn" href="#" onclick="return false">Click Here For Details</a>
+        <small>All shops welcomed</small>
+      </div>
+    </div>
+    <div class="card promo dark">
+      <figure><img src="img/mercedes-key.jpg" alt="Mercedes-Benz remote key" width="209" height="147"></figure>
+      <div class="in">
+        <p>Bring your Mercedes by the shop &amp; we will give you a complimentary battery for your remote control key &amp; reprogram it at no charge!</p>
+      </div>
+    </div>
+    <div class="stick">
+    <div class="card lsid">
+      <div class="in">
+        <p>G&amp;N Motors MBZ Certified Mercedes-Benz Service &amp; Repair is now a licensed locksmith with a NASTF LSID locksmith ID and <mark>we can acquire TRP parts and repair your Mercedes.</mark></p>
+        <ul>
+          <li>Transmission control unit (VGS)</li>
+          <li>Transmission control unit (TCM)</li>
+          <li>Direct shift module (DSM, ISM)</li>
+          <li>Engine control unit (MSG, MCM)</li>
+        </ul>
+        <p class="nolonger">Now you are no longer forced to go to the dealer.</p>
+        <a class="ltel" href="tel:3104411956">☎ (310) 441-1956</a>
+        <a class="more-btn" href="#" onclick="return false">Click Here For Details</a>
+      </div>
+    </div>
+    <div class="social">
+      <a class="fb" href="https://www.facebook.com/GN-Motors-Mercedes-Benz-Service-and-Repair-and-parts-99944556731/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.6c-.3 0-1.2-.1-2.4-.1-2.4 0-4 1.4-4 4.1v1.9H8v3.2h2.6V22H14v-10.3h2.7l.4-3.2z"/></svg>Find us on Facebook</a>
+      <a class="yt" href="http://www.youtube.com/watch?v=kxAwhYrTs1Q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg>YouTube</a>
+    </div>
+    </div>
+  </aside>
+</div></section>
+
+<section class="services"><div class="wrap">
+  <div class="svc-head">
+    <h2>Mercedes Benz service and repair for all models.</h2>
+    <p class="intro">We have the latest up to date equipment and currently service, diagnose and repair all Mercedes Benz models up to the most current Mercedes Benz.</p>
+  </div>
+  <ul class="svc">
+    <li><i>Mercedes Benz</i> Electronic Transmission Controller (ETC) SCN coding available</li>
+    <li><i>Mercedes Benz</i> Rear View Mirror Compass Installation Original Equipment</li>
+    <li><i>Mercedes Benz</i> From 2009 to Latest Mercedes Benz Blind Spot Assist Installation Original Equipment.</li>
+    <li><i>Mercedes Benz</i> ME control unit SCN coding available</li>
+    <li><i>Mercedes Benz</i> Retrofit illuminated door sill molding installation</li>
+    <li><i>Mercedes Benz</i> GL450 GL550 Retrofit illumination running board light installation</li>
+    <li><i>Mercedes Benz</i> Service for all scheduled maintenance</li>
+    <li><i>Mercedes Benz</i> - A service</li>
+    <li><i>Mercedes Benz</i> - B service</li>
+    <li><i>Mercedes Benz</i> - E service</li>
+    <li><i>Mercedes Benz</i> - C service</li>
+    <li><i>Mercedes Benz</i> brake fluid flush</li>
+    <li><i>Mercedes Benz</i> brakes and suspension</li>
+    <li><i>Mercedes Benz</i> tune up and oil change</li>
+    <li><i>Mercedes Benz</i> oil leaks</li>
+    <li><i>Mercedes Benz</i> radiator hoses and cooling</li>
+    <li><i>Mercedes Benz</i> battery and charging systems</li>
+    <li><i>Mercedes Benz</i> complete engine overhaul</li>
+    <li><i>Mercedes Benz</i> electrical problems</li>
+    <li><i>Mercedes Benz</i> electrical diagnostic</li>
+    <li><i>Mercedes Benz</i> air conditioning - climate control</li>
+    <li><i>Mercedes Benz</i> air conditioning and heating</li>
+    <li><i>Mercedes Benz</i> oil and change</li>
+    <li><i>Mercedes Benz</i> valve jobs</li>
+    <li><i>Mercedes Benz</i> complete computer diagnostic</li>
+    <li><i>Mercedes Benz</i> computer version coding</li>
+    <li><i>Mercedes Benz</i> computer repair</li>
+    <li><i>Mercedes Benz</i> engine and transmissions</li>
+    <li><i>Mercedes Benz</i> transmission service</li>
+    <li><i>Mercedes Benz</i> transmission overhaul</li>
+    <li><i>Mercedes Benz</i> cooling systems serviced and repaired</li>
+    <li><i>Mercedes Benz</i> doors, windows and seats</li>
+    <li><i>Mercedes Benz</i> sunroof</li>
+    <li><i>Mercedes Benz</i> check engine light service</li>
+    <li><i>Mercedes Benz</i> water pump</li>
+    <li><i>Mercedes Benz</i> ABC suspension adaptation and synchronization</li>
+    <li><i>Mercedes Benz</i> SBC brake system</li>
+    <li><i>Mercedes Benz</i> trouble shooting</li>
+    <li><i>Mercedes Benz</i> CD changer repair</li>
+    <li><i>Mercedes Benz</i> radio repair</li>
+    <li><i>Mercedes Benz</i> alignment</li>
+    <li><i>Mercedes Benz</i> convertible top repair</li>
+  </ul>
+  <div class="notes">
+    <p>Please be aware that your factory warranty will <strong>NOT</strong> be affected by having your car serviced by G&amp;N Motors MBZ certified Mercedes Service and repair.</p>
+    <p>We honor all extended service contracts and warranties.</p>
+  </div>
+</div></section>
+
+<section class="signoff"><div class="wrap">
+  <div class="close">
+    <p class="bigcall">Give Me A Call At <a href="tel:3104411956">(310) 441-1956</a></p>
+    <p>I look forward to hearing from you and becoming the technician you trust with your Mercedes Benz.</p>
+    <div class="george">
+      <img src="img/george.jpg" alt="George Chouchanian at work on a Mercedes-Benz engine" width="200" height="241">
+      <div><p>Sincerely,</p><p class="sig">George Chouchanian</p></div>
+    </div>
+  </div>
+  <div class="trio">
+    <blockquote>When you need legal advice, you go to an attorney, when you need a physical checkup, you go to a doctor, if you need a Mercedes-Benz specialist, you definitely should go to G&amp;N Motors<cite>Joe, <span>Google Reviews</span></cite></blockquote>
+    <blockquote>I have been going to them for five years, even when I lived in San Diego. The service and knowledge George brings to the table is exceptional; Mercedes-Benz are his passion and it shows!<cite>Scott, <span>Google Reviews</span></cite></blockquote>
+    <blockquote>I decided to follow up and checked with dealership to compare the prices, dealership price was 3 times more than this guy had me pay<cite>Rudy, <span>Google Reviews</span></cite></blockquote>
+  </div>
+</div></section>
+
+<section class="guarantee"><div class="wrap">
+  <div class="seal"><img src="img/unlimited-mileage-seal.png" alt="G&amp;N Motors Inc. Unlimited Mileage Guarantee seal" width="144" height="143"></div>
+  <p class="gtext">Major work is backed by one year unlimited mileage guarantee. Minor adjustments and tune-ups carry a six month, unlimited mileage guarantee. Guarantee covers all parts and labor. Some exceptions apply call for details <a href="tel:3104411956">(310) 441-1956</a></p>
+  <div class="mm">
+    <div class="warn"><img src="img/buyer-beware.png" alt="Warning! Buyer Beware" width="99" height="77"></div>
+    <p><b>Magnuson-Moss Act of 1975</b> - Federal Law Prohibits any dealer from implying or denying routine warranty service because scheduled routine maintenance was performed at an independent facility,<br>Title 15 Chapter 50 sections 2301-2312 US Federal Code</p>
+  </div>
+</div></section>
+
+<section class="appt"><div class="wrap">
+  <a class="btn" href="#" onclick="return false">Mercedes Shop Appointment Form</a>
+  <a class="top-link" href="#top">Top of page</a>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#" onclick="return false">Map &amp; Directions</a>
+    <a href="#" onclick="return false">Mercedes Tips</a>
+    <a href="#" onclick="return false">Privacy</a>
+    <a href="#" onclick="return false">Site Map</a>
+  </nav>
+  <address class="vcard">
+    <span class="org">G&amp;N Motors MBZ Certified Mercedes-Benz Service &amp; Repair</span><br>
+    10699 Santa Monica Blvd, Los Angeles, CA 90025 US<br>
+    <a href="tel:3104411956">(310) 441-1956</a> · <a href="mailto:info@gnnmotors.com">info@gnnmotors.com</a> · gnnmotors.com
+  </address>
+  <p class="copy">© Copyright 2026, G&amp;N Motors MBZ Certified Mercedes-Benz Service &amp; Repair, All rights reserved.</p>
+</div></footer>
+
+<a class="callbar" href="tel:3104411956"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>For FREE Diagnostic Call (310) 441-1956</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
