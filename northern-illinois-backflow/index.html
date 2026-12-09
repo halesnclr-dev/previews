@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Northern Illinois Backflow, Inc.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@600;700;800&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#ffb400; --gold-d:#e09a00; --navy:#004074; --blue:#0373c8; --blue-2:#1e7eae;
+  --band-dark:#104f84; --band-mid:#3776ab; --band-light:#4786bb;
+  --char:#2b2b2b; --char-2:#1c1c1c; --ink:#1a2430; --muted:#5b6672; --line:#dfe5eb; --paper:#f3f6f9;
+  --cond:"Fira Sans Extra Condensed","Arial Narrow",Arial,sans-serif;
+  --sans:"Fira Sans","Trebuchet MS",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 36px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* signature: a blue pipe run with brass test cocks */
+.pipe{display:block;width:150px;height:12px;border-radius:6px;background:
+  linear-gradient(90deg,transparent 22px,#b9821f 22px,#f3cf7a 26px,#b9821f 32px,transparent 32px) ,
+  linear-gradient(90deg,transparent 88px,#b9821f 88px,#f3cf7a 92px,#b9821f 98px,transparent 98px),
+  linear-gradient(#a9cdec,#3b7cb8 45%,#0d3d6e);}
+
+/* top bar + nav */
+.topbar{background:var(--char-2);color:#fff;font:600 15px/1.3 var(--sans)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:8px 20px;min-height:40px;flex-wrap:wrap}
+.topbar .slogan{color:var(--gold)}
+.topbar a{color:var(--gold);text-decoration:none;margin-left:14px;font-weight:700}
+nav.main{background:linear-gradient(#333,#151515);border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:30}
+nav.main .wrap{display:flex;align-items:center;justify-content:center;min-height:54px;position:relative}
+nav.main ul{display:flex;list-style:none}
+nav.main li+li{border-left:1px solid #3c3c3c}
+nav.main a{display:block;padding:17px 24px;font:700 17px/1 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:#f1f1f1;text-decoration:none}
+nav.main a:hover{color:var(--gold)}
+nav.main a.current{color:var(--gold)}
+nav.main .nav-tel{display:none;padding:0;border:0;align-items:center;gap:8px;color:var(--gold);font:700 20px/1 var(--cond);text-decoration:none;margin-left:auto}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero: their header banner, rebuilt around the headline */
+.hero{background:linear-gradient(90deg,#135287 50%,#104f84 50%);color:#fff;position:relative;overflow:hidden}
+.hero-in{position:relative;max-width:1180px;margin:0 auto;padding:30px 300px 54px;text-align:center;
+  background:linear-gradient(90deg,#135287 calc(50% - 485px),#3877ac calc(50% - 185px),#4786bb 50%,#3d7cb1 calc(50% + 200px),#104f84 calc(50% + 485px))}
+.feather{-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
+.hero .logo{position:relative;width:390px;margin:-10px auto 8px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(transparent,#000 8%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
+.hero .eyebrow{position:relative;font:italic 500 17px/1.3 var(--sans);color:var(--gold);letter-spacing:.02em;margin-bottom:10px}
+.hero h1{position:relative;font:800 clamp(36px,4vw,50px)/1.04 var(--cond);letter-spacing:.005em;text-shadow:0 2px 12px rgba(0,30,60,.45)}
+.hero .lead{position:relative;font-size:18.5px;color:#e6f0fa;max-width:31em;margin:16px auto 0;text-shadow:0 1px 6px rgba(0,30,60,.35)}
+.ctas{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:4px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s}
+.btn-gold{background:var(--gold);color:#1b1b1b;box-shadow:0 10px 20px -12px rgba(0,0,0,.8)}
+.btn-gold:hover{background:#ffc53a}
+.btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{border-color:#fff}
+.trust{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 22px;margin-top:22px;font:600 14.5px/1.3 var(--sans);color:#dbe8f5}
+.trust span{display:inline-flex;align-items:center;gap:8px}
+.trust span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.dev{position:absolute;bottom:40px}
+.dev-l{left:6px;width:282px}
+.dev-r{right:0;width:298px;bottom:30px}
+
+/* main: content + quote form */
+.content{padding:84px 0 90px;background:#fff}
+.content>.wrap{display:grid;grid-template-columns:1fr 360px;gap:60px;align-items:start}
+h2{font:800 40px/1.05 var(--cond);color:var(--navy);letter-spacing:.005em}
+.sub{font:600 15px/1.35 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin:8px 0 18px}
+h2+.pipe,.sub+.pipe{margin:0 0 26px}
+.prose p{color:#33404d;margin-bottom:16px}
+.law{margin:34px 0 0;padding:28px 30px;background:var(--paper);border-left:6px solid var(--blue);border-radius:0 6px 6px 0}
+.law strong{display:block;font:700 23px/1.3 var(--sans);color:var(--navy);margin-bottom:12px}
+.law p{color:#33404d}
+.products{margin-top:46px}
+.products h3{font:700 16px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.products figure{background:#f0f0f0;border-radius:6px;padding:16px 18px;display:inline-block;max-width:100%}
+.services{margin-top:70px;padding-top:56px;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:1fr 210px;gap:34px;align-items:start}
+.svc>p{grid-column:1/-1;color:#33404d;margin-bottom:-14px}
+.svc ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.svc li{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:16px 18px 16px 50px;position:relative;font-weight:600;line-height:1.35}
+.svc li::before{content:"";position:absolute;left:18px;top:19px;width:18px;height:12px;border-radius:3px;background:linear-gradient(#a9cdec,#3b7cb8 45%,#0d3d6e)}
+.svc li::after{content:"";position:absolute;left:24px;top:14px;width:6px;height:6px;border-radius:1px;background:linear-gradient(90deg,#b9821f,#f3cf7a,#b9821f)}
+.svc li small{display:block;font-weight:400;color:var(--muted);font-size:15px;margin-top:3px}
+.svc figure{border:1px solid var(--line);border-radius:6px;padding:12px;background:#fff;box-shadow:0 14px 24px -18px rgba(0,40,80,.5)}
+.svc figure img{margin:0 auto}
+.promise{margin-top:28px;font:italic 500 19px/1.4 var(--sans);color:var(--navy)}
+
+aside.quote{position:sticky;top:84px;background:linear-gradient(#333 0,#242424 120px,#1f1f1f);color:#eee;border-radius:8px;padding:30px 28px 28px;box-shadow:0 30px 50px -30px rgba(0,0,0,.7)}
+.quote h2{color:var(--gold);font-size:34px}
+.quote .sub{color:#5fb4e8;margin:6px 0 8px;letter-spacing:.1em}
+.quote .intro{font-style:italic;color:#d9d9d9;font-size:15.5px;line-height:1.5;padding-bottom:18px;border-bottom:1px solid #3a3a3a;margin-bottom:18px}
+.quote label{display:block;font:600 14px/1.2 var(--sans);color:#ddd;margin-bottom:12px}
+.quote input[type=text],.quote input[type=tel],.quote input[type=email],.quote textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid #555;border-radius:4px;background:#fff;font:400 16px var(--sans);color:#111}
+.quote textarea{min-height:84px;resize:vertical}
+.quote fieldset{border:0;border-top:1px solid #3a3a3a;padding-top:14px;margin:6px 0 14px}
+.quote legend{font:700 14px/1.2 var(--sans);color:#fff;padding-right:8px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin-top:10px}
+.checks label{display:flex;align-items:center;gap:9px;margin:0;font-weight:500;font-size:15px}
+.checks input{width:17px;height:17px;accent-color:var(--gold)}
+.checks label:last-child{grid-column:1/-1}
+.quote button{width:100%;margin-top:6px;padding:15px;border:0;border-radius:4px;background:linear-gradient(#2a8ad8,#0a63ad);color:#fff;font:700 17px/1 var(--sans);cursor:pointer}
+.quote button:hover{background:linear-gradient(#3a98e4,#0d6fbf)}
+.thanks{display:none;margin-top:14px;padding:14px 16px;background:#173a5a;border-left:4px solid var(--gold);font-size:15px;line-height:1.45;color:#fff}
+.thanks b{display:block;color:var(--gold);font-size:17px}
+.thanks.show{display:block}
+
+/* association + license + hours */
+.belong{background:linear-gradient(90deg,var(--band-dark),var(--band-mid) 50%,var(--band-dark));color:#fff;padding:46px 0}
+.belong .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center}
+.belong .seal{width:77px;height:79px;border-radius:50%;background:#fff;padding:0;box-shadow:0 0 0 4px rgba(255,255,255,.25)}
+.belong p{font:700 22px/1.3 var(--sans)}
+.belong p span{color:var(--gold)}
+.belong .lic{display:block;margin-top:4px;font:600 16px/1.3 var(--sans);color:#dbe8f5}
+.hours{background:rgba(0,30,60,.35);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:16px 22px;font-size:15.5px;line-height:1.55}
+.hours b{display:block;font:700 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;gap:26px}
+footer{background:var(--char-2);color:#9a9a9a;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 28px;padding-top:24px;padding-bottom:26px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer .tel{color:var(--gold);text-decoration:none;font-weight:700}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  nav.main a{padding:17px 16px;font-size:16px}
+  .hero-in{padding:28px 250px 50px}
+  .dev-l{width:230px;left:0}
+  .dev-r{width:240px}
+  .content>.wrap{grid-template-columns:1fr 330px;gap:40px}
+}
+@media (max-width:980px){
+  nav.main .wrap{justify-content:space-between}
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#1b1b1b;padding:4px 36px 14px;border-bottom:3px solid var(--gold);box-shadow:0 18px 26px -16px rgba(0,0,0,.8)}
+  nav.main ul.open{display:flex}
+  nav.main li+li{border-left:0}
+  nav.main a{padding:16px 0;border-bottom:1px solid #333}
+  .burger{display:block}
+  nav.main .nav-tel{display:inline-flex}
+  .hero-in{padding:28px 36px 0}
+  .dev{position:static;display:inline-block;vertical-align:bottom;width:46%!important;max-width:282px;margin-top:22px}
+  .devs{position:relative;display:flex;justify-content:center;gap:4%}
+  .content>.wrap{grid-template-columns:1fr;gap:56px}
+  aside.quote{position:static;max-width:560px}
+  .belong .wrap{grid-template-columns:auto 1fr;gap:22px 28px}
+  .hours{grid-column:1/-1;max-width:360px}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  .topbar{font-size:13.5px}
+  .topbar .wrap{justify-content:center;min-height:36px;padding-top:6px;padding-bottom:6px}
+  .topbar .slogan{display:none}
+  .hero-in{padding:20px 20px 0}
+  .hero .logo{width:300px}
+  .hero .eyebrow{font-size:15.5px;margin-bottom:8px}
+  .hero h1{font-size:33px}
+  .hero .lead{font-size:16.5px;margin-top:12px}
+  .ctas{flex-direction:column;margin-top:20px}
+  .trust{gap:6px 16px;font-size:13.5px;margin-top:16px}
+  h2{font-size:34px}
+  .content{padding:56px 0 60px}
+  .law{padding:22px 20px}
+  .law strong{font-size:20px}
+  .svc{grid-template-columns:1fr;gap:22px}
+  .svc ul{grid-template-columns:1fr}
+  .svc figure{justify-self:start}
+  aside.quote{padding:26px 20px 22px}
+  .belong p{font-size:19px}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--gold);color:#1b1b1b;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="topbar"><div class="wrap">
+  <span class="slogan">We will wash out the competition!</span>
+  <span class="emerg">24 Hour Emergency Service <a href="tel:6302311595">630.231.1595</a></span>
+</div></div>
+
+<nav class="main" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Backflow Education</a></li>
+    <li><a href="#" onclick="return false">Request A Quote</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul>
+  <a class="nav-tel" href="tel:6302311595"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>630.231.1595</a>
+</div></nav>
+
+<section class="hero"><div class="hero-in">
+  <img class="logo" src="img/nib-logo.jpg" alt="Northern Illinois Backflow (NIB) logo" width="416" height="220">
+  <h1>Illinois Premier Backflow Prevention Experts</h1>
+  <p class="lead">Northern Illinois Backflow, Inc. is a fully licensed plumbing and backflow prevention contractor.</p>
+  <div class="ctas">
+    <a class="btn btn-gold" href="tel:6302311595"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 630.231.1595</a>
+    <a class="btn btn-ghost" href="#quote">NIB Quick Quote Form</a>
+  </div>
+  <p class="trust"><span>License # 055-027403</span><span>American Backflow Prevention Association</span></p>
+  <div class="devs">
+    <img class="dev dev-l feather" src="img/rpz-valve.jpg" alt="Brass reduced-pressure backflow preventer" width="282" height="188">
+    <img class="dev dev-r feather" src="img/fire-assembly.jpg" alt="Fire-line backflow assembly with red and blue valves" width="298" height="220">
+  </div>
+</div></section>
+
+<section class="content"><div class="wrap">
+  <div>
+    <div class="prose">
+      <h2>Professional Backflow Prevention</h2>
+      <span class="pipe" aria-hidden="true"></span>
+      <p>We provide our customers with annual backflow certification, backflow prevention device installs and repairs. We provide 24 hour emergency service to fully meet the needs of our customers.</p>
+      <div class="law">
+        <strong>Illinois law requires a licensed plumbing and backflow prevention contractor to certify, repair, or install a backflow prevention device.</strong>
+        <p>Our licensed cross connection technicians are knowledgeable in the prevention of water contamination and cross connection control devices. We guarantee every backflow device will be in compliance with state and local EPA Laws.</p>
+      </div>
+      <div class="products">
+        <h3>We use top-of-the-line products from:</h3>
+        <figure><img src="img/logos.jpg" alt="Apollo Valves, Wilkins, Febco, Ames, ACTHA, Watts, Mid-West Instrument, Victaulic" width="618" height="111"></figure>
+      </div>
+    </div>
+
+    <div class="services">
+      <h2>Backflow Services</h2>
+      <p class="sub">Servicing both commercial &amp; residential customers</p>
+      <span class="pipe" aria-hidden="true"></span>
+      <div class="svc">
+        <p>Our services include:</p>
+        <ul>
+          <li>Annual testing</li>
+          <li>Repairs</li>
+          <li>New installs</li>
+          <li>Emergency repairs<small>(our Techs are available 24 hours a day)</small></li>
+        </ul>
+        <figure><img src="img/img-backflow1.jpg" alt="Brass backflow prevention device" width="184" height="129"></figure>
+      </div>
+      <p class="promise">We guarantee prompt and courteous service.</p>
+    </div>
+  </div>
+
+  <aside class="quote" id="quote">
+    <h2>NIB Quick Quote Form</h2>
+    <p class="sub">Please fill out the info below</p>
+    <p class="intro">Let Northern Illinois Backflow quote you today. We guarantee we will wash out the competition.</p>
+    <form onsubmit="document.getElementById('thanks').classList.add('show');this.querySelector('button').disabled=true;return false">
+      <label>Name:<input type="text" name="name" autocomplete="name" required></label>
+      <label>Address:<input type="text" name="address" autocomplete="street-address"></label>
+      <label>Phone:<input type="tel" name="phone" autocomplete="tel"></label>
+      <label>Email:<input type="email" name="email" autocomplete="email" required></label>
+      <fieldset>
+        <legend>I am interested in:</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="consultation">Consultation</label>
+          <label><input type="checkbox" name="testing">Testing</label>
+          <label><input type="checkbox" name="repairs">Repairs</label>
+          <label><input type="checkbox" name="maintenance">Maintenance</label>
+          <label><input type="checkbox" name="reminders">Automated Reminders</label>
+        </div>
+      </fieldset>
+      <label>Comments:<textarea name="comments"></textarea></label>
+      <button type="submit">Submit</button>
+      <p class="thanks" id="thanks"><b>Thank You</b>Your information has been successfully submitted! One of our team members will get back to you as soon as possible.</p>
+    </form>
+  </aside>
+</div></section>
+
+<section class="belong"><div class="wrap">
+  <img class="seal" src="img/logo-abpa.png" alt="American Backflow Prevention Association seal" width="77" height="79">
+  <p>We belong to the <span>American Backflow Prevention Association</span><span class="lic">License # 055-027403</span></p>
+  <div class="hours"><b>Office Hours</b>
+    <div><span>Monday – Friday</span><span>7 am – 5 pm</span></div>
+    <div><span>Saturday – Sunday</span><span>CLOSED</span></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Backflow Education</a>
+    <a href="#" onclick="return false">Request A Quote</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <p>Copyright © 2026 All rights reserved · <a class="tel" href="tel:6302311595">630.231.1595</a></p>
+</div></footer>
+
+<a class="callbar" href="tel:6302311595"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 630.231.1595</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
