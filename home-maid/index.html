@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Home Maid LLC - Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#333139; --ink-2:#55525c; --muted:#77737f;
+  --pink:#f4a3c6; --pink-2:#fbd3e4; --blush:#fdf1f6; --blush-2:#fae3ee;
+  --rose:#c8387a; --rose-2:#a92763; --rose-ink:#9c1f5a;
+  --mint:#9bd15a; --mint-2:#e8f5d8;
+  --cream:#fffaf7; --line:#f0dbe5;
+  --slab:"Alfa Slab One", Rockwell, Georgia, serif;
+  --sans:"Raleway", "Helvetica Neue", Arial, sans-serif;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:18px;line-height:1.65;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* sparkle: the page's mark (the twinkles around the vacuum in their banner) */
+.spark{display:inline-block;width:18px;height:18px;flex:none;fill:currentColor}
+
+/* header */
+header.top{background:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:118px}
+.logo img{width:290px}
+.head-call{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.2}
+.head-call small{font:600 14px/1.3 var(--sans);color:var(--muted)}
+.head-call strong{display:flex;align-items:center;gap:10px;font:400 28px/1.15 var(--slab);color:var(--ink);margin-top:4px;letter-spacing:.01em}
+.head-call strong .ph{width:22px;height:22px;color:var(--rose)}
+.head-call:hover strong{color:var(--rose-2)}
+.icon-call,.burger-top,.head-tools{display:none}
+
+nav.bar{background:var(--rose);position:sticky;top:0;z-index:30;box-shadow:0 2px 0 var(--rose-2)}
+nav.bar .wrap{display:flex;align-items:center;min-height:54px;position:relative}
+nav.bar ul{display:flex;list-style:none}
+nav.bar li{position:relative}
+nav.bar li a{display:flex;align-items:center;gap:6px;padding:16px 20px;font:700 16px/1.3 var(--sans);color:#fff;text-decoration:none;letter-spacing:.01em}
+nav.bar li a:hover{background:var(--rose-2)}
+nav.bar li a.current{background:#fff;color:var(--rose-ink)}
+nav.bar li a.gift{font-style:italic}
+.caret{width:10px;height:10px;fill:currentColor}
+nav.bar .sub{display:none;position:absolute;left:0;top:100%;min-width:200px;background:#fff;border-radius:0 0 10px 10px;box-shadow:0 18px 30px -18px rgba(60,20,40,.5);padding:8px 0;flex-direction:column}
+nav.bar li:hover>.sub,nav.bar li:focus-within>.sub{display:flex}
+nav.bar .sub a{color:var(--ink);padding:11px 20px;font-weight:600}
+nav.bar .sub a:hover{background:var(--blush);color:var(--rose-ink)}
+.burger{display:none;background:none;border:0;width:48px;height:48px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(circle at 88% 12%,rgba(244,163,198,.35) 0,rgba(244,163,198,0) 34%),
+  radial-gradient(circle at 6% 92%,rgba(155,209,90,.18) 0,rgba(155,209,90,0) 30%),
+  var(--blush);padding:72px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:10px;font:700 15px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--rose-ink);margin-bottom:20px}
+.eyebrow .spark{color:var(--pink);width:20px;height:20px}
+.hero h1{font:400 clamp(40px,4.6vw,60px)/1.08 var(--slab);color:var(--ink);letter-spacing:.005em;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--rose)}
+.tagline{font:300 clamp(20px,2vw,25px)/1.4 var(--sans);color:var(--ink-2);margin-bottom:34px}
+.tagline b{font-weight:600;color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-bottom:26px}
+.cta-lead{font:700 17px/1.3 var(--sans);color:var(--ink);width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 28px;border-radius:60px;font:800 18px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s}
+.btn-main{background:var(--rose);color:#fff;box-shadow:0 14px 26px -14px rgba(169,39,99,.9)}
+.btn-main:hover{background:var(--rose-2)}
+.trust{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.trust li{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:40px;padding:8px 16px;font:600 15.5px/1.2 var(--sans);color:var(--ink-2)}
+.trust li strong{color:var(--ink);font-weight:800}
+.stars{color:#f0a400;letter-spacing:2px;font-size:16px}
+.trust .seal{width:20px;height:20px;fill:var(--rose)}
+
+/* coupon: their offer, as a cut-out coupon */
+.coupon{position:relative;background:#fff;border-radius:var(--r);padding:12px;box-shadow:0 30px 50px -30px rgba(120,30,70,.55);transform:rotate(1.2deg)}
+.coupon-in{border:2.5px dashed var(--pink);border-radius:10px;padding:34px 30px 30px;text-align:center}
+.coupon .scissors{position:absolute;top:-4px;left:34px;width:30px;height:30px;background:#fff;border-radius:50%;display:grid;place-items:center;color:var(--rose)}
+.coupon .scissors svg{width:20px;height:20px;fill:currentColor}
+.coupon h2{font:400 42px/1 var(--slab);color:var(--rose);letter-spacing:.02em;margin-bottom:14px}
+.coupon .terms{font:600 18px/1.4 var(--sans);color:var(--ink);margin-bottom:22px}
+.coupon .rule{display:flex;align-items:center;gap:10px;color:var(--pink);margin:0 auto 20px;max-width:240px}
+.coupon .rule::before,.coupon .rule::after{content:"";flex:1;height:2px;background:var(--pink-2)}
+.coupon .deal{font:400 25px/1.2 var(--slab);color:var(--ink)}
+.coupon .deal b{font-weight:400;color:var(--rose)}
+.coupon .fine{margin-top:10px;font:500 14px/1.3 var(--sans);color:var(--muted)}
+.coupon .sp1,.coupon .sp2{position:absolute;color:var(--pink);fill:currentColor}
+.coupon .sp1{right:-14px;top:-16px;width:34px;height:34px}
+.coupon .sp2{left:-12px;bottom:26px;width:22px;height:22px;color:var(--mint)}
+
+/* welcome + areas */
+.sec{padding:96px 0}
+h2.title{font:400 clamp(30px,3.3vw,42px)/1.15 var(--slab);color:var(--ink);letter-spacing:.005em}
+.cord{display:block;width:180px;height:22px;margin:14px 0 26px;color:var(--pink)}
+.welcome .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:center}
+.welcome h2.title{font-size:clamp(30px,3vw,38px)}
+.welcome .lead{font:500 23px/1.5 var(--sans);color:var(--ink-2);max-width:20em}
+.areas{background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:34px 34px 30px}
+.areas p{font:600 18px/1.4 var(--sans);color:var(--ink);margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.chips span{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:40px;padding:9px 16px 9px 12px;font:600 16px/1.2 var(--sans);color:var(--ink)}
+.chips span .spark{width:12px;height:12px;color:var(--rose)}
+.chips span.home{background:var(--rose);border-color:var(--rose);color:#fff}
+.chips span.home .spark{color:#fff}
+.areas .more{font:500 16.5px/1.4 var(--sans);color:var(--muted);margin:0}
+
+/* expertise + photos */
+.time{background:var(--blush);padding:96px 0}
+.time .head{max-width:820px;margin:0 auto 46px;text-align:center}
+.time .head p{font:400 clamp(24px,2.5vw,31px)/1.32 var(--slab);color:var(--ink)}
+.time .head p em{font-style:normal;color:var(--rose)}
+.time .head .cord{margin:22px auto 0}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1040px;margin:0 auto}
+.photos figure{background:#fff;padding:10px;border-radius:var(--r);box-shadow:0 24px 40px -28px rgba(120,30,70,.6)}
+.photos figure:nth-child(1){transform:rotate(-1.4deg)}
+.photos figure:nth-child(3){transform:rotate(1.4deg)}
+.photos img{border-radius:8px;width:100%}
+.time .close{max-width:760px;margin:46px auto 0;text-align:center;font:700 clamp(21px,2vw,25px)/1.4 var(--sans);color:var(--ink)}
+
+/* connect */
+.connect{padding:84px 0 90px}
+.connect .wrap{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center;max-width:980px}
+.badge{display:block;width:max-content;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px;box-shadow:0 20px 34px -26px rgba(120,30,70,.6)}
+.badge img{width:173px}
+.connect h2.title{margin-bottom:8px}
+.connect p{color:var(--ink-2);margin-bottom:24px}
+.socials{display:flex;flex-wrap:wrap;gap:12px}
+.socials a{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:60px;border:2px solid var(--line);text-decoration:none;font:700 16.5px/1 var(--sans);color:var(--ink);background:#fff}
+.socials a svg{width:20px;height:20px}
+.socials a:hover{border-color:var(--rose);color:var(--rose-ink)}
+
+footer{background:var(--ink);color:#d9d4dc;font:500 16px/1.6 var(--sans)}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px;padding-top:56px;padding-bottom:28px}
+footer .name{font:400 26px/1.1 var(--slab);color:#fff;margin-bottom:12px}
+footer .name small{font:700 13px/1 var(--sans);letter-spacing:.08em;color:var(--pink);margin-left:4px}
+footer h3{font:700 13px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--pink);margin-bottom:12px}
+footer a{color:#fff;text-decoration:none}
+footer a:hover{color:var(--pink)}
+footer nav{display:grid;gap:6px}
+footer .copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;margin-top:10px;font-size:14px;color:#b4aeb8}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .hero .wrap{grid-template-columns:1.1fr 1fr;gap:44px}
+  nav.bar li a{padding:16px 14px}
+}
+@media (max-width:900px){
+  nav.bar{background:transparent;box-shadow:none;position:static;height:0}
+  nav.bar .wrap{min-height:0}
+  nav.bar ul{display:none;position:absolute;top:0;left:0;right:0;z-index:50;flex-direction:column;background:#fff;padding:6px 32px 16px;border-top:3px solid var(--rose);box-shadow:0 18px 26px -16px rgba(60,20,40,.45)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a{padding:15px 0;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink)}
+  nav.bar li a:hover{background:none;color:var(--rose-ink)}
+  nav.bar li a.current{background:none;color:var(--rose)}
+  nav.bar .caret{display:none}
+  nav.bar .sub{display:flex;position:static;box-shadow:none;padding:0 0 0 18px;min-width:0;border-radius:0}
+  nav.bar .sub a{padding:12px 0;font-size:16px;color:var(--ink-2)}
+  .head-call{display:none}
+  .burger-top{display:block}
+  .icon-call{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--rose);color:#fff;flex:none}
+  .icon-call .ph{width:20px;height:20px}
+  .head-tools{display:flex;align-items:center;gap:6px}
+  .hero .wrap,.welcome .wrap{grid-template-columns:1fr}
+  .coupon{max-width:460px}
+  .connect .wrap{grid-template-columns:1fr;gap:30px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:78px;gap:10px}
+  .logo img{width:196px}
+  .hero{padding:34px 0 48px}
+  .eyebrow{font-size:12.5px;letter-spacing:.08em;margin-bottom:14px}
+  .hero h1{font-size:36px;margin-bottom:16px}
+  .tagline{font-size:19px;margin-bottom:22px}
+  .cta{flex-direction:column;align-items:stretch;gap:10px;margin-bottom:18px}
+  .cta-lead{text-align:center;font-size:16px}
+  .btn{padding:17px 20px}
+  .trust{justify-content:center;gap:8px}
+  .trust li{font-size:14.5px;padding:7px 13px}
+  .hero .wrap{gap:40px}
+  .coupon{transform:none}
+  .coupon-in{padding:26px 18px 22px}
+  .coupon h2{font-size:34px}
+  .coupon .terms{font-size:17px}
+  .coupon .deal{font-size:22px}
+  .sec,.time{padding:60px 0}
+  .welcome .wrap{gap:30px}
+  .welcome .lead{font-size:20px}
+  .areas{padding:24px 18px 22px}
+  .chips{gap:8px}
+  .chips span{font-size:15px;padding:8px 13px 8px 10px}
+  .time .head{margin-bottom:30px}
+  .photos{grid-template-columns:1fr 1fr;gap:12px}
+  .photos figure{padding:6px;border-radius:10px}
+  .photos figure:nth-child(3){grid-column:1/-1;max-width:62%;justify-self:center}
+  .photos figure:nth-child(1),.photos figure:nth-child(3){transform:none}
+  .time .close{margin-top:30px}
+  .connect{padding:56px 0 60px}
+  .socials a{flex:1 1 100%;justify-content:center}
+  footer .wrap{grid-template-columns:1fr;gap:26px;padding-top:44px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:62px;background:var(--rose);color:#fff;text-decoration:none;align-items:center;justify-content:center;gap:12px;box-shadow:0 -6px 18px rgba(60,20,40,.25);border-top:3px solid var(--pink)}
+  .callbar small{font:700 13px/1.15 var(--sans);color:#ffe3ef}
+  .callbar b{display:flex;align-items:center;gap:8px;font:400 21px/1 var(--slab);letter-spacing:.02em}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="sp" viewBox="0 0 24 24"><path d="M12 0c.9 6.6 4.6 10.6 12 12-7.4 1.4-11.1 5.4-12 12-.9-6.6-4.6-10.6-12-12C7.4 10.6 11.1 6.6 12 0z"/></symbol><symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol><symbol id="cord" viewBox="0 0 180 22"><path d="M2 14c18-10 34-10 46 0s26 8 36-2 22-10 30 0 18 10 30 2 22-12 34-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol></defs></svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><img src="img/logo.jpg" alt="Home Maid LLC" width="851" height="289"></a>
+  <a class="head-call" href="tel:2038850232"><strong><svg class="ph"><use href="#phone"/></svg>(203) 885-0232</strong></a>
+  <div class="head-tools">
+    <button class="burger burger-top" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <a class="icon-call" href="tel:2038850232" aria-label="Call (203) 885-0232"><svg class="ph"><use href="#phone"/></svg></a>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Services <svg class="caret" viewBox="0 0 10 10"><path d="M1 3h8L5 8z"/></svg></a>
+      <div class="sub"><a href="#" onclick="return false">Our Cleaning</a><a href="#" onclick="return false">Green Clean</a></div></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+    <li><a class="gift" href="#" onclick="return false">Get your Gift Certificate Today!</a></li>
+  </ul>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><svg class="spark"><use href="#sp"/></svg>Locally owned and operated · Brookfield,&nbsp;CT</p>
+    <h1>Cleaning done the way you <em>EXPECT</em> and <em>DESERVE</em></h1>
+    <p class="tagline">Customer service that is <b>“personalized not franchised!”</b></p>
+    <div class="cta">
+      <span class="cta-lead">Want a FREE estimate now?</span>
+      <a class="btn btn-main" href="tel:2038850232"><svg class="ph"><use href="#phone"/></svg>Call us (203) 885-0232</a>
+    </div>
+    <ul class="trust">
+      <li><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0</strong> on Birdeye</span></li>
+      <li><svg class="seal" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/></svg><span><strong>A+</strong> rating on BBB</span></li>
+    </ul>
+  </div>
+  <aside class="coupon" aria-label="Free estimate">
+    <span class="scissors" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.6 7.6A3.5 3.5 0 1 0 8 9.2L10.8 12 8 14.8a3.5 3.5 0 1 0 1.6 1.6L12.4 13.6 19 20.2h3L9.6 7.6zM6.5 8A1.5 1.5 0 1 1 6.5 5a1.5 1.5 0 0 1 0 3zm0 11a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM19 3.8l-5.2 5.2 1.4 1.4L22 3.8z"/></svg></span>
+    <svg class="sp1" aria-hidden="true"><use href="#sp"/></svg><svg class="sp2" aria-hidden="true"><use href="#sp"/></svg>
+    <div class="coupon-in">
+      <h2>FREE ESTIMATE</h2>
+      <p class="terms">Competitively priced with no contract required!</p>
+      <div class="rule"><svg class="spark" style="width:14px;height:14px"><use href="#sp"/></svg></div>
+      <p class="deal"><b>NEW</b> customers receive a 10% Discount</p>
+      <p class="fine">Some restrictions may apply</p>
+    </div>
+  </aside>
+</div></section>
+
+<section class="sec welcome"><div class="wrap">
+  <div>
+    <h2 class="title">Thank you for choosing Home Maid LLC</h2>
+    <svg class="cord" aria-hidden="true"><use href="#cord"/></svg>
+    <p class="lead">a trusted name in home and small office cleaning.</p>
+  </div>
+  <div class="areas">
+    <p>Home Maid teams are serving the</p>
+    <div class="chips">
+      <span><svg class="spark"><use href="#sp"/></svg>Danbury</span>
+      <span class="home"><svg class="spark"><use href="#sp"/></svg>Brookfield</span>
+      <span><svg class="spark"><use href="#sp"/></svg>Bethel</span>
+      <span><svg class="spark"><use href="#sp"/></svg>New Milford</span>
+      <span><svg class="spark"><use href="#sp"/></svg>Sherman</span>
+      <span><svg class="spark"><use href="#sp"/></svg>New Fairfield</span>
+      <span><svg class="spark"><use href="#sp"/></svg>Newtown</span>
+      <span><svg class="spark"><use href="#sp"/></svg>Ridgefield</span>
+      <span><svg class="spark"><use href="#sp"/></svg>Woodbury</span>
+      <span><svg class="spark"><use href="#sp"/></svg>Southbury</span>
+    </div>
+    <p class="more">and surrounding Connecticut area.</p>
+  </div>
+</div></section>
+
+<section class="time"><div class="wrap">
+  <div class="head">
+    <p>With <em>over 25 years</em> of expertise, we at Home Maid LLC can offer you a distinctly unique housecleaning experience from beginning to end</p>
+    <svg class="cord" aria-hidden="true"><use href="#cord"/></svg>
+  </div>
+  <div class="photos">
+    <figure><img src="img/family-1.jpg" alt="A family cooking together in the kitchen" width="540" height="572"></figure>
+    <figure><img src="img/family-2.jpg" alt="A family playing a board game" width="540" height="572"></figure>
+    <figure><img src="img/family-3.jpg" alt="A grandmother baking with her granddaughters" width="540" height="572"></figure>
+  </div>
+  <p class="close">so you can have the time to enjoy the important things in life!</p>
+</div></section>
+
+<section class="connect"><div class="wrap">
+  <a class="badge" href="http://www.cleaningforareason.org/" target="_blank" rel="noopener"><img src="img/cleaning-for-a-reason.jpg" alt="Cleaning for a Reason" width="173" height="154"></a>
+  <div>
+    <h2 class="title">Connect With us!</h2>
+    <svg class="cord" aria-hidden="true"><use href="#cord"/></svg>
+    <div class="socials">
+      <a href="https://www.facebook.com/pages/Home-Maid-LLC/662547507182795" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#1877f2"/><path d="M16.5 24v-9h3l.5-3.5h-3.5V9.3c0-1 .3-1.7 1.8-1.7H20V4.5c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.6h-3V15h3v9z" fill="#fff"/></svg>Facebook</a>
+      <a href="https://www.pinterest.com/homemaidllc/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e60023"/><path d="M12.4 5C8.3 5 6.2 7.9 6.2 10.4c0 1.5.6 2.8 1.8 3.3.2.1.4 0 .4-.2l.2-.7c.1-.2 0-.3-.1-.5-.4-.4-.6-1-.6-1.8 0-2.3 1.7-4.3 4.5-4.3 2.4 0 3.8 1.5 3.8 3.5 0 2.6-1.2 4.9-2.9 4.9-1 0-1.7-.8-1.4-1.8.3-1.1.8-2.4.8-3.2 0-.7-.4-1.4-1.2-1.4-1 0-1.8 1-1.8 2.4 0 .9.3 1.4.3 1.4l-1.2 5c-.3 1.4 0 3.2 0 3.4 0 .1.1.1.2 0 .1-.1 1.1-1.4 1.5-2.7l.6-2.2c.3.6 1.2 1.1 2.1 1.1 2.8 0 4.7-2.5 4.7-6 .1-2.5-2.1-4.9-5.6-4.9z" fill="#fff"/></svg>Pinterest</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>
+    <p class="name">Home Maid <small>LLC</small></p>
+    <p>499 Federal Rd<br>Brookfield, CT 06804</p>
+  </div>
+  <div>
+    <h3>Contact</h3>
+    <p>ph: <a href="tel:2038850232">203-885-0232</a><br>fax: 203-885-0232<br><a href="mailto:debra@homemaidllc.com">debra@homemaidllc.com</a></p>
+  </div>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Contact Us</a>
+    <a href="#" onclick="return false">Get your Gift Certificate Today!</a>
+  </nav>
+  <p class="copy">Home Maid, and Home Maid LLC, and website contents COPYRIGHT 2026 All rights reserved.</p>
+</div></footer>
+
+<a class="callbar" href="tel:2038850232"><small>Call us</small><b><svg class="ph"><use href="#phone"/></svg>(203) 885-0232</b></a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
