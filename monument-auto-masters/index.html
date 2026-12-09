@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Monument Auto Masters - Concord, CA | 925-798-8800</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Roboto+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#e2372b; --red2:#fd4337; --redd:#b9261c;
+  --ch:#1c1f22; --ch2:#26292d; --ch3:#33373c; --steel:#656464;
+  --paper:#f4f3f0; --line:#e1dfda; --ink:#1b1c1e; --body:#3d3f42; --muted:#6b6d70;
+  --sans:"Roboto Condensed", "Arial Narrow", Arial, sans-serif;
+  --serif:"Crimson Pro", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:18.5px;line-height:1.6;color:var(--body);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.label{font:700 13px/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+
+/* header */
+header.top{background:#fff;border-top:5px solid var(--red);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:28px;min-height:86px}
+.logo{display:flex;flex-direction:column;text-decoration:none;color:#111;font:800 31px/.9 var(--sans);letter-spacing:-.025em;font-stretch:condensed}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:flex;align-items:center;gap:6px;padding:12px 16px;font:700 15px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+nav.main a:hover{color:var(--red)}
+nav.main a.current{color:var(--red);box-shadow:inset 0 -3px 0 var(--red)}
+nav.main .caret{width:9px;height:9px;fill:currentColor;opacity:.6}
+nav.main .sub{display:none}
+.head-call{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.1}
+.head-call small{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.head-call b{font:800 25px/1 var(--sans);color:var(--red);letter-spacing:-.01em}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-8px}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto}
+
+/* hero */
+.hero{background:var(--ch);color:#d9dadb;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 2px,transparent 2px 6px);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1.06fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:72px}
+.hero .label{color:var(--red2);display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.hero .label:before{content:"";width:28px;height:3px;background:var(--red2)}
+.hero h1{font:600 clamp(36px,4.1vw,54px)/1.06 var(--serif);color:#fff;letter-spacing:-.01em;margin-bottom:22px}
+.hero h1 span{color:var(--red2);font-style:italic}
+.hero .lead{font-size:19.5px;color:#c4c6c9;max-width:31em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:3px;font:700 18px/1 var(--sans);letter-spacing:.02em;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--redd)}
+.btn-ghost{border:2px solid #4a4e53;color:#fff;padding:15px 22px}
+.btn-ghost:hover{border-color:#fff}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font:500 16px/1.3 var(--sans);color:#b9bbbe}
+.rating .stars{color:#f5b82e;letter-spacing:2px;font-size:18px}
+.rating strong{color:#fff}
+.shop{position:relative;margin:0}
+.shop img{width:100%;border-radius:3px;box-shadow:0 30px 60px -28px rgba(0,0,0,.8)}
+.shop figcaption{position:absolute;left:-18px;bottom:26px;background:var(--red);color:#fff;font:700 15px/1.3 var(--sans);letter-spacing:.04em;padding:12px 18px 12px 20px;box-shadow:0 12px 24px -12px rgba(0,0,0,.6)}
+.shop figcaption small{display:block;font-weight:500;letter-spacing:.02em;opacity:.9}
+
+/* services */
+.sec{padding:92px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:46px}
+h2{font:800 clamp(32px,3.4vw,44px)/1.05 var(--sans);color:var(--ink);letter-spacing:-.02em}
+h2 .label{display:block;color:var(--red);margin-bottom:12px;letter-spacing:.18em}
+.services{background:var(--paper);border-bottom:1px solid var(--line)}
+.sec-head p{font:italic 500 23px/1.35 var(--serif);color:var(--ch3);max-width:24em;text-align:right}
+.tiles{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:4px;padding:22px 22px 26px;display:grid;grid-template-columns:1fr;align-content:start;justify-items:center;text-align:center;box-shadow:0 18px 34px -30px rgba(0,0,0,.45)}
+.tile .pic{width:277px;max-width:100%;border-radius:2px;overflow:hidden;border-bottom:4px solid var(--red)}
+.tile h3{font:800 23px/1.2 var(--sans);color:var(--ink);margin:22px 0 8px;letter-spacing:-.01em}
+.tile p{font-size:17.5px;color:var(--body);max-width:20em}
+.tile .more{display:inline-block;margin-top:14px;font:700 14px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--red);text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:3px}
+
+/* photo strip */
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.band img{width:100%;aspect-ratio:410/240;object-fit:cover;border-radius:3px}
+
+/* welcome + inspection sheet */
+.welcome .intro{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+.welcome .intro p{font:italic 500 24px/1.35 var(--serif);color:var(--ch3)}
+.welcome p.close{max-width:52em;margin:36px auto 0;font-size:19px;color:var(--body);border-left:3px solid var(--red);padding-left:20px}
+.sheet{border:1px solid var(--line);border-radius:4px;background:#fff;box-shadow:0 24px 44px -34px rgba(0,0,0,.5);overflow:hidden}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--ch2);color:#fff;padding:16px 24px}
+.sheet-head .label{color:#fff}
+.sheet-head .label em{font-style:normal;color:var(--red2)}
+.sheet-head .key{display:flex;gap:8px}
+.sheet-head .key i{width:14px;height:14px;border-radius:2px;background:var(--red2)}
+.sheet-head .key i:nth-child(2){background:#f5b82e}.sheet-head .key i:nth-child(3){background:#3fae6a}
+.sheet ol{list-style:none;counter-reset:pt;display:grid;grid-template-columns:1fr 1fr}
+.sheet li{counter-increment:pt;display:grid;grid-template-columns:30px 30px 1fr;gap:0 14px;align-items:start;padding:24px 28px;border-top:1px solid var(--line)}
+.sheet li:nth-child(-n+2){border-top:0}
+.sheet li:nth-child(odd){border-right:1px solid var(--line)}
+.sheet li:before{content:counter(pt,decimal-leading-zero);font:700 15px/26px var(--sans);color:var(--steel);letter-spacing:.06em}
+.box{width:26px;height:26px;border:2px solid var(--ink);border-radius:3px;display:grid;place-items:center;margin-top:1px}
+.box svg{width:18px;height:18px;stroke:var(--red);stroke-width:3.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.sheet b{display:block;font:800 19.5px/1.25 var(--sans);color:var(--ink);margin-bottom:4px}
+.sheet p{font-size:17px;line-height:1.55;color:var(--body)}
+
+/* quote band */
+.quote{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.quote:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 2px,transparent 2px 6px)}
+.quote .wrap{position:relative;display:flex;align-items:center;justify-content:space-between;gap:40px;padding-top:58px;padding-bottom:58px}
+.quote p{font:italic 600 clamp(26px,2.9vw,36px)/1.22 var(--serif);max-width:24em}
+.quote .btn{background:#fff;color:var(--red);white-space:nowrap}
+.quote .btn:hover{background:var(--ch);color:#fff}
+
+/* contact ticket */
+.contact{background:var(--ch);color:#d5d7d9}
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.contact h2{color:#fff}
+.contact h2 .label{color:var(--red2)}
+.bigphone{display:block;font:800 clamp(42px,5vw,62px)/1 var(--sans);color:#fff;text-decoration:none;letter-spacing:-.02em;margin:22px 0 10px}
+.bigphone:hover{color:var(--red2)}
+.links{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;gap:8px;border:1px solid #474b50;border-radius:3px;padding:10px 14px;font:700 15px/1 var(--sans);letter-spacing:.04em;color:#fff;text-decoration:none}
+.links a:hover{border-color:var(--red2)}
+.links svg{width:16px;height:16px}
+.ticket{background:#fbfaf7;color:var(--ink);border-radius:4px;position:relative;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.ticket:before,.ticket:after{content:"";position:absolute;top:69px;width:22px;height:22px;border-radius:50%;background:var(--ch)}
+.ticket:before{left:-11px}.ticket:after{right:-11px}
+.ticket-top{padding:28px 32px 24px;border-bottom:2px dashed #cfccc4;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.ticket-top b{font:800 26px/1 var(--sans);letter-spacing:-.02em}
+.ticket-top span{font:700 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#fff;background:var(--red);padding:7px 10px;border-radius:2px}
+.ticket dl{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.ticket dl>div{padding:22px 32px;border-top:1px solid var(--line)}
+.ticket dl>div:nth-child(-n+2){border-top:0}
+.ticket dl>div:nth-child(odd){border-right:1px solid var(--line)}
+.ticket dl>div.wide{grid-column:1/-1;border-right:0}
+.ticket dt{font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:9px}
+.ticket dd{font:500 19px/1.4 var(--sans);color:var(--ink)}
+.ticket dd a{text-decoration:none;color:var(--ink);border-bottom:1px solid #cfccc4}
+.ticket dd a:hover{color:var(--red)}
+
+footer{background:#121416;color:#8e9195;font:500 15px/1.6 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 32px;padding-top:30px;padding-bottom:30px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+footer nav a:hover{color:var(--red2)}
+footer a{color:#fff;text-decoration:none}
+footer .fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;border-top:1px solid #26292d;padding-top:16px;font-size:14px}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  nav.main a{padding:12px 11px;font-size:14px}
+  .head-call b{font-size:21px}
+  .hero .wrap{gap:40px}
+  .welcome .wrap{gap:48px}
+}
+@media (max-width:940px){
+  .burger{display:block;order:3}
+  nav.main{margin-left:auto;order:2}
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#fff;padding:6px 32px 18px;box-shadow:0 18px 26px -18px rgba(0,0,0,.35);border-top:1px solid var(--line)}
+  nav.main ul.open{display:flex}
+  nav.main a{padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+  nav.main a.current{box-shadow:none}
+  nav.main ul.sub{display:block;position:static;padding:0 0 0 18px;box-shadow:none;border:0;background:none}
+  nav.main .sub a{font-weight:600;text-transform:none;letter-spacing:.02em;color:var(--body)}
+  nav.main .caret{display:none}
+  .head-call{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .shop{max-width:720px}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:18px}
+  .sec-head p{text-align:left}
+  .contact .wrap{grid-template-columns:1fr;gap:40px}
+  .welcome .intro{grid-template-columns:1fr;gap:16px;margin-bottom:30px}
+  .sheet ol{grid-template-columns:1fr}
+  .sheet li{border-right:0 !important;border-top:1px solid var(--line) !important}
+  .sheet li:first-child{border-top:0 !important}
+  .quote .wrap{flex-direction:column;align-items:flex-start;gap:26px}
+  .tiles{gap:16px}
+  .tile{padding:16px 16px 22px}
+}
+@media (max-width:600px){
+  body{font-size:17.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:66px}
+  .logo{font-size:24px}
+  nav.main ul{padding:4px 20px 14px}
+  .hero .wrap{padding-top:32px;padding-bottom:48px;gap:34px}
+  .hero .label{font-size:12px;letter-spacing:.14em;margin-bottom:14px}
+  .hero .label:before{width:20px}
+  .hero h1{font-size:33px;line-height:1.08;margin-bottom:14px}
+  .hero .lead{font-size:17.5px}
+  .ctas{margin:22px 0 16px}
+  .ctas .btn{width:100%}
+  .btn-ghost{display:none}
+  .rating{font-size:15px}
+  .shop figcaption{left:0;bottom:0;right:0;font-size:14px;padding:10px 14px}
+  .sec{padding:60px 0}
+  .sec-head{margin-bottom:28px}
+  .sec-head p{font-size:20px}
+  .tiles{grid-template-columns:1fr;gap:12px}
+  .tile{grid-template-columns:128px 1fr;justify-items:start;text-align:left;gap:0 16px;padding:14px;align-items:center}
+  .tile .pic{width:128px;border-bottom-width:3px}
+  .tile h3{margin:0 0 4px;font-size:19px}
+  .tile p{font-size:15.5px;line-height:1.45}
+  .tile .more{display:none}
+  .band{gap:8px;margin-top:16px}
+  .band img{aspect-ratio:1/1}
+  .welcome .intro p{font-size:21px}
+  .welcome p.close{font-size:17.5px;margin-top:28px}
+  .sheet-head{padding:14px 16px}
+  .sheet li{grid-template-columns:28px 1fr;padding:16px 16px;gap:0 12px}
+  .sheet li:before{display:none}
+  .sheet b{font-size:18px}
+  .sheet p{font-size:16px}
+  .quote .wrap{padding-top:44px;padding-bottom:44px}
+  .quote p{font-size:25px}
+  .quote .btn{width:100%}
+  .bigphone{font-size:44px}
+  .ticket-top{padding:22px 20px 18px}
+  .ticket-top b{font-size:21px}
+  .ticket-top span{display:none}
+  .sheet-head .nm{display:none}
+  .ticket:before,.ticket:after{top:51px}
+  .ticket dl{grid-template-columns:1fr}
+  .ticket dl>div{padding:16px 20px;border-right:0 !important;border-top:1px solid var(--line) !important}
+  .ticket dl>div:first-child{border-top:0 !important}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:62px;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;font:800 19px var(--sans);letter-spacing:.02em;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3);border-top:3px solid var(--ch)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="tel" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="chk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z" fill="currentColor"/></symbol>
+</defs></svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Monument Auto Masters, home"><span>Monument Auto</span><span>Masters</span></a>
+  <nav class="main" aria-label="Main">
+    <ul id="menu">
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">About Us</a></li>
+      <li><a href="#" onclick="return false">Our Services<svg class="caret" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4z"/></svg></a>
+        <ul class="sub">
+          <li><a href="#" onclick="return false">Auto Repair</a></li>
+          <li><a href="#" onclick="return false">Suspension</a></li>
+          <li><a href="#" onclick="return false">Auto Maintenance Service</a></li>
+        </ul>
+      </li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+  </nav>
+  <a class="head-call" href="tel:9257988800"><small>Call us</small><b>925-798-8800</b></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="label">Concord, CA · Established in 1988</p>
+    <h1>We have the knowledge, equipment, and expertise to handle any vehicle malfunction, <span>large or small.</span></h1>
+    <p class="lead">Monument Auto Masters was established in Concord, CA in 1988 and has been the region’s top pick for service and maintenance for many years now.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:9257988800"><svg class="ph"><use href="#tel"/></svg>Call us : 925-798-8800</a>
+      <a class="btn btn-ghost" href="#contact">Contact Us</a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.7</strong> on Google · 40+ reviews</span></p>
+  </div>
+  <figure class="shop">
+    <img src="img/storefront.jpg" alt="The Monument Auto Masters shop on Monument Blvd, bay door open" width="1200" height="904">
+    <figcaption>2655 Monument Blvd Suite #I<small>Concord, CA 94520</small></figcaption>
+  </figure>
+</div></section>
+
+<section class="sec services"><div class="wrap">
+  <div class="sec-head">
+    <h2><span class="label">Monument Auto Masters</span>Our Services</h2>
+  </div>
+  <ul class="tiles">
+    <li class="tile">
+      <img class="pic" src="img/service-1.jpg" alt="Technician with a diagnostic scanner under the hood" width="277" height="200">
+      <div><h3>Auto Repair</h3><p>When you need auto repair in Concord, CA, you should talk to the experts at Monument Auto Masters.</p><a class="more" href="#" onclick="return false">Read More</a></div>
+    </li>
+    <li class="tile">
+      <img class="pic" src="img/service-2.jpg" alt="Mechanic checking suspension parts under a car" width="277" height="200">
+      <div><h3>Suspension</h3><p>One of the most overlooked components of a car is its suspension.</p><a class="more" href="#" onclick="return false">Read More</a></div>
+    </li>
+    <li class="tile">
+      <img class="pic" src="img/service-3.jpg" alt="Car raised on a lift in the service bay" width="277" height="200">
+      <div><h3>Auto Maintenance Service</h3><p>If you are a Concord, CA resident and need auto maintenance service, then get to know Monument Auto Masters.</p><a class="more" href="#" onclick="return false">Read More</a></div>
+    </li>
+  </ul>
+  <div class="band" aria-hidden="true">
+    <img src="img/shop-1.jpg" alt="" width="410" height="240">
+    <img src="img/shop-2.jpg" alt="" width="410" height="240">
+    <img src="img/shop-3.jpg" alt="" width="410" height="240">
+  </div>
+</div></section>
+
+<section class="sec welcome"><div class="wrap">
+  <div class="intro">
+    <h2><span class="label">Concord, CA</span>Welcome to Monument Auto Masters</h2>
+    <p>Our foreign and domestic auto specialists provide services including:</p>
+  </div>
+  <div class="sheet">
+    <div class="sheet-head"><span class="label"><span class="nm">Monument Auto Masters <em>·</em> </span>Services</span><span class="key" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    <ol>
+      <li><span class="box"><svg><use href="#chk"/></svg></span><div><b>Diagnostics</b><p>For false starts, check engine lights, overheating, misfires, or hesitation, we have the tools and equipment to diagnose your vehicle’s issues and electrical service problems. You can depend on our team for the most scientifically driven car data available in the region.</p></div></li>
+      <li><span class="box"><svg><use href="#chk"/></svg></span><div><b>Timing Belt Replacement</b><p>This piece of your car’s equipment needs to be replaced at regular intervals and is generally done alongside the replacement of the water pump. This is because these parts are interconnected and will share much of the same wear and tear properties. Let us show you where your problem areas are so that we can address them head-on.</p></div></li>
+      <li><span class="box"><svg><use href="#chk"/></svg></span><div><b>Brake Service</b><p>Complete installation and maintenance on front and rear brakes, including ABS systems, is a breeze at Monument Auto Masters.</p></div></li>
+      <li><span class="box"><svg><use href="#chk"/></svg></span><div><b>Mount Installation</b><p>We know how to safely and quickly install heavy elements of your vehicle with professional motor, transmission, and torque mounts.</p></div></li>
+      <li><span class="box"><svg><use href="#chk"/></svg></span><div><b>Shocks &amp; Struts/Suspension Installation</b><p>Making sure that your drive is a smooth one is a top priority at our shop. We can repair and replace shocks, struts, and suspension components quickly and affordably.</p></div></li>
+      <li><span class="box"><svg><use href="#chk"/></svg></span><div><b>Shuttle Service</b><p>We make the automotive repair and maintenance process simple. Our shuttle service provides prompt pick-up and delivery services to get you to work or back home.</p></div></li>
+    </ol>
+  </div>
+  <p class="close">We value our clients and pride ourselves upon our professional and courteous reputation and our high levels of workmanship. It is for these reasons that so many Concord, CA customers choose us time and time again. Reach out to our team so we can begin servicing your vehicle today.</p>
+</div></section>
+
+<section class="quote"><div class="wrap">
+  <p>Our preventative maintenance services will keep your car or truck moving faster and safer for longer.</p>
+  <a class="btn" href="tel:9257988800"><svg class="ph"><use href="#tel"/></svg>925-798-8800</a>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+  <div>
+    <h2><span class="label">Call us</span>Contact Us</h2>
+    <a class="bigphone" href="tel:9257988800">925-798-8800</a>
+    <div class="links">
+      <a href="https://www.yelp.com/biz/monument-auto-masters-concord-2" target="_blank" rel="noopener"><svg><use href="#star"/></svg>Yelp</a>
+      <a href="https://goo.gl/maps/JNtAXxEHsH4gmCYj8" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a>
+    </div>
+  </div>
+  <div class="ticket">
+    <div class="ticket-top"><b>Monument Auto Masters</b><span>Concord, CA</span></div>
+    <dl>
+      <div><dt>Our Location</dt><dd>2655 Monument Blvd Suite #I<br>Concord, CA 94520</dd></div>
+      <div><dt>Business Hours</dt><dd>Mon-Fri 8:00am-5:00pm<br>Sat. Closed · Sun. Closed</dd></div>
+      <div><dt>Telephone</dt><dd><a href="tel:9257988800">925-798-8800</a><br>alt: <a href="tel:9257982625">925-798-2625</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:monumentautomaster@gmail.com">monumentautomaster@gmail.com</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Our Services</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <span>Monument Auto Masters | 2655 Monument Blvd Suite #I Concord, CA 94520 | Phone: <a href="tel:9257988800">925-798-8800</a></span>
+  <div class="fine"><span>© Copyright 2026 Monument Auto Masters. All rights reserved</span></div>
+</div></footer>
+
+<a class="callbar" href="tel:9257988800"><svg class="ph"><use href="#tel"/></svg>Call 925-798-8800</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
