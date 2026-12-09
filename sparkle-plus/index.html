@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sparkle Plus Window Washing Service | 770.321.5757</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#205ba6; --blue-2:#1a4d8f; --deep:#123d73; --navy:#0b2748;
+  --sky:#eaf2fb; --sky-2:#f5f9fd; --sun:#ffcc00; --sun-2:#ffd83d; --maroon:#73020f;
+  --ink:#16263b; --text:#33465d; --muted:#5f7189; --line:#d9e4f1;
+  --display:"Lexend", "Verdana", sans-serif; --body:"Figtree", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--text);background:#fff;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.spk{width:1em;height:1em;fill:currentColor;flex:none}
+.ph{width:19px;height:19px;fill:currentColor;flex:none}
+
+/* header */
+header.top{background:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:18px;padding-bottom:16px}
+.logo{display:block;width:250px}
+.head-call{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.1}
+.head-call small{font:500 13px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.head-call strong{font:600 30px/1 var(--display);color:var(--blue);letter-spacing:-.01em}
+.head-call:hover strong{color:var(--deep)}
+nav.main{border-top:1px solid var(--line);background:#fff;position:relative;z-index:20}
+nav.main .wrap{display:flex;align-items:center;justify-content:space-between;min-height:52px}
+nav.main ul{display:flex;list-style:none;gap:2px;margin-left:-14px}
+nav.main li a{display:block;padding:15px 14px 14px;font:400 15px/1 var(--display);letter-spacing:.06em;color:var(--blue);text-decoration:none;border-bottom:3px solid transparent}
+nav.main li a:hover{color:var(--deep);border-bottom-color:var(--line)}
+nav.main li a.current{border-bottom-color:var(--sun);color:var(--deep);font-weight:500}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-10px}
+.burger span{display:block;width:24px;height:2px;background:var(--blue);margin:5px auto;border-radius:1px}
+.nav-tel{display:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(160deg,var(--blue) 0%,var(--deep) 58%,var(--navy) 100%);padding:70px 0 84px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 0 56%,rgba(255,255,255,.06) 56% 63%,transparent 63% 66%,rgba(255,255,255,.04) 66% 68%,transparent 68%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.12fr 1fr;gap:48px;align-items:center}
+.slogan{font:300 clamp(46px,5.6vw,70px)/1.02 var(--display);letter-spacing:-.025em;color:#fff;margin-bottom:28px}
+.slogan span{display:block;white-space:nowrap}
+.slogan .spk{color:var(--sun);width:.5em;height:.5em;vertical-align:.32em;margin-left:.14em}
+.hero h1{display:flex;align-items:flex-start;gap:14px;font:500 clamp(22px,2.2vw,27px)/1.3 var(--display);letter-spacing:-.005em;color:#fff;max-width:22em;margin-bottom:18px}
+.hero h1::before{content:"";flex:none;width:34px;height:3px;background:var(--sun);margin-top:.62em;border-radius:2px}
+.hero .lead{font-size:18.5px;color:#d5e3f5;max-width:31em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:999px;font:500 17px/1 var(--display);text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-sun{background:var(--sun);color:var(--navy)}
+.btn-sun:hover{background:var(--sun-2)}
+.btn-glass{border:1.5px solid rgba(255,255,255,.42);color:#fff}
+.btn-glass:hover{border-color:#fff;background:rgba(255,255,255,.07)}
+.btn-glass svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font:400 15.5px/1.3 var(--display);color:#bcd0ea}
+.rating .stars{color:var(--sun);letter-spacing:3px;font-size:17px}
+.rating strong{color:#fff;font-weight:600}
+
+/* the window: their homepage photos as panes */
+.view{position:relative;display:flex;justify-content:center;align-items:center;min-height:420px}
+.burst{position:absolute;width:520px;height:520px;left:50%;top:50%;transform:translate(-50%,-50%);fill:var(--sun);opacity:.95}
+.window{position:relative;background:#fff;padding:14px;border-radius:3px;box-shadow:0 34px 60px -24px rgba(3,14,32,.75)}
+.panes{position:relative;display:grid;grid-template-columns:repeat(3,98px);grid-template-rows:98px 98px;gap:7px;background:#e7eef7}
+.panes img{width:98px;height:98px}
+.panes img.wide{grid-column:span 2;width:203px}
+.panes::after{content:"";position:absolute;inset:0;background:linear-gradient(118deg,transparent 0 30%,rgba(255,255,255,.32) 30% 37%,transparent 37% 42%,rgba(255,255,255,.2) 42% 44.5%,transparent 44.5%);pointer-events:none}
+.window::after{content:"";position:absolute;left:-16px;right:-16px;bottom:-16px;height:16px;background:linear-gradient(#fff,#e3eaf3);border-radius:2px;box-shadow:0 14px 22px -10px rgba(3,14,32,.6)}
+.glint{position:absolute;fill:#fff;filter:drop-shadow(0 0 6px rgba(255,255,255,.8))}
+.glint.g1{width:34px;height:34px;right:-12px;top:-14px}
+.glint.g2{width:20px;height:20px;left:22px;bottom:30px;opacity:.9}
+
+/* trust strip */
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:96px}
+.trust ul{display:flex;flex-wrap:wrap;list-style:none;gap:14px 40px}
+.trust li{display:flex;align-items:center;gap:11px;font:500 17px/1.25 var(--display);color:var(--ink)}
+.trust li .spk{color:var(--sun);width:18px;height:18px;filter:drop-shadow(0 0 .5px #c99a00)}
+.iwca{display:flex;align-items:center;gap:12px;text-decoration:none;font:400 13px/1.3 var(--display);color:var(--muted)}
+.iwca img{width:64px;border:1px solid var(--line);border-radius:3px}
+
+/* about + services */
+.sec{padding:96px 0}
+.kicker{display:flex;align-items:flex-start;gap:10px;font:500 13px/1.45 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:18px}
+.kicker .spk{color:var(--sun);width:15px;height:15px;margin-top:2px}
+h2{font:400 clamp(32px,3.4vw,44px)/1.12 var(--display);letter-spacing:-.02em;color:var(--ink);margin-bottom:30px}
+.about .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:72px;align-items:start}
+.about .big{font:300 25px/1.45 var(--display);color:var(--ink);margin-bottom:26px;letter-spacing:-.005em}
+.about .big b,.about p b{font-weight:500;color:var(--blue)}
+.about p{margin-bottom:20px}
+.about p.eco{padding-left:22px;border-left:3px solid var(--sun)}
+.svc{background:var(--sky-2);border:1px solid var(--line);border-radius:6px;padding:36px 34px 30px}
+.svc h3{font:500 13px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.svc ul{list-style:none}
+.svc li a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);font:400 23px/1.2 var(--display);letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+.svc li:last-child a{border-bottom:0;padding-bottom:6px}
+.svc li a:hover{color:var(--blue)}
+.svc li .spk{color:var(--sun);width:20px;height:20px;filter:drop-shadow(0 0 .5px #c99a00)}
+
+/* testimonial */
+.quote{background:var(--sky);position:relative;overflow:hidden}
+.quote .wrap{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:center;padding-top:88px;padding-bottom:88px}
+.pane-lg{position:relative;background:#fff;padding:12px;border-radius:3px;box-shadow:0 26px 44px -26px rgba(11,39,72,.55)}
+.pane-lg img{width:151px;height:151px}
+.pane-lg::after{content:"";position:absolute;inset:12px;background:linear-gradient(118deg,transparent 0 34%,rgba(255,255,255,.3) 34% 42%,transparent 42%);pointer-events:none}
+blockquote p{font:300 clamp(25px,2.6vw,33px)/1.4 var(--display);letter-spacing:-.012em;color:var(--ink);max-width:30em}
+blockquote p::before{content:"\201C";color:var(--blue);margin-left:-.42em}
+blockquote p::after{content:"\201D";color:var(--blue)}
+blockquote cite{display:block;margin-top:22px;font:600 16px/1 var(--body);font-style:normal;letter-spacing:.02em;color:var(--maroon)}
+
+/* closing */
+.close{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--deep),var(--navy));color:#fff}
+.close::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 0 18%,rgba(255,255,255,.05) 18% 24%,transparent 24%);pointer-events:none}
+.close .wrap{position:relative;display:grid;grid-template-columns:1.15fr 1fr;gap:72px;align-items:center;padding-top:96px;padding-bottom:96px}
+.close .statement{font:300 clamp(27px,2.7vw,34px)/1.32 var(--display);letter-spacing:-.018em;color:#fff}
+.close .statement em{font-style:normal;color:var(--sun)}
+.close p{color:#cfdcee;margin-bottom:18px}
+.close p.more{color:#fff;font-weight:600}
+.close .ctas{margin:28px 0 0}
+.bigphone{display:inline-flex;align-items:center;gap:14px;font:500 clamp(34px,3.6vw,44px)/1 var(--display);color:#fff;text-decoration:none;letter-spacing:-.015em;margin-top:6px}
+.bigphone .spk{color:var(--sun);width:26px;height:26px}
+.bigphone:hover{color:var(--sun-2)}
+
+footer{background:#081d36;color:#9db2cc;font:400 14.5px/1.55 var(--display)}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:22px 40px;padding-top:40px;padding-bottom:36px;align-items:center}
+footer .slog{font:300 22px/1.2 var(--display);color:#fff;letter-spacing:-.01em}
+footer .slog .spk{color:var(--sun);width:12px;height:12px;margin:0 6px;vertical-align:.18em}
+footer .ftel{font:500 22px/1 var(--display);color:#fff;text-decoration:none;justify-self:end}
+footer nav{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1)}
+footer nav a{color:#d5e1f0;text-decoration:none;letter-spacing:.05em}
+footer nav a:hover{color:#fff}
+footer .fine{grid-column:1/-1;font-size:13.5px;color:#7f97b4}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .hero .wrap{grid-template-columns:1fr 380px;gap:32px}
+  .burst{width:440px;height:440px}
+  nav.main li a{padding-left:10px;padding-right:10px;font-size:14px}
+  nav.main ul{margin-left:-10px}
+  .about .wrap,.close .wrap{gap:48px}
+  .trust ul{gap:14px 26px}
+  .trust li{font-size:16px}
+}
+@media (max-width:900px){
+  nav.main{border-top:0}
+  nav.main .wrap{min-height:0}
+  nav.main ul{display:none;position:absolute;top:0;left:0;right:0;flex-direction:column;background:#fff;padding:4px 32px 18px;margin:0;gap:0;border-top:1px solid var(--line);box-shadow:0 18px 26px -18px rgba(11,39,72,.45)}
+  nav.main ul.open{display:flex}
+  nav.main li a{padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+  nav.main li a.current{border-bottom-color:var(--line);box-shadow:inset 3px 0 0 var(--sun);padding-left:12px}
+  .burger{display:block}
+  .head-call{display:none}
+  header.top .wrap{padding-top:14px;padding-bottom:14px}
+  .hero .wrap,.about .wrap,.close .wrap{grid-template-columns:1fr;gap:44px}
+  .view{min-height:380px}
+  .trust .wrap{flex-direction:column;align-items:flex-start;padding-top:26px;padding-bottom:26px}
+  .quote .wrap{gap:36px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  nav.main ul{padding:4px 20px 16px}
+  .logo{width:168px}
+  .hero{padding:34px 0 52px}
+  .slogan{font-size:41px;margin-bottom:20px}
+  .hero h1{font-size:20px;gap:12px;margin-bottom:14px}
+  .hero h1::before{width:22px}
+  .hero .lead{font-size:16.5px}
+  .ctas{flex-direction:column;margin:24px 0 18px}
+  .btn{padding:16px 22px}
+  .view{min-height:340px}
+  .burst{width:380px;height:380px}
+  .glint.g1{right:-6px}
+  .trust ul{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+  .trust li{font-size:15px;align-items:flex-start}
+  .trust li .spk{margin-top:1px}
+  .sec{padding:60px 0}
+  h2{font-size:30px;margin-bottom:22px}
+  .about .big{font-size:21px}
+  .svc{padding:26px 22px 20px}
+  .svc li a{font-size:20px;padding:17px 0}
+  .quote .wrap{grid-template-columns:1fr;padding-top:60px;padding-bottom:60px;gap:28px}
+  .pane-lg{justify-self:start}
+  blockquote p{font-size:23px}
+  .close .wrap{padding-top:60px;padding-bottom:60px}
+  .close .statement{font-size:27px}
+  footer .wrap{grid-template-columns:1fr}
+  footer .ftel{justify-self:start}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--sun);color:var(--navy);justify-content:center;align-items:center;gap:10px;height:60px;font:600 18px var(--display);text-decoration:none;box-shadow:0 -6px 18px rgba(3,14,32,.28)}
+}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="spk" viewBox="0 0 24 24"><path d="M12 0c.9 7.4 3.6 10.9 12 12-8.4 1.1-11.1 4.6-12 12-.9-7.4-3.6-10.9-12-12C8.4 10.9 11.1 7.4 12 0z"/></symbol>
+  <symbol id="tel" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><img src="img/logo.png" alt="Sparkle Plus window washing service" width="966" height="377"></a>
+  <a class="head-call" href="tel:7703215757"><small>Call Now!</small><strong>770.321.5757</strong></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<nav class="main" aria-label="Main"><div class="wrap">
+  <ul id="menu">
+    <li><a class="current" href="#top">home page</a></li>
+    <li><a href="#" onclick="return false">residential</a></li>
+    <li><a href="#" onclick="return false">commercial</a></li>
+    <li><a href="#" onclick="return false">reviews</a></li>
+    <li><a href="#" onclick="return false">window washing tips</a></li>
+    <li><a href="#" onclick="return false">employment</a></li>
+    <li><a href="#" onclick="return false">FAQs</a></li>
+    <li><a href="#" onclick="return false">contact us</a></li>
+  </ul>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="slogan" aria-label="crystal clear, sparkling windows"><span>crystal clear<svg class="spk" aria-hidden="true"><use href="#spk"/></svg></span><span>sparkling windows</span></p>
+    <h1>The Best Window Washing Service in Atlanta, Georgia</h1>
+    <p class="lead">Sparkle Plus Window Washing Service is Atlanta, Georgia’s leading window cleaning service provider. Our mission is to provide our clients with quality, professional and courteous service.</p>
+    <div class="ctas">
+      <a class="btn btn-sun" href="tel:7703215757"><svg class="ph"><use href="#tel"/></svg>Call Now! 770.321.5757</a>
+      <a class="btn btn-glass" href="http://www.sparkleplusga.com/atlanta-window-washing-sparkleplusbrochure.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>Download brochure</a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0</strong> on Google · 3 reviews</span></p>
+  </div>
+  <div class="view">
+    <svg class="burst" viewBox="0 0 400 400" aria-hidden="true"><polygon points="200,6 210,180 330,64 218,190 392,196 218,206 312,320 208,214 200,330 192,214 96,300 182,206 22,200 182,192 80,84 190,182"/></svg>
+    <div class="window">
+      <div class="panes">
+        <img src="img/pane-chandelier.jpg" alt="A crystal chandelier" width="98" height="98">
+        <img src="img/pane-worker.jpg" alt="A window washing professional" width="98" height="98">
+        <img src="img/pane-squeegee.jpg" alt="Washing a window with a squeegee" width="98" height="98">
+        <img class="wide" src="img/pane-sunroom.jpg" alt="A sunroom lined with clean windows" width="203" height="98">
+        <img src="img/pane-window.jpg" alt="A tall window in a sitting room" width="98" height="98">
+      </div>
+      <svg class="glint g1" aria-hidden="true"><use href="#spk"/></svg>
+      <svg class="glint g2" aria-hidden="true"><use href="#spk"/></svg>
+    </div>
+  </div>
+</div></section>
+
+<section class="trust" aria-label="Our promise"><div class="wrap">
+  <ul>
+    <li><svg class="spk" aria-hidden="true"><use href="#spk"/></svg>Insured &amp; Bonded</li>
+    <li><svg class="spk" aria-hidden="true"><use href="#spk"/></svg>Workers Compensation</li>
+    <li><svg class="spk" aria-hidden="true"><use href="#spk"/></svg>Satisfaction Guaranteed</li>
+    <li><svg class="spk" aria-hidden="true"><use href="#spk"/></svg>Member of IWCA</li>
+  </ul>
+  <a class="iwca" href="http://www.iwca.org" target="_blank" rel="noopener"><img src="img/iwca.png" alt="IWCA" width="80" height="51"></a>
+</div></section>
+
+<section class="sec about"><div class="wrap">
+  <div>
+    <h2>Beauty and value to your home</h2>
+    <p class="big">Our Atlanta residential window washing and Atlanta commercial window washing service includes <b>Cobb, Fulton, Dekalb, Bartow and Cherokee</b> counties.</p>
+    <p>We offer window washing in <b>Duluth, Alpharetta, Johns Creek, Kennesaw, Roswell and Sandy Springs</b>.</p>
+    <p class="eco">We not only offer a variety of affordable window cleaning services which will add beauty and value to your home, but we also use the latest equipment available plus biodegradable soap for the protection of the environment.</p>
+  </div>
+  <div class="svc">
+    <h3>Services Include</h3>
+    <ul>
+      <li><a href="#" onclick="return false">Window Cleaning<svg class="spk" aria-hidden="true"><use href="#spk"/></svg></a></li>
+      <li><a href="#" onclick="return false">Screen Cleaning<svg class="spk" aria-hidden="true"><use href="#spk"/></svg></a></li>
+      <li><a href="#" onclick="return false">Pressure Washing<svg class="spk" aria-hidden="true"><use href="#spk"/></svg></a></li>
+      <li><a href="#" onclick="return false">Chandelier Cleaning<svg class="spk" aria-hidden="true"><use href="#spk"/></svg></a></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="quote"><div class="wrap">
+  <figure class="pane-lg"><img src="img/living-room.jpg" alt="A bright living room with a wall of windows" width="151" height="151"></figure>
+  <blockquote>
+    <p>Thank you for the excellent window washing service. At last there is a professional window cleaning service in the Atlanta area that we can rely on.</p>
+    <cite>- Tony S., Atlanta, GA</cite>
+  </blockquote>
+</div></section>
+
+<section class="close" id="contact"><div class="wrap">
+  <p class="statement">Whether you are spring cleaning, entertaining, impressing clients, getting ready for the holidays or selling your home, why not treat yourself to <em>the best window washing and cleaning service that Atlanta has to offer.</em></p>
+  <div>
+    <p>Sparkle Plus Window Washing Service takes a great deal of pride in caring for your home or property. We believe our commitment to provide quality and consistency is what separates us from all other competitors.</p>
+    <p class="more">For more information, please contact us.</p>
+    <a class="bigphone" href="tel:7703215757"><svg class="spk" aria-hidden="true"><use href="#spk"/></svg>770.321.5757</a>
+    <div class="ctas">
+      <a class="btn btn-sun" href="tel:7703215757"><svg class="ph"><use href="#tel"/></svg>Call Now!</a>
+      <a class="btn btn-glass" href="http://www.sparkleplusga.com/atlanta-window-washing-sparkleplusbrochure.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>Download brochure</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p class="slog">crystal clear<svg class="spk" aria-hidden="true"><use href="#spk"/></svg>sparkling windows</p>
+  <a class="ftel" href="tel:7703215757">770.321.5757</a>
+  <nav aria-label="Footer">
+    <a href="#top">home page</a>
+    <a href="#" onclick="return false">residential</a>
+    <a href="#" onclick="return false">commercial</a>
+    <a href="#" onclick="return false">reviews</a>
+    <a href="#" onclick="return false">window washing tips</a>
+    <a href="#" onclick="return false">employment</a>
+    <a href="#" onclick="return false">FAQs</a>
+    <a href="#" onclick="return false">contact us</a>
+  </nav>
+  <p class="fine">Copyright © 2026 Sparkle Plus Window Washing Service, All Rights Reserved.</p>
+</div></footer>
+
+<a class="callbar" href="tel:7703215757"><svg class="ph"><use href="#tel"/></svg>Call Now! 770.321.5757</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
