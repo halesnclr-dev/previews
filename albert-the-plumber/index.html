@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Albert The Plumber | Temecula, CA | 951-719-1842</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,50..150,400..900;1,50..150,400..900&family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1f2839; --navy-2:#2c3a55; --coal:#191e2a; --coal-2:#222938; --blue:#1f3a68; --drop:#a9c3db; --drop-2:#7fa3c6;
+  --orange:#f26b1d; --orange-dk:#d4550c; --maroon:#8b1111;
+  --cream:#f1efe3; --cream-2:#e7e3d2; --paper:#faf9f3; --line:#dcd7c3;
+  --ink:#1f2839; --muted:#5d6475;
+  --steel:linear-gradient(90deg,#3c4760,#8d99b0 38%,#56627b 62%,#2a3346);
+  --steel-h:linear-gradient(180deg,#3c4760,#8d99b0 38%,#56627b 62%,#2a3346);
+  --wide:"Anybody","Arial Black",Arial,sans-serif;
+  --serif:"Noto Serif",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif);color:var(--ink);background:var(--paper);font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 40px}
+.ic{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* ---------- header ---------- */
+header.top{background:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:104px}
+.logo img{width:250px}
+.head-r{display:flex;align-items:center;gap:26px}
+.habla{font:italic 700 15px/1 var(--serif);color:var(--maroon);border:1.5px solid var(--maroon);border-radius:30px;padding:8px 15px;white-space:nowrap}
+.head-tel{text-decoration:none;text-align:right;line-height:1.1}
+.head-tel small{display:block;font:700 12px/1 var(--wide);font-stretch:115%;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.head-tel b{font:italic 900 29px/1 var(--wide);font-stretch:120%;color:var(--navy)}
+.head-tel:hover b{color:var(--orange-dk)}
+
+nav.bar{background:var(--navy);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 rgba(255,255,255,.06)}
+nav.bar .wrap{display:flex;align-items:center;min-height:56px;position:relative}
+nav.bar ul{display:flex;list-style:none;gap:2px}
+nav.bar a{display:block;padding:19px 18px;font:700 15px/1 var(--wide);font-stretch:112%;letter-spacing:.02em;color:#dfe4ee;text-decoration:none}
+nav.bar a:hover{color:#fff}
+nav.bar a.current{background:var(--orange);color:#fff}
+nav.bar .bar-tel{display:none;padding:0;margin-left:auto;color:#fff;font:italic 800 18px/1 var(--wide);font-stretch:112%;text-decoration:none;align-items:center;gap:8px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;color:#fff;background:
+  radial-gradient(ellipse 60% 80% at 18% 30%,rgba(127,163,198,.13),transparent 70%),
+  linear-gradient(180deg,var(--coal-2),var(--coal))}
+/* their template's orange corner stripes */
+.hero::before{content:"";position:absolute;top:0;right:0;width:360px;height:360px;pointer-events:none;
+  background:linear-gradient(225deg,transparent 0 21%,var(--orange) 21% 31%,transparent 31% 37%,var(--orange) 37% 41.5%,transparent 41.5%)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.32fr 1fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:58px}
+.trust{display:inline-flex;align-items:center;gap:14px;font:800 14px/1 var(--wide);font-stretch:135%;letter-spacing:.24em;color:var(--orange);margin-bottom:22px}
+.trust::before{content:"";width:40px;height:2px;background:var(--orange)}
+.hero h1{font:italic 900 clamp(46px,6.2vw,82px)/.98 var(--wide);font-stretch:112%;letter-spacing:-.03em;white-space:nowrap}
+.hero h1 span{display:block}
+.hero h1 .q{display:inline;color:var(--drop-2)}
+.ctas{display:flex;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-top:40px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;padding:19px 28px;border-radius:4px;font:italic 800 20px/1 var(--wide);font-stretch:115%;text-decoration:none;transition:background .15s}
+.btn-o{background:var(--orange);color:#fff;box-shadow:0 14px 26px -14px rgba(242,107,29,.9)}
+.btn-o:hover{background:var(--orange-dk)}
+.more-tel{font-size:16.5px;line-height:1.55;color:#aeb7c8}
+.more-tel span{display:block}
+.more-tel a{color:#fff;font-weight:700;text-decoration:none}
+.rating{display:flex;align-items:center;gap:10px;margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);font:400 16.5px/1.3 var(--serif);color:#c3cad8;max-width:520px}
+.rating .stars{color:#ffb21c;letter-spacing:3px;font-size:18px}
+.rating strong{color:#fff}
+
+/* the manifold: their service line as fittings on a riser */
+.manifold ul{list-style:none}
+.manifold{position:relative;justify-self:end;width:330px;padding:34px 0 58px 0}
+.manifold::before{content:"";position:absolute;left:22px;top:0;bottom:46px;width:16px;border-radius:3px;background:var(--steel)}
+.manifold .valve{position:absolute;left:8px;top:-18px;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle,var(--coal) 0 7px,var(--orange) 7px 11px,transparent 11px),conic-gradient(from 0deg,var(--orange) 0 10%,transparent 10% 25%,var(--orange) 25% 35%,transparent 35% 50%,var(--orange) 50% 60%,transparent 60% 75%,var(--orange) 75% 85%,transparent 85%);box-shadow:0 0 0 5px var(--orange) inset}
+.manifold .elbow{position:absolute;left:22px;bottom:30px;width:52px;height:32px;border:16px solid #66728b;border-top:0;border-right:0;border-radius:0 0 0 26px}
+.manifold .spout{position:absolute;left:68px;bottom:22px;width:12px;height:30px;border-radius:2px;background:var(--steel-h)}
+.manifold .drip{position:absolute;left:66px;bottom:-4px;width:16px;height:22px;background:var(--drop);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;clip-path:polygon(50% 0,100% 58%,100% 100%,0 100%,0 58%);transform-origin:50% 0;animation:drip 2.8s ease-in-out infinite}
+@keyframes drip{0%,100%{transform:scale(.88)}50%{transform:scale(1.06) translateY(3px)}}
+@media (prefers-reduced-motion:reduce){.manifold .drip{animation:none}}
+.manifold li{position:relative;display:flex;align-items:center;margin:0 0 11px 60px;height:46px}
+.manifold li::before{content:"";position:absolute;left:-24px;top:50%;width:26px;height:12px;margin-top:-6px;background:var(--steel-h)}
+.manifold li::after{content:"";position:absolute;left:-4px;top:50%;width:10px;height:26px;margin-top:-13px;border-radius:2px;background:var(--steel)}
+.manifold li span{display:block;margin-left:12px;background:var(--cream);color:var(--navy);border-radius:5px;padding:11px 18px 12px;font:italic 700 18.5px/1 var(--serif);box-shadow:0 10px 18px -12px rgba(0,0,0,.8)}
+.manifold li.free span{background:var(--orange);color:#fff}
+
+/* licence band (their orange title bar) */
+.lic{background:var(--orange);color:var(--coal)}
+.lic .wrap{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 20px;padding-top:19px;padding-bottom:19px;font:800 17px/1.4 var(--wide);font-stretch:110%}
+.lic .num{color:#fff;background:var(--coal);border-radius:4px;padding:5px 12px}
+.lic .dash{opacity:.6}
+
+/* ---------- sections ---------- */
+.sec{padding:96px 0}
+h2{font:italic 900 clamp(32px,3.8vw,48px)/1.04 var(--wide);font-stretch:125%;letter-spacing:-.025em;color:var(--navy);margin-bottom:26px}
+h2 .drop{display:inline-block;width:.4em;height:.56em;margin-left:.2em;background:var(--drop);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;clip-path:polygon(50% 0,100% 62%,100% 100%,0 100%,0 62%);vertical-align:-.03em}
+p{margin-bottom:18px}
+p:last-child{margin-bottom:0}
+strong{color:var(--blue)}
+
+.mission{background:var(--cream)}
+.mission .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:80px;align-items:center}
+.mission p{font-size:20px;line-height:1.75}
+.guarantee{display:flex;flex-direction:column;align-items:center;text-align:center}
+.seal{width:250px;filter:drop-shadow(0 16px 20px rgba(120,80,0,.3))}
+.guarantee p{margin-top:24px;font:italic 900 27px/1.15 var(--wide);font-stretch:118%;letter-spacing:-.015em;color:var(--navy)}
+
+.about{background:#fff}
+.about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
+.about .lead{position:sticky;top:96px}
+.match{position:relative;background:var(--navy);color:#fff;border-radius:6px;padding:30px 30px 30px 34px;margin-top:8px;overflow:hidden}
+.match::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:var(--orange)}
+.match p{font:italic 800 25px/1.22 var(--wide);font-stretch:112%;letter-spacing:-.01em}
+.refs{font-style:italic;color:var(--muted);font-size:17px;margin-top:22px}
+.about .body p{font-size:18.5px}
+.about .body p+p{padding-top:18px;border-top:1px solid var(--cream-2)}
+
+/* Our Company: cards hung off a run of pipe */
+.company{background:var(--coal);color:#fff;padding:84px 0 92px;position:relative;overflow:hidden}
+.company h2{color:#fff;text-align:center;margin-bottom:46px}
+.company .run{position:relative;padding-top:42px}
+.company .run::before{content:"";position:absolute;left:-40px;right:-40px;top:0;height:16px;border-radius:3px;background:var(--steel-h)}
+.company ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.company li{display:flex;flex-direction:column;position:relative;background:var(--coal-2);border:1px solid rgba(255,255,255,.08);border-top:4px solid var(--orange);border-radius:5px;padding:26px 22px 26px;font:italic 800 20px/1.25 var(--wide);font-stretch:108%;letter-spacing:-.005em}
+.company li::before{content:"";position:absolute;left:50%;top:-46px;width:12px;height:40px;margin-left:-6px;background:var(--steel)}
+.company li::after{content:"";display:block;order:-1;width:18px;height:25px;margin-bottom:16px;background:var(--drop);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;clip-path:polygon(50% 0,100% 58%,100% 100%,0 100%,0 58%)}
+
+/* contact */
+.contact{background:var(--cream)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.bignum{display:block;font:italic 900 clamp(40px,4.9vw,62px)/1 var(--wide);font-stretch:122%;letter-spacing:-.025em;color:var(--navy);text-decoration:none;margin:4px 0 24px}
+.bignum:hover{color:var(--orange-dk)}
+dl.c{min-width:0;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:22px 28px;background:#fff;border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:5px;padding:30px 32px}
+dl.c .full{grid-column:1/-1}
+dl.c dt{font:700 12px/1 var(--wide);font-stretch:120%;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+dl.c dd{font-size:18px;line-height:1.5}
+dl.c dd a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px solid var(--drop)}
+
+footer{background:var(--navy);color:#bcc4d4;font:400 15px/1.6 var(--serif)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 30px;padding-top:30px;padding-bottom:32px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{font:700 14px/1.2 var(--wide);font-stretch:110%;color:#fff;text-decoration:none}
+
+.callbar{display:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:1.4fr 1fr}
+  .manifold{width:300px}
+  .hero::before{width:250px;height:250px}
+  .company ul{grid-template-columns:repeat(2,1fr);row-gap:66px}
+  .company li:nth-child(n+3)::before{top:-70px;height:64px}
+}
+@media (max-width:900px){
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--navy);padding:4px 28px 16px;border-top:3px solid var(--orange);box-shadow:0 16px 24px -16px rgba(0,0,0,.6)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:16px}
+  nav.bar li:last-child a{border-bottom:0}
+  nav.bar li a.current{background:none;color:var(--orange)}
+  .burger{display:block}
+  nav.bar .bar-tel{display:inline-flex}
+  .head-tel{display:none}
+  .hero .wrap{grid-template-columns:1fr}
+  .manifold{justify-self:center}
+  .mission .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr;gap:44px}
+  .about .lead{position:static}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:74px}
+  .logo img{width:184px}
+  .habla{font-size:13px;padding:6px 10px}
+  nav.bar .wrap{min-height:52px}
+  nav.bar ul{padding:4px 20px 14px}
+  nav.bar .bar-tel{font-size:17px}
+  .page{display:flex;flex-direction:column}
+  .lic{order:-1}
+  .lic .wrap{gap:4px 10px;padding-top:11px;padding-bottom:12px;font-size:13.5px;text-align:center}
+  .lic .num{padding:2px 8px}
+  .lic .dash{display:none}
+  .hero::before{width:150px;height:150px}
+  .hero .wrap{padding-top:30px;padding-bottom:40px;gap:30px}
+  .trust{font-size:12px;letter-spacing:.2em;margin-bottom:14px;gap:10px}
+  .trust::before{width:24px}
+  .hero h1{font-size:47px;font-stretch:104%}
+  .ctas{margin-top:26px;gap:14px}
+  .ctas .btn{width:100%}
+  .more-tel{font-size:15px;width:100%;text-align:center}
+  .more-tel span{display:inline;margin:0 5px}
+  .rating{margin-top:16px;padding-top:16px;justify-content:center;font-size:15px}
+  .manifold{width:270px;padding-bottom:58px}
+  .manifold li{height:42px;margin-bottom:10px}
+  .manifold li span{font-size:16.5px;padding:9px 14px 10px}
+  .sec{padding:60px 0}
+  .mission p{font-size:18px}
+  .seal{width:200px}
+  .guarantee p{font-size:23px}
+  .match p{font-size:21px}
+  .company{padding:58px 0 64px}
+  .company .run{padding-top:0}
+  .company .run::before{display:none}
+  .company ul{grid-template-columns:1fr;gap:12px;row-gap:12px}
+  .company li::before,.company li:nth-child(n+3)::before{display:none}
+  .company li{flex-direction:row;align-items:center;gap:16px;padding:18px 18px;font-size:18px}
+  .company li::after{margin:0;flex:none;width:16px;height:22px}
+  .bignum{font-size:38px}
+  dl.c{grid-template-columns:1fr 1fr;padding:24px 22px;gap:18px 20px}
+  dl.c dd{font-size:17px}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:60px;background:var(--orange);color:#fff;justify-content:center;align-items:center;gap:10px;font:italic 800 19px/1 var(--wide);font-stretch:115%;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--navy)}
+  .callbar .ic{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><img src="img/logo.png" alt="Albert the Plumber" width="432" height="100"></a>
+  <div class="head-r">
+    <span class="habla">Hablamos Español</span>
+    <a class="head-tel" href="tel:9517191842"><small>ph:</small><b>951-719-1842</b></a>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+    <li><a href="#" onclick="return false">Coupons &amp; Discounts</a></li>
+    <li><a href="#" onclick="return false">Coming Soon !</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:9517191842"><svg class="ic" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>951-719-1842</a>
+</div></nav>
+
+<div class="page">
+<section class="hero"><div class="wrap">
+  <div class="copy">
+    <p class="trust">IN GOD WE TRUST</p>
+    <h1><span><span class="q">“</span>Here to</span><span>Serve You<span class="q">”</span></span></h1>
+    <div class="ctas">
+      <a class="btn btn-o" href="tel:9517191842"><svg class="ic" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 951-719-1842</a>
+      <p class="more-tel"><span>alt: <a href="tel:7608222279">760-822-2279</a></span> <span>toll free <a href="tel:8668914364">866-891-4364</a></span></p>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.5</strong> on Google · 6 reviews</span></p>
+  </div>
+  <div class="manifold"><ul aria-label="Services">
+    <li><span>Service</span></li>
+    <li><span>Installation</span></li>
+    <li><span>Repair</span></li>
+    <li><span>Remodels</span></li>
+    <li><span>Drain Cleaning</span></li>
+    <li class="free"><span>Free Estimates</span></li>
+    </ul><i class="valve" aria-hidden="true"></i><i class="elbow" aria-hidden="true"></i><i class="spout" aria-hidden="true"></i><i class="drip" aria-hidden="true"></i>
+  </div>
+</div></section>
+
+<div class="lic"><div class="wrap">
+  <span>Residential &amp; Commercial</span><span class="num">Lic # 892627</span><span class="dash">-</span><span>Servicing Riverside &amp; San Diego County</span>
+</div></div>
+</div>
+
+<section class="sec mission"><div class="wrap">
+  <div>
+    <h2>Our Mission<span class="drop" aria-hidden="true"></span></h2>
+    <p>We take great pride in providing all of our customers with <strong>reliable &amp; affordable</strong> service throughout Riverside and San Diego County. We always strive to make sure our customers are completely satisfied.</p>
+    <p>We are confident we will fix your problem on the 1st visit. We want to be put to the test!</p>
+    <p><strong>We know that a satisfied/happy customer is a repeat customer.</strong> Our company is here to serve you and in the process build a relationship with you!</p>
+  </div>
+  <div class="guarantee">
+    <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="100% Satisfaction Guarantee">
+      <defs>
+        <radialGradient id="gold" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#fff7cf"/><stop offset=".45" stop-color="#f4cb5a"/><stop offset="1" stop-color="#d1931a"/></radialGradient>
+        <radialGradient id="gold2" cx="62%" cy="70%" r="80%"><stop offset="0" stop-color="#fff2b8"/><stop offset=".5" stop-color="#f0c14a"/><stop offset="1" stop-color="#c98a12"/></radialGradient>
+        <path id="ring" d="M100,100 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0"/>
+      </defs>
+      <polygon points="100.0,2.0 108.4,14.4 119.1,3.9 125.0,17.7 137.5,9.5 140.5,24.2 154.4,18.5 154.6,33.5 169.3,30.7 166.5,45.4 181.5,45.6 175.8,59.5 190.5,62.5 182.3,75.0 196.1,80.9 185.6,91.6 198.0,100.0 185.6,108.4 196.1,119.1 182.3,125.0 190.5,137.5 175.8,140.5 181.5,154.4 166.5,154.6 169.3,169.3 154.6,166.5 154.4,181.5 140.5,175.8 137.5,190.5 125.0,182.3 119.1,196.1 108.4,185.6 100.0,198.0 91.6,185.6 80.9,196.1 75.0,182.3 62.5,190.5 59.5,175.8 45.6,181.5 45.4,166.5 30.7,169.3 33.5,154.6 18.5,154.4 24.2,140.5 9.5,137.5 17.7,125.0 3.9,119.1 14.4,108.4 2.0,100.0 14.4,91.6 3.9,80.9 17.7,75.0 9.5,62.5 24.2,59.5 18.5,45.6 33.5,45.4 30.7,30.7 45.4,33.5 45.6,18.5 59.5,24.2 62.5,9.5 75.0,17.7 80.9,3.9 91.6,14.4" fill="url(#gold)" stroke="#c18714" stroke-width="1.2"/>
+      <circle cx="100" cy="100" r="80" fill="none" stroke="#b77f10" stroke-width="1.4" stroke-dasharray="1.5 2.5"/>
+      <circle cx="100" cy="100" r="53" fill="url(#gold2)" stroke="#a8740c" stroke-width="1.6"/>
+      <text font-family="Anybody, Arial Black, sans-serif" font-weight="800" font-size="12" fill="#4a3304"><textPath href="#ring" startOffset="0" textLength="408" lengthAdjust="spacing">SATISFACTION GUARANTEE ✦ SATISFACTION GUARANTEE ✦</textPath></text>
+      <text x="100" y="113" text-anchor="middle" font-family="Anybody, Arial Black, sans-serif" font-style="italic" font-weight="900" font-size="31" fill="#5a3d03" style="font-stretch:105%">100%</text>
+    </svg>
+    <p>We stand behind our work 100%.</p>
+  </div>
+</div></section>
+
+<section class="sec about"><div class="wrap">
+  <div class="lead">
+    <h2>About Us<span class="drop" aria-hidden="true"></span></h2>
+    <div class="match"><p>We will match or beat any other licensed contractor's prices.</p></div>
+    <p class="refs">(references are available upon request)</p>
+  </div>
+  <div class="body">
+    <p>We are a <strong>Family Owned</strong>/Operated Plumbing Co. We are based out of Temecula CA. We have been in business for many years and have <strong>over 25 years of experience.</strong> We have a Great relationship with our customers, why? Because we would like to be treated as such.</p>
+    <p>We take great pride in what our business has accomplished thus far. We know that there are many plumbing companies out there to choose from &amp; it can be overwhelming. That's why we ask that you put us to the test!</p>
+    <p>We don't really advertise, <strong>most of our work is REFERRAL Based.</strong> We work for several Management Companies, Real Estate Agents, Contractors, Apartment Complexes &amp; Repeat Satisfied Customers.</p>
+    <p>We specialize in Service, Installation, Repair, Remodels &amp; Drain Cleaning. We can tackle almost any plumbing job. No job is too small for us. Please call or email us today with any questions!</p>
+  </div>
+</div></section>
+
+<section class="company"><div class="wrap">
+  <h2>Our Company</h2>
+  <div class="run">
+    <ul>
+      <li>Insured Licensed &amp; Bonded</li>
+      <li>All work is Satisfaction Guaranteed</li>
+      <li>Insurance work is welcomed</li>
+      <li>Not intimidated by our Competitors</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Contact Us<span class="drop" aria-hidden="true"></span></h2>
+    <a class="bignum" href="tel:9517191842">951-719-1842</a>
+    <a class="btn btn-o" href="mailto:alberttheplumber@verizon.net"><svg class="ic" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.6L4.4 7H4v.9l8 5.9 8-5.9V7h-.4z"/></svg>Email us</a>
+  </div>
+  <dl class="c">
+    <div><dt>ph:</dt><dd><a href="tel:9517191842">951-719-1842</a></dd></div>
+    <div><dt>alt:</dt><dd><a href="tel:7608222279">760-822-2279</a></dd></div>
+    <div><dt>toll free</dt><dd><a href="tel:8668914364">866-891-4364</a></dd></div>
+    <div class="full"><dt>email:</dt><dd><a href="mailto:alberttheplumber@verizon.net">alberttheplumber@verizon.net</a></dd></div>
+    <div class="full"><dt>Mailing Address:</dt><dd>31805 Temecula Pkwy #317<br>Temecula, CA 92592</dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Copyright 2026 Albert The Plumber. All rights reserved.</span>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Contact Us</a>
+    <a href="#" onclick="return false">Coupons &amp; Discounts</a>
+    <a href="#" onclick="return false">Coming Soon !</a>
+  </nav>
+</div></footer>
+
+<a class="callbar" href="tel:9517191842"><svg class="ic" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 951-719-1842</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
