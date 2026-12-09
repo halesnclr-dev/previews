@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Diamond Lawn &amp; Landscaping, Inc. | 610.948.1483</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --espresso:#211809; --bark:#2f2410; --soil:#3d2f16;
+  --leaf:#4f8a2a; --leaf-d:#2f5f17; --lime:#a6d64a; --gold:#d9a62a; --gold-l:#f0c95a;
+  --cream:#f6f1e4; --cream-2:#ece4d0; --ink:#241c0e; --muted:#6b604c; --line:#e2d8c2;
+  --serif:"Cormorant Garamond", Garamond, Georgia, serif;
+  --sans:"Mulish", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:17.5px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* signature: the diamond */
+.dia{display:inline-block;width:9px;height:9px;background:var(--gold);transform:rotate(45deg);flex:none}
+.dia.g{background:var(--lime)}
+.rule{display:flex;align-items:center;gap:10px}
+.rule::before,.rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold))}
+.rule::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.lattice{background-color:var(--espresso);background-image:repeating-linear-gradient(45deg,rgba(217,166,42,.07) 0 1px,transparent 1px 34px),repeating-linear-gradient(-45deg,rgba(217,166,42,.07) 0 1px,transparent 1px 34px)}
+.bar{height:4px;background:linear-gradient(90deg,var(--leaf-d),var(--leaf) 30%,var(--lime) 60%,var(--gold))}
+
+/* header */
+header.top{color:#efe6cf}
+header.top .brandrow{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:104px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:16px}
+.brand .mark{width:44px;height:44px;flex:none;position:relative}
+.brand .mark::before{content:"";position:absolute;inset:7px;transform:rotate(45deg);border:2px solid var(--gold)}
+.brand .mark::after{content:"";position:absolute;inset:16px;transform:rotate(45deg);background:linear-gradient(135deg,var(--lime),var(--leaf))}
+.brand .name{display:block;font:700 34px/1 var(--serif);letter-spacing:.005em;color:#fff}
+.brand .name em{font-style:normal;color:var(--lime)}
+.brand .est{display:flex;align-items:center;gap:10px;margin-top:7px;font:700 12.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.head-call{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.1}
+.head-call small{font:700 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#b9ab88;margin-bottom:7px}
+.head-call strong{font:600 32px/1 var(--serif);font-variant-numeric:lining-nums;color:var(--gold-l);letter-spacing:.02em}
+.head-call:hover strong{color:#fff}
+nav.main{border-top:1px solid rgba(217,166,42,.22)}
+nav.main .wrap{display:flex;align-items:center;justify-content:space-between;min-height:54px;position:relative}
+nav.main ul{display:flex;list-style:none;gap:2px;margin-left:-14px}
+nav.main li a{display:block;padding:17px 14px;font:700 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#d8ccb0;text-decoration:none}
+nav.main li a:hover{color:#fff}
+nav.main li a.current{color:var(--lime)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#efe6cf;margin:5px auto}
+.nav-call{display:none}
+
+/* hero */
+.hero{padding:56px 0 84px;color:#efe6cf;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1fr 600px;gap:64px;align-items:center}
+.hero h1{font:600 clamp(40px,4.6vw,60px)/1.04 var(--serif);color:#fff;letter-spacing:-.005em;margin-bottom:18px;text-wrap:balance}
+.hero .story{font:italic 600 clamp(26px,2.6vw,34px)/1.15 var(--serif);color:var(--gold-l);margin-bottom:34px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:2px;font:800 15px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-gold{background:var(--gold);color:var(--espresso)}
+.btn-gold:hover{background:var(--gold-l)}
+.btn-line{border:1px solid rgba(239,230,207,.45);color:#efe6cf}
+.btn-line:hover{border-color:var(--gold);color:#fff}
+.trust{display:grid;gap:10px;font:500 15.5px/1.3 var(--sans);color:#cdbf9f}
+.trust>span{display:flex;align-items:center;gap:12px}
+.trust .stars{color:var(--gold-l);letter-spacing:2px;font-size:17px}
+.trust strong{color:#fff;font-weight:700}
+.photo{position:relative}
+.photo img{width:600px;border:1px solid rgba(217,166,42,.5);padding:10px;background:rgba(255,255,255,.03)}
+.photo::before{content:"";position:absolute;width:26px;height:26px;transform:rotate(45deg);background:var(--gold);left:-13px;top:-13px;box-shadow:0 0 0 6px var(--espresso)}
+.photo::after{content:"";position:absolute;width:26px;height:26px;transform:rotate(45deg);background:var(--lime);right:-13px;bottom:-13px;box-shadow:0 0 0 6px var(--espresso)}
+
+/* services */
+.create{padding:96px 0 100px}
+.kicker{display:flex;align-items:center;justify-content:center;gap:12px;font:800 12.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--leaf-d);margin-bottom:16px}
+.create h2{text-wrap:balance;text-align:center;font:600 clamp(36px,4vw,52px)/1.05 var(--serif);color:var(--ink);margin-bottom:56px}
+.create h2 em{color:var(--leaf);font-style:italic}
+.tiles{display:grid;grid-template-columns:repeat(4,244px);justify-content:space-between;gap:36px 24px}
+.tile figure{background:#fff;padding:16px;border:1px solid var(--line);box-shadow:0 18px 30px -24px rgba(36,28,14,.55);margin-bottom:24px;position:relative}
+.tile figure img{width:212px}
+.tile figure::after{content:"";position:absolute;left:50%;bottom:-8px;width:14px;height:14px;margin-left:-7px;transform:rotate(45deg);background:var(--gold);box-shadow:0 0 0 4px var(--cream)}
+.tile h3{font:700 25px/1.1 var(--serif);color:var(--leaf-d);margin-bottom:10px;text-align:center}
+.tile p{font-size:16px;line-height:1.65;color:#4a4130;text-align:center}
+
+/* shovel */
+.shovel{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:100px 0}
+.shovel .wrap{display:grid;grid-template-columns:300px 1fr;gap:72px;align-items:start}
+.shovel aside{position:sticky;top:30px}
+.shovel h2{font:600 clamp(38px,4.2vw,54px)/1.02 var(--serif);color:var(--ink);margin-bottom:30px}
+.shovel h2 em{color:var(--leaf);font-style:italic}
+.inset{width:fit-content;background:var(--cream);padding:14px;border:1px solid var(--line);position:relative}
+.inset img{width:186px}
+.inset::before{content:"";position:absolute;right:-9px;top:-9px;width:18px;height:18px;transform:rotate(45deg);background:var(--leaf)}
+.prose{max-width:40em}
+.prose p{margin-bottom:22px;color:#3c3424}
+.prose .lead{font-size:20px;line-height:1.65;color:var(--ink)}
+.prose .callout{display:flex;gap:16px;align-items:baseline;font:italic 600 30px/1.2 var(--serif);color:var(--leaf-d);margin:34px 0 26px}
+.prose .callout .dia{transform:translateY(-6px) rotate(45deg)}
+.prose .art{border-left:3px solid var(--gold);padding-left:22px;font-weight:600;color:var(--ink)}
+
+/* pond band */
+.invest{padding:88px 0 92px;text-align:center;color:#efe6cf}
+.invest figure{width:fit-content;max-width:100%;margin:0 auto 40px;padding:10px;border:1px solid rgba(217,166,42,.45)}
+.invest img{width:719px}
+.invest p{font:italic 600 clamp(28px,3.3vw,42px)/1.15 var(--serif);color:#fff;max-width:22em;margin:0 auto}
+.invest p span{color:var(--lime)}
+
+/* contact */
+.contact{padding:96px 0}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.contact h2{font:600 clamp(36px,4vw,50px)/1.05 var(--serif);color:var(--ink);margin-bottom:22px}
+.bigphone{display:inline-block;font:600 clamp(44px,5vw,64px)/1 var(--serif);font-variant-numeric:lining-nums;color:var(--leaf-d);text-decoration:none;margin-bottom:28px;letter-spacing:.01em}
+.bigphone:hover{color:var(--leaf)}
+dl.c{display:grid;gap:18px}
+dl.c dt{font:800 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+dl.c dd{font-size:18px}
+dl.c dd a{color:var(--leaf-d);font-weight:700;text-decoration:none;border-bottom:1px solid var(--line)}
+form.card{background:var(--espresso);color:#efe6cf;padding:40px 40px 42px;position:relative;box-shadow:0 30px 50px -30px rgba(36,28,14,.7)}
+form.card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--leaf-d),var(--leaf) 30%,var(--lime) 60%,var(--gold))}
+form.card label{display:block;font:700 13px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#d8ccb0;margin-bottom:18px}
+form.card label b{color:var(--gold-l)}
+form.card input{display:block;width:100%;margin-top:8px;padding:14px 15px;border:1px solid #5a4a2b;background:#2c2210;color:#fff;font:500 17px var(--sans);border-radius:2px}
+form.card input::placeholder{color:#9d8f6f}
+form.card input:focus{outline:2px solid var(--lime);outline-offset:-1px}
+form.card button{margin-top:8px;padding:16px 34px;border:0;border-radius:2px;background:var(--gold);color:var(--espresso);font:800 15px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+form.card button:hover{background:var(--gold-l)}
+.thanks{display:none;margin-top:20px;padding:16px 18px;border-left:3px solid var(--lime);background:rgba(255,255,255,.05);font:500 16px/1.5 var(--sans);color:#fff}
+.thanks.show{display:block}
+
+footer{color:#b9ab88;font:500 14.5px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:30px;padding-bottom:32px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer nav a{color:#efe6cf;text-decoration:none;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+footer nav a:hover{color:var(--lime)}
+
+.callbar{display:none}
+br.m{display:none}
+
+@media (max-width:1120px){
+  .hero .wrap{grid-template-columns:1fr 480px;gap:48px}
+  .photo img{width:480px}
+  nav.main li a{padding:17px 10px;letter-spacing:.1em}
+  .tiles{grid-template-columns:repeat(2,244px);justify-content:center;gap:44px 64px}
+  .hero .btn-line{display:none}
+}
+@media (max-width:960px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;margin:0;background:var(--bark);padding:6px 32px 18px;z-index:30;box-shadow:0 18px 24px -18px rgba(0,0,0,.6)}
+  nav.main ul.open{display:flex}
+  nav.main li a{padding:16px 0;border-bottom:1px solid rgba(217,166,42,.18);font-size:14px}
+  .burger{display:block}
+  .nav-call{display:inline-flex;align-items:center;gap:8px;color:var(--gold-l);text-decoration:none;font:700 15px/1 var(--sans);letter-spacing:.06em}
+  .hero .wrap{grid-template-columns:1fr;gap:48px}
+  .photo{max-width:620px}
+  .photo img{width:100%}
+  .shovel .wrap,.contact .wrap{grid-template-columns:1fr;gap:44px}
+  .shovel aside{position:static;display:flex;gap:32px;align-items:center}
+  .shovel h2{margin-bottom:0}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  header.top .brandrow{min-height:80px}
+  .brand{gap:12px}
+  .brand .mark{width:34px;height:34px}
+  .brand .mark::before{inset:5px}
+  .brand .mark::after{inset:12px}
+  .brand .name{font-size:24px;line-height:1.02}
+  br.m{display:inline}
+  .brand .est{font-size:10.5px;letter-spacing:.2em;margin-top:6px}
+  .head-call{display:none}
+  nav.main ul{padding:4px 20px 14px}
+  .hero{padding:30px 0 56px}
+  .hero .wrap{gap:36px}
+  .hero h1{font-size:37px;margin-bottom:12px}
+  .hero .story{font-size:25px;margin-bottom:24px}
+  .ctas{flex-direction:column;margin-bottom:22px}
+  .ctas .btn{width:100%}
+  .ctas .btn-line{display:none}
+  .trust{font-size:14.5px}
+  .photo img{padding:6px}
+  .photo::before,.photo::after{width:18px;height:18px;left:-9px;top:-9px}
+  .photo::after{left:auto;top:auto;right:-9px;bottom:-9px}
+  .create{padding:64px 0 68px}
+  .create h2{margin-bottom:40px}
+  .tiles{grid-template-columns:244px;gap:44px}
+  .shovel{padding:64px 0}
+  .shovel aside{flex-direction:column;align-items:flex-start;gap:28px}
+  .prose .lead{font-size:18px}
+  .prose .callout{font-size:26px}
+  .invest{padding:60px 0 64px}
+  .invest figure{padding:6px;margin-bottom:30px}
+  .contact{padding:64px 0}
+  .bigphone{font-size:46px}
+  form.card{padding:30px 22px 32px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--espresso);color:var(--gold-l);justify-content:center;align-items:center;gap:10px;height:62px;font:800 16px var(--sans);letter-spacing:.08em;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3)}
+  .callbar::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--leaf-d),var(--leaf) 30%,var(--lime) 60%,var(--gold))}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="lattice">
+<header class="top">
+  <div class="bar"></div>
+  <div class="wrap brandrow">
+    <a class="brand" href="#top" aria-label="Diamond Lawn &amp; Landscaping, Inc., home">
+      <span class="mark" aria-hidden="true"></span>
+      <span><span class="name">Diamond Lawn <em>&amp;</em><br class="m"> Landscaping, Inc.</span><span class="est">Established 1993</span></span>
+    </a>
+    <a class="head-call" href="tel:6109481483"><small>Client Services</small><strong>610.948.1483</strong></a>
+  </div>
+  <nav class="main" aria-label="Main"><div class="wrap">
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <ul id="menu">
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">Our Story</a></li>
+      <li><a href="#" onclick="return false">Services</a></li>
+      <li><a href="#" onclick="return false">Services II</a></li>
+      <li><a href="#" onclick="return false">Our Work</a></li>
+      <li><a href="#" onclick="return false">OUR WORK II</a></li>
+      <li><a href="#" onclick="return false">WE ALSO DO</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+    <a class="nav-call" href="tel:6109481483"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>610.948.1483</a>
+  </div></nav>
+</header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>The Outside of Your Home Says a Lot About You…</h1>
+    <p class="story">It Should Tell The Right Story</p>
+    <div class="ctas">
+      <a class="btn btn-gold" href="tel:6109481483"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 610.948.1483</a>
+      <a class="btn btn-line" href="#contact">Contact Us</a>
+    </div>
+    <div class="trust">
+      <span><span class="stars">★★★★★</span><span><strong>5.0</strong> on Google · 8 reviews</span></span>
+      <span><span class="dia g" aria-hidden="true"></span>PAHIC License # PA107220</span>
+    </div>
+  </div>
+  <figure class="photo"><img src="img/patio.jpg" alt="Curved paver patio with stone sitting walls, planters and garden lights" width="720" height="521"></figure>
+</div></section>
+</div>
+
+<section class="create"><div class="wrap">
+  <h2>We Create it… <em>So you can live it</em></h2>
+  <div class="tiles">
+    <article class="tile">
+      <figure><img src="img/design.jpg" alt="New lawn, garden beds and walkway at a new home" width="212" height="145"></figure>
+      <h3>Design And Installation</h3>
+      <p>Your yard should be your own piece of paradise. You don’t have to travel to find it…just step outside. We can create it and you can live it.</p>
+    </article>
+    <article class="tile">
+      <figure><img src="img/hardscaping.jpg" alt="Curving paver walkway through stone garden beds" width="218" height="149"></figure>
+      <h3>Hardscaping</h3>
+      <p>Extend and enhance your outdoor living space. We will customize a design to fit your style and provide skilled craftsmanship and knowledge to ensure all construction integrity.</p>
+    </article>
+    <article class="tile">
+      <figure><img src="img/water.jpg" alt="Natural stone pond and waterfall" width="212" height="145"></figure>
+      <h3>Water Features</h3>
+      <p>Transform not only your garden, but your life with a unique water feature. Discover how to escape from the stress of the world with the sights and sounds only adding a water feature can provide.</p>
+    </article>
+    <article class="tile">
+      <figure><img src="img/lighting.jpg" alt="Landscape lighting on a tree and house front at dusk" width="212" height="145"></figure>
+      <h3>Enhancement Lighting</h3>
+      <p>Illuminate your home and lifestyle with forward thinking lighting solutions. A perfect way to make your property the envy of the neighborhood while providing safety and security for your family.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="shovel"><div class="wrap">
+  <aside>
+    <h2>It takes more than <em>a shovel</em></h2>
+    <figure class="inset"><img src="img/wall-patio.jpg" alt="Stone sitting wall and flagstone patio with a table" width="186" height="192"></figure>
+  </aside>
+  <div class="prose">
+    <p class="lead">Quality landscaping is a feature which not only increases the value of your home, but also offers you the opportunity to define a personalized environment for you and your family to enjoy and relax for years to come.</p>
+    <p>Landscape designers do more than simply mow lawns. We create a complete visual experience that works with your architecture’s aesthetics and your natural surroundings.</p>
+    <p>When choosing a landscaping service, it is important knowing that you are working with professionals who can translate your dreams into reality and provide creative design options that fit your budget and home improvement needs.</p>
+    <p class="callout"><span class="dia" aria-hidden="true"></span>Our passion is creating your paradise.</p>
+    <p class="art">At Diamond, we treat what we do as a form of art: it’s beautiful, elegant, timeless, and personally expressive.</p>
+  </div>
+</div></section>
+
+<section class="invest lattice"><div class="wrap">
+  <figure><img src="img/pond.jpg" alt="Stone-edged garden pond with a small waterfall" width="719" height="254"></figure>
+  <p>Diamond Landscaping~ <span>An Investment that grows over time</span></p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <p class="kicker" style="justify-content:flex-start"><span class="dia" aria-hidden="true"></span>Client Services</p>
+    <a class="bigphone" href="tel:6109481483">610.948.1483</a>
+    <dl class="c">
+      <div><dt>Email</dt><dd><a href="mailto:diamondlandscaping@live.com">diamondlandscaping@live.com</a></dd></div>
+    </dl>
+  </div>
+  <form class="card" onsubmit="document.getElementById('thanks').classList.add('show');this.querySelector('button').disabled=true;return false">
+    <label>Name <b>*</b><input type="text" name="name" placeholder="Enter name" autocomplete="name" required></label>
+    <label>Phone <b>*</b><input type="tel" name="phone" placeholder="Enter phone number" autocomplete="tel" required></label>
+    <label>Email <b>*</b><input type="email" name="email" placeholder="Enter email" autocomplete="email" required></label>
+    <button type="submit">Submit</button>
+    <p class="thanks" id="thanks">Thank you very much for contacting us! We will respond back to you as soon as possible. Have a great day! - Team Diamond</p>
+  </form>
+</div></section>
+
+<footer class="lattice"><div class="bar"></div><div class="wrap">
+  <span>Copyright 2026. Diamond Lawn &amp; Landscaping, Inc. All Rights Reserved.</span>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Our Story</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Services II</a>
+    <a href="#" onclick="return false">Our Work</a>
+    <a href="#" onclick="return false">OUR WORK II</a>
+    <a href="#" onclick="return false">WE ALSO DO</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+</div></footer>
+
+<a class="callbar" href="tel:6109481483"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>CALL 610.948.1483</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
