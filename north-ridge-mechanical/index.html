@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>North Ridge Mechanical LLC | 717-241-5994</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,500..900;1,62..125,700..900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maroon:#4b0b0b; --maroon-2:#5e1410; --rust:#7d2904; --rust-2:#953508;
+  --taupe:#b09e94; --sand:#d4c8b0; --cream:#f6f1ec; --paper:#efe7e0;
+  --ink:#2b1513; --muted:#6e5a55; --line:#e2d6cd;
+  --sans:"Archivo", "Helvetica Neue", Arial, sans-serif;
+  --serif:"Source Serif 4", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif);color:var(--ink);background:#fff;font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* three-stripe mark from their logo */
+.stripes{display:inline-flex;flex-direction:column;gap:3px;transform:skewX(-14deg);flex:none}
+.stripes i{display:block;height:5px;background:currentColor;border-radius:1px}
+.stripes i:nth-child(1){width:34px}
+.stripes i:nth-child(2){width:30px;margin-left:-2px}
+.stripes i:nth-child(3){width:26px;margin-left:-4px}
+
+/* header */
+header.top{background:#fff;border-top:6px solid var(--maroon)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:104px}
+.logo{display:inline-block;text-decoration:none;color:var(--maroon)}
+.logo-type{display:inline-flex;flex-direction:column;font:italic 900 34px/.92 var(--sans);font-stretch:78%;letter-spacing:-.02em;word-spacing:.06em;text-transform:uppercase}
+.logo-type .l1{display:flex;align-items:center;gap:10px}
+.logo .stripes{flex:1;align-items:flex-end;gap:3px;color:#6e2723;margin-top:-1px}
+.logo .stripes i{height:6px}
+.logo .stripes i:nth-child(1){width:100%}
+.logo .stripes i:nth-child(2){width:92%;margin-left:0;margin-right:3px}
+.logo .stripes i:nth-child(3){width:84%;margin-left:0;margin-right:6px}
+.head-contact{text-align:right;font-family:var(--sans);line-height:1.25}
+.head-contact a{text-decoration:none}
+.head-contact .tel{display:block;font:800 27px/1.1 var(--sans);font-stretch:88%;color:var(--maroon)}
+.head-contact .mail{font-size:15px;color:var(--muted)}
+.head-contact .mail a{color:var(--maroon);font-weight:600;border-bottom:1px solid var(--sand)}
+
+nav.bar{background:var(--rust);position:sticky;top:0;z-index:30;box-shadow:0 2px 0 var(--maroon)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:54px;position:relative}
+nav.bar ul{display:flex;list-style:none}
+nav.bar li a{display:block;padding:16px 20px;font:700 15px/1 var(--sans);letter-spacing:.02em;color:#f3dfd2;text-decoration:none}
+nav.bar li a:hover{color:#fff}
+nav.bar li a.current{color:#fff;background:var(--maroon)}
+.fb{display:inline-flex;align-items:center;gap:9px;font:600 14px/1 var(--sans);color:#f3dfd2;text-decoration:none;padding:8px 0}
+.fb svg{width:22px;height:22px;flex:none}
+.fb:hover{color:#fff}
+.bar-tel{display:none;color:#fff;font:800 18px/1 var(--sans);text-decoration:none;align-items:center;gap:8px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:var(--cream);padding:60px 0 64px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1fr 470px;gap:56px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:12px;font:700 14px/1.35 var(--sans);letter-spacing:.035em;text-transform:uppercase;color:var(--rust);margin-bottom:18px}
+.eyebrow .stripes{color:var(--rust)}
+.hero h1{font:italic 900 clamp(34px,4.3vw,54px)/1.04 var(--sans);font-stretch:84%;letter-spacing:-.015em;color:var(--maroon);margin-bottom:22px}
+.hero .lead{font-size:19px;color:#4a302c;max-width:32em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:3px;font:800 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s}
+.btn-main{background:var(--maroon);color:#fff}
+.btn-main:hover{background:var(--rust)}
+.btn-ghost{border:2px solid var(--taupe);color:var(--maroon)}
+.btn-ghost:hover{border-color:var(--maroon)}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font:500 15.5px/1.3 var(--sans);color:var(--muted)}
+.rating .stars{color:#c98a14;letter-spacing:2px;font-size:17px}
+.rating strong{color:var(--ink)}
+.pics{display:grid;gap:16px}
+.pics figure{border:3px solid var(--maroon-2);background:#fff;padding:3px;box-shadow:0 18px 30px -22px rgba(75,11,11,.55)}
+.pics figure:nth-child(2){margin-left:34px;margin-right:-34px}
+
+/* facts */
+.facts{background:var(--maroon);color:#f6e9e1}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.facts .wrap>div{padding:24px 20px;border-left:1px solid rgba(255,255,255,.12);font:600 16px/1.35 var(--sans)}
+.facts .wrap>div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font:italic 900 22px/1.15 var(--sans);font-stretch:85%;color:#fff;margin-bottom:3px}
+
+/* about */
+.sec{padding:80px 0}
+h2{display:flex;align-items:center;gap:14px;font:italic 900 clamp(28px,3.2vw,38px)/1.1 var(--sans);font-stretch:85%;color:var(--maroon);margin-bottom:22px}
+h2 .stripes,.eyebrow .stripes{margin-left:5px}
+h2 .stripes{color:var(--rust)}
+.about .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;align-items:start}
+.about p{margin-bottom:18px;color:#3b2420}
+.about p strong{color:var(--maroon)}
+.about figure{border:3px solid var(--maroon-2);padding:3px;background:#fff;width:258px;max-width:100%}
+.about figure img{width:100%}
+.about aside{background:var(--paper);border-radius:4px;padding:30px 30px 26px;border-top:5px solid var(--rust)}
+.about aside figure{margin:0 0 22px}
+.about aside p{font-size:17px}
+
+/* services */
+.services{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.services ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.services li{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--maroon);border-radius:3px;padding:16px 18px;font:600 17px/1.3 var(--sans);color:var(--ink)}
+.services li .stripes{color:var(--taupe)}
+.services li .stripes i{height:3px}
+.services li .stripes i:nth-child(1){width:16px}.services li .stripes i:nth-child(2){width:14px}.services li .stripes i:nth-child(3){width:12px}
+
+/* answering service */
+.anytime{background:var(--rust);color:#fff;padding:56px 0;position:relative;overflow:hidden}
+.anytime .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center}
+.clock{font:italic 900 92px/.85 var(--sans);font-stretch:75%;color:#fff;letter-spacing:-.03em}
+.clock small{display:block;font:700 15px/1.2 var(--sans);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#f3c9b2;margin-top:10px}
+.anytime p{font-size:19px;color:#fde9de;max-width:36em}
+.anytime .btn{background:#fff;color:var(--maroon);white-space:nowrap}
+.anytime .btn:hover{background:var(--cream)}
+
+/* closing + areas */
+.care .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.care p{color:#3b2420;margin-bottom:18px}
+.areas h3{font:800 20px/1.25 var(--sans);color:var(--maroon);margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips span{background:var(--cream);border:1px solid var(--line);border-radius:30px;padding:9px 16px;font:600 15.5px/1.2 var(--sans)}
+.chips span.home{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.chips span.more{background:none;border-style:dashed;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--maroon);color:#f6e9e1;padding:80px 0}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.contact h2{color:#fff}
+.contact h2 .stripes{color:var(--sand)}
+.bigphone{display:inline-block;font:italic 900 clamp(36px,4.6vw,52px)/1 var(--sans);font-stretch:82%;color:#fff;text-decoration:none;margin:4px 0 26px}
+.bigphone:hover{color:var(--sand)}
+dl.c{display:grid;gap:18px}
+dl.c dt{font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);margin-bottom:6px}
+dl.c dd{font-size:18px}
+dl.c dd a{color:#fff;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+form.card{background:#fff;color:var(--ink);border-radius:4px;padding:32px;border-top:6px solid var(--rust);box-shadow:0 24px 40px -24px rgba(0,0,0,.6)}
+form.card h3{font:italic 900 26px/1.1 var(--sans);font-stretch:85%;color:var(--maroon);margin-bottom:20px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font:700 14px/1.2 var(--sans);color:var(--muted);margin-bottom:14px}
+label input,label textarea{display:block;width:100%;margin-top:7px;padding:13px 14px;border:1px solid #d8cbc2;border-radius:3px;font:400 17px var(--serif);color:var(--ink);background:#fffdfb}
+label input:focus,label textarea:focus{outline:2px solid var(--rust);outline-offset:-1px;border-color:var(--rust)}
+textarea{min-height:120px;resize:vertical}
+.form-btns{display:flex;gap:10px;margin-top:4px}
+.form-btns button{padding:15px 26px;border-radius:3px;font:800 16px/1 var(--sans);cursor:pointer;border:2px solid var(--maroon)}
+.form-btns button[type=submit]{background:var(--maroon);color:#fff}
+.form-btns button[type=submit]:hover{background:var(--rust);border-color:var(--rust)}
+.form-btns button[type=reset]{background:#fff;color:var(--maroon)}
+.thanks{display:none;margin-top:16px;padding:14px 16px;background:var(--cream);border-left:4px solid var(--rust);font:600 16px/1.4 var(--sans)}
+.thanks.show{display:block}
+
+footer{background:var(--rust);color:#f3dfd2;font:500 14.5px/1.5 var(--sans);border-top:3px solid var(--maroon)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:26px;padding-bottom:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer nav a{color:#fff;text-decoration:none;font-weight:700}
+footer a{color:#fff}
+.fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:14px;border-top:1px solid rgba(255,255,255,.15)}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .hero .wrap{grid-template-columns:1fr 400px;gap:40px}
+  .pics figure:nth-child(2){margin-left:20px;margin-right:0}
+  .services ul{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--maroon);padding:6px 28px 16px;box-shadow:0 16px 24px -16px rgba(0,0,0,.6)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:16px}
+  nav.bar li a.current{background:none}
+  .burger{display:block}
+  .hero .wrap,.about .wrap,.care .wrap,.contact .wrap{grid-template-columns:1fr;gap:40px}
+  .pics{grid-template-columns:1fr 1fr;gap:14px}
+  .pics figure:nth-child(2){margin:0}
+  .facts .wrap>div{padding:20px 16px}
+  .anytime .wrap{grid-template-columns:auto 1fr;gap:20px 32px}
+  .anytime .btn{grid-column:1/-1;justify-self:start}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:78px}
+  .logo-type{font-size:25px}
+  .logo-type .l1{gap:7px}
+  .logo .stripes{gap:2px}
+  .logo .stripes i{height:4.5px}
+  .head-contact{display:none}
+  nav.bar .wrap{min-height:52px}
+  .fb span{display:none}
+  .bar-tel{display:inline-flex}
+  .hero{padding:30px 0 40px}
+  .eyebrow{font-size:13px;letter-spacing:.05em;margin-bottom:14px}
+  .eyebrow .stripes{display:none}
+  .hero h1{font-size:33px;margin-bottom:16px}
+  .hero .lead{font-size:17.5px}
+  .ctas{flex-direction:column;margin:22px 0 18px}
+  .pics{grid-template-columns:1fr;gap:14px}
+  .facts .wrap{grid-template-columns:1fr}
+  .facts .wrap>div{padding:15px 0;border-left:0;border-top:1px solid rgba(255,255,255,.12)}
+  .facts .wrap>div:first-child{border-top:0}
+  .sec,.contact{padding:56px 0}
+  .about aside{padding:24px 20px}
+  .services ul{grid-template-columns:1fr 1fr;gap:8px}
+  .services li{padding:12px 12px;font-size:15px;border-left-width:3px}
+  .services li .stripes{display:none}
+  .anytime{padding:44px 0}
+  .anytime .wrap{grid-template-columns:1fr}
+  .clock{font-size:76px}
+  .anytime p{font-size:17.5px}
+  .anytime .btn{justify-self:stretch}
+  .f2{grid-template-columns:1fr;gap:0}
+  form.card{padding:24px 20px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--maroon);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--rust)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="North Ridge Mechanical LLC, home">
+    <span class="logo-type"><span class="l1">North Ridge<span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span></span><span>Mechanical LLC</span></span>
+  </a>
+  <div class="head-contact">
+    <a class="tel" href="tel:7172415994">717-241-5994</a>
+    <span class="mail">Email: <a href="mailto:nridgemechanical@gmail.com">nridgemechanical@gmail.com</a></span>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Services &amp; Products</a></li>
+    <li><a href="#" onclick="return false">Testimonials</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:7172415994"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>717-241-5994</a>
+  <a class="fb" href="http://www.facebook.com/NorthRidgeMechanical" target="_blank" rel="noopener"><span>Follow us on Facebook</span><svg viewBox="0 0 24 24" aria-label="Facebook"><rect width="24" height="24" rx="4" fill="#fff"/><path d="M16.5 24v-9h3l.5-3.5h-3.5V9.3c0-1 .3-1.7 1.8-1.7H20V4.5c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.6h-3V15h3v9z" fill="#7d2904"/></svg></a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>HVAC in Mechanicsburg and Harrisburg's Surrounding Areas</p>
+    <h1>When Making A Change Today Means Creating A Difference Tomorrow!</h1>
+    <p class="lead">At North Ridge Mechanical LLC, we provide energy efficient solutions for all of your residential heating and air conditioning needs in PA.</p>
+    <div class="ctas">
+      <a class="btn btn-main" href="tel:7172415994"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 717-241-5994</a>
+      <a class="btn btn-ghost" href="#contact">Contact Us</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on Birdeye · 20+ reviews</span></p>
+  </div>
+  <div class="pics">
+    <figure><img src="img/condenser-house.jpg" alt="Central air unit outside a home" width="461" height="246"></figure>
+    <figure><img src="img/thermostat.jpg" alt="Setting a programmable thermostat" width="461" height="246"></figure>
+  </div>
+</div></section>
+
+<section class="facts" aria-label="At a glance"><div class="wrap">
+  <div><b>Residential</b>heating and air conditioning</div>
+  <div><b>Over 25 years</b>of experience</div>
+  <div><b>Licensed, certified</b>and trained</div>
+</div></section>
+
+<section class="sec about"><div class="wrap">
+  <div>
+    <h2><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Family owned and operated</h2>
+    <p>We are a family owned and operated business, located in Carlisle Pennsylvania; with over 25 years of experience.</p>
+    <p>North Ridge Mechanical LLC, our company for <strong>heating repair in PA</strong>, is licensed, certified and trained in helping you; from preventative maintenance, repairs, and replacement systems to new installations. We offer competitive pricing and exceptional work; leaving our customers with nothing but satisfaction and peace of mind. At North Ridge Mechanical LLC, we try to meet all of our customers' budget needs.</p>
+  </div>
+  <aside>
+    <figure><img src="img/condenser-service.jpg" alt="Gauges hooked up to an outdoor air conditioning unit" width="246" height="204"></figure>
+    <p>North Ridge Mechanical provides exceptional services detail oriented to your specific needs. Whether your project is a new construction or an existing home, we offer many services you can rely on. Our customers can expect nothing but high quality products, personal attention and excellent service when dealing with our experienced team.</p>
+  </aside>
+</div></section>
+
+<section class="sec services"><div class="wrap">
+  <h2><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>A few of our Services Include:</h2>
+  <ul>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>New Installations</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Replacement Systems (change outs)</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Geo Thermal</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Heat Pumps</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Oil Furnaces</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Gas Furnaces</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Boilers</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Ductless Mini Splits</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Radiant Heat</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Central Air Units</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Humidifiers</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Air Purifiers</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>De-humidification</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Duct Work</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Aeroseal Duct Sealing</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Service of Existing Equipment</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Preventive Maintenance</li>
+    <li><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Hot Water Heaters</li>
+  </ul>
+</div></section>
+
+<section class="anytime"><div class="wrap">
+  <div class="clock">24/7<small>Answering service</small></div>
+  <p>For our customer's convenience, North Ridge Mechanical's answering service is available 24 hours a day, 7 days a week. Our staff members are professional, courteous and efficient.</p>
+  <a class="btn" href="tel:7172415994"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 717-241-5994</a>
+</div></section>
+
+<section class="sec care"><div class="wrap">
+  <div>
+    <p>North Ridge Mechanical LLC takes special care in understanding the unique needs of each of our customers and design custom solutions that exceed expectations. We make every effort to ensure you are 100% satisfied. We always treat our customers like they are a part of the family.</p>
+    <p>Other companies may offer similar services, but our services are the best, and come with a personal touch. Let us put our company's experience to work for you offering excellent services for HVAC in Harrisburg's Surrounding Areas.</p>
+  </div>
+  <div class="areas">
+    <h3>HVAC in Harrisburg's Surrounding Areas</h3>
+    <div class="chips"><span class="home">Carlisle</span><span>Mechanicsburg</span><span>Enola</span><span>Dillsburg</span><span>Newville</span><span>Shippensburg</span><span>Hummelstown</span><span>Hershey</span><span>Landisburg</span><span>Camp Hill</span><span>Boiling Springs</span><span>Mt Holly Springs</span><span>Gardners</span><span class="more">and Surrounding Areas</span></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Contact Us</h2>
+    <a class="bigphone" href="tel:7172415994">717-241-5994</a>
+    <dl class="c">
+      <div><dt>Email</dt><dd><a href="mailto:nridgemechanical@gmail.com">nridgemechanical@gmail.com</a></dd></div>
+      <div><dt>Located in</dt><dd>Carlisle, PA 17013</dd></div>
+      <div><dt>Facebook</dt><dd><a href="http://www.facebook.com/NorthRidgeMechanical" target="_blank" rel="noopener">Follow us on Facebook</a></dd></div>
+    </dl>
+  </div>
+  <form class="card" onsubmit="document.getElementById('thanks').classList.add('show');this.querySelector('button[type=submit]').disabled=true;return false">
+    <div class="f2">
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Phone Number<input type="tel" name="phone" autocomplete="tel" required></label>
+    </div>
+    <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    <label>Comments<textarea name="comments" required></textarea></label>
+    <div class="form-btns"><button type="submit">Submit</button><button type="reset" onclick="document.getElementById('thanks').classList.remove('show');this.form.querySelector('button[type=submit]').disabled=false">Reset</button></div>
+    <p class="thanks" id="thanks">Thank You. Your information has been submitted.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Services &amp; Products</a>
+    <a href="#" onclick="return false">Testimonials</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <a class="fb" href="http://www.facebook.com/NorthRidgeMechanical" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-label="Facebook"><rect width="24" height="24" rx="4" fill="#fff"/><path d="M16.5 24v-9h3l.5-3.5h-3.5V9.3c0-1 .3-1.7 1.8-1.7H20V4.5c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.6h-3V15h3v9z" fill="#7d2904"/></svg></a>
+  <div class="fine">
+    <span>Copyright 2026: North Ridge Mechanical LLC | All rights reserved.</span>
+    <span>Carlisle, PA 17013 · <a href="tel:7172415994">717-241-5994</a> · <a href="mailto:nridgemechanical@gmail.com">nridgemechanical@gmail.com</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:7172415994"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 717-241-5994</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
