@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lake Point Roofing | Quality roofing since 1985 | Brookfield, IL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#072c63; --navy-2:#0b3878; --deep:#061d42; --slate:#687aa2; --sky:#94b8dc; --sky-2:#c9dcef; --blue:#6699cc;
+  --ice:#f3f7fc; --ink:#0f1b30; --body:#3b4658; --muted:#66728a; --line:#dbe4f0;
+  --serif:"Libre Caslon Text", Georgia, "Times New Roman", serif;
+  --sans:"Fira Sans", "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* their black/blue checker stripe */
+.checker{height:12px;background:repeating-linear-gradient(90deg,#000 0 115px,var(--blue) 115px 230px)}
+.checker.thin{height:8px}
+/* roof line from their logo */
+.roof{display:block;width:64px;height:30px;fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+
+/* header */
+header.site{background:#fff}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:112px}
+.logo img{width:176px}
+.head-tels{display:flex;align-items:center;gap:30px}
+.head-tels .t{text-decoration:none;text-align:right;line-height:1.15}
+.head-tels .t small{display:block;font:600 12px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.head-tels .t strong{font:600 22px/1.2 var(--sans);color:var(--navy)}
+.head-tels .t.main strong{font-size:26px}
+.head-tels .t:hover strong{color:var(--blue)}
+
+nav.main{background:var(--sky);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 rgba(7,44,99,.15)}
+nav.main .wrap{display:flex;align-items:center;justify-content:space-between;min-height:52px;position:relative}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main li a{display:flex;align-items:center;gap:9px;padding:15px 18px;font:600 16px/1 var(--sans);letter-spacing:.03em;color:var(--deep);text-decoration:none}
+nav.main li:first-child a{padding-left:0}
+nav.main li a::before{content:"";width:0;height:0;border-left:8px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent;opacity:.55}
+nav.main li a.current::before{opacity:1}
+nav.main li a:hover{color:#fff}
+nav.main .nav-tel{display:none;align-items:center;gap:8px;font:600 17px/1 var(--sans);color:var(--deep);text-decoration:none}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-11px}
+.burger span{display:block;width:24px;height:2px;background:var(--deep);margin:5px auto}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);min-height:600px}
+.hero .copy{padding:72px 56px 72px 0;position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center}
+.hero .bigroof{position:absolute;left:-40px;bottom:-30px;width:760px;height:360px;color:rgba(148,184,220,.10);stroke-width:1.6}
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 14px/1.3 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--sky);margin-bottom:22px}
+.eyebrow .roof{width:44px;height:21px;stroke-width:4;color:var(--sky)}
+.hero h1{font:700 clamp(44px,5vw,66px)/1.04 var(--serif);letter-spacing:-.01em;margin-bottom:26px}
+.hero h1 em{display:block;font-style:italic;font-weight:400;color:var(--sky)}
+.hero .lead{font-size:20px;line-height:1.55;color:#d6e2f1;max-width:30em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:6px;font:600 17px/1 var(--sans);letter-spacing:.01em;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-sky{background:#fff;color:var(--navy)}
+.btn-sky:hover{background:var(--sky-2)}
+.btn-line{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn-line small{font-weight:400;color:var(--sky);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.btn-line:hover{border-color:#fff}
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;font:500 16px/1.3 var(--sans);color:#b9cbe2}
+.trust .stars{color:#ffc53d;letter-spacing:2px;font-size:17px;margin-right:6px}
+.trust strong{color:#fff}
+.hero figure{position:relative;margin-right:calc(-1 * (max(0px,(100vw - 1200px)/2) + 32px))}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:40% 60%}
+.hero figure::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0,rgba(7,44,99,0) 14%);z-index:1}
+.hero figure figcaption{position:absolute;right:20px;bottom:20px;z-index:2;background:rgba(6,29,66,.86);color:#fff;padding:12px 16px;border-radius:6px;font:500 14.5px/1.35 var(--sans);border-left:4px solid var(--sky)}
+.hero figure figcaption b{display:block;font-weight:600;font-size:15.5px}
+
+/* LBI band */
+.lbi{background:#fff;border-bottom:1px solid var(--line)}
+.lbi .wrap{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.lbi span{padding:30px 10px;font:700 clamp(20px,2.3vw,28px)/1 var(--serif);letter-spacing:.28em;text-transform:uppercase;color:var(--navy);padding-left:.28em}
+.lbi span+span{border-left:1px solid var(--line)}
+
+/* no job too big */
+.sec{padding:96px 0}
+h2{font:700 clamp(34px,3.8vw,48px)/1.08 var(--serif);color:var(--navy);letter-spacing:-.005em}
+.kick{display:flex;align-items:center;gap:12px;font:600 13.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin-bottom:18px}
+.kick .roof{width:36px;height:17px;stroke-width:4}
+.jobs .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:72px;align-items:center}
+.jobs p.lead{font-size:20px;line-height:1.55;color:var(--body);margin-top:22px}
+.homes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.home{background:var(--ice);border:1px solid var(--line);border-radius:10px;padding:30px 18px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px}
+.home svg{width:92px;height:76px;fill:none;stroke:var(--navy);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.home svg .fill{fill:var(--sky-2);stroke:none}
+.home span{font:600 17px/1.25 var(--sans);color:var(--ink)}
+
+/* products */
+.products{background:var(--ice);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.products .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cols ul{list-style:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 30px;box-shadow:0 22px 40px -36px rgba(7,44,99,.6)}
+.cols ul:first-child{border-top:5px solid var(--navy)}
+.cols ul:last-child{border-top:5px solid var(--blue)}
+.cols li{display:flex;align-items:center;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font:500 18px/1.3 var(--sans);color:var(--ink)}
+.cols li:last-child{border-bottom:0}
+.cols li .roof{width:26px;height:13px;stroke-width:3.2;color:var(--blue);flex:none}
+.cols ul:first-child li .roof{color:var(--navy)}
+
+/* contact */
+.contact{background:var(--deep);color:#d6e2f1;padding:90px 0}
+.contact .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:72px;align-items:start}
+.contact h2{color:#fff}
+.contact .kick{color:var(--sky)}
+.addr{font-style:normal;font-size:21px;line-height:1.5;color:#fff;margin-top:22px}
+.addr a{color:var(--sky);font-size:16px;text-decoration:none;font-weight:600;letter-spacing:.04em}
+.addr a:hover{color:#fff}
+.mail{margin-top:22px;font-size:18px}
+.mail a{color:#fff;text-decoration:none;border-bottom:2px solid var(--blue)}
+.lic{margin-top:28px;display:inline-flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid rgba(148,184,220,.35);border-radius:8px;font:500 15.5px/1.2 var(--sans);letter-spacing:.04em;color:#c9dcef}
+.lic b{color:#fff;font-weight:600}
+.lines{background:#fff;color:var(--ink);border-radius:14px;overflow:hidden;box-shadow:0 30px 50px -30px rgba(0,0,0,.6)}
+.lines a,.lines div{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:24px 30px;border-bottom:1px solid var(--line);text-decoration:none}
+.lines>:last-child{border-bottom:0}
+.lines small{font:600 12.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.lines strong{font:700 clamp(24px,2.6vw,32px)/1 var(--serif);color:var(--navy);letter-spacing:-.005em}
+.lines a.main{background:var(--navy)}
+.lines a.main small{color:var(--sky)}
+.lines a.main strong{color:#fff;font-size:clamp(28px,3vw,38px)}
+.lines a:hover strong{color:var(--blue)}
+.lines a.main:hover strong{color:var(--sky-2)}
+.lines .fax strong{color:var(--muted);font-weight:400}
+
+footer{background:#fff;color:var(--muted);font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 30px;padding-top:28px;padding-bottom:30px}
+footer .logo img{width:120px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer nav a{color:var(--navy);text-decoration:none;font-weight:600}
+footer nav a:hover{color:var(--blue)}
+footer .fine{flex-basis:100%;border-top:1px solid var(--line);padding-top:16px}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .hero .grid{grid-template-columns:minmax(0,1fr) 420px}
+  .hero .copy{padding-right:40px}
+  .head-tels .t.alt{display:none}
+  .jobs .wrap{grid-template-columns:1fr;gap:40px}
+  .contact .wrap{gap:48px}
+}
+@media (max-width:900px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--sky);padding:4px 32px 16px;gap:0;box-shadow:0 18px 24px -16px rgba(7,44,99,.5)}
+  nav.main ul.open{display:flex}
+  nav.main li a{padding:15px 0;border-bottom:1px solid rgba(7,44,99,.15);font-size:17px}
+  .burger{display:block}
+  nav.main .nav-tel{display:inline-flex}
+  .head-tels{display:none}
+  .hero .grid{grid-template-columns:1fr;min-height:0}
+  .hero .copy{padding:52px 0 44px}
+  .hero figure{margin:0 -32px;height:auto}
+  .hero figure img{height:auto;aspect-ratio:4/3}
+  .hero figure::before{background:linear-gradient(180deg,var(--navy) 0,rgba(7,44,99,0) 12%)}
+  .contact .wrap{grid-template-columns:1fr}
+  .products .head{flex-direction:column;align-items:flex-start;gap:20px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  .checker{height:8px;background:repeating-linear-gradient(90deg,#000 0 65px,var(--blue) 65px 130px)}
+  header.site .wrap{min-height:84px}
+  .logo img{width:124px}
+  nav.main .wrap{min-height:48px}
+  nav.main ul{padding:4px 20px 14px}
+  .hero .copy{padding:32px 0 36px}
+  .eyebrow{font-size:12.5px;letter-spacing:.16em;margin-bottom:16px;gap:10px}
+  .eyebrow .roof{width:34px;height:16px}
+  .hero h1{font-size:42px;margin-bottom:18px}
+  .hero .lead{font-size:17.5px}
+  .ctas{flex-direction:column;margin:24px 0 20px}
+  .btn{padding:16px 18px}
+  .trust{font-size:15px}
+  .hero figure{margin:0 -20px}
+  .hero figure figcaption{right:12px;bottom:12px;font-size:13px;padding:10px 12px}
+  .lbi span{padding:22px 4px;font-size:15px;letter-spacing:.16em;padding-left:.16em}
+  .sec{padding:64px 0}
+  h2{font-size:34px}
+  .jobs p.lead{font-size:18px}
+  .homes{gap:8px}
+  .home{padding:20px 6px 16px;gap:10px}
+  .home svg{width:62px;height:52px}
+  .home span{font-size:14.5px}
+  .cols{grid-template-columns:1fr;gap:16px}
+  .cols ul{padding:6px 20px}
+  .cols li{font-size:17px;padding:13px 0}
+  .contact{padding:60px 0}
+  .addr{font-size:19px}
+  .lines a,.lines div{padding:18px 20px;flex-direction:column;align-items:flex-start;gap:8px}
+  .lines a.main strong{font-size:34px}
+  .lic{font-size:14px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--navy);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:600 19px/1 var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:4px solid var(--sky)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="roof" viewBox="0 0 80 38"><path d="M4 35L40 4l36 31M17 24V12h8v5"/></symbol><symbol id="roof-s" viewBox="0 0 80 38"><path d="M6 34L40 5l34 29"/></symbol></defs></svg>
+
+<div class="checker"></div>
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Lake Point Roofing, home"><img src="img/logo.png" alt="Lake Point Roofing" width="201" height="111"></a>
+  <div class="head-tels">
+    <a class="t alt" href="tel:7083833300"><small>Oak Park</small><strong>(708) 383-3300</strong></a>
+    <a class="t main" href="tel:7084858900"><small>Brookfield</small><strong>(708) 485-8900</strong></a>
+  </div>
+</div></header>
+
+<nav class="main" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Photos</a></li>
+    <li><a href="#" onclick="return false">FAQ's</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul>
+  <a class="nav-tel" href="tel:7084858900"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(708) 485-8900</a>
+</div></nav>
+
+<section class="hero"><div class="wrap grid">
+  <svg class="roof bigroof" aria-hidden="true"><use href="#roof"/></svg>
+  <div class="copy">
+    <p class="eyebrow"><svg class="roof" aria-hidden="true"><use href="#roof"/></svg>Lake Point Roofing · Brookfield, IL</p>
+    <h1>Quality roofing <em>since 1985</em></h1>
+    <p class="lead">Our highly skilled team of professionals have been working in the roofing industry for more than 40 years.</p>
+    <div class="ctas">
+      <a class="btn btn-sky" href="tel:7084858900"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (708) 485-8900</a>
+      <a class="btn btn-line" href="tel:7083833300"><small>Oak Park</small>(708) 383-3300</a>
+    </div>
+    <div class="trust"><span><span class="stars" aria-label="5 stars">★★★★★</span><strong>5.0</strong> on Angi · 20+ reviews</span></div>
+  </div>
+  <figure>
+    <img src="img/storefront.jpg" alt="The Lake Point Roofing office at 9507 Ogden Ave., Brookfield" width="1400" height="1257">
+    <figcaption><b>Lake Point Roofing</b>9507 Ogden Ave. · Brookfield, IL 60513</figcaption>
+  </figure>
+</div></section>
+
+<div class="checker thin"></div>
+<section class="lbi" aria-label="Licensed, bonded, insured"><div class="wrap"><span>Licensed</span><span>Bonded</span><span>Insured</span></div></section>
+
+<section class="sec jobs"><div class="wrap">
+  <div>
+    <p class="kick"><svg class="roof" aria-hidden="true"><use href="#roof"/></svg></p>
+    <h2>No Job is too Big or Small:</h2>
+    <p class="lead">Whether you have a single family home, multi-family dwelling or commercial property, Lake Point has the solution to fit your needs and budget.</p>
+  </div>
+  <div class="homes" aria-hidden="true">
+    <div class="home"><svg viewBox="0 0 92 76"><path class="fill" d="M22 38h48v34H22z"/><path d="M8 40L46 8l38 32M20 30v42h52V30M40 72V52h12v20M64 22V10h-8v6"/></svg><span>Single family home</span></div>
+    <div class="home"><svg viewBox="0 0 92 76"><path class="fill" d="M14 30h64v42H14z"/><path d="M6 32L46 6l40 26M14 27v45h64V27M24 40h10v9H24zM58 40h10v9H58zM24 56h10v9H24zM58 56h10v9H58zM40 72V54h12v18"/></svg><span>Multi-family dwelling</span></div>
+    <div class="home"><svg viewBox="0 0 92 76"><path class="fill" d="M12 26h68v46H12z"/><path d="M8 18h76v8H8zM12 26v46h68V26M20 34h52v14H20zM40 72V56h12v16M20 56h12v8H20zM60 56h12v8H60z"/></svg><span>Commercial property</span></div>
+  </div>
+</div></section>
+
+<section class="sec products"><div class="wrap">
+  <div class="head">
+    <div><p class="kick"><svg class="roof" aria-hidden="true"><use href="#roof"/></svg></p><h2>Our products &amp; services include:</h2></div>
+    <a class="btn" style="background:var(--navy);color:#fff" href="tel:7084858900"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (708) 485-8900</a>
+  </div>
+  <div class="cols">
+    <ul>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Shingles - All Types</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Flat Roofs</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Re-Roofing &amp; Tear Offs</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>New Construction</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Wood Shakes</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Synthetic Slate</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Repairs &amp; Maintenance</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Roof Leaks</li>
+    </ul>
+    <ul>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Gutters &amp; Downspouts</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Soffit &amp; Fascia</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Tuckpointing &amp; Chimneys</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Masonry</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Windows</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Siding</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Insurance Work</li>
+      <li><svg class="roof" aria-hidden="true"><use href="#roof-s"/></svg>Inspections</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <p class="kick"><svg class="roof" aria-hidden="true"><use href="#roof"/></svg></p>
+    <h2>Lake Point Roofing</h2>
+    <address class="addr">9507 Ogden Ave.<br>Brookfield, IL 60513<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=9507+Ogden+Ave,+Brookfield,+IL+60513" target="_blank" rel="noopener">Directions →</a></address>
+    <p class="mail">E-mail: <a href="mailto:info@lakepointroofing.com">info@lakepointroofing.com</a></p>
+    <p class="lic"><svg class="roof" style="width:28px;height:14px;stroke-width:3.4" aria-hidden="true"><use href="#roof-s"/></svg><span>State License: <b>1040015738</b></span></p>
+  </div>
+  <div class="lines">
+    <a class="main" href="tel:7084858900"><small>Brookfield</small><strong>(708) 485-8900</strong></a>
+    <a href="tel:7083833300"><small>Oak Park</small><strong>(708) 383-3300</strong></a>
+    <div class="fax"><small>Fax</small><strong>(708) 485-8182</strong></div>
+  </div>
+</div></section>
+
+<div class="checker thin"></div>
+<footer><div class="wrap">
+  <a class="logo" href="#top" aria-label="Lake Point Roofing, home"><img src="img/logo.png" alt="Lake Point Roofing" width="201" height="111"></a>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Photos</a>
+    <a href="#" onclick="return false">FAQ's</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <p class="fine">Copyright © 2026 Lake Point Roofing Inc. All rights reserved.</p>
+</div></footer>
+
+<a class="callbar" href="tel:7084858900"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (708) 485-8900</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
