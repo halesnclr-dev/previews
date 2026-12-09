@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Watkins Spring Co., Inc. | Albany, NY | 518-463-4241</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --g9:#172c10; --g8:#21401a; --g7:#2c5420; --g6:#4a7d17; --leaf:#65a511;
+  --lime:#cae07b; --lime2:#a1b462;
+  --cream:#f6f3e8; --paper:#ede8d8; --line:#ddd6c1;
+  --ink:#1e231c; --grey:#515655; --muted:#666b63;
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Barlow", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:18px;line-height:1.6;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.cap{font:600 13px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+
+/* contact strip (their header contact block) */
+.strip{background:var(--g9);color:#cdd5c4;font:500 14px/1 var(--sans)}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:42px}
+.strip ul{display:flex;gap:22px;list-style:none}
+.strip b{color:var(--lime);font-weight:600;margin-right:5px}
+.strip a{text-decoration:none;color:#fff}
+.strip a:hover{color:var(--lime)}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
+.mark{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--g8)}
+.mark span{font:600 27px/1 var(--serif);letter-spacing:-.01em;font-variation-settings:"opsz" 60}
+nav.main ul{display:flex;align-items:center;list-style:none;gap:2px}
+nav.main a{display:block;padding:10px 15px;font:600 16px/1 var(--sans);color:var(--ink);text-decoration:none;border-radius:4px}
+nav.main a:hover{background:var(--cream)}
+nav.main a.current{color:var(--g6);box-shadow:inset 0 -3px 0 var(--leaf);border-radius:0}
+nav.main .head-call{display:inline-flex;align-items:center;gap:9px;background:var(--g8);color:#fff;text-decoration:none;font:700 17px/1 var(--sans);padding:13px 18px;border-radius:4px;margin-left:14px}
+nav.main .head-call:hover{background:var(--g7);color:#fff}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-8px}
+.burger span{display:block;width:24px;height:2px;background:var(--g8);margin:5px auto}
+
+/* hero */
+.hero{position:relative;background:var(--g8);color:#e8eedf;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(202,224,123,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(202,224,123,.06) 1px,transparent 1px);background-size:36px 36px;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:center;padding-top:76px;padding-bottom:84px}
+.hero .cap{color:var(--lime);margin-bottom:22px;display:flex;align-items:center;gap:12px}
+.hero .cap:before{content:"";width:34px;height:2px;background:var(--lime)}
+.hero h1{font:700 clamp(46px,6.1vw,80px)/.98 var(--serif);letter-spacing:-.025em;color:#fff;font-variation-settings:"opsz" 144;margin-bottom:26px}
+.hero h1 em{display:block;font-style:normal;color:var(--lime)}
+.hero .lead{font-size:21px;line-height:1.5;color:#dbe4d0;max-width:30em}
+.trade{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 34px;list-style:none}
+.trade li{border:1px solid rgba(202,224,123,.45);color:var(--lime);border-radius:3px;padding:7px 12px;font:600 14px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:4px;font:700 18px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s}
+.btn-lime{background:var(--lime);color:var(--g9)}
+.btn-lime:hover{background:#d8ea95}
+.btn-line{border:2px solid rgba(255,255,255,.35);color:#fff;padding:15px 22px}
+.btn-line:hover{border-color:var(--lime);color:var(--lime)}
+.rating{display:flex;align-items:center;gap:10px;margin-top:24px;font:500 16px/1.3 var(--sans);color:#c9d3bd}
+.rating .stars{color:#f2c94c;letter-spacing:2px;font-size:18px}
+.rating strong{color:#fff}
+
+/* enamel plaque */
+.plaque{background:var(--cream);color:var(--g8);border-radius:10px;padding:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.65)}
+.plaque-in{border:2px solid var(--g8);border-radius:6px;padding:34px 30px 30px;text-align:center;position:relative}
+.plaque-in:after{content:"";position:absolute;inset:5px;border:1px solid var(--lime2);border-radius:3px;pointer-events:none}
+.plaque .cap{color:var(--g6);margin:0;justify-content:center}
+.hero .plaque .cap:before{display:none}
+.plaque .year{font:700 132px/.9 var(--serif);letter-spacing:-.04em;font-variation-settings:"opsz" 144;color:var(--g8);margin:8px 0 6px}
+.plaque svg{width:100%;max-width:330px;margin:4px auto 16px;display:block}
+.plaque .where{font:600 21px/1.25 var(--serif);color:var(--g8)}
+.plaque .where small{display:block;font:500 15px/1.4 var(--sans);color:var(--muted);margin-top:4px}
+
+/* section basics */
+.sec{padding:96px 0}
+h2{font:700 clamp(32px,3.6vw,46px)/1.08 var(--serif);letter-spacing:-.02em;color:var(--g8);font-variation-settings:"opsz" 120}
+
+/* history timeline */
+.history{background:var(--cream);border-bottom:1px solid var(--line)}
+.history .head{margin-bottom:48px}
+.line{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;position:relative}
+.line:before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:var(--lime2)}
+.line li{position:relative;padding-top:66px}
+.line li:before{content:"";position:absolute;top:18px;left:0;width:16px;height:16px;border-radius:50%;background:var(--cream);border:3px solid var(--g8);box-shadow:0 0 0 6px var(--cream)}
+.line .yr{display:block;font:700 44px/1 var(--serif);letter-spacing:-.02em;color:var(--g8);margin-bottom:14px;font-variation-settings:"opsz" 144}
+.line p{font-size:18px;color:#373d34}
+.line li+li p{border-left:0}
+
+/* what we do */
+.do .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.do p.big{font:500 25px/1.42 var(--serif);color:var(--ink);margin-top:22px;font-variation-settings:"opsz" 30}
+.vehicles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none}
+.vehicles li{background:var(--cream);border:1px solid var(--line);border-top:4px solid var(--leaf);border-radius:6px;padding:30px 22px 26px}
+.vehicles svg{width:100%;max-width:132px;height:62px;color:var(--g7);margin-bottom:22px}
+.vehicles b{display:block;font:700 19px/1.25 var(--sans);color:var(--g8)}
+
+/* call band */
+.call{background:var(--g9);color:#dfe7d6;position:relative;overflow:hidden}
+.call .wm{position:absolute;right:-90px;bottom:-56px;width:760px;height:auto;color:var(--lime);opacity:.06;pointer-events:none}
+.call .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-top:84px;padding-bottom:84px}
+.call h2{color:#fff}
+.bigphone{display:inline-flex;align-items:center;gap:16px;margin-top:18px;font:700 clamp(40px,5.4vw,66px)/1 var(--serif);letter-spacing:-.02em;color:var(--lime);text-decoration:none;font-variation-settings:"opsz" 144}
+.bigphone:hover{color:#fff}
+.call .mail{display:inline-block;margin-top:22px;font:600 18px/1 var(--sans);color:#fff;text-decoration:none;border-bottom:2px solid var(--lime2);padding-bottom:4px}
+.call .mail:hover{color:var(--lime)}
+.card{background:var(--g8);border:1px solid rgba(202,224,123,.22);border-radius:8px;padding:30px 32px}
+.card dl{display:grid;gap:18px}
+.card dt{color:var(--lime2);margin-bottom:5px}
+.card dd{font-size:19px;color:#fff}
+.card dd a{text-decoration:none}
+.card dd a:hover{color:var(--lime)}
+
+footer{background:#0f1e0a;color:#a9b39f;font:500 15px/1.6 var(--sans)}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:18px 40px;padding-top:34px;padding-bottom:34px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer nav a:hover{color:var(--lime)}
+footer .addr{text-align:right}
+footer .addr a{color:#fff;text-decoration:none}
+footer .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;font-size:14px;color:#8d987f}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main a{padding:10px 11px;font-size:15.5px}
+  nav.main .head-call{display:none}
+}
+@media (max-width:980px){
+  .strip ul li.alt,.strip ul li.fax{display:none}
+  .burger{display:block}
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;padding:6px 32px 18px;border-bottom:1px solid var(--line);box-shadow:0 18px 26px -18px rgba(0,0,0,.35)}
+  nav.main ul.open{display:flex}
+  nav.main a{padding:16px 0;border-bottom:1px solid var(--line);font-size:17px;border-radius:0}
+  nav.main a.current{box-shadow:none}
+  .hero .wrap{grid-template-columns:1fr;gap:48px}
+  .plaque{max-width:520px}
+  .do .wrap,.call .wrap{grid-template-columns:1fr;gap:28px}
+  .history .head{margin-bottom:40px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  .strip{display:none}
+  header.top .wrap{min-height:66px}
+  .mark span{font-size:21px}
+  nav.main ul{padding:4px 20px 14px}
+  .hero .wrap{padding-top:34px;padding-bottom:52px;gap:40px}
+  .hero .cap{font-size:12px;letter-spacing:.13em;margin-bottom:14px}
+  .hero .cap:before{width:22px}
+  .hero h1{font-size:44px;margin-bottom:16px}
+  .hero .lead{font-size:18px}
+  .trade{margin:18px 0 22px;gap:6px}
+  .trade li{font-size:12.5px;padding:6px 9px}
+  .ctas .btn{width:100%}
+  .btn-line{display:none}
+  .rating{margin-top:16px;font-size:15px}
+  .plaque-in{padding:26px 18px 24px}
+  .plaque .year{font-size:96px}
+  .sec{padding:64px 0}
+  .line{grid-template-columns:1fr;gap:0}
+  .line:before{left:7px;right:auto;top:8px;bottom:8px;width:2px;height:auto}
+  .line li{padding:0 0 34px 44px}
+  .line li:last-child{padding-bottom:0}
+  .line li:before{top:4px}
+  .line .yr{font-size:36px;margin-bottom:10px}
+  .do p.big{font-size:21px}
+  .vehicles{grid-template-columns:1fr;gap:10px}
+  .vehicles li{display:flex;align-items:center;gap:18px;padding:16px 18px}
+  .vehicles svg{width:84px;height:40px;margin:0;flex:none}
+  .call .wrap{padding-top:60px;padding-bottom:60px}
+  .bigphone{font-size:40px}
+  .card{padding:24px 20px}
+  footer .wrap{grid-template-columns:1fr}
+  footer .addr{text-align:left}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:62px;align-items:center;justify-content:center;gap:10px;background:var(--lime);color:var(--g9);font:700 19px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.28);border-top:3px solid var(--g8)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="spring" viewBox="0 0 400 124">
+      <g fill="none" stroke="currentColor" stroke-linecap="round">
+        <path d="M30 40Q200 104 370 40" stroke-width="7"/>
+        <path d="M70 62.3Q200 99.7 330 62.3" stroke-width="7"/>
+        <path d="M110 81Q200 99 290 81" stroke-width="7"/>
+        <path d="M150 96.2Q200 101.8 250 96.2" stroke-width="7"/>
+        <circle cx="22" cy="32" r="13" stroke-width="6"/>
+        <circle cx="378" cy="32" r="13" stroke-width="6"/>
+        <circle cx="22" cy="32" r="4" stroke-width="4"/>
+        <circle cx="378" cy="32" r="4" stroke-width="4"/>
+        <rect x="180" y="58" width="40" height="52" rx="3" stroke-width="6"/>
+        <path d="M188 110v12M212 110v12" stroke-width="5"/>
+      </g>
+    </symbol>
+    <symbol id="tel" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  </defs>
+</svg>
+
+<div class="strip"><div class="wrap">
+  <span>368 Central Avenue, Albany, NY 12206</span>
+  <ul>
+    <li><b>ph:</b><a href="tel:5184634241">518-463-4241</a></li>
+    <li class="fax"><b>fax:</b>518-426-4975</li>
+    <li class="alt"><b>alt:</b><a href="tel:5184635656">518-463-5656</a></li>
+    <li><a href="mailto:watkinsspring@yahoo.com">watkinsspring@yahoo.com</a></li>
+  </ul>
+</div></div>
+
+<header class="top"><div class="wrap">
+  <a class="mark" href="#top" aria-label="Watkins Spring Co., Inc., home"><span>Watkins Spring Co., Inc.</span></a>
+  <nav class="main" aria-label="Main" style="display:flex;align-items:center">
+    <ul id="menu">
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">Services</a></li>
+      <li><a href="#" onclick="return false">About Us</a></li>
+      <li><a href="#" onclick="return false">Product Lines</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+    <a class="head-call" href="tel:5184634241"><svg class="ph"><use href="#tel"/></svg>518-463-4241</a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="cap">368 Central Avenue · Albany, New York</p>
+    <h1>Watkins Spring <em>Co., Inc.</em></h1>
+    <p class="lead">Our mechanics have extensive experience servicing vehicles of all makes and models.</p>
+    <ul class="trade"><li>Front end</li><li>Spring</li><li>Suspension</li><li>Brake repair</li><li>Alignment</li></ul>
+    <div class="ctas">
+      <a class="btn btn-lime" href="tel:5184634241"><svg class="ph"><use href="#tel"/></svg>Call Us Today! 518-463-4241</a>
+      <a class="btn btn-line" href="mailto:watkinsspring@yahoo.com">Email</a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.5</strong> on Google · 70+ reviews</span></p>
+  </div>
+  <div class="plaque" aria-label="Established in 1908">
+    <div class="plaque-in">
+      <p class="cap">Established in</p>
+      <p class="year">1908</p>
+      <svg viewBox="0 0 400 124" aria-hidden="true"><use href="#spring"/></svg>
+      <p class="where">Albany, New York</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec history"><div class="wrap">
+  <div class="head">
+    <h2>Our History</h2>
+  </div>
+  <ol class="line">
+    <li><span class="yr">1890’s</span><p>Alfred Watkins established a blacksmith shop on Central Avenue in Albany in the 1890’s to attend to the needs of transportation at that time, the horse. With the turn of the century and the introduction of the automobile, the needs of the public changed.</p></li>
+    <li><span class="yr">1908</span><p>Watkins Spring Company, located at 368 Central Avenue, Albany, New York, was established in 1908 to provide spring, brake and front end service for the automobile.</p></li>
+    <li><span class="yr">Today</span><p>From one blacksmith building in 1908, it has grown into one of Albany’s largest repair shops and Alignment facilities.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec do"><div class="wrap">
+  <div>
+    <h2>What We Do</h2>
+    <p class="big">Whether it be a passenger car, light duty truck or a heavy duty vehicle, Watkins Spring is sure to meet all of your front end, spring, suspension, brake repair and service needs.</p>
+  </div>
+  <ul class="vehicles">
+    <li>
+      <svg viewBox="0 0 120 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 40V31l10-3 14-12h38l16 12 20 3 6 4v5"/><path d="M32 16l-2 12M58 16v12M30 28h56"/><circle cx="30" cy="42" r="7"/><circle cx="92" cy="42" r="7"/><path d="M37 42h48M8 42h15M99 42h13"/></svg>
+      <b>Passenger car</b>
+    </li>
+    <li>
+      <svg viewBox="0 0 120 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 42V28h44V12h26l14 14h20v16"/><path d="M58 12v14h32M50 28v14"/><circle cx="28" cy="42" r="7"/><circle cx="92" cy="42" r="7"/><path d="M35 42h50M6 42h15M99 42h11"/></svg>
+      <b>Light duty truck</b>
+    </li>
+    <li>
+      <svg viewBox="0 0 120 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 8h66v34H4z"/><path d="M70 18h24l12 14v10H70"/><path d="M80 18v14h26"/><circle cx="20" cy="44" r="6"/><circle cx="36" cy="44" r="6"/><circle cx="92" cy="44" r="6"/></svg>
+      <b>Heavy duty vehicle</b>
+    </li>
+  </ul>
+</div></section>
+
+<section class="call" id="contact"><svg class="wm" viewBox="0 0 400 124" aria-hidden="true"><use href="#spring"/></svg><div class="wrap">
+  <div>
+    <h2>Call Us Today!</h2>
+    <a class="bigphone" href="tel:5184634241">518-463-4241</a><br>
+    <a class="mail" href="mailto:watkinsspring@yahoo.com">email</a>
+  </div>
+  <div class="card">
+    <dl>
+      <div><dt class="cap">Address</dt><dd>368 Central Avenue<br>Albany, NY 12206</dd></div>
+      <div><dt class="cap">Phone</dt><dd>ph: <a href="tel:5184634241">518-463-4241</a> · alt: <a href="tel:5184635656">518-463-5656</a><br>fax: 518-426-4975</dd></div>
+      <div><dt class="cap">Email</dt><dd><a href="mailto:watkinsspring@yahoo.com">watkinsspring@yahoo.com</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Product Lines</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <div class="addr">368 Central Avenue, Albany, NY 12206 · <a href="tel:5184634241">518-463-4241</a></div>
+  <div class="fine">
+    <span>Copyright 2026 Watkins Spring Co., Inc. All rights reserved.</span>
+    <span>All pricing and specials listed within this site are based on availability and are subject to change.</span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:5184634241"><svg class="ph"><use href="#tel"/></svg>Call 518-463-4241</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
