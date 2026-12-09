@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Commercial and Residential Roofing | Royal Roof Corp.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800;1,900&family=Libre+Caslon+Text:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#23215e; --navy-2:#1a1848; --royal:#005d9e; --royal-2:#0a4f86; --sky:#3787bd; --ice:#dcebf6;
+  --beige:#f1f0eb; --sand:#e5e3dc; --taupe:#81755c; --taupe-2:#5f5643;
+  --ink:#1d1c30; --muted:#5b5a6b; --line:#dcd9cf;
+  --sans:"Libre Franklin", "Franklin Gothic Medium", Arial, sans-serif;
+  --serif:"Libre Caslon Text", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* utility bar (their grey top bar) */
+.util{background:var(--navy);color:#c9c8e6;font-size:14.5px}
+.util .wrap{display:flex;justify-content:flex-end;align-items:center;gap:14px;min-height:38px}
+.util a{color:#fff;text-decoration:none;font-weight:600}
+.util a:hover{text-decoration:underline}
+.util i{font-style:normal;color:#6d6ba6}
+
+/* header */
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:96px;position:relative}
+.logo{display:block;flex:none}
+.logo img{width:300px}
+nav.tabs ul{display:flex;list-style:none;background:var(--royal);border-radius:6px;overflow:hidden;box-shadow:0 10px 22px -16px rgba(0,40,90,.8)}
+nav.tabs li+li{border-left:1px solid rgba(255,255,255,.18)}
+nav.tabs a{display:block;padding:14px 19px;font:600 15.5px/1 var(--sans);color:#fff;text-decoration:none;white-space:nowrap}
+nav.tabs a:hover{background:var(--royal-2)}
+nav.tabs a.current{background:var(--navy)}
+.burger{display:none;background:var(--royal);border:0;border-radius:5px;width:46px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto}
+
+/* hero: photo with a royal plate laid over its left edge */
+.hero{background:var(--beige);padding:48px 0 52px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:repeat(12,1fr);align-items:center}
+.hero .photo{grid-column:5/13;grid-row:1;border-radius:4px;overflow:hidden;box-shadow:0 26px 50px -30px rgba(20,20,60,.65)}
+.hero .photo img{width:100%}
+.plate{grid-column:1/7;grid-row:1;position:relative;z-index:2;background:var(--royal);color:#fff;padding:40px 42px 36px;border-radius:4px;border-top:6px solid var(--sky);box-shadow:0 30px 60px -30px rgba(10,20,70,.8)}
+.eyebrow{font:700 13px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#bfe0f7;margin-bottom:14px}
+.plate h1{font:italic 900 clamp(34px,3.9vw,50px)/1.03 var(--sans);letter-spacing:-.015em;margin-bottom:18px}
+.plate .lead{font:400 18px/1.55 var(--serif);color:#e9f3fb}
+.plate .lead b{font-family:var(--sans);font-weight:800;font-style:italic;letter-spacing:.01em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:4px;font:800 16.5px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-white{background:#fff;color:var(--navy)}
+.btn-white:hover{background:var(--ice)}
+.btn-line{border:2px solid rgba(255,255,255,.5);color:#fff}
+.btn-line:hover{border-color:#fff}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font:500 15px/1.3 var(--sans);color:#d5e7f5}
+.rating .stars{color:#ffcc4d;letter-spacing:2px;font-size:17px}
+.rating strong{color:#fff;font-weight:800}
+
+/* specialities: their picture tiles */
+.spec{padding:64px 0 70px}
+.spec .wrap{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:center}
+.spec h2{font:italic 800 30px/1.08 var(--sans);color:var(--navy);border-left:5px solid var(--sky);padding-left:16px}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;list-style:none}
+.tiles li{display:flex;align-items:center;gap:20px;background:var(--beige);border:1px solid var(--line);border-left:5px solid var(--royal);border-radius:5px;padding:12px 18px 12px 12px}
+.tiles img{width:110px;height:110px;flex:none;border-radius:3px;object-fit:cover;box-shadow:0 8px 16px -12px rgba(0,0,0,.7)}
+.tiles span{font:italic 800 19px/1.25 var(--sans);color:var(--navy)}
+
+/* founded */
+.founded{border-top:1px solid var(--line);padding:76px 0}
+.founded .wrap{display:grid;grid-template-columns:330px 1fr;gap:56px;align-items:start}
+.since{font:italic 900 128px/.85 var(--sans);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px var(--sky)}
+.since small{display:block;font:700 14px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--taupe);-webkit-text-stroke:0;margin:0 0 10px 4px}
+.founded p{font:400 19px/1.75 var(--serif);color:#2c2b3c;max-width:38em;margin-bottom:18px}
+.founded p.first{font-size:25px;line-height:1.5;color:var(--ink)}
+.founded p strong{font-family:var(--sans);font-weight:800;color:var(--navy)}
+
+/* what sets us apart */
+.apart{background:var(--navy);color:#e7e6f6;padding:80px 0 86px}
+.apart .head{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:end;margin-bottom:46px}
+.apart h2{font:italic 900 clamp(34px,4vw,50px)/1.02 var(--sans);color:#fff;letter-spacing:-.01em}
+.apart .head p{font:400 18px/1.7 var(--serif);color:#cfcde8}
+.qs{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 48px;counter-reset:q}
+.qs li{counter-increment:q;display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:baseline;padding:20px 0;border-top:1px solid rgba(255,255,255,.14);font:500 18px/1.45 var(--sans);color:#fff}
+.qs li::before{content:counter(q,decimal-leading-zero);font:italic 900 34px/1 var(--sans);color:var(--sky)}
+
+/* contact band */
+.reach{background:var(--beige);padding:70px 0;border-bottom:6px solid var(--royal)}
+.reach .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.reach .tag{font:700 13px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);margin-bottom:8px}
+.bigphone{display:inline-block;font:italic 900 clamp(44px,6vw,76px)/1 var(--sans);letter-spacing:-.02em;color:var(--navy);text-decoration:none}
+.bigphone:hover{color:var(--royal)}
+.reach .ctas{margin:22px 0 0}
+.btn-royal{background:var(--royal);color:#fff}
+.btn-royal:hover{background:var(--navy)}
+dl.c{display:grid;gap:0;background:#fff;border:1px solid var(--line);border-radius:5px}
+dl.c>div{padding:20px 24px;border-top:1px solid var(--line)}
+dl.c>div:first-child{border-top:0}
+dl.c dt{font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);margin-bottom:7px}
+dl.c dd{font:600 18px/1.4 var(--sans);color:var(--ink)}
+dl.c dd a{color:var(--royal);text-decoration:none;border-bottom:1px solid #b9d3e8}
+
+footer{background:var(--navy-2);color:#aeadd2;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 28px;padding-top:28px;padding-bottom:30px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer nav a{color:#fff;font-weight:600;text-decoration:none}
+footer a{color:#fff}
+.fine{width:100%;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);line-height:1.7}
+
+.callbar{display:none}
+
+@media (max-width:1060px){
+  .plate{grid-column:1/8;padding:34px 32px 30px}
+  .hero .photo{grid-column:4/13}
+  .founded .wrap{grid-template-columns:260px 1fr;gap:40px}
+  .since{font-size:104px}
+}
+@media (max-width:900px){
+  header.site .wrap{min-height:80px}
+  .logo img{width:250px}
+  .burger{display:block}
+  nav.tabs{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:4px solid var(--royal);box-shadow:0 18px 26px -18px rgba(0,0,0,.45)}
+  nav.tabs.open{display:block}
+  nav.tabs ul{flex-direction:column;background:none;border-radius:0;box-shadow:none;padding:6px 28px 12px}
+  nav.tabs li+li{border-left:0;border-top:1px solid var(--line)}
+  nav.tabs a{color:var(--navy);padding:16px 0;font-size:17px}
+  nav.tabs a:hover{background:none;color:var(--royal)}
+  nav.tabs a.current{background:none;color:var(--royal)}
+  .hero{padding:0 0 10px;background:#fff}
+  .hero .wrap.hero-grid{padding:0;display:block}
+  .hero .photo{border-radius:0;box-shadow:none}
+  .plate{margin:-56px 22px 0;padding:30px 26px 26px}
+  .spec{padding:44px 0 56px}
+  .spec .wrap{grid-template-columns:1fr;gap:22px}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .founded .wrap{grid-template-columns:1fr;gap:24px}
+  .since{font-size:96px}
+  .apart .head{grid-template-columns:1fr;gap:20px;margin-bottom:30px}
+  .qs{grid-template-columns:1fr}
+  .reach .wrap{grid-template-columns:1fr;gap:30px}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  .util{display:none}
+  header.site .wrap{min-height:70px}
+  .logo img{width:214px}
+  .burger{width:44px;height:42px}
+  nav.tabs ul{padding:4px 20px 10px}
+  .plate{margin:-34px 14px 0;padding:24px 20px 22px;border-top-width:5px}
+  .eyebrow{font-size:11.5px;letter-spacing:.12em;margin-bottom:10px}
+  .plate h1{font-size:33px;margin-bottom:12px}
+  .plate .lead{font-size:16px;line-height:1.5}
+  .ctas{flex-direction:column;gap:10px;margin:18px 0 14px}
+  .ctas .btn{width:100%}
+  .spec h2{font-size:26px}
+  .tiles{grid-template-columns:1fr;gap:10px}
+  .tiles li{gap:16px;padding:10px 14px 10px 10px}
+  .tiles img{width:84px;height:84px}
+  .tiles span{font-size:17px}
+  .founded{padding:52px 0}
+  .since{font-size:84px}
+  .founded p{font-size:17px}
+  .founded p.first{font-size:20px}
+  .apart{padding:56px 0 60px}
+  .apart h2{font-size:34px}
+  .apart .head p{font-size:16.5px}
+  .qs li{grid-template-columns:46px 1fr;gap:10px;font-size:16.5px;padding:16px 0}
+  .qs li::before{font-size:26px}
+  .reach{padding:52px 0}
+  .bigphone{font-size:46px}
+  dl.c>div{padding:16px 18px}
+  dl.c dd{font-size:16.5px;overflow-wrap:anywhere}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--royal);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--navy)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="util"><div class="wrap">
+  <a href="tel:8004007692">800.400.7692</a><i>|</i><a href="mailto:info@royalroof.com">info@royalroof.com</a>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Royal Roof Corp., home"><img src="img/logo.jpg" alt="Royal Roof Corp. Service - Quality - Strict Management" width="449" height="104"></a>
+  <nav class="tabs" id="menu" aria-label="Main"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+    <li><a href="#" onclick="return false">Manufacturers</a></li>
+    <li><a href="#" onclick="return false">Our Clients</a></li>
+  </ul></nav>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap hero-grid">
+  <figure class="photo"><img src="img/house.jpg" alt="A brick home with a shingle roof" width="997" height="517"></figure>
+  <div class="plate">
+    <p class="eyebrow">Commercial and Residential Roofing</p>
+    <h1>Quality Roofing Construction Guaranteed</h1>
+    <p class="lead"><b>ROYAL ROOF CORP.</b> &ndash; Southern California's premier full-service roofing company since 1938 with 3 locations and 30 in-house crews to better serve you!</p>
+    <div class="ctas">
+      <a class="btn btn-white" href="tel:8004007692"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 800.400.7692</a>
+      <a class="btn btn-line" href="mailto:info@royalroof.com">info@royalroof.com</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on Google · 5 reviews</span></p>
+  </div>
+</div></section>
+
+<section class="spec"><div class="wrap">
+  <h2>Roofing Specialities</h2>
+  <ul class="tiles">
+    <li><img src="img/tile-roof.jpg" alt="Clay tile roof" width="125" height="125"><span>Residential Tile Roofs</span></li>
+    <li><img src="img/shingle-roof.jpg" alt="Home with a shingle roof" width="135" height="135"><span>Residential Shingle Roofs</span></li>
+    <li><img src="img/condo-roof.jpg" alt="Condominium building" width="110" height="110"><span>Condo/Apartment Roofs</span></li>
+    <li><img src="img/commercial-roof.jpg" alt="Flat commercial roof from above" width="110" height="110"><span>Commercial/Industrial Roofs</span></li>
+  </ul>
+</div></section>
+
+<section class="founded"><div class="wrap">
+  <div class="since" aria-hidden="true"><small>Since</small>1938</div>
+  <div><p class="first"><strong>Royal Roof Corp.</strong> was founded in 1938 and specializes in re-roofing and roof repairs for residential, commercial and industrial buildings.</p>
+  <p>As the premier leader in the roof management industry, Royal Roof has established a foundation of quality workmanship, a continuous pursuit of up-to-date product knowledge, and an executive level of around-the-clock service and follow-through with our clients. The vast majority of our work comes from referrals - a true testament to our performance commitment.</p></div>
+</div></section>
+
+<section class="apart"><div class="wrap">
+  <div class="head">
+    <h2>What Sets Us Apart?</h2>
+    <p>Roofing may seem like a commodity business, that is until you and your assets are damaged during a severe wind or rain storm. Do you really want to trust your home or business to some fly-by-night contractor? Consider these questions when evaluating contractors for your next re-roofing project or repair, and then compare them to Royal Roof Corp.:</p>
+  </div>
+  <ol class="qs">
+    <li>Will your transient roofing contractor still be in business 10-15 years from now to honor their guarantee or warranty claims?</li>
+    <li>Do they have the financial wherewithal to weather Southern California's droughts?</li>
+    <li>Do they have outstanding ratings and accreditations from those affiliations designed to protect you, the consumer?</li>
+    <li>Do they have 3 corporate locations or are they running their business from a PO Box or apartment?</li>
+    <li>Do they have millions of dollars in liability insurance and bonding?</li>
+    <li>What types of materials do they use?</li>
+    <li>Who supervises their performance and workmanship?</li>
+  </ol>
+</div></section>
+
+<section class="reach" id="contact"><div class="wrap">
+  <div>
+    <p class="tag">Royal Roof Corp.</p>
+    <a class="bigphone" href="tel:8004007692">800.400.7692</a>
+  </div>
+  <dl class="c">
+    <div><dt>Email</dt><dd><a href="mailto:info@royalroof.com">info@royalroof.com</a></dd></div>
+    <div><dt>Address</dt><dd>1144 N. Armando St. Anaheim CA 92806</dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+    <a href="#" onclick="return false">Manufacturers</a>
+    <a href="#" onclick="return false">Our Clients</a>
+  </nav>
+  <div class="fine">Copyright 2026. Royal Roof Corp. All rights reserved. | 1144 N. Armando St. Anaheim CA 92806 | <a href="tel:8004007692">800.400.7692</a> | <a href="mailto:info@royalroof.com">info@royalroof.com</a></div>
+</div></footer>
+
+<a class="callbar" href="tel:8004007692"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 800.400.7692</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
