@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Midway Auto Repair :: ASE Certified Car Repair in Alpharetta and Cumming Georgia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wdth,wght@0,50..125,400..900;1,50..125,600..900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --s9:#1f2228; --s8:#2a2e36; --s7:#373c46; --s6:#4b515d; --s5:#5d6370; --s3:#8a8f9a; --s2:#c9ccd2;
+  --orange:#ff6a13; --orange-2:#e85a08; --rust:#d05a2c; --cream:#f4f4ec; --cream-2:#ebebdf;
+  --ink:#1d1f24; --body:#3d4049; --muted:#666a73; --line:#deded2;
+  --disp:"Saira", "Arial Narrow", Arial, sans-serif;
+  --sans:"Barlow", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* odometer: the signature device */
+.odo{display:inline-flex;gap:3px;padding:5px;background:#0d0e11;border-radius:6px;box-shadow:inset 0 2px 6px rgba(0,0,0,.8),0 1px 0 rgba(255,255,255,.08)}
+.odo b{display:flex;align-items:center;justify-content:center;width:.78em;height:1.18em;font:600 1em/1 var(--disp);font-stretch:85%;color:#f3f3f3;border-radius:3px;
+  background:linear-gradient(#0a0a0c 0%,#33363d 22%,#3c4048 50%,#33363d 78%,#0a0a0c 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
+.odo b.dim{color:#7c818c}
+.odo b.hot{color:#fff;background:linear-gradient(#5a1a00 0%,#d4520a 25%,#ff6a13 50%,#d4520a 75%,#5a1a00 100%)}
+.odo b.sep{width:.32em;background:none;box-shadow:none;color:#7c818c}
+
+/* header */
+.topline{height:4px;background:var(--orange)}
+header.site{background:var(--s9);color:#fff}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:92px}
+.mark{display:inline-flex;align-items:baseline;gap:10px;text-decoration:none;color:#fff;line-height:1}
+.mark .m1{font:800 40px/1 var(--disp);font-stretch:72%;letter-spacing:.06em}
+.mark .m2{font:600 22px/1 var(--disp);font-stretch:90%;color:var(--orange);letter-spacing:.01em}
+.head-call{display:flex;align-items:center;gap:16px;text-decoration:none}
+.head-call .lbl{font:700 13px/1.25 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--s3);text-align:right}
+.head-call .num{font:700 30px/1 var(--disp);font-stretch:82%;color:#fff;letter-spacing:.01em}
+.head-call:hover .num{color:var(--orange)}
+
+nav.main{background:var(--s8);border-top:1px solid #383d47;border-bottom:1px solid #15171b;position:sticky;top:0;z-index:30}
+nav.main .wrap{display:flex;align-items:center;justify-content:space-between;min-height:52px;position:relative}
+nav.main ul{display:flex;list-style:none}
+nav.main li a{display:flex;align-items:baseline;gap:7px;padding:17px 18px 16px;font:600 14.5px/1 var(--disp);font-stretch:95%;letter-spacing:.09em;text-transform:uppercase;color:#d6d9de;text-decoration:none;border-bottom:3px solid transparent}
+nav.main li:first-child a{padding-left:0}
+nav.main li a i{font-style:normal;font-size:11.5px;color:var(--orange);letter-spacing:.04em}
+nav.main li a:hover{color:#fff}
+nav.main li a.current{color:#fff;border-bottom-color:var(--orange)}
+.nav-tel{display:none;align-items:center;gap:8px;color:#fff;font:700 18px/1 var(--disp);text-decoration:none}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-11px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{position:relative;background:
+  radial-gradient(120% 90% at 85% 10%,rgba(255,255,255,.07),transparent 60%),
+  repeating-linear-gradient(180deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px),
+  linear-gradient(160deg,#454a55 0%,#30343c 55%,#24272e 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:64px;align-items:center;padding-top:60px;padding-bottom:76px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font:700 15px/1.3 var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:20px}
+.eyebrow::before{content:"";width:34px;height:3px;background:var(--orange);flex:none}
+.hero h1{font:800 clamp(56px,7.2vw,98px)/.9 var(--disp);font-stretch:68%;text-transform:uppercase;letter-spacing:-.005em;margin-bottom:28px}
+.hero h1 span{display:block;color:var(--orange)}
+.hero .lead{font-size:19.5px;line-height:1.55;color:#d3d6dc;max-width:31em}
+.hero .lead strong{color:#fff;font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:4px;font:700 18px/1 var(--disp);font-stretch:92%;letter-spacing:.02em;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-hot{background:var(--orange);color:#1a0d04}
+.btn-hot:hover{background:#ff7f33}
+.btn-line{border:2px solid rgba(255,255,255,.28);color:#fff}
+.btn-line:hover{border-color:#fff}
+.trust{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;font:500 16px/1.3 var(--sans);color:#b9bdc5}
+.trust .stars{color:#ffb21a;letter-spacing:2px;font-size:17px;margin-right:6px}
+.trust strong{color:#fff;font-weight:700}
+.trust .loc{display:inline-flex;align-items:center;gap:8px}
+.trust .loc svg{width:16px;height:16px;fill:var(--orange)}
+
+.gauge{background:linear-gradient(180deg,#2b2f37,#1f2228);border:1px solid #474c57;border-radius:14px;padding:30px 30px 26px;box-shadow:0 40px 60px -30px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.06)}
+.gauge-top{display:flex;justify-content:space-between;align-items:center;font:700 12.5px/1 var(--disp);letter-spacing:.2em;text-transform:uppercase;color:var(--s3);margin-bottom:18px}
+.gauge-top em{font-style:normal;color:var(--orange)}
+.gauge .readout{display:grid;gap:14px}
+.gauge .row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.gauge .row .odo{font-size:44px}
+.gauge .unit{font:700 15px/1.1 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:#cfd2d8;text-align:right}
+.gauge .unit small{display:block;font-size:12px;color:var(--s3);letter-spacing:.14em;margin-top:3px}
+.gauge p{margin-top:22px;padding-top:20px;border-top:1px solid #3b404a;font:500 17px/1.45 var(--sans);color:#e3e5e9}
+.gauge .ase{display:flex;align-items:center;gap:12px;margin-top:16px;font:700 15.5px/1.3 var(--disp);font-stretch:95%;letter-spacing:.03em;color:#fff}
+.gauge .ase::before{content:"";width:10px;height:10px;border-radius:50%;background:#4cd964;box-shadow:0 0 0 4px rgba(76,217,100,.18);flex:none}
+
+/* services */
+.sec{padding:96px 0}
+.kicker{font:700 14px/1.3 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--rust);margin-bottom:14px}
+h2{font:800 clamp(34px,4vw,52px)/1 var(--disp);font-stretch:72%;text-transform:uppercase;letter-spacing:.005em;color:var(--ink)}
+.services{background:var(--cream)}
+.services .head{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-bottom:44px}
+.services .head h2{max-width:13em}
+.services .head .btn{background:var(--s9);color:#fff}
+.services .head .btn:hover{background:var(--s7)}
+.tiles{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tiles li{position:relative;background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px 22px 24px;min-height:122px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.tiles li i{font:600 13px/1 var(--disp);font-style:normal;letter-spacing:.08em;color:var(--s3)}
+.tiles li>.t{font:700 22px/1.12 var(--disp);font-stretch:86%;color:var(--ink);margin-top:18px}
+.tiles li::after{content:"";position:absolute;left:22px;top:0;width:28px;height:3px;background:var(--orange);border-radius:0 0 2px 2px}
+.tiles li.miles{grid-column:span 2;background:var(--s9);border-color:var(--s9);flex-direction:row;align-items:center;gap:22px}
+.tiles li.miles::after{display:none}
+.tiles li.miles .odos{display:flex;flex-wrap:wrap;gap:10px}
+.tiles li.miles .odo{font-size:27px}
+.tiles li.miles>.t{color:#fff;margin:0;font-size:24px}
+.tiles li.miles .odos{flex-wrap:nowrap}
+.tiles li.miles i{display:none}
+
+/* statement */
+.state .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.state blockquote{font:700 clamp(30px,3.2vw,42px)/1.1 var(--disp);font-stretch:80%;color:var(--ink)}
+.state blockquote strong{font-weight:800}
+.state blockquote em{display:block;font-style:normal;color:var(--orange-2);margin-top:18px;text-transform:uppercase;font-weight:800;font-stretch:70%;font-size:1.08em;line-height:1}
+.state .body p{color:var(--body);margin-bottom:26px;font-size:19px}
+.state .body p strong{color:var(--ink)}
+.checks{list-style:none;display:grid;gap:0;border-top:1px solid var(--line)}
+.checks li{display:flex;gap:16px;align-items:flex-start;padding:17px 0;border-bottom:1px solid var(--line);font:500 18px/1.4 var(--sans);color:var(--ink)}
+.checks li svg{width:24px;height:24px;flex:none;margin-top:0;fill:none;stroke:var(--orange-2);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* shop board */
+.board{background:var(--s8);color:#fff;padding:84px 0;background-image:repeating-linear-gradient(180deg,rgba(255,255,255,.015) 0 1px,transparent 1px 3px)}
+.board .wrap{display:grid;grid-template-columns:repeat(3,1fr) 1.05fr;gap:16px}
+.board{padding:72px 0}
+.plate{background:var(--s7);border:1px solid #4a505b;border-radius:10px;padding:28px 26px;position:relative}
+.plate .no{display:block;font:600 13px/1 var(--disp);letter-spacing:.14em;color:var(--orange);margin-bottom:16px}
+.plate p{font:700 22px/1.18 var(--disp);font-stretch:86%;letter-spacing:.005em}
+.badges{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:44px}
+.badges .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;display:flex;align-items:center;justify-content:center;height:150px;box-shadow:0 18px 30px -26px rgba(31,34,40,.5)}
+.badges .card img{max-height:122px;width:auto}
+.callplate{background:var(--orange);border-color:var(--orange);color:#1a0d04;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between}
+.callplate .no{color:#1a0d04;opacity:.6}
+.callplate b{display:block;font:800 26px/1 var(--disp);font-stretch:75%;text-transform:uppercase;letter-spacing:.02em}
+.callplate strong{display:block;font:800 34px/1 var(--disp);font-stretch:78%;margin-top:10px}
+.callplate:hover{background:#ff7f33}
+
+/* goal + contact */
+.goal{background:var(--cream)}
+.goal .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center}
+.goal .simple{font:700 16px/1 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--rust);margin-bottom:18px}
+.goal h2{font-size:clamp(44px,5.4vw,72px);line-height:.94}
+.goal h2 span{display:block;color:var(--s5)}
+.goal h2 em{font-style:normal;color:var(--orange-2)}
+.card-c{background:#fff;border:1px solid var(--line);border-radius:14px;padding:38px 38px 34px;box-shadow:0 30px 50px -36px rgba(31,34,40,.55)}
+.card-c .name{font:800 26px/1 var(--disp);font-stretch:80%;text-transform:uppercase;letter-spacing:.03em;margin-bottom:8px}
+.card-c address{font-style:normal;font-size:19px;line-height:1.45;color:var(--body)}
+.card-c .dir{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font:700 15px/1 var(--disp);letter-spacing:.12em;text-transform:uppercase;color:var(--orange-2);text-decoration:none}
+.card-c .dir:hover{color:var(--ink)}
+.card-c hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.card-c .req{font:600 18px/1.35 var(--sans);color:var(--ink)}
+.card-c .req a{color:var(--orange-2)}
+.bigphone{display:block;font:800 clamp(42px,4.6vw,56px)/1 var(--disp);font-stretch:76%;color:var(--ink);text-decoration:none;margin:10px 0 14px;letter-spacing:.005em}
+.bigphone:hover{color:var(--orange-2)}
+.mail{font-size:17.5px;color:var(--body)}
+.mail a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--orange)}
+
+footer{background:var(--s9);color:#9da2ab;font:500 15px/1.5 var(--sans)}
+footer .wrap{display:grid;grid-template-columns:auto 1fr;gap:20px 48px;align-items:center;padding-top:40px;padding-bottom:40px}
+footer .mark .m1{font-size:30px}
+footer .mark .m2{font-size:17px}
+footer nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 22px}
+footer nav a{font:600 13.5px/1 var(--disp);letter-spacing:.1em;text-transform:uppercase;color:#d6d9de;text-decoration:none}
+footer nav a:hover{color:#fff}
+.fine{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:22px;border-top:1px solid #343841;font-size:14px}
+.fine a{color:#fff;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .hero .wrap{gap:44px}
+  .board .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--s9);padding:6px 32px 18px;box-shadow:0 18px 26px -16px rgba(0,0,0,.7)}
+  nav.main ul.open{display:flex}
+  nav.main li a{padding:16px 0;border-bottom:1px solid #343841;font-size:16px}
+  nav.main li a.current{border-bottom-color:#343841;color:var(--orange)}
+  .burger{display:block}
+  .nav-tel{display:inline-flex}
+  .head-call .lbl{display:none}
+  .hero .wrap,.state .wrap,.goal .wrap{grid-template-columns:1fr;gap:48px}
+  .gauge{max-width:520px}
+  .services .head{grid-template-columns:1fr}
+  .services .head .btn{justify-self:start}
+  .tiles{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.site .wrap{min-height:68px}
+  .mark .m1{font-size:32px}
+  .mark .m2{font-size:18px}
+  .head-call{display:none}
+  nav.main .wrap{min-height:50px}
+  .nav-tel{font-size:17px}
+  .hero .wrap{padding-top:30px;padding-bottom:48px;gap:40px}
+  .hero-copy{display:flex;flex-direction:column}
+  .eyebrow{font-size:13px;letter-spacing:.11em;margin-bottom:14px;gap:10px}
+  .eyebrow::before{width:22px}
+  .hero h1{font-size:62px;margin-bottom:0;line-height:.88}
+  .hero .ctas{order:3;flex-direction:column;margin:24px 0 18px}
+  .hero .trust{order:4;flex-direction:column;align-items:flex-start;gap:8px;font-size:15.5px}
+  .hero .lead{order:5;font-size:17px;margin-top:26px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12)}
+  .btn{padding:17px 20px}
+  .gauge{padding:24px 20px 22px}
+  .gauge .row .odo{font-size:34px}
+  .sec{padding:64px 0}
+  h2{font-size:38px}
+  .services .head{margin-bottom:28px;gap:22px}
+  .tiles{grid-template-columns:1fr 1fr;gap:10px}
+  .tiles li{min-height:104px;padding:18px 16px 18px}
+  .tiles li::after{left:16px}
+  .tiles li>.t{font-size:19px;margin-top:14px}
+  .tiles li.miles{grid-column:span 2;flex-direction:column;align-items:flex-start;gap:14px}
+  .tiles li.miles .odo{font-size:26px}
+  .tiles li.miles>.t{font-size:21px;white-space:normal}
+  .state .wrap{gap:36px}
+  .state blockquote{font-size:31px}
+  .state .body p{font-size:17.5px}
+  .checks li{font-size:17px}
+  .board{padding:60px 0}
+  .board .wrap{grid-template-columns:1fr;gap:12px}
+  .plate{padding:22px 20px}
+  .plate p{font-size:21px}
+  .badges{gap:14px;margin-top:30px}
+  .badges .card{height:132px;padding:12px 14px}
+  .badges .card img{max-height:106px}
+  .goal h2{font-size:50px}
+  .card-c{padding:28px 22px 26px}
+  footer .wrap{grid-template-columns:1fr;gap:22px}
+  footer nav{justify-content:flex-start}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--orange);color:#1a0d04;justify-content:center;align-items:center;gap:10px;height:60px;font:800 19px/1 var(--disp);font-stretch:90%;letter-spacing:.02em;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.28)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="topline"></div>
+<header class="site"><div class="wrap">
+  <a class="mark" href="#top" aria-label="Midway Auto Repair, home"><span class="m1">MIDWAY</span><span class="m2">auto repair</span></a>
+  <a class="head-call" href="tel:7704756366"><span class="lbl">Call now!</span><span class="num">770-475-6366</span></a>
+</div></header>
+
+<nav class="main" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top"><i>01</i>Home</a></li>
+    <li><a href="#" onclick="return false"><i>02</i>Certifications</a></li>
+    <li><a href="#" onclick="return false"><i>03</i>Emissions</a></li>
+    <li><a href="#" onclick="return false"><i>04</i>Services</a></li>
+    <li><a href="#" onclick="return false"><i>05</i>Coupons</a></li>
+    <li><a href="#" onclick="return false"><i>06</i>Contact</a></li>
+  </ul>
+  <a class="nav-tel" href="tel:7704756366"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>770-475-6366</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div class="hero-copy">
+    <p class="eyebrow">Foreign &amp; Domestic Service and Repairs</p>
+    <h1>Never get stranded <span>again!</span></h1>
+    <p class="lead">The other shops have tried and tried. We don't just try. We find the problem, then we fix the problem. <strong>We guarantee your vehicle can and will be fixed!</strong></p>
+    <div class="ctas">
+      <a class="btn btn-hot" href="tel:7704756366"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 770-475-6366</a>
+      <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=110A+Mauldin+Drive,+Alpharetta,+GA+30004" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+    <div class="trust">
+      <span><span class="stars" aria-label="5 stars">★★★★★</span><strong>4.9</strong> on Google · 25+ reviews</span>
+      <span class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>110A Mauldin Drive, Alpharetta Georgia 30004</span>
+    </div>
+  </div>
+
+  <aside class="gauge" aria-label="Warranty">
+    <div class="gauge-top"><span>Warranty</span><em>Midway</em></div>
+    <div class="readout" aria-hidden="true">
+      <div class="row"><span class="odo"><b class="dim">0</b><b class="dim">0</b><b>1</b><b class="hot">2</b></span><span class="unit">Month<small>limited</small></span></div>
+      <div class="row"><span class="odo"><b class="dim">0</b><b>1</b><b>2</b><b class="sep">,</b><b>0</b><b>0</b><b class="hot">0</b></span><span class="unit">Mile<small>limited</small></span></div>
+    </div>
+    <p>Most repairs carry a limited 12 month / 12,000 mile warranty</p>
+    <div class="ase">ASE Certified Master Technicians on Duty</div>
+  </aside>
+</div></section>
+
+<section class="sec services"><div class="wrap">
+  <div class="head">
+    <div>
+      <h2>All Types Of Foreign &amp; Domestic Automotive Repair &amp; Service</h2>
+    </div>
+    <a class="btn" href="tel:7704756366"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 770-475-6366</a>
+  </div>
+  <ul class="tiles">
+    <li><i>01</i><span class="t">Brake Service</span></li>
+    <li><i>02</i><span class="t">Electrical</span></li>
+    <li><i>03</i><span class="t">Tune-ups</span></li>
+    <li><i>04</i><span class="t">Mufflers</span></li>
+    <li><i>05</i><span class="t">Emission Diagnostics &amp; Repair</span></li>
+    <li><i>06</i><span class="t">ABS System</span></li>
+    <li><i>07</i><span class="t">Engine repair</span></li>
+    <li><i>08</i><span class="t">Timing Belts</span></li>
+    <li><i>09</i><span class="t">Alignment</span></li>
+    <li><i>10</i><span class="t">Air Conditioning</span></li>
+    <li class="miles"><span class="odos" aria-hidden="true"><span class="odo"><b>3</b><b>0</b><b class="hot">K</b></span><span class="odo"><b>6</b><b>0</b><b class="hot">K</b></span><span class="odo"><b>9</b><b>0</b><b class="hot">K</b></span></span><span class="t">30K - 60K - 90K Service</span></li>
+  </ul>
+</div></section>
+
+<section class="sec state"><div class="wrap">
+  <div>
+  <blockquote>Car repair in Alpharetta GA is getting <strong>more expensive every day.</strong><em>Stop WASTING money on automobile repairs!</em></blockquote>
+  <div class="badges">
+    <div class="card"><img src="img/ase.png" alt="ASE: We support professional certification through the National Institute for Automotive Service Excellence" width="150" height="193"></div>
+    <div class="card"><img src="img/gcaf.png" alt="Georgia's Clean Air Force, Georgia Environmental Protection Division" width="170" height="151"></div>
+  </div>
+  </div>
+  <div class="body">
+    <p>If your vehicle fails to operate properly, drive it or we can tow your vehicle to our facility where it will receive <strong>The Highest Quality Service Possible</strong> from the most qualified technicians.</p>
+    <ul class="checks">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>We employ ASE Certified mechanics</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>We always provide an estimate for approval before repairs</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>We always provide you with a complete explanation that makes sense</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="board" aria-label="Why Midway"><div class="wrap">
+  <div class="plate"><span class="no">01</span><p>ASE Certified Master Technicians on Duty</p></div>
+  <div class="plate"><span class="no">02</span><p>We Always Provide Written Estimate For Your Approval Before Work Is Performed</p></div>
+  <div class="plate"><span class="no">03</span><p>Best Oil Change In Town - Lowest Prices Around</p></div>
+  <a class="plate callplate" href="tel:7704756366"><span class="no">04</span><span><b>Call now!</b><strong>770-475-6366</strong></span></a>
+</div></section>
+
+<section class="sec goal" id="contact"><div class="wrap">
+  <div>
+    <p class="simple">Our Goal Is Simple:</p>
+    <h2>Take Care Of Our Customers <span><em>&amp;</em> Their Automobiles</span></h2>
+  </div>
+  <div class="card-c">
+    <p class="name">Midway Auto Repair</p>
+    <address>110A Mauldin Drive<br>Alpharetta Georgia 30004</address>
+    <a class="dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=110A+Mauldin+Drive,+Alpharetta,+GA+30004" target="_blank" rel="noopener">Get Directions →</a>
+    <hr>
+    <p class="req">Call or <a href="#" onclick="return false">Send</a> an appointment request now!</p>
+    <a class="bigphone" href="tel:7704756366">770-475-6366</a>
+    <p class="mail"><a href="mailto:fixit@midwayautorepair.com">fixit@midwayautorepair.com</a></p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="mark" href="#top" aria-label="Midway Auto Repair, home"><span class="m1">MIDWAY</span><span class="m2">auto repair</span></a>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Certifications</a>
+    <a href="#" onclick="return false">Emissions</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Coupons</a>
+    <a href="#" onclick="return false">Contact</a>
+  </nav>
+  <div class="fine">
+    <span>Copyright © 2026 Midway Auto Repair. All Rights Reserved. All logos are trademark of their respective owners.</span>
+    <span><a href="tel:7704756366">770-475-6366</a> · <a href="mailto:fixit@midwayautorepair.com">fixit@midwayautorepair.com</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:7704756366"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 770-475-6366</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
