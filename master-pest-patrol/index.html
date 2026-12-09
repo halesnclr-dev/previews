@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Master Pest Control | Pest Control Sacramento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --coal:#1b1d1a; --coal-2:#242722; --coal-3:#30342d; --ink:#1a1c19; --text:#33372f; --mute:#666c62;
+  --lime:#91cc10; --lime-2:#74a405; --leaf:#4e7a0b; --leaf-2:#3f6508; --pale:#fff1a4;
+  --orange:#ff6c00; --orange-2:#e45d0c; --silver:#d9dbd6; --silver-2:#eef0ec; --line:#dfe2db;
+  --cond:"Barlow Condensed", "Arial Narrow", sans-serif;
+  --sans:"Barlow", "Helvetica Neue", Arial, sans-serif;
+  --times:"Times New Roman", Times, "Liberation Serif", Tinos, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* header */
+header.top{background:var(--coal);color:#fff;position:relative;z-index:30;border-top:4px solid var(--lime)}
+header.top .wrap{display:flex;align-items:center;gap:30px;min-height:84px}
+.wordmark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.wordmark b{font:700 31px/1 var(--times);letter-spacing:.01em;white-space:nowrap}
+.wordmark small{font:italic 400 15px/1.2 var(--times);color:#b9bdb4;margin-top:6px;padding-left:2px}
+nav.tabs{margin-left:auto;align-self:stretch;display:flex}
+nav.tabs ul{display:flex;list-style:none;align-items:stretch;gap:2px}
+nav.tabs a{display:flex;align-items:center;white-space:nowrap;height:100%;padding:0 16px;font:600 16px/1 var(--sans);color:#d8dbd4;text-decoration:none;border-top:3px solid transparent;margin-top:-4px}
+nav.tabs a:hover{color:#fff;background:var(--coal-2)}
+nav.tabs a.current{color:#fff;background:var(--coal-2);border-top-color:var(--orange)}
+.head-call{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;padding-left:26px;border-left:1px solid var(--coal-3)}
+.head-call small{display:block;font:700 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--lime)}
+.head-call strong{display:block;font:800 27px/1.05 var(--cond);letter-spacing:.01em;margin-top:3px}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--coal-3);border-radius:4px;width:46px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(700px 420px at 12% 0%,rgba(145,204,16,.13),rgba(145,204,16,0) 70%),linear-gradient(180deg,var(--coal-2),var(--coal));color:#fff;padding:52px 0 64px;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:repeating-linear-gradient(-45deg,var(--lime) 0 14px,var(--coal) 14px 28px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 410px;gap:56px;align-items:center;position:relative}
+.h1box{position:relative;display:block}
+.hero h1{font:900 clamp(60px,8vw,112px)/.86 var(--cond);text-transform:uppercase;letter-spacing:-.01em;color:#fff}
+.hero h1 span{display:block;color:var(--orange)}
+.stamp{position:absolute;left:390px;top:96px;width:150px;height:150px;border-radius:50%;background:var(--lime);color:var(--coal);display:grid;place-items:center;text-align:center;transform:rotate(10deg);box-shadow:0 18px 30px -14px rgba(0,0,0,.6)}
+.stamp::before{content:"";position:absolute;inset:7px;border-radius:50%;border:2px dashed rgba(27,29,26,.55)}
+.stamp p{font:800 21px/1 var(--cond);text-transform:uppercase;letter-spacing:.01em;padding:0 22px}
+.lead{font:500 23px/1.35 var(--sans);color:#e7e9e4;margin:26px 0 30px;max-width:360px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:4px;font:800 21px/1 var(--cond);letter-spacing:.04em;text-transform:uppercase;text-decoration:none}
+.btn-orange{background:var(--orange);color:#fff;box-shadow:0 4px 0 var(--orange-2)}
+.btn-orange:hover{background:#ff7d1f}
+.btn-line{border:2px solid #5a5f55;color:#fff}
+.btn-line:hover{border-color:#fff}
+.rating{display:flex;align-items:center;gap:10px;margin-top:24px;font:500 16px/1.3 var(--sans);color:#b9bdb4}
+.rating .stars{color:#ffc21a;letter-spacing:2px;font-size:17px}
+.rating strong{color:#fff}
+
+/* quote card */
+.quote{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 34px 60px -28px rgba(0,0,0,.75);color:var(--ink)}
+.specimen{position:relative;background:#fff;display:flex;justify-content:center;padding:18px 0 14px;border-bottom:1px solid var(--line)}
+.specimen img{width:348px}
+.specimen i{position:absolute;width:22px;height:22px;border:3px solid var(--orange)}
+.specimen i:nth-child(1){left:14px;top:14px;border-right:0;border-bottom:0}
+.specimen i:nth-child(2){right:14px;top:14px;border-left:0;border-bottom:0}
+.specimen i:nth-child(3){left:14px;bottom:14px;border-right:0;border-top:0}
+.specimen i:nth-child(4){right:14px;bottom:14px;border-left:0;border-top:0}
+.specimen .cross{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;border:1.5px solid rgba(255,108,0,.42)}
+.specimen .cross::before,.specimen .cross::after{content:"";position:absolute;background:rgba(255,108,0,.42)}
+.specimen .cross::before{left:50%;top:-12px;bottom:-12px;width:1.5px;margin-left:-.75px}
+.specimen .cross::after{top:50%;left:-12px;right:-12px;height:1.5px;margin-top:-.75px}
+form.quiz{background:linear-gradient(180deg,#5c8f09,var(--leaf));color:#fff;padding:24px 28px 26px}
+.quiz fieldset{border:0;margin-bottom:18px}
+.quiz legend,.quiz .q{display:block;font:700 16.5px/1.35 var(--sans);color:var(--pale);margin-bottom:10px}
+.quiz label{display:flex;align-items:center;gap:10px;font:500 17px/1.2 var(--sans);cursor:pointer}
+.opts{display:grid;gap:6px}
+.opts label{background:rgba(0,0,0,.14);border-radius:4px;padding:10px 12px}
+.opts label:has(input:checked){background:rgba(0,0,0,.28);box-shadow:inset 3px 0 0 var(--pale)}
+.yn{display:flex;gap:8px}
+.yn label{flex:1;background:rgba(0,0,0,.14);border-radius:4px;padding:10px 12px}
+.yn label:has(input:checked){background:rgba(0,0,0,.28);box-shadow:inset 3px 0 0 var(--pale)}
+.quiz input[type=radio]{appearance:none;width:18px;height:18px;border-radius:50%;border:2px solid #fff;background:transparent;flex:none;display:grid;place-items:center}
+.quiz input[type=radio]:checked{border-color:var(--pale)}
+.quiz input[type=radio]:checked::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--pale)}
+.zip{display:flex;gap:8px}
+.zip input{flex:1;min-width:0;height:50px;border:0;border-radius:4px;padding:0 14px;font:600 18px var(--sans);color:var(--ink)}
+.zip button{width:84px;height:50px;border:0;border-radius:4px;background:var(--orange);color:#fff;font:800 21px/1 var(--cond);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;box-shadow:0 3px 0 var(--orange-2)}
+.zip button:disabled{opacity:.6}
+.thanks{display:none;margin-top:14px;font:700 18px/1.3 var(--sans);color:var(--pale)}
+.thanks.show{display:block}
+
+/* pests */
+.pests{padding:84px 0 88px;background:#fff}
+.sec-h{display:flex;align-items:center;gap:14px;font:800 clamp(30px,3.4vw,44px)/1 var(--cond);text-transform:uppercase;letter-spacing:.005em;color:var(--ink)}
+.tgt{width:30px;height:30px;border-radius:50%;border:3px solid var(--lime-2);position:relative;flex:none}
+.tgt::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--orange)}
+.pests .sec-h{margin-bottom:36px}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.pgrid>*{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:22px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font:800 28px/1 var(--cond);text-transform:uppercase;color:var(--ink);text-decoration:none;letter-spacing:.01em}
+.pgrid a::after{content:"\203A";font:600 28px/1 var(--sans);color:var(--lime-2)}
+.pgrid a:hover{background:var(--silver-2)}
+.svcs{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.svcs>*{font:700 16px/1 var(--sans);padding:13px 18px;border-radius:4px;background:var(--coal);color:#fff;text-decoration:none;border-left:4px solid var(--lime)}
+.svcs a{border-left-color:var(--orange)}
+
+/* prices */
+.prices{background:var(--silver-2);padding:84px 0;border-top:1px solid var(--line)}
+.prices .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:64px;align-items:center}
+.prices h2{font:800 clamp(30px,3.4vw,44px)/1 var(--cond);text-transform:uppercase;color:var(--ink);margin-bottom:20px}
+.prices h2 span{color:var(--lime-2)}
+.prices .copy p{font-size:19px;line-height:1.65;color:var(--text)}
+.prices .copy p+p{margin-top:12px}
+.compare{background:var(--coal);color:#fff;border-radius:8px;padding:34px 34px 30px;position:relative;overflow:hidden}
+.compare::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(-45deg,var(--orange) 0 12px,var(--coal) 12px 24px)}
+.compare p{font:800 38px/1 var(--cond);text-transform:uppercase;letter-spacing:.005em}
+.compare a{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font:800 30px/1 var(--cond);color:var(--lime);text-decoration:none}
+
+/* more */
+.more{padding:64px 0;background:#fff}
+.more .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:40px;align-items:center}
+.more figure{background:var(--silver-2);border:1px solid var(--line);border-radius:6px;padding:10px 18px}
+.more ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.more li{padding:14px 0 14px 30px;border-bottom:1px solid var(--line);font:700 19px/1.3 var(--sans);color:var(--ink);position:relative}
+.more li::before{content:"";position:absolute;left:0;top:18px;width:16px;height:16px;border-radius:50%;border:2.5px solid var(--lime-2)}
+.more li a{text-decoration:none;border-bottom:2px solid var(--orange)}
+.more .call{text-align:right;font:600 17px/1.3 var(--sans);color:var(--mute)}
+.more .call a{display:block;font:800 40px/1.05 var(--cond);color:var(--orange);text-decoration:none;margin-top:4px}
+
+/* office */
+.office{background:var(--coal);color:#e7e9e4;padding:80px 0}
+.office .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:56px;align-items:start}
+.card{display:grid;grid-template-columns:auto 1fr;gap:24px;background:var(--coal-2);border:1px solid var(--coal-3);border-radius:8px;padding:28px}
+.card img{background:#fff;border-radius:4px;padding:6px;width:88px}
+.card h3{font:800 28px/1 var(--cond);text-transform:uppercase;color:#fff;margin-bottom:8px}
+.card .town{font:500 17px/1.4 var(--sans);color:#c3c7bf;margin-bottom:14px}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font:500 17px/1.35 var(--sans)}
+.card dt{color:var(--lime);font-weight:700}
+.card dd a{color:#fff;text-decoration:none;font-weight:700}
+.card .mail{grid-column:1/-1;margin-top:10px;padding-top:14px;border-top:1px solid var(--coal-3);color:#c3c7bf}
+.card .mail a{display:block;color:#fff;text-decoration:underline;text-decoration-color:var(--lime);text-underline-offset:3px;margin-top:2px}
+.area h2{font:800 clamp(28px,3vw,38px)/1 var(--cond);text-transform:uppercase;color:#fff;margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font:600 16px/1 var(--sans);padding:11px 15px;border-radius:999px;background:var(--coal-2);border:1px solid var(--coal-3);color:#e7e9e4}
+.chips span.home{background:var(--lime);border-color:var(--lime);color:var(--coal)}
+.chips span.more-a{background:none;border-style:dashed;color:#b9bdb4}
+
+footer{background:#121311;color:#9ca197;font:400 14.5px/1.6 var(--sans)}
+footer .wrap{padding-top:30px;padding-bottom:30px;display:grid;gap:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer nav a{color:#e7e9e4;text-decoration:none;font-weight:600}
+footer nav a:hover{color:var(--lime)}
+footer strong{color:#e7e9e4;font-weight:600}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  .stamp{left:350px;top:84px;width:132px;height:132px}
+  .stamp p{font-size:18px}
+}
+@media (max-width:1060px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr) 380px;gap:40px}
+  .burger{display:block}
+  .head-call{margin-left:auto;border:0}
+  .burger{margin-left:6px}
+  nav.tabs{position:absolute;top:100%;left:0;right:0;display:none;margin:0}
+  nav.tabs.open{display:block}
+  nav.tabs ul{flex-direction:column;gap:0;background:var(--coal-2);padding:6px 40px 16px;border-bottom:4px solid var(--lime);box-shadow:0 24px 30px -20px rgba(0,0,0,.6)}
+  nav.tabs a{height:auto;padding:16px 0;margin:0;border-top:0;border-bottom:1px solid var(--coal-3);font-size:17px}
+  nav.tabs a.current{background:none;color:var(--lime)}
+}
+@media (max-width:920px){
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .quote{max-width:460px}
+  .pgrid{grid-template-columns:repeat(2,1fr)}
+  .prices .wrap,.office .wrap{grid-template-columns:1fr;gap:36px}
+  .more .wrap{grid-template-columns:auto 1fr}
+  .more .call{grid-column:1/-1;text-align:left}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:70px;gap:12px}
+  .wordmark b{font-size:22px}
+  .wordmark small{font-size:13px;margin-top:4px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  nav.tabs ul{padding:6px 20px 14px}
+  .hero{padding:34px 0 48px}
+  .h1box{padding-right:0;display:block}
+  .hero h1{font-size:64px}
+  .stamp{left:auto;right:-6px;top:auto;bottom:-6px;width:108px;height:108px}
+  .stamp p{font-size:15px;padding:0 16px}
+  .lead{font-size:19px;margin:18px 0 22px;padding-right:96px;max-width:none}
+  .btn{font-size:19px;padding:14px 20px}
+  .ctas .btn-orange{flex:1;justify-content:center}
+  .rating{font-size:14.5px;margin-top:18px}
+  .quote{margin:0 -4px}
+  .specimen{padding:14px 0 10px}
+  .specimen img{width:300px}
+  form.quiz{padding:20px 20px 22px}
+  .pests,.prices{padding:60px 0}
+  .pgrid>*{font-size:23px;padding:18px 16px}
+  .compare p{font-size:32px}
+  .more{padding:48px 0}
+  .more .wrap{grid-template-columns:1fr;gap:24px}
+  .more figure{justify-self:start}
+  .more ul{grid-template-columns:1fr}
+  .office{padding:60px 0}
+  .card{grid-template-columns:1fr;gap:16px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--orange);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 22px var(--cond);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3);border-top:3px solid var(--orange-2)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="wordmark" href="#top" aria-label="Master Pest Control, home"><b>MASTER PEST CONTROL</b><small>Serving the Sacramento Area</small></a>
+  <nav class="tabs" id="nav" aria-label="Main">
+    <ul>
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">Ants</a></li>
+      <li><a href="#" onclick="return false">Spiders</a></li>
+      <li><a href="#" onclick="return false">Roaches</a></li>
+      <li><a href="#" onclick="return false">Rats</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+  </nav>
+  <a class="head-call" href="tel:9169478801"><span><small>Cell</small><strong>916-947-8801</strong></span></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="h1box">
+      <h1>Lowest Prices <span>in Town!</span></h1>
+      <div class="stamp"><p>We guarantee the lowest prices!</p></div>
+    </div>
+    <p class="lead">Master Pest Control services all pest problems.</p>
+    <div class="ctas">
+      <a class="btn btn-orange" href="tel:9169478801"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 916-947-8801</a>
+      <a class="btn btn-line" href="mailto:debbieteel@hotmail.com">Email us</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>4.8</strong> on Google · 100+ reviews</span></p>
+  </div>
+  <div class="quote">
+    <div class="specimen" aria-hidden="false"><i></i><i></i><i></i><i></i><img src="img/ant.jpg" alt="Pest Control Sacramento" width="348" height="157"><span class="cross" aria-hidden="true"></span></div>
+    <form class="quiz" onsubmit="document.getElementById('thanks').classList.add('show');this.querySelector('.zip button').disabled=true;return false">
+      <fieldset>
+        <legend>Please tell us which aspect of service is most important to you:</legend>
+        <div class="opts">
+          <label><input type="radio" name="aspect" checked>Spider Control</label>
+          <label><input type="radio" name="aspect">Ant Control</label>
+          <label><input type="radio" name="aspect">Roach Control</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Do you own your home?</legend>
+        <div class="yn"><label><input type="radio" name="own" checked>Yes</label><label><input type="radio" name="own">No</label></div>
+      </fieldset>
+      <label class="q" for="zip">Please enter ZIP code:</label>
+      <div class="zip"><input id="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" required><button type="submit">Go</button></div>
+      <p class="thanks" id="thanks">Thank you!</p>
+    </form>
+  </div>
+</div></section>
+
+<section class="pests"><div class="wrap">
+  <h2 class="sec-h"><span class="tgt" aria-hidden="true"></span>Pest Control Sacramento</h2>
+  <div class="pgrid">
+    <a href="#" onclick="return false">Ants</a>
+    <a href="#" onclick="return false">Spiders</a>
+    <a href="#" onclick="return false">Roaches</a>
+    <span>Earwigs</span>
+    <a href="#" onclick="return false">Bees</a>
+    <a href="#" onclick="return false">Yellowjackets</a>
+    <span>Wasps</span>
+    <span>Bedbugs</span>
+  </div>
+  <div class="svcs">
+    <span>Residential</span>
+    <span>Commercial</span>
+    <span>Emergency Services</span>
+    <a href="#" onclick="return false">Raccoon Control</a>
+  </div>
+</div></section>
+
+<section class="prices"><div class="wrap">
+  <div class="copy">
+    <h2>Highest quality, <span>lower overhead</span></h2>
+    <p>Master Pest Control uses the highest quality of insecticides and guarantees results. Many of the larger pest control companies have high overhead costs, so their prices are much higher than ours.</p>
+    <p>We use the same insecticides, but have lower overhead. We service the Sacramento area and surrounding areas. Call us for a free quote.</p>
+  </div>
+  <div class="compare">
+    <p>Compare our rates with others!</p>
+    <a href="tel:9169478801"><svg class="ph" viewBox="0 0 24 24" style="width:24px;height:24px"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>916-947-8801</a>
+  </div>
+</div></section>
+
+<section class="more"><div class="wrap">
+  <figure><img src="img/bee-suit.jpg" alt="Pest Control Boy in a bee suit" width="88" height="149"></figure>
+  <ul>
+    <li>Termidor and Phantom</li>
+    <li>Roach Control System</li>
+    <li><a href="#" onclick="return false">Frequent Questions</a></li>
+    <li>Honey bee Control</li>
+  </ul>
+  <p class="call">Call for a free quote.<a href="tel:9169478801">916-947-8801</a></p>
+</div></section>
+
+<section class="office" id="contact"><div class="wrap">
+  <div class="card">
+    <img src="img/service-map.jpg" alt="Map of the counties we serve" width="76" height="126">
+    <div>
+      <h3>Sacramento Office</h3>
+      <p class="town">Wilton, CA 95693</p>
+      <dl>
+        <dt>Tel.:</dt><dd><a href="tel:9166874823">(916) 687-4823</a></dd>
+        <dt>Cell:</dt><dd><a href="tel:9169478801">916-947-8801</a></dd>
+        <dd class="mail">Our E-mail: <a href="mailto:debbieteel@hotmail.com">debbieteel@hotmail.com</a></dd>
+      </dl>
+    </div>
+  </div>
+  <div class="area">
+    <h2>We do pest control in</h2>
+    <div class="chips">
+      <span class="home">Sacramento</span><span>Elk Grove</span><span>Stockton</span><span>Davis</span><span>Woodland</span><span>Citrus Heights</span><span>Orangevale</span><span>Rancho Cordova</span><span>Roseville</span><span>Fair Oaks</span><span>Galt</span><span>Natomas</span><span class="more-a">and surrounding areas</span>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a><a href="#" onclick="return false">Ants</a><a href="#" onclick="return false">Spiders</a><a href="#" onclick="return false">Roaches</a><a href="#" onclick="return false">Rats</a><a href="#" onclick="return false">Termites</a><a href="#" onclick="return false">Contact me</a><a href="#" onclick="return false">Bees</a><a href="#" onclick="return false">Birds</a><a href="#" onclick="return false">Bats</a><a href="#" onclick="return false">Insects</a><a href="#" onclick="return false">Sitemap</a>
+  </nav>
+  <p>All rights reserved. <strong>Pest Control Sacramento</strong> Copyright 2026 © Master Pest Control</p>
+</div></footer>
+
+<a class="callbar" href="tel:9169478801"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 916-947-8801</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
