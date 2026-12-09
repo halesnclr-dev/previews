@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Joseph W Koeppel Plumbing | Leonardo, NJ | 732-291-0890</title>
+<meta name="description" content="Plumber in Monmouth County.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#e3121b; --red-k:#fe0103; --red-deep:#b80d14;
+  --blue:#27398c; --blue-2:#3a4fa8;
+  --slate:#2f3437; --slate-2:#3d4448; --night:#13191e;
+  --steel:#5f7593; --steel-2:#8ea3bd; --sky:#dfe8f2; --ice:#b6d0eb; --link:#7bbfee;
+  --ink:#1b1f24; --muted:#5a6470; --line:#d9dfe6; --paper:#f5f7fa;
+  --sans:"Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  --body:"PT Sans", Tahoma, Verdana, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:#fff;font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* the K leg: a red diagonal, from their logo */
+.leg{display:inline-block;width:12px;height:1em;background:var(--red-k);transform:skewX(32deg);flex:none}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:112px}
+.logo{display:block;flex:none}
+.logo img{width:190px}
+.head-lines{display:flex;gap:30px;font-family:var(--sans)}
+.head-lines a{text-decoration:none;display:block;line-height:1.15}
+.head-lines small{display:block;font:700 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.head-lines b{font:800 25px/1 var(--sans);color:var(--blue);letter-spacing:-.01em}
+.head-lines .em b{color:var(--red)}
+
+nav.bar{background:linear-gradient(180deg,#6b819d,#4a5b72);position:sticky;top:0;z-index:30;border-bottom:3px solid var(--night)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:50px;position:relative}
+nav.bar ul{display:flex;list-style:none}
+nav.bar li a{display:block;padding:16px 22px 15px;font:700 15px/1 var(--sans);color:#e6eef7;text-decoration:none;border-left:1px solid rgba(255,255,255,.14)}
+nav.bar li:last-child a{border-right:1px solid rgba(255,255,255,.14)}
+nav.bar li a:hover{color:#fff;background:rgba(0,0,0,.12)}
+nav.bar li a.current{background:var(--night);color:#fff}
+.bar-tel{display:none;color:#fff;font:800 18px/1 var(--sans);text-decoration:none;align-items:center;gap:8px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero: the side of their van, lettered */
+.hero{background:linear-gradient(180deg,var(--sky) 0%,#eef3f8 55%,#fff 100%);padding:64px 0 70px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:-60px;top:-40px;width:230px;height:calc(100% + 80px);background:rgba(254,1,3,.06);transform:skewX(32deg)}
+.hero .wrap{display:grid;grid-template-columns:1fr 495px;gap:56px;align-items:center;position:relative}
+.place{display:flex;align-items:center;gap:12px;font:700 14px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin-bottom:22px}
+.place .leg{height:15px;width:8px}
+.decal{display:inline-block;background:#fff;border:1px solid #cfd8e3;border-radius:14px;padding:30px 36px 32px;box-shadow:0 1px 0 #fff inset,0 22px 40px -28px rgba(19,25,30,.55);text-align:center}
+.decal h1{font-family:var(--sans);color:var(--blue);line-height:1}
+.decal .s1{display:block;font:italic 700 21px/1 var(--sans);letter-spacing:.01em;margin-bottom:6px}
+.decal .s1:after{content:"";display:block;height:3px;background:var(--red);margin:10px auto 12px;width:100%}
+.decal .s2{display:block;font:900 clamp(50px,6.1vw,76px)/.92 var(--sans);letter-spacing:-.015em}
+.decal .s3{display:block;font:800 clamp(19px,2.2vw,26px)/1 var(--sans);letter-spacing:.035em;margin-top:10px;white-space:nowrap}
+.decal .tel{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:20px;background:var(--red);color:#fff;text-decoration:none;font:800 clamp(26px,3vw,34px)/1 var(--sans);letter-spacing:.03em;padding:12px 18px;border-radius:3px;transition:background .15s}
+.decal .tel:hover{background:var(--red-deep)}
+.decal .tel .ph{width:24px;height:24px}
+.hero-sub{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:26px;font:600 16px/1.3 var(--sans);color:var(--muted)}
+.hero-sub a{color:var(--red-deep);text-decoration:none;font-weight:800;white-space:nowrap}
+.hero-sub a:hover{text-decoration:underline}
+.rating .stars{color:#e0a100;letter-spacing:2px;font-size:17px;margin-right:6px}
+.rating strong{color:var(--ink)}
+.van{background:#fff;padding:8px;border-radius:4px;box-shadow:0 26px 46px -28px rgba(19,25,30,.7);border:1px solid #cfd8e3}
+.van img{border-radius:2px}
+
+/* licence strip */
+.licence{background:var(--night);color:var(--ice);border-top:4px solid var(--red)}
+.licence .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-top:30px;padding-bottom:30px}
+.plate{display:flex;align-items:stretch;border:2px solid var(--steel-2);border-radius:6px;overflow:hidden;background:var(--slate)}
+.plate span{display:flex;align-items:center;padding:12px 18px;font:700 13px/1.25 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ice);background:var(--slate-2);border-right:2px solid var(--steel-2)}
+.plate b{display:flex;align-items:center;padding:8px 22px;font:900 40px/1 var(--sans);letter-spacing:.04em;color:#fff}
+.licence .em{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff}
+.licence .em small{display:block;font:700 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ice);margin-bottom:7px}
+.licence .em strong{font:900 32px/1 var(--sans);letter-spacing:.01em}
+.licence .em .ring{width:52px;height:52px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;flex:none}
+.licence .em .ring .ph{width:24px;height:24px}
+.licence .em:hover strong{color:var(--ice)}
+
+/* service area */
+.areas{padding:84px 0 88px}
+.areas .wrap{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
+.areas h2{font:900 clamp(30px,3.4vw,40px)/1.04 var(--sans);color:var(--blue);letter-spacing:-.01em}
+.areas h2 .leg{width:14px;height:34px;margin-right:16px;vertical-align:-4px}
+.towns{list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 0;font:700 clamp(22px,2.4vw,29px)/1.3 var(--sans);color:var(--ink)}
+.towns li{display:flex;align-items:baseline}
+.towns li:after{content:"";display:inline-block;width:6px;height:.8em;background:var(--red-k);transform:skewX(32deg);margin:0 18px 0 16px;opacity:.9}
+.towns li.last:after{display:none}
+.towns li.home{color:var(--red-deep)}
+.towns li.more{color:var(--muted);font-weight:600;font-style:italic}
+.areas p.full{grid-column:2;margin-top:30px;font-size:16px;color:var(--muted);max-width:44em;border-top:1px solid var(--line);padding-top:18px}
+
+/* contact */
+.contact{background:var(--slate);color:var(--ice);padding:80px 0}
+.contact .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.contact .leg.big{width:16px;height:38px;margin:0 0 22px 10px}
+.contact .name{font:900 clamp(30px,3.4vw,40px)/1.05 var(--sans);color:#fff;letter-spacing:-.01em}
+.contact .addr{font:600 21px/1.4 var(--sans);color:var(--ice);margin-top:10px}
+.lines{list-style:none;display:grid;gap:14px}
+.lines a{display:flex;align-items:center;justify-content:space-between;gap:18px;text-decoration:none;background:var(--slate-2);border:1px solid rgba(182,208,235,.18);border-left:6px solid var(--steel-2);border-radius:4px;padding:18px 22px;transition:border-color .15s,background .15s}
+.lines a:hover{background:#465056}
+.lines small{display:block;font:700 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ice);margin-bottom:8px}
+.lines b{display:block;font:800 26px/1.1 var(--sans);color:#fff;word-break:break-word}
+.lines .em a{border-left-color:var(--red)}
+.lines .mail b{font-size:21px;color:var(--link)}
+.lines .go{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;flex:none;color:#fff}
+.lines .em .go{background:var(--red)}
+
+footer{background:var(--night);color:var(--steel-2);font:500 14.5px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:26px;padding-bottom:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:700}
+footer a{color:#fff;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1060px){
+  .hero .wrap{grid-template-columns:1fr 400px;gap:36px}
+  .decal{padding:26px 26px 28px}
+  .head-lines{gap:22px}
+  .head-lines b{font-size:22px}
+}
+@media (max-width:900px){
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--night);padding:6px 28px 16px;box-shadow:0 16px 24px -16px rgba(0,0,0,.6)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a{padding:16px 0;border:0;border-bottom:1px solid rgba(255,255,255,.12);font-size:16px}
+  nav.bar li:last-child a{border-right:0}
+  nav.bar li a.current{background:none;color:#fff}
+  .burger{display:block}
+  .bar-tel{display:inline-flex}
+  .head-lines{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .hero-main{text-align:center}
+  .place,.hero-sub{justify-content:center}
+  .van{max-width:495px;margin:0 auto}
+  .licence .wrap{flex-direction:column;align-items:flex-start}
+  .areas .wrap{grid-template-columns:1fr;gap:26px}
+  .areas p.full{grid-column:1}
+  .contact .wrap{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 18px}
+  header.top .wrap{min-height:84px;justify-content:center}
+  .logo img{width:146px}
+  nav.bar .wrap{min-height:50px}
+  .bar-tel{font-size:17px}
+  .hero{padding:26px 0 44px}
+  .hero:before{left:-120px;width:160px}
+  .place{font-size:12.5px;letter-spacing:.12em;margin-bottom:16px}
+  .decal{display:block;padding:20px 14px 18px;border-radius:12px}
+  .decal .s1{font-size:17px}
+  .decal .s1:after{margin:8px auto 10px}
+  .decal .s2{font-size:52px}
+  .decal .s3{font-size:19.5px;letter-spacing:.02em}
+  .decal .tel{font-size:27px;margin-top:16px;padding:13px 10px}
+  .hero-sub{margin-top:18px;font-size:15px;gap:8px 16px}
+  .licence .wrap{padding-top:24px;padding-bottom:26px;gap:22px}
+  .plate span{padding:10px 12px;font-size:11.5px}
+  .plate b{font-size:32px;padding:8px 16px}
+  .licence .em strong{font-size:27px}
+  .areas{padding:56px 0 60px}
+  .towns{font-size:21px}
+  .towns li:after{margin:0 12px 0 11px;width:5px}
+  .contact{padding:56px 0}
+  .contact .addr{font-size:19px}
+  .lines a{padding:15px 16px}
+  .lines b{font-size:23px}
+  .lines .mail b{font-size:18px}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:62px;box-shadow:0 -6px 18px rgba(0,0,0,.25)}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;color:#fff;font:800 18px var(--sans)}
+  .callbar .main{flex:1;background:var(--blue)}
+  .callbar .emer{flex:none;width:38%;background:var(--red);flex-direction:column;gap:3px;font-size:15px;line-height:1}
+  .callbar .emer small{font:700 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+  .callbar .ph{width:20px;height:20px}
+}
+@media (max-width:370px){
+  .decal .s2{font-size:46px}
+  .decal .s3{font-size:17.5px}
+  .decal .tel{font-size:24px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Joseph W. Koeppel Plumbing LLC, home"><img src="img/logo.png" alt="Joseph W. Koeppel Plumbing LLC" width="337" height="172"></a>
+  <div class="head-lines">
+    <a href="tel:7322910890"><small>Main Phone</small><b>732-291-0890</b></a>
+    <a class="em" href="tel:7322413211"><small>Emergency Phone</small><b>732-241-3211</b></a>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:7322910890"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>732-291-0890</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div class="hero-main">
+    <p class="place"><span class="leg" aria-hidden="true"></span>Leonardo, NJ 07737</p>
+    <div class="decal">
+      <h1><span class="s1">Specializing in</span><span class="s2">PLUMBING</span><span class="s3">REPAIRS &amp; REMODELING</span></h1>
+      <a class="tel" href="tel:7322910890"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>732-291-0890</a>
+    </div>
+    <div class="hero-sub">
+      <span class="rating"><span class="stars">★★★★★</span><strong>5.0</strong> on Angi</span>
+    </div>
+  </div>
+  <figure class="van"><img src="img/van.jpg" alt="Joseph W. Koeppel Plumbing van, lettered: Specializing in Plumbing Repairs &amp; Remodeling, 732-291-0890" width="471" height="276"></figure>
+</div></section>
+
+<section class="licence" aria-label="Licence and emergency line"><div class="wrap">
+  <div class="plate"><span>NJ Master<br>Plumbing</span><b>Lic #: 5102</b></div>
+  <a class="em" href="tel:7322413211"><span class="ring"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span><span><small>Emergency Phone</small><strong>732-241-3211</strong></span></a>
+</div></section>
+
+<section class="areas"><div class="wrap">
+  <h2><span class="leg" aria-hidden="true"></span>We serve</h2>
+  <div>
+    <ul class="towns">
+      <li>Atlantic Highlands</li><li>Highlands</li><li>Middletown</li><li>Rumson</li><li>Little Silver</li><li>Tinton Falls</li><li>Lincroft</li><li class="home">Leonardo</li><li>Eatontown</li><li>Sea Bright</li><li>Monmouth Beach</li><li class="more last">plus surrounding areas.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <span class="leg big" aria-hidden="true"></span>
+    <p class="name">Joseph W Koeppel Plumbing</p>
+    <p class="addr">Leonardo, NJ 07737</p>
+  </div>
+  <ul class="lines">
+    <li><a href="tel:7322910890"><span><small>Main Phone</small><b>732-291-0890</b></span><span class="go"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span></a></li>
+    <li class="em"><a href="tel:7322413211"><span><small>Emergency Phone</small><b>732-241-3211</b></span><span class="go"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span></a></li>
+    <li class="mail"><a href="mailto:jkoe1211@yahoo.com"><span><small>Email</small><b>jkoe1211@yahoo.com</b></span><span class="go"><svg class="ph" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3zM5.6 7l6.4 4.2L18.4 7z"/></svg></span></a></li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <span>© 2026 Joseph W. Koeppel Plumbing LLC · NJ Master Plumbing Lic #: 5102 · <a href="tel:7322910890">732-291-0890</a></span>
+</div></footer>
+
+<div class="callbar">
+  <a class="main" href="tel:7322910890"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 732-291-0890</a>
+  <a class="emer" href="tel:7322413211"><small>Emergency</small>732-241-3211</a>
+</div>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
