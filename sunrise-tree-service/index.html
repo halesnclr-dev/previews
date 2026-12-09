@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sunrise Tree Service | Bay Area's reliable tree service | (650) 810-6633</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Open+Sans:ital,wdth,wght@0,75..100,400..800;1,75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bark:#221a07; --bark-2:#2f250b; --soil:#4a3a14; --tan:#d5c6a1; --cream:#f7f1e2; --paper:#fbf8f0;
+  --leaf:#688c3d; --lime:#98c22a; --sun:#f3c331; --ember:#ee7b22;
+  --ink:#2a2210; --muted:#6b5f45; --line:#e6dcc4;
+  --script:"Lobster", "Brush Script MT", cursive;
+  --sans:"Open Sans", Arial, sans-serif;
+  --r:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.cond{font-stretch:75%}
+
+/* header */
+header.top{background:var(--bark);color:var(--cream);position:sticky;top:0;z-index:30;border-bottom:1px solid rgba(213,198,161,.14)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:92px;position:relative}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand b{font:400 36px/1 var(--script);color:var(--cream);text-shadow:0 2px 0 rgba(0,0,0,.35)}
+.brand small{font:700 12.5px/1 var(--sans);font-stretch:75%;letter-spacing:.16em;text-transform:uppercase;color:var(--tan);margin-top:8px;padding-left:2px}
+nav.main{display:flex;align-items:center;gap:30px}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main li a{display:block;padding:10px 14px;font:600 16px/1 var(--sans);font-stretch:75%;letter-spacing:.08em;text-transform:uppercase;color:var(--tan);text-decoration:none;border-radius:6px}
+nav.main li a:hover{color:#fff}
+nav.main li a.current{color:#fff;box-shadow:inset 0 -3px 0 var(--sun);border-radius:0}
+.pill{display:inline-flex;align-items:center;gap:9px;background:var(--sun);color:var(--bark);padding:13px 20px;border-radius:40px;font:800 17px/1 var(--sans);text-decoration:none;white-space:nowrap}
+.pill:hover{background:#ffd451}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--cream);margin:5px auto}
+
+/* hero */
+.hero{background:var(--bark);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;right:0;bottom:-330px;margin-left:120px;width:780px;height:780px;border-radius:50%;
+  background:radial-gradient(circle,#f6c935 0 21%,rgba(240,150,40,.75) 27%,rgba(238,123,34,.28) 42%,rgba(238,123,34,0) 64%)}
+.hero::after{content:"";position:absolute;left:50%;bottom:-330px;margin-left:120px;width:780px;height:780px;border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,rgba(243,195,49,.10) 0 5deg,transparent 5deg 15deg);
+  -webkit-mask-image:radial-gradient(circle,transparent 24%,#000 30%,transparent 72%);mask-image:radial-gradient(circle,transparent 24%,#000 30%,transparent 72%)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 520px;gap:60px;align-items:center;padding-top:64px;padding-bottom:76px}
+.eyebrow{display:flex;flex-wrap:wrap;gap:6px 0;font:700 14px/1.3 var(--sans);font-stretch:75%;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:20px}
+.eyebrow{gap:6px 18px}
+.eyebrow span::before{content:"";display:inline-block;width:10px;height:5px;border-radius:10px 10px 0 0;background:var(--sun);margin-right:8px;vertical-align:2px}
+.hero h1{font:800 clamp(40px,5vw,64px)/1 var(--sans);font-stretch:75%;letter-spacing:-.005em;text-transform:uppercase;color:var(--cream)}
+.hero h1 em{display:block;font:400 clamp(48px,5.8vw,76px)/1.05 var(--script);text-transform:none;color:var(--sun);letter-spacing:0;margin-top:6px}
+.hero .lead{font-size:20px;line-height:1.55;color:#e1d7bd;max-width:30em;margin-top:24px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:32px 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:18px 28px;border-radius:40px;font:800 18px/1 var(--sans);text-decoration:none;transition:background .15s}
+.btn-sun{background:var(--sun);color:var(--bark);box-shadow:0 12px 30px -12px rgba(243,195,49,.8)}
+.btn-sun:hover{background:#ffd451}
+.ctas .note{font-size:15.5px;color:var(--tan)}
+.rating{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;font:600 16px/1.3 var(--sans);color:#cfc3a3}
+.rating strong{color:#fff;font-weight:800}
+.stars{font-size:19px;letter-spacing:2px;background:linear-gradient(90deg,var(--sun) 96%,#6f6346 96%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.photo{position:relative}
+.photo img{width:520px;border-radius:var(--r);box-shadow:0 30px 60px -28px rgba(0,0,0,.85)}
+.since{position:absolute;left:-34px;bottom:-30px;width:126px;height:126px;border-radius:50%;background:var(--sun);color:var(--bark);display:grid;place-content:center;text-align:center;box-shadow:0 0 0 8px rgba(34,26,7,1),0 14px 30px -10px rgba(0,0,0,.6)}
+.since small{font:700 12px/1 var(--sans);font-stretch:75%;letter-spacing:.16em;text-transform:uppercase}
+.since b{font:400 34px/1 var(--script);margin-top:4px}
+
+/* facts */
+.facts{background:var(--soil);color:var(--cream)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.facts .wrap>div{display:flex;align-items:center;gap:14px;padding:20px 0;font:600 16.5px/1.3 var(--sans)}
+.facts .wrap>div+div{padding-left:28px;border-left:1px solid rgba(213,198,161,.2)}
+.facts i{flex:none;width:40px;height:20px;border-radius:40px 40px 0 0;background:var(--sun);position:relative;align-self:center}
+.facts i::after{content:"";position:absolute;left:-6px;right:-6px;bottom:-3px;height:3px;background:var(--tan);border-radius:2px}
+.facts b{display:block;font-weight:800;color:#fff}
+
+/* sections */
+.sec{padding:92px 0}
+h2{font:400 clamp(32px,3.6vw,46px)/1.15 var(--script);color:var(--bark-2);margin-bottom:12px}
+.rule{display:flex;align-items:center;gap:12px;margin-bottom:44px}
+.rule::before{content:"";width:34px;height:17px;border-radius:34px 34px 0 0;background:var(--ember)}
+.rule::after{content:"";flex:1;max-width:220px;height:3px;background:var(--line);border-radius:2px}
+
+/* services */
+.services{background:var(--cream)}
+.cards{display:grid;grid-template-columns:repeat(4,244px);justify-content:space-between;gap:28px}
+.cards article{background:#fff;border-radius:var(--r);padding:16px 16px 24px;box-shadow:0 1px 0 var(--line),0 20px 40px -30px rgba(34,26,7,.55)}
+.cards img{width:212px;border-radius:8px;margin-bottom:18px}
+.cards h3{font:800 19px/1.2 var(--sans);font-stretch:75%;letter-spacing:.06em;text-transform:uppercase;color:var(--leaf);margin:0 4px 8px}
+.cards p{font-size:16px;line-height:1.6;color:#4d4430;margin:0 4px}
+
+/* gallery band */
+.band{background:var(--bark);padding:28px 0}
+.band .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.band img{width:100%;border-radius:var(--r)}
+
+/* testimonial */
+.quote{background:var(--paper)}
+.quote .wrap{max-width:900px}
+.quote .mark{font:400 120px/.7 var(--script);color:var(--ember);height:60px;display:block;margin-left:-6px}
+.quote blockquote{font:400 19px/1.75 var(--sans);color:#4d4430}
+.quote blockquote b{display:block;font:400 clamp(30px,3.2vw,40px)/1.25 var(--script);color:var(--bark-2);margin-bottom:22px}
+.quote cite{display:inline-flex;align-items:center;gap:12px;margin-top:28px;font:700 15px/1 var(--sans);font-stretch:75%;letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:var(--muted)}
+.quote cite::before{content:"";width:36px;height:3px;background:var(--lime);border-radius:2px}
+
+/* more than */
+.more .wrap{display:grid;grid-template-columns:300px 1fr;gap:72px;align-items:start}
+.more figure{position:relative;width:236px}
+.more figure img{width:212px;border-radius:var(--r);position:relative;z-index:1;box-shadow:0 20px 40px -24px rgba(34,26,7,.6)}
+.more figure::before{content:"";position:absolute;left:24px;top:24px;width:212px;height:189px;border-radius:var(--r);background:var(--lime);opacity:.35}
+.chips{margin-top:52px}
+.chips p{font:700 13px/1 var(--sans);font-stretch:75%;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.chips div{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--cream);border:1px solid var(--line);border-radius:30px;padding:8px 15px;font:600 15px/1.2 var(--sans)}
+.chips span.base{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.more .text p{margin-bottom:20px;color:#3b3220;max-width:38em}
+.more .text p.big{font:600 23px/1.5 var(--sans);color:var(--bark-2);padding-left:24px;border-left:4px solid var(--sun);margin:28px 0}
+
+/* estimate band */
+.estimate{background:linear-gradient(100deg,var(--ember),var(--sun));color:var(--bark);padding:64px 0;position:relative;overflow:hidden}
+.estimate::before{content:"";position:absolute;right:-120px;bottom:-260px;width:520px;height:520px;border-radius:50%;background:repeating-conic-gradient(rgba(255,255,255,.16) 0 6deg,transparent 6deg 18deg)}
+.estimate .wrap{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px}
+.estimate h2{color:var(--bark);margin-bottom:6px}
+.estimate p{font:700 15px/1.3 var(--sans);font-stretch:75%;letter-spacing:.14em;text-transform:uppercase}
+.btn-bark{background:var(--bark);color:var(--sun);font-size:22px;padding:20px 32px}
+.btn-bark:hover{background:var(--bark-2)}
+
+footer{background:var(--bark);color:var(--tan);font:500 15px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 30px;padding-top:34px;padding-bottom:34px}
+footer .brand b{font-size:28px}
+footer nav{display:flex;gap:22px}
+footer nav a{color:#fff;text-decoration:none;font:600 15px/1 var(--sans);font-stretch:75%;letter-spacing:.1em;text-transform:uppercase}
+footer a{color:#fff}
+.fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:18px;border-top:1px solid rgba(213,198,161,.15);font-size:14px}
+
+.callbar{display:none}
+
+@media (max-width:1140px){
+  .cards{grid-template-columns:repeat(4,1fr);gap:18px}
+  .cards article{padding:12px 12px 20px}
+  .cards img{width:100%;max-width:212px}
+  .hero .wrap{grid-template-columns:1fr 440px;gap:48px}
+  .photo img{width:440px}
+}
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr;gap:60px;padding-bottom:84px}
+  .photo{max-width:520px}
+  .photo img{width:520px}
+  .hero::before,.hero::after{left:auto;right:-260px;margin-left:0}
+  .cards{grid-template-columns:repeat(2,244px);justify-content:start;gap:24px}
+  .cards article{padding:16px 16px 24px}
+  .more .wrap{grid-template-columns:1fr;gap:40px}
+  .facts .wrap{grid-template-columns:1fr}
+  .facts .wrap>div+div{padding-left:0;border-left:0;border-top:1px solid rgba(213,198,161,.2)}
+  .facts .wrap>div{padding:15px 0}
+}
+@media (max-width:820px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bark-2);padding:6px 32px 18px;box-shadow:0 18px 26px -16px rgba(0,0,0,.6)}
+  nav.main ul.open{display:flex}
+  nav.main li a{padding:16px 0;border-bottom:1px solid rgba(213,198,161,.15);border-radius:0}
+  nav.main li a.current{box-shadow:none;color:var(--sun)}
+  .burger{display:block}
+  nav.main{gap:10px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:72px}
+  .brand b{font-size:29px}
+  .brand small{font-size:10.5px;letter-spacing:.12em;margin-top:6px}
+  .pill{display:none}
+  nav.main ul{padding:4px 20px 16px}
+  .hero .wrap{padding-top:28px;padding-bottom:64px;gap:48px}
+  .eyebrow{font-size:12.5px;letter-spacing:.1em;margin-bottom:12px}
+  .eyebrow{gap:4px 14px}
+  .eyebrow span::before{margin-right:6px}
+  .hero h1{font-size:40px}
+  .hero h1 em{font-size:50px}
+  .hero .lead{font-size:17px;margin-top:16px}
+  .ctas{margin:22px 0 16px;gap:10px}
+  .ctas .btn{width:100%}
+  .ctas .note{display:none}
+  .rating{font-size:15px}
+  .since{width:96px;height:96px;left:auto;right:-6px;bottom:-34px}
+  .since b{font-size:27px}
+  .since small{font-size:10.5px}
+  .sec{padding:60px 0}
+  .rule{margin-bottom:30px}
+  .cards{grid-template-columns:1fr;gap:14px}
+  .cards article{display:grid;grid-template-columns:118px 1fr;gap:6px 16px;align-items:center;padding:14px 14px 18px}
+  .cards img{width:118px;height:118px;object-fit:cover;margin:0;grid-row:1}
+  .cards h3{margin:0;font-size:18px}
+  .cards p{grid-column:1/-1;margin:8px 2px 0;font-size:15.5px}
+  .band{padding:16px 0}
+  .band .wrap{grid-template-columns:1fr;gap:10px}
+  .quote .mark{font-size:96px;height:48px}
+  .quote blockquote{font-size:17px}
+  .quote blockquote b{font-size:28px}
+  .more figure{width:212px}
+  .more figure::before{display:none}
+  .chips{margin-top:28px}
+  .more .text p.big{font-size:19px;padding-left:18px}
+  .estimate{padding:48px 0}
+  .estimate .btn{width:100%;font-size:20px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--sun);color:var(--bark);justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--bark)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Sunrise Tree Service, home"><b>Sunrise Tree Service</b><small>Excellent customer service since 1991</small></a>
+  <nav class="main" aria-label="Main">
+    <ul id="menu">
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+    <a class="pill" href="tel:6508106633"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(650) 810-6633</a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><span>Palo Alto</span><span>San Francisco area</span><span>Peninsula</span><span>South Bay</span></p>
+    <h1>Need a reliable tree service? <em>Let us help.</em></h1>
+    <p class="lead">Sunrise Tree Service offers professional management of trees on properties of all sizes.</p>
+    <div class="ctas">
+      <a class="btn btn-sun" href="tel:6508106633"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (650) 810-6633</a>
+      <span class="note">Free estimate</span>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.8</strong> on Google · 4 reviews</span></p>
+  </div>
+  <div class="photo">
+    <img src="img/crew-chipper.jpg" alt="Sunrise Tree Service crew member by the chipper and the company truck" width="520" height="338">
+    <div class="since"><small>Since</small><b>1991</b></div>
+  </div>
+</div></section>
+
+<section class="facts" aria-label="At a glance"><div class="wrap">
+  <div><i aria-hidden="true"></i><span><b>Family owned</b>and operated</span></div>
+  <div><i aria-hidden="true"></i><span><b>Over thirty years</b>in the tree care industry</span></div>
+  <div><i aria-hidden="true"></i><span><b>California contractors</b>license 941127</span></div>
+</div></section>
+
+<section class="sec services"><div class="wrap">
+  <h2>We have a solution for all your Tree Service needs</h2>
+  <div class="rule" aria-hidden="true"></div>
+  <div class="cards">
+    <article>
+      <img src="img/tile-stump.jpg" alt="Stump grinder cutting a stump" width="212" height="145">
+      <h3>Stump Grinding</h3>
+      <p>A dead stump can attract insects that can attack your home. They can also be a hazard for friends and family. We match our equipment and machines to the size of the stump for quick removal.</p>
+    </article>
+    <article>
+      <img src="img/tile-trimming.jpg" alt="Climber trimming a tree" width="212" height="145">
+      <h3>Tree Trimming</h3>
+      <p>Tree trimming gets rid of the dead bark and branches and allows there to be more room for new growth. It can also help protect your home and loved ones from dangerous limbs.</p>
+    </article>
+    <article>
+      <img src="img/tile-removal.jpg" alt="Climber roped in for a tree removal" width="212" height="145">
+      <h3>Tree Removal</h3>
+      <p>Trees are the largest living things on the planet. However, even a small tree can pose some risk to person and property.</p>
+    </article>
+    <article>
+      <img src="img/tile-cabling.jpg" alt="Crew member working a rope at the base of a tree" width="212" height="145">
+      <h3>Cabling and Bracing</h3>
+      <p>We install cables between major limbs to reduce strain on the tree. With the correct support, your tree could live for many more worry free years.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" aria-label="Our crew at work"><div class="wrap">
+  <img src="img/stump-grinder.jpg" alt="Stump grinder at work" width="898" height="338">
+  <img src="img/climber-canopy.jpg" alt="Climber working in a leafy canopy" width="898" height="338">
+</div></section>
+
+<section class="sec quote"><div class="wrap">
+  <span class="mark" aria-hidden="true">“</span>
+  <blockquote><b>The crew from Sunrise Tree Service came yesterday to trim six trees on our small lot, and what a great job they did!</b> They arrived on time, and because it was a Saturday morning, held off using any powered saws until 9 a.m. so neighbors wouldn't be upset. They did a great job shaping the trees and cleaning out all the dead branches while also carefully trimming the limbs that hang over into neighbors' yards. They were really pleasant and courteous and the cleanup job was thorough, and unlike other tree service companies I've hired, they didn't trample/kill my other plants near the trees being trimmed. It's a pleasure working with people who really take pride in what they do.</blockquote>
+  <cite>Martha · Yahoo Local</cite>
+</div></section>
+
+<section class="sec more"><div class="wrap">
+  <div>
+    <figure><img src="img/climber-trunk.jpg" alt="Climber working on a tree trunk" width="212" height="189"></figure>
+    <div class="chips">
+      <p>Serves</p>
+      <div><span class="base">Palo Alto</span><span>San Francisco area</span><span>Peninsula</span><span>South Bay</span></div>
+    </div>
+  </div>
+  <div class="text">
+    <h2>More Than just a Tree Service Company</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <p>We are a family owned and operated tree service company for over thirty years in the tree care industry, with the tools and equipment to handle any tree service project.</p>
+    <p>As one of the licensed contractors in the Bay Area we have a strong and loyal client base consisting of development companies, schools, hospitals and of course, homeowners.</p>
+    <p class="big">Sunrise Tree Service is based upon current good arboricultural practice and knowledge allied with many years of experience and a balanced appreciation of tree issues in man made environments.</p>
+    <p>Our operational base is located in Palo Alto California and serves the San Francisco area, peninsula and South Bay.</p>
+  </div>
+</div></section>
+
+<section class="estimate"><div class="wrap">
+  <div>
+    <h2>If you want a free estimate, contact us.</h2>
+    <p>California contractors license 941127</p>
+  </div>
+  <a class="btn btn-bark" href="tel:6508106633"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(650) 810-6633</a>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="brand" href="#top"><b>Sunrise Tree Service</b></a>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <div class="fine">
+    <span>Copyright 2026. Sunrise Tree Service</span>
+    <span><a href="tel:6508106633">(650) 810-6633</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:6508106633"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (650) 810-6633</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
