@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>JLS Plumbing | Plumber | Tomball TX | 281.780.2541</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#12284c; --navy-2:#0b1b36; --blue:#1d3c70; --red:#bf0a30; --red-2:#a10828;
+  --orange:#cc6600; --cream:#f7f3ec; --cream-2:#efe8dc; --paper:#fbf9f5;
+  --ink:#16223a; --text:#36415a; --muted:#67718a; --line:#e3dccf;
+  --slab:"Zilla Slab", Rockwell, Georgia, serif; --sans:"Barlow", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 30px}
+.ph{width:19px;height:19px;fill:currentColor;flex:none}
+.star{width:1em;height:1em;fill:currentColor;flex:none}
+
+/* flag stripe: their Texas emblem as a divider */
+.flag{display:grid;grid-template-columns:min(33%,380px) 1fr;height:22px}
+.flag .field{background:var(--navy);display:flex;align-items:center;justify-content:center;color:#fff}
+.flag .field svg{width:14px;height:14px}
+.flag .bars{display:grid;grid-template-rows:1fr 1fr}
+.flag .bars i:first-child{background:#fff}
+.flag .bars i:last-child{background:var(--red)}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:30}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:92px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy-2)}
+.brand img{width:62px;height:auto}
+.brand b{display:block;font:700 31px/1 var(--slab);letter-spacing:.01em;text-transform:uppercase}
+.brand small{display:block;font:600 12.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-top:6px}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main li a{display:block;padding:10px 15px;font:600 16.5px/1 var(--sans);color:var(--ink);text-decoration:none;border-radius:3px}
+nav.main li a:hover{background:var(--cream)}
+nav.main li a.current{color:var(--red);box-shadow:inset 0 -3px 0 var(--red);border-radius:0}
+.head-call{display:inline-flex;align-items:center;gap:9px;background:var(--navy);color:#fff;text-decoration:none;padding:13px 18px;border-radius:3px;font:700 17px/1 var(--sans);letter-spacing:.01em}
+.head-call:hover{background:var(--blue)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-8px}
+.burger span{display:block;width:24px;height:2px;background:var(--navy);margin:5px auto}
+
+/* hero */
+.hero{background:var(--cream);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-140px;width:760px;height:760px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2312284c' d='M12 1.5l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.6l-6.6 3.9 1.7-7.4-5.6-5 7.4-.7z'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.035}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:70px}
+.eyebrow{display:flex;align-items:center;text-wrap:balance;gap:10px;font:700 14px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:18px}
+.eyebrow .star{width:15px;height:15px}
+.slogan{font:700 clamp(42px,4.4vw,56px)/1.04 var(--slab);color:var(--navy-2);letter-spacing:-.01em;margin-bottom:24px}
+.slogan span{display:block;color:var(--red)}
+.hero h1{font:600 clamp(21px,2vw,25px)/1.3 var(--sans);color:var(--ink);margin-bottom:12px}
+.hero .lead{font-size:18.5px;color:var(--text);max-width:31em}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:30px 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:3px;font:700 18px/1 var(--sans);letter-spacing:.01em;text-decoration:none;transition:background .15s}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 20px -12px rgba(191,10,48,.7)}
+.btn-red:hover{background:var(--red-2)}
+.rating{display:flex;align-items:center;gap:10px;font:500 16px/1.3 var(--sans);color:var(--muted)}
+.rating .stars{color:#e0a100;letter-spacing:2px;font-size:17px}
+.rating strong{color:var(--ink)}
+.license{display:inline-flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:18px;font:600 15.5px/1.35 var(--sans);color:var(--navy)}
+.license .seal{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;flex:none;box-shadow:0 0 0 3px var(--cream),0 0 0 4px var(--navy)}
+.license .seal svg{width:18px;height:18px}
+.emblem{justify-self:center;position:relative}
+.emblem img{width:320px;filter:drop-shadow(0 22px 26px rgba(18,40,76,.22))}
+
+/* services */
+.sec{padding:92px 0}
+h2{font:700 clamp(32px,3.4vw,44px)/1.08 var(--slab);color:var(--navy-2);letter-spacing:-.005em}
+.services{background:var(--cream-2)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;align-items:start}
+.card{display:flex;flex-direction:column}
+.card .body{display:flex;flex-direction:column}
+.card .call{margin-top:8px;display:inline-flex;align-items:center;gap:9px;align-self:flex-start;font:700 17px/1 var(--sans);color:var(--red);text-decoration:none;border-bottom:2px solid var(--red);padding:18px 0 5px}
+.card.exp p{font-size:19px;color:var(--ink)}
+.card>img{width:100%;aspect-ratio:519/137;object-fit:cover;border-radius:4px;box-shadow:0 16px 26px -20px rgba(18,40,76,.6)}
+.card .head{display:flex;align-items:center;gap:12px;padding:24px 0 0}
+.card .head img{width:64px}
+.card h3{font:700 25px/1.1 var(--slab);color:var(--navy-2)}
+.card .body{padding:14px 0 0}
+.card p{font-size:17px;margin-bottom:14px}
+.card ul{list-style:none;border-top:1px solid #d9cfbf}
+.card li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #d9cfbf;font:600 16.5px/1.3 var(--sans);color:var(--ink)}
+.card li .star{color:var(--red);width:13px;height:13px}
+.card li.more{color:var(--muted);font-weight:500}
+
+/* quote */
+.quote{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.quote .wrap{padding-top:84px;padding-bottom:84px;display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:start}
+.quote .mark{font:700 150px/.72 Georgia, "Times New Roman", serif;color:var(--red)}
+.quote blockquote{font:700 clamp(30px,3.6vw,46px)/1.15 var(--slab);letter-spacing:-.005em;max-width:20em}
+.quote blockquote::after{content:"\201D";color:var(--red);font-family:Georgia, "Times New Roman", serif}
+
+/* by design */
+.design{background:var(--cream)}
+.design .wrap{display:grid;grid-template-columns:491px 1fr;gap:64px;align-items:center}
+.design figure{background:#fff;padding:10px;border-radius:3px;box-shadow:0 24px 40px -26px rgba(18,40,76,.5);border-bottom:5px solid var(--orange)}
+.design figure img{width:471px}
+.design h2{margin-bottom:16px}
+.design p{font-size:20px;color:var(--ink);max-width:24em;margin-bottom:26px}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:#b35900}
+
+/* manufacturers */
+.makers{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.makers .wrap{padding-top:46px;padding-bottom:50px;text-align:center}
+.makers h3{font:700 14px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:26px}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 22px}
+.logos a{display:grid;place-items:center;width:200px;height:84px;background:#fff;border:1px solid var(--line);border-radius:4px;transition:border-color .15s}
+.logos a:hover{border-color:var(--navy)}
+.logos img{max-height:56px;width:auto}
+
+/* contact */
+.contact{background:var(--navy-2);color:#cfd8e8}
+.contact .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center;padding-top:88px;padding-bottom:88px}
+.contact h2{color:#fff;margin-bottom:10px}
+.contact .sub{font:600 15px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ff8a9f;margin-bottom:24px}
+.bigphone{display:inline-flex;align-items:center;gap:14px;font:700 clamp(40px,4.6vw,58px)/1 var(--slab);color:#fff;text-decoration:none}
+.bigphone:hover{color:#ffd0d9}
+.contact .ctas{margin:28px 0 0}
+dl.info{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:4px;padding:10px 32px}
+dl.info div{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+dl.info div:last-child{border-bottom:0}
+dl.info dt{font:700 13px/1.6 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#8fa3c4}
+dl.info dd{font-size:18px;color:#fff}
+dl.info dd a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
+
+footer{background:#071226;color:#8b9ab5;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:28px;padding-bottom:30px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer nav a{color:#dbe3f1;text-decoration:none;font-weight:600}
+footer nav a:hover{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main li a{padding:10px 10px;font-size:16px}
+  .brand b{font-size:27px}
+  .cards{gap:28px}
+  .card h3{font-size:22px}
+  .card .head img{width:50px}
+  .design .wrap{grid-template-columns:1fr 1fr;gap:44px}
+  .design figure img{width:100%}
+}
+@media (max-width:900px){
+  nav.main{position:absolute;top:100%;left:0;right:0}
+  nav.main ul{display:none;flex-direction:column;gap:0;background:#fff;padding:4px 30px 16px;border-top:1px solid var(--line);box-shadow:0 18px 24px -16px rgba(18,40,76,.45)}
+  nav.main ul.open{display:flex}
+  nav.main li a{padding:16px 0;border-bottom:1px solid var(--line);border-radius:0}
+  nav.main li a.current{box-shadow:inset 3px 0 0 var(--red);padding-left:12px}
+  .burger{display:block}
+  .head-call{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr;gap:20px}
+  .emblem img{width:260px}
+  .contact .wrap{grid-template-columns:1fr;gap:44px}
+  .cards{grid-template-columns:1fr;max-width:560px;gap:48px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  nav.main ul{padding:4px 20px 14px}
+  header.top .wrap{min-height:74px}
+  .brand img{width:46px}
+  .brand b{font-size:23px}
+  .brand small{font-size:10.5px;letter-spacing:.16em;margin-top:4px}
+  .head-call{display:none}
+  .hero .wrap{padding-top:30px;padding-bottom:40px}
+  .eyebrow{font-size:12.5px;letter-spacing:.12em;margin-bottom:14px}
+  .slogan{font-size:40px;margin-bottom:18px}
+  .slogan span{text-wrap:balance}
+  .hero h1{font-size:20px}
+  .hero .lead{font-size:16.5px}
+  .ctas{flex-direction:column;align-items:stretch;margin:22px 0 16px}
+  .rating{justify-content:flex-start}
+  .license{font-size:14.5px}
+  .emblem img{width:220px}
+  .flag{height:16px}
+  .sec{padding:58px 0}
+  .cards{grid-template-columns:1fr}
+  .cards{gap:44px}
+  .quote .wrap{grid-template-columns:1fr;gap:0;padding-top:56px;padding-bottom:56px}
+  .quote .mark{font-size:110px;height:60px}
+  .quote blockquote{font-size:29px}
+  .design .wrap{grid-template-columns:1fr;gap:32px}
+  .design p{font-size:18px}
+  .logos{gap:12px}
+  .logos a{width:calc(50% - 6px);height:72px}
+  .logos img{max-height:44px;max-width:80%}
+  .contact .wrap{padding-top:56px;padding-bottom:56px}
+  dl.info{padding:4px 20px}
+  dl.info div{grid-template-columns:1fr;gap:4px;padding:14px 0}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18.5px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(7,18,38,.3)}
+}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 1.5l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.6l-6.6 3.9 1.7-7.4-5.6-5 7.4-.7z"/></symbol>
+  <symbol id="tel" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="JLS Plumbing, home"><img src="img/emblem.png" alt="" width="320" height="322"><span><b>JLS Plumbing</b><small>Tomball, Texas</small></span></a>
+  <nav class="main" aria-label="Main"><ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Gallery</a></li>
+    <li><a href="#" onclick="return false">About us</a></li>
+    <li><a href="#" onclick="return false">Contact us</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:2817802541"><svg class="ph"><use href="#tel"/></svg>281.780.2541</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><svg class="star" aria-hidden="true"><use href="#star"/></svg>Tomball, Texas and the surrounding areas.</p>
+    <p class="slogan">Big City Ability <span>With Small Town Care</span></p>
+    <h1>Commercial and Residential Plumbing Services</h1>
+    <p class="lead">JLS Plumbing is a licensed Plumber serving Tomball, Cypress, Magnolia, The Woodlands, Spring and Houston TX.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:2817802541"><svg class="ph"><use href="#tel"/></svg>Call Today 281.780.2541</a>
+      <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0</strong> on Google · 2 reviews</span></p>
+    </div>
+    <p class="license"><span class="seal"><svg aria-hidden="true"><use href="#star"/></svg></span>License #38587 Master Plumber Jeffrey Lance Siegmund</p>
+  </div>
+  <div class="emblem"><img src="img/emblem.png" alt="A pipe wrench over the Texas flag" width="320" height="322"></div>
+</div></section>
+
+<div class="flag" aria-hidden="true"><div class="field"><svg><use href="#star"/></svg></div><div class="bars"><i></i><i></i></div></div>
+
+<section class="sec services"><div class="wrap">
+  <div class="cards">
+    <article class="card">
+      <img src="img/framing.jpg" alt="New framing on a construction job" width="519" height="137">
+      <div class="head"><img src="img/wrench.png" alt="" width="300" height="70"><h3>Commercial Services</h3></div>
+      <div class="body">
+        <p>Small construction to large commercial buildout we are ready to tackle any and all commercial projects</p>
+        <ul>
+          <li><svg class="star" aria-hidden="true"><use href="#star"/></svg>Pipe Rehabilitation</li>
+          <li><svg class="star" aria-hidden="true"><use href="#star"/></svg>System replacement</li>
+          <li><svg class="star" aria-hidden="true"><use href="#star"/></svg>Gas, water and other services</li>
+        </ul>
+      </div>
+    </article>
+    <article class="card">
+      <img src="img/bath.jpg" alt="A finished bathroom" width="519" height="137">
+      <div class="head"><img src="img/wrench.png" alt="" width="300" height="70"><h3>Residential Services</h3></div>
+      <div class="body">
+        <p>From everyday repairs to large remodel buildouts JLS Plumbing has the answers and know how to get your job done.</p>
+        <ul>
+          <li><svg class="star" aria-hidden="true"><use href="#star"/></svg>New Construction</li>
+          <li><svg class="star" aria-hidden="true"><use href="#star"/></svg>Kitchen and Bath Remodeling</li>
+          <li><svg class="star" aria-hidden="true"><use href="#star"/></svg>Gas Fireplace and Fixtures</li>
+          <li><svg class="star" aria-hidden="true"><use href="#star"/></svg>Gas Line for Grills, stoves</li>
+          <li><svg class="star" aria-hidden="true"><use href="#star"/></svg>Repair and system Replacement</li>
+          <li><svg class="star" aria-hidden="true"><use href="#star"/></svg>Water heaters</li>
+          <li class="more"><svg class="star" aria-hidden="true"><use href="#star"/></svg>And More</li>
+        </ul>
+      </div>
+    </article>
+    <article class="card exp">
+      <img src="img/faucet.jpg" alt="Water running from a faucet" width="519" height="137">
+      <div class="head"><img src="img/wrench.png" alt="" width="300" height="70"><h3>Experience</h3></div>
+      <div class="body">
+        <p>JLS Plumbing has a commitment to excellence, from their dedicated employees to the manufacturers that they get their products and material from.</p>
+        <p>We are ready to handle any job big or small.</p>
+        <a class="call" href="tel:2817802541"><svg class="ph"><use href="#tel"/></svg>Call Today 281.780.2541</a>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="quote"><div class="wrap">
+  <span class="mark" aria-hidden="true">“</span>
+  <blockquote>Our Job is that you don’t even know we were there at the end of the project.</blockquote>
+</div></section>
+
+<section class="sec design"><div class="wrap">
+  <figure><img src="img/design.jpg" alt="A bathroom with a walk-in shower and vanity" width="491" height="301"></figure>
+  <div>
+    <h2>By Design...</h2>
+    <p>Our Design Gallery will give you a few ideas that will get your project started</p>
+    <a class="btn btn-orange" href="#" onclick="return false">Click Here</a>
+  </div>
+</div></section>
+
+<section class="makers"><div class="wrap">
+  <h3>Working With the best Manufacturers</h3>
+  <div class="logos">
+    <a href="http://www.rinnai.us" target="_blank" rel="noopener"><img src="img/rinnai.jpg" alt="Rinnai" width="199" height="62"></a>
+    <a href="http://navienamerica.com/" target="_blank" rel="noopener"><img src="img/navien.jpg" alt="Navien" width="175" height="43"></a>
+    <a href="http://www.moen.com" target="_blank" rel="noopener"><img src="img/moen.png" alt="Moen" width="191" height="71"></a>
+    <a href="http://www.americanwaterheater.com/" target="_blank" rel="noopener"><img src="img/american.png" alt="American Water Heaters" width="190" height="55"></a>
+    <a href="http://www.fluiddynamicsna.com" target="_blank" rel="noopener"><img src="img/fluid-dynamics.jpg" alt="Fluid Dynamics" width="175" height="43"></a>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <p class="sub">Contact Information</p>
+    <h2>Call the experts at JLS Plumbing</h2>
+    <a class="bigphone" href="tel:2817802541">281.780.2541</a>
+    <div class="ctas"><a class="btn btn-red" href="tel:2817802541"><svg class="ph"><use href="#tel"/></svg>Call Today</a></div>
+  </div>
+  <dl class="info">
+    <div><dt>Location</dt><dd>Tomball, Texas 77377</dd></div>
+    <div><dt>Owner</dt><dd>Lance Siegmund</dd></div>
+    <div><dt>Telephone</dt><dd><a href="tel:2817802541">281.780.2541</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:lance@jlsplumbing.com">lance@jlsplumbing.com</a></dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Gallery</a>
+    <a href="#" onclick="return false">About us</a>
+    <a href="#" onclick="return false">Contact us</a>
+  </nav>
+  <span>Copyright 2026.</span>
+</div></footer>
+
+<a class="callbar" href="tel:2817802541"><svg class="ph"><use href="#tel"/></svg>Call Today 281.780.2541</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
