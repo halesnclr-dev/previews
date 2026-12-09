@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chandler Collision | Full Service Collision Center Serving Middle Georgia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,600;0,700;0,800;1,700;1,800;1,900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#e81820; --red-2:#c4121a; --rust:#a14933; --black:#141416; --char:#1e1f22; --char-2:#2a2b2f; --steel:#8b8b8b;
+  --silver:#e7e7e9; --paper:#f4f4f5; --ink:#1d1e21; --muted:#5b5d63; --line:#dedfe3;
+  --head:"Exo 2", "Arial Black", Arial, sans-serif;
+  --body:"Source Sans 3", "Myriad Pro", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* signature: the red swoosh from their logo */
+.swoosh{display:block;width:120px;height:16px;color:var(--red)}
+
+/* top strip */
+.strip{background:var(--black);color:#c9cacf;font:600 14.5px/1 var(--body)}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:40px}
+.strip a{color:#fff;text-decoration:none}
+.strip b{color:var(--red);font-weight:700;margin-right:6px}
+
+/* header */
+header.top{background:#fff;position:sticky;top:0;z-index:30;box-shadow:0 1px 0 var(--line),0 10px 24px -20px rgba(0,0,0,.4)}
+header.top .wrap{display:flex;align-items:center;gap:24px;min-height:92px;position:relative}
+.logo{margin-right:auto;flex:none}
+.logo img{width:220px}
+nav.menu ul{display:flex;list-style:none;gap:2px}
+nav.menu a{display:block;padding:10px 11px;font:700 13.5px/1 var(--head);letter-spacing:.04em;color:#45474d;text-decoration:none;white-space:nowrap;border-radius:3px}
+nav.menu a:hover{color:var(--red)}
+nav.menu a.current{color:#fff;background:var(--red)}
+.burger{display:none;background:var(--black);border:0;border-radius:4px;width:46px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto}
+
+/* hero: showroom */
+.hero{background:radial-gradient(120% 90% at 50% 100%,#3a3b3f 0%,var(--char) 45%,var(--black) 100%);color:#fff;text-align:center;overflow:hidden;padding:64px 0 0}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:12px;font:700 14px/1 var(--head);letter-spacing:.2em;text-transform:uppercase;color:#bdbec4;margin-bottom:20px}
+.hero .eyebrow i{display:block;width:34px;height:2px;background:var(--red)}
+.hero h1{font:italic 800 clamp(34px,4.2vw,54px)/1.08 var(--head);letter-spacing:-.01em;max-width:15em;margin:0 auto}
+.hero h1 span{display:block;color:var(--red)}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:4px;font:700 18px/1 var(--head);letter-spacing:.01em;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 26px -12px rgba(232,24,32,.8)}
+.btn-red:hover{background:var(--red-2)}
+.btn-line{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn-line:hover{border-color:#fff}
+.rating{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:22px;font:400 16px/1.3 var(--body);color:#c9cacf}
+.rating .stars{color:#f4b52c;letter-spacing:2px;font-size:18px}
+.rating strong{color:#fff}
+.stage{position:relative;max-width:960px;margin:44px auto 0}
+.stage svg.arc{position:absolute;z-index:2;left:-7%;top:-22px;width:114%;height:96px;color:var(--red);pointer-events:none;filter:drop-shadow(0 4px 10px rgba(232,24,32,.35))}
+.stage img{position:relative;width:100%;border-radius:10px 10px 0 0;box-shadow:0 -10px 40px -20px rgba(0,0,0,.8)}
+
+/* four slides as service cards */
+.offer{background:var(--paper);padding:84px 0}
+.offer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.offer figure{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 22px 40px -32px rgba(20,20,22,.6);border:1px solid var(--line);display:flex;flex-direction:column}
+.offer figure img{width:100%;aspect-ratio:12/5;object-fit:cover}
+.offer figcaption{display:flex;gap:16px;align-items:flex-start;padding:22px 26px 26px;font:700 21px/1.3 var(--head);color:var(--ink)}
+.offer figcaption::before{content:"";flex:none;width:6px;align-self:stretch;border-radius:3px;background:var(--red)}
+
+/* four homepage boxes */
+.boxes{padding:92px 0 96px}
+.boxes .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.box{display:flex;flex-direction:column;align-items:flex-start}
+.box img{width:100%;max-width:232px;border-radius:3px;box-shadow:0 14px 24px -18px rgba(0,0,0,.6)}
+.box h2{font:italic 800 24px/1.15 var(--head);color:var(--ink);margin:22px 0 4px}
+.box .swoosh{margin-bottom:12px}
+.box p{font-size:17px;color:var(--muted);margin-bottom:20px}
+.box p.note{font-size:15px;color:#7a7c82;border-left:3px solid var(--line);padding-left:10px;margin-top:-10px}
+.box .more{margin-top:auto;display:inline-flex;align-items:center;gap:10px;min-height:48px;background:var(--char);color:#fff;font:700 15px/1.2 var(--head);text-decoration:none;padding:13px 16px;border-radius:4px}
+.box .more::after{content:"";width:7px;height:7px;border-top:2px solid var(--red);border-right:2px solid var(--red);transform:rotate(45deg)}
+.box .more:hover{background:var(--red)}
+.box .more:hover::after{border-color:#fff}
+
+/* claims + contact */
+.claims{background:var(--char);color:#e3e4e7;padding:84px 0}
+.claims .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;align-items:start}
+.claims h2{font:italic 800 clamp(26px,2.8vw,34px)/1.15 var(--head);color:#fff;margin-bottom:10px}
+.claims .swoosh{margin-bottom:24px}
+.ins{display:flex;flex-wrap:wrap;gap:10px}
+.ins span{background:var(--char-2);border:1px solid #3a3c41;border-radius:4px;padding:10px 16px;font:600 16px/1.2 var(--body);color:#fff}
+.call{background:var(--black);border-radius:8px;padding:34px 34px 30px;border-top:4px solid var(--red)}
+.call small{display:block;font:700 13px/1 var(--head);letter-spacing:.18em;text-transform:uppercase;color:var(--steel);margin-bottom:12px}
+.call a.num{display:block;font:italic 800 clamp(34px,3.6vw,44px)/1.05 var(--head);color:#fff;text-decoration:none;margin-bottom:24px}
+.call a.num:hover{color:var(--red)}
+.call dl{display:grid;gap:14px;border-top:1px solid #2e3034;padding-top:20px}
+.call dt{font:700 12.5px/1 var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--steel);margin-bottom:5px}
+.call dd{font-size:18px;color:#fff}
+.call .btn{margin-top:26px;width:100%}
+
+footer{background:var(--black);color:#9fa1a7;font:400 15px/1.55 var(--body)}
+footer .cols{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;padding-top:56px;padding-bottom:40px}
+footer h3{font:700 15px/1.2 var(--head);letter-spacing:.06em;color:#fff;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer ul a{color:#c9cacf;text-decoration:none}
+footer ul a:hover{color:#fff}
+.useful{display:grid;gap:16px}
+.useful a{display:flex;align-items:center;gap:16px;text-decoration:none;color:#c9cacf}
+.useful a:hover b{color:var(--red)}
+.useful img{width:135px;height:57px;border-radius:3px;flex:none;background:#fff}
+.useful b{display:block;color:#fff;font:700 16px/1.25 var(--head)}
+.fine{border-top:1px solid #2a2b2f;padding:20px 0 24px;font-size:14px}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  .burger{display:block}
+  nav.menu ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:4px 32px 16px;box-shadow:0 18px 24px -16px rgba(0,0,0,.35);border-top:1px solid var(--line)}
+  nav.menu ul.open{display:flex}
+  nav.menu a{padding:15px 0;border-bottom:1px solid var(--line);font-size:15px;border-radius:0}
+  nav.menu a.current{background:none;color:var(--red)}
+}
+@media (max-width:1060px){
+  .boxes .wrap{grid-template-columns:repeat(2,1fr);gap:40px 32px}
+  .claims .wrap{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:760px){
+  .offer .wrap{grid-template-columns:1fr;gap:18px}
+  footer .cols{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  .strip .wrap{justify-content:center;font-size:13.5px}
+  .strip .call-top{display:none}
+  header.top .wrap{min-height:72px}
+  .logo img{width:160px}
+  nav.menu ul{padding:4px 20px 14px}
+  .hero{padding-top:34px}
+  .hero .eyebrow{font-size:12px;margin-bottom:14px}
+  .hero h1{font-size:31px}
+  .ctas{flex-direction:column;margin-top:24px;gap:10px}
+  .rating{font-size:15px;margin-top:18px}
+  .stage{margin:30px -20px 0}
+  .stage svg.arc{top:-14px;height:60px}
+  .stage img{border-radius:0}
+  .offer{padding:52px 0}
+  .offer figcaption{font-size:18.5px;padding:18px 18px 20px;gap:12px}
+  .boxes{padding:56px 0 60px}
+  .boxes .wrap{grid-template-columns:1fr;gap:44px}
+  .box h2{font-size:23px}
+  .claims{padding:56px 0}
+  .call{padding:26px 22px 24px}
+  .ins span{font-size:15px;padding:8px 12px}
+  .useful img{width:110px;height:auto}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 19px var(--head);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="sw" viewBox="0 0 120 16"><path d="M2 13C30 3 78 0 118 6C80 3 36 6 2 13Z" fill="currentColor"/></symbol>
+</defs></svg>
+
+<div class="strip"><div class="wrap">
+  <span class="call-top">Call Us Today <a href="tel:4783280370">(478) 328-0370</a></span>
+  <span><b>Hours of Operation:</b>Monday - Friday 8AM - 5PM</span>
+</div></div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Chandler Collision Center, home"><img src="img/logo_01_small.png" alt="Chandler Collision Center" width="376" height="123"></a>
+  <nav class="menu" aria-label="Main">
+    <ul id="menu">
+      <li><a class="current" href="#top">HOME</a></li>
+      <li><a href="#" onclick="return false">ABOUT US</a></li>
+      <li><a href="#" onclick="return false">SERVICES</a></li>
+      <li><a href="#" onclick="return false">FAQ</a></li>
+      <li><a href="#" onclick="return false">CHECK YOUR REPAIR STATUS</a></li>
+      <li><a href="#" onclick="return false">FILE A CLAIM</a></li>
+      <li><a href="#" onclick="return false">CONTACT US</a></li>
+    </ul>
+  </nav>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <p class="eyebrow"><i></i>Warner Robins Georgia<i></i></p>
+  <h1>Chandler Collision Is A Full Service Collision Center <span>Serving Middle Georgia</span></h1>
+  <div class="ctas">
+    <a class="btn btn-red" href="tel:4783280370"><svg class="ph"><use href="#phone"/></svg>Call (478) 328-0370</a>
+    <a class="btn btn-line" href="#" onclick="return false">Free Estimates Available</a>
+  </div>
+  <p class="rating"><span class="stars">★★★★★</span><span><strong>4.9</strong> on Birdeye · 250+ reviews</span></p>
+  <div class="stage">
+    <svg class="arc" viewBox="0 0 1000 110" preserveAspectRatio="none" aria-hidden="true"><path d="M8 100C180 30 520 -6 992 34C540 14 200 46 8 100Z" fill="currentColor"/></svg>
+    <img src="img/camaro_01_cropped.jpg" alt="A silver Chevrolet Camaro" width="960" height="400">
+  </div>
+</div></section>
+
+<section class="offer" aria-label="What we offer"><div class="wrap">
+  <figure><img src="img/paintless_dent_cropped.jpg" alt="A dent in a silver car's rear quarter panel" width="960" height="400"><figcaption>We Use Paintless Dent Removal Techniques To Repair Hail Damage, Door Dings &amp; Minor Dents</figcaption></figure>
+  <figure><img src="img/prius_fleet_cropped.jpg" alt="A row of fleet cars" width="960" height="400"><figcaption>Chandler Collision Provides Fleet Services To Commercial Customers &amp; Government Agencies</figcaption></figure>
+  <figure><img src="img/insurance_cropped.jpg" alt="An insurance policy document" width="960" height="400"><figcaption>We Can Speed Up The Repair Process By Helping You File Your Insurance Claim</figcaption></figure>
+  <figure><img src="img/hertz.jpg" alt="Hertz Auto Collision Rental Partner" width="960" height="400"><figcaption>We Offer Rental Car Assistance To Get You Back On The Road Quickly</figcaption></figure>
+</div></section>
+
+<section class="boxes"><div class="wrap">
+  <div class="box">
+    <img src="img/about_us_home.jpg" alt="Chandler Collision Center logo with a white sports car" width="230" height="170">
+    <h2>About Us</h2><svg class="swoosh"><use href="#sw"/></svg>
+    <p>We are a full service auto body repair shop located in Warner Robins Georgia. We are dedicated to repairing automobiles to manufacturer specifications &amp; exceeding customer expectations.</p>
+    <a class="more" href="#" onclick="return false">Learn More About Us</a>
+  </div>
+  <div class="box">
+    <img src="img/bumper_repair_01_home.jpg" alt="A technician repairing a bumper" width="232" height="172">
+    <h2>Services We Offer</h2><svg class="swoosh"><use href="#sw"/></svg>
+    <p>At Chandler Collision, we specialize in getting our customers and their vehicle back on the road. Our goal is to simplify this process for our customers and provide them the best possible auto repair experience.</p>
+    <a class="more" href="#" onclick="return false">Click Here For A Complete Listing</a>
+  </div>
+  <div class="box">
+    <img src="img/check_status.jpg" alt="The online repair status screen" width="232" height="172">
+    <h2>Check Your Repair Status</h2><svg class="swoosh"><use href="#sw"/></svg>
+    <p>At Chandler Collision, we have made it even easier for our customers to get repair status updates without picking up the phone.</p>
+    <p class="note">This is a new feature being tested that is only available to select customers.</p>
+    <a class="more" href="https://www.myrepairupdate.com" target="_blank" rel="noopener">Check Your Repair Status</a>
+  </div>
+  <div class="box">
+    <img src="img/contact_us_home.jpg" alt="A customer on the phone" width="232" height="172">
+    <h2>Contact Us Today</h2><svg class="swoosh"><use href="#sw"/></svg>
+    <p>We welcome your emails with general questions and will be more than happy to explain further what the repair process is and how we can help you get started. Follow this link for more information.</p>
+    <a class="more" href="#" onclick="return false">Free Estimates Available</a>
+  </div>
+</div></section>
+
+<section class="claims" id="contact"><div class="wrap">
+  <div>
+    <h2>File Your Insurance Claim Here:</h2><svg class="swoosh"><use href="#sw"/></svg>
+    <div class="ins"><span>Allied</span><span>Allstate</span><span>Citizens</span><span>GMAC</span><span>Hanover</span><span>Liberty Mutual</span><span>MetLife</span><span>Montgomery</span><span>Nationwide</span><span>Peerless</span><span>SafeCo</span><span>Sentry</span><span>Unitrin Direct</span></div>
+  </div>
+  <div class="call">
+    <small>Phone</small>
+    <a class="num" href="tel:4783280370">(478) 328-0370</a>
+    <dl>
+      <div><dt>Hours of Operation</dt><dd>Monday - Friday 8AM - 5PM</dd></div>
+    </dl>
+    <a class="btn btn-red" href="tel:4783280370"><svg class="ph"><use href="#phone"/></svg>Call (478) 328-0370</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div>
+      <h3>Chandler Collision Website Links</h3>
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#" onclick="return false">About Us</a></li>
+        <li><a href="#" onclick="return false">Services</a></li>
+        <li><a href="#" onclick="return false">FAQ</a></li>
+        <li><a href="#" onclick="return false">Check Your Repair Status</a></li>
+        <li><a href="#" onclick="return false">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Useful Links</h3>
+      <div class="useful">
+        <a href="http://www.distraction.gov" target="_blank" rel="noopener"><img src="img/texting.jpg" alt="" width="135" height="57"><span><b>Distracted Driving</b>Official U.S. Government Website for Distracted Driving</span></a>
+        <a href="http://www.nhtsa.gov/Aggressive" target="_blank" rel="noopener"><img src="img/aggresive_ticket.jpg" alt="" width="135" height="57"><span><b>Aggressive Driving</b>National Highway Traffic Safety Administration Website</span></a>
+        <a href="http://www.safercar.gov" target="_blank" rel="noopener"><img src="img/logo_nhtsa.png" alt="NHTSA" width="135" height="57"><span><b>Safercar.gov</b>Auto Safety Ratings &amp; Recall Information</span></a>
+      </div>
+    </div>
+  </div>
+  <p class="fine">©Copyright 2026 - All Rights Reserved - Chandler Collision LLC</p>
+</div></footer>
+
+<a class="callbar" href="tel:4783280370"><svg class="ph"><use href="#phone"/></svg>Call (478) 328-0370</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
