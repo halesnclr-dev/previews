@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Custom Roofing of South Carolina, Inc. | 803-256-7005</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Lora:ital,wght@0,400;0,500;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2a5b; --navy-2:#071d42; --navy-3:#04142f; --royal:#003399; --steel:#c7cdd6; --steel-2:#8b95a5; --steel-3:#e9ecf0;
+  --copper:#b8693a; --copper-2:#9a5329; --copper-3:#e7b48f;
+  --ink:#141a26; --muted:#566074; --line:#dfe3ea; --paper:#f5f6f8;
+  --sans:"Fira Sans", "Helvetica Neue", Arial, sans-serif;
+  --serif:"Lora", Georgia, serif;
+  /* standing-seam metal: the signature */
+  --seam:repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 52px,rgba(255,255,255,.07) 52px 54px,rgba(0,0,0,.28) 54px 56px,rgba(255,255,255,0) 56px 58px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* top bar */
+.topbar{background:var(--navy-3);color:#aeb9cf;font-size:14.5px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;min-height:40px;flex-wrap:wrap}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar a:hover{color:var(--copper-3)}
+.topbar .offices span+span::before{content:"·";margin:0 10px;color:#5c6a86}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:22px;min-height:112px}
+.brand{display:flex;align-items:center;gap:18px;text-decoration:none;color:var(--navy)}
+.brand img{width:150px}
+.brand .name{font:700 27px/1.05 var(--sans);letter-spacing:-.01em}
+.brand .name small{display:block;font:500 15px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--steel-2);margin-top:5px}
+.head-call{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.15}
+.head-call small{font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--steel-2);margin-bottom:6px}
+.head-call strong{font:800 28px/1 var(--sans);color:var(--navy);letter-spacing:-.01em}
+.head-call:hover strong{color:var(--copper)}
+
+nav.main{background:var(--navy);background-image:var(--seam);position:sticky;top:0;z-index:30;box-shadow:0 2px 0 var(--copper)}
+nav.main .wrap{display:flex;align-items:center;justify-content:space-between;min-height:56px;position:relative}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main li a{display:block;padding:18px 18px;font:600 16px/1 var(--sans);color:#d4dcec;text-decoration:none;white-space:nowrap}
+nav.main li:first-child a{padding-left:0}
+nav.main li a:hover{color:#fff}
+nav.main li a.current{color:#fff;box-shadow:inset 0 -4px 0 var(--copper)}
+.est{display:inline-flex;align-items:center;gap:8px;background:var(--copper);color:#fff;text-decoration:none;font:700 15px/1 var(--sans);padding:11px 16px;border-radius:3px;white-space:nowrap}
+.est:hover{background:var(--copper-2)}
+.bar-tel{display:none;color:#fff;font:800 19px/1 var(--sans);text-decoration:none;align-items:center;gap:8px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--paper)}
+.hero-copy{background:var(--navy);background-image:linear-gradient(100deg,rgba(4,20,47,.15),rgba(4,20,47,0) 60%),var(--seam);color:#fff;padding:78px 64px 82px max(32px,calc((100vw - 1180px)/2 + 32px));position:relative;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.hero-copy::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:linear-gradient(180deg,#d9dee5,#8f99a8)}
+.kicker{font:600 14px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--copper-3);margin-bottom:20px}
+.hero h1{font:800 clamp(40px,4.4vw,60px)/1.04 var(--sans);letter-spacing:-.022em;margin-bottom:22px}
+.hero h1 span{display:block;color:var(--steel)}
+.hero .lead{font:400 19px/1.6 var(--serif);color:#d3dbea;max-width:30em;margin-bottom:32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 24px;border-radius:3px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s}
+.btn-copper{background:var(--copper);color:#fff;box-shadow:0 12px 20px -12px rgba(0,0,0,.6)}
+.btn-copper:hover{background:var(--copper-2)}
+.btn-line{border:2px solid rgba(255,255,255,.35);color:#fff;padding:15px 22px}
+.btn-line:hover{border-color:#fff}
+.trust{display:flex;align-items:center;gap:12px;font:500 15.5px/1.35 var(--sans);color:#c5cee0}
+.trust b{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;border-radius:50%;background:#fff;color:var(--navy);font:800 16px/1 var(--sans)}
+.trust strong{color:#fff}
+.hero-photo{display:flex;align-items:center;justify-content:center;padding:56px 40px;background:linear-gradient(180deg,#eef1f5,#e1e6ed)}
+.hero-photo figure{position:relative;max-width:510px;width:100%}
+.hero-photo figure::before{content:"";position:absolute;inset:-12px -12px 12px 12px;border:2px solid var(--copper);border-radius:2px;z-index:0}
+.hero-photo img{position:relative;z-index:1;width:100%;border-radius:2px;box-shadow:0 28px 44px -26px rgba(4,20,47,.75)}
+.hero-photo figcaption{position:relative;z-index:1;margin-top:14px;font:italic 500 15px/1.4 var(--serif);color:var(--muted)}
+
+/* about */
+.about{padding:96px 0}
+.about .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:72px;align-items:start}
+h2{font:800 clamp(30px,3.2vw,40px)/1.1 var(--sans);letter-spacing:-.018em;color:var(--navy);margin-bottom:24px}
+h2 .rule{display:block;width:64px;height:6px;margin-bottom:18px;background:var(--copper);border-radius:1px}
+.story p{font:400 18.5px/1.75 var(--serif);color:#2a3142;margin-bottom:20px}
+.story p.first::first-letter{float:left;font:800 76px/.8 var(--sans);color:var(--navy);margin:8px 12px 0 0}
+.story .sign{display:flex;align-items:center;gap:14px;font:italic 600 22px/1.2 var(--serif);color:var(--navy);margin-top:30px}
+.story .sign::before{content:"";width:40px;height:2px;background:var(--copper)}
+.reach{background:var(--navy-2);color:#d3dbea;border-radius:4px;overflow:hidden;box-shadow:0 30px 50px -30px rgba(4,20,47,.8)}
+.reach h3{font:700 14px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--copper-3);padding:24px 28px 0}
+.reach .mail{display:block;padding:10px 28px 22px;font:600 19px/1.3 var(--sans);color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.1);word-break:break-word}
+.reach .mail:hover{color:var(--copper-3)}
+.reach ul{list-style:none}
+.reach li a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:17px 28px;border-bottom:1px solid rgba(255,255,255,.08);text-decoration:none}
+.reach li a:hover{background:rgba(255,255,255,.04)}
+.reach li span{font:500 16px/1.3 var(--sans);color:#aab6cd}
+.reach li strong{font:700 20px/1.2 var(--sans);color:#fff;white-space:nowrap}
+.reach li.main a{background:var(--copper);padding-top:20px;padding-bottom:20px}
+.reach li.main span{color:#fbe6d6}
+.reach li.main strong{font-size:24px}
+.reach li:last-child a{border-bottom:0}
+
+/* manufacturers */
+.makers{background:var(--navy);background-image:var(--seam);padding:76px 0 80px;color:#fff;position:relative}
+.makers::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(180deg,#8f99a8,#d9dee5)}
+.makers .wrap{display:grid;grid-template-columns:330px 1fr;gap:48px;align-items:center}
+.gaf{background:#fff;border-radius:4px;padding:26px 24px 22px;box-shadow:0 24px 40px -26px rgba(0,0,0,.8);border-top:6px solid var(--copper)}
+.gaf img{width:215px;margin:0 auto}
+.gaf p{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font:italic 500 16px/1.4 var(--serif);color:var(--muted);text-align:center}
+.logos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.logos figure{background:#fff;border-radius:4px;height:112px;display:flex;align-items:center;justify-content:center;padding:16px;box-shadow:0 14px 24px -18px rgba(0,0,0,.8)}
+.logos img{max-height:70px;width:auto}
+.logos .hydro img{max-height:66px}
+
+/* estimate */
+.estimate{background:var(--steel-3);padding:72px 0;border-bottom:1px solid var(--line)}
+.estimate .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px 48px;flex-wrap:wrap}
+.estimate h2{margin-bottom:8px}
+.estimate p{font:400 18px/1.5 var(--serif);color:#2a3142}
+.estimate .side{display:flex;flex-direction:column;align-items:flex-end;gap:16px}
+.pay{display:flex;gap:8px}
+.pay span{display:inline-flex;align-items:center;height:34px;padding:0 12px;border-radius:4px;background:#fff;border:1px solid #cfd5de;font:700 13px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
+
+footer{background:var(--navy-3);color:#8f9bb5;font:500 14.5px/1.55 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:30px;padding-bottom:32px}
+footer .fname{font:700 19px/1.2 var(--sans);color:#fff}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+footer nav a{color:#d4dcec;text-decoration:none;font-weight:600}
+footer nav a:hover{color:#fff}
+footer .fine{width:100%;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px 24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.1)}
+footer .fine a{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main li a{padding:18px 13px;font-size:15.5px}
+  .hero-copy{padding-right:44px}
+  .hero-photo{padding:48px 30px}
+  .makers .wrap{grid-template-columns:290px 1fr;gap:32px}
+}
+@media (max-width:960px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--navy-2);padding:8px 32px 18px;gap:0;box-shadow:0 18px 24px -16px rgba(0,0,0,.6)}
+  nav.main ul.open{display:flex}
+  nav.main li a,nav.main li:first-child a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:17px}
+  nav.main li a.current{box-shadow:none;color:var(--copper-3)}
+  .burger{display:block}
+  .hero{grid-template-columns:1fr}
+  .hero-copy{padding:60px 32px 66px}
+  .hero-photo{padding:44px 32px 52px}
+  .about .wrap{grid-template-columns:1fr;gap:48px}
+  .makers .wrap{grid-template-columns:1fr}
+  .gaf{max-width:420px}
+  .estimate .side{align-items:flex-start}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  .topbar{display:none}
+  header.top .wrap{min-height:84px;gap:12px}
+  .brand{gap:12px}
+  .brand img{width:96px}
+  .brand .name{font-size:19px}
+  .brand .name small{font-size:10.5px;letter-spacing:.03em;margin-top:4px;white-space:nowrap}
+  .head-call{display:none}
+  .est{display:none}
+  .bar-tel{display:inline-flex}
+  nav.main .wrap{min-height:52px}
+  nav.main ul{padding:6px 20px 16px}
+  .hero-copy{padding:36px 20px 46px}
+  .kicker{font-size:12.5px;letter-spacing:.13em;margin-bottom:14px}
+  .hero h1{font-size:38px;margin-bottom:16px}
+  .hero .lead{font-size:17px;margin-bottom:24px}
+  .ctas{flex-direction:column;margin-bottom:20px}
+  .btn{width:100%}
+  .hero-photo{padding:34px 28px 40px 20px}
+  .hero-photo figure::before{inset:-8px -8px 8px 8px}
+  .about{padding:60px 0}
+  .story p{font-size:17px}
+  .story p.first::first-letter{font-size:62px}
+  .reach h3{padding:22px 20px 0}
+  .reach .mail{padding:10px 20px 20px;font-size:17px}
+  .reach li a{padding:15px 20px}
+  .reach li strong{font-size:18px}
+  .reach li.main strong{font-size:21px}
+  .makers{padding:56px 0 60px}
+  .logos{grid-template-columns:repeat(2,1fr);gap:10px}
+  .logos figure{height:96px;padding:12px}
+  .logos img{max-height:60px}
+  .logos .hydro img{max-height:56px}
+  .estimate{padding:52px 0}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--copper);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--navy)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="topbar"><div class="wrap">
+  <span class="offices"><span>Charleston Office: <a href="tel:8435547592">843-554-7592</a></span><span>Summerville Office: <a href="tel:8438711819">843-871-1819</a></span></span>
+  <a href="mailto:info@customroofingsc.com">info@customroofingsc.com</a>
+</div></div>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Custom Roofing of South Carolina, Inc., home">
+    <img src="img/crane-logo.png" alt="Custom Roofing of South Carolina, Inc. crane truck logo" width="250" height="154">
+    <span class="name">Custom Roofing of South Carolina<small>Columbia · Charleston · Summerville</small></span>
+  </a>
+  <a class="head-call" href="tel:8032567005"><small>Columbia Office</small><strong>803-256-7005</strong></a>
+</div></header>
+
+<nav class="main" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Commercial</a></li>
+    <li><a href="#" onclick="return false">Residential Clients</a></li>
+    <li><a href="#" onclick="return false">Sheet Metal Fabrication</a></li>
+    <li><a href="#" onclick="return false">Estimate Form</a></li>
+  </ul>
+  <a class="est" href="#" onclick="return false">Free estimate request form</a>
+  <a class="bar-tel" href="tel:8032567005"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>803-256-7005</a>
+</div></nav>
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="kicker">Commercial · Residential · Sheet Metal Fabrication</p>
+    <h1>Custom Roofing <span>For All Your Roofing Needs!</span></h1>
+    <p class="lead">We are professionals in the roofing business and offer commercial and residential roofing, as well as sheet metal fabrication for your custom designed metal needs.</p>
+    <div class="ctas">
+      <a class="btn btn-copper" href="tel:8032567005"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 803-256-7005</a>
+      <a class="btn btn-line" href="#estimate">Free estimate</a>
+    </div>
+    <p class="trust"><b>A+</b><span><strong>BBB Accredited</strong> · A+ rating</span></p>
+  </div>
+  <div class="hero-photo">
+    <figure><img src="img/tower-roof.jpg" alt="Two Custom Roofing roofers standing on a finished roof atop a brick tower" width="510" height="306"></figure>
+  </div>
+</section>
+
+<section class="about"><div class="wrap">
+  <div class="story">
+    <h2><span class="rule"></span>Family-owned and operated</h2>
+    <p class="first">Custom Roofing was founded over 40 years ago on the promise to provide quality craftsmanship and outstanding customer service.</p>
+    <p>Today, our family-owned and operated business is still providing superior roofing services and we always put customer satisfaction first!</p>
+    <p>We would be glad to provide you with a free estimate for your roofing needs. From large jobs to small jobs, Custom Roofing is eager to serve you. Just give us a call, or complete the estimate request form and we will be in touch with you soon. We look forward to serving you.</p>
+    <p class="sign">The Pool Family</p>
+  </div>
+  <aside class="reach">
+    <h3>Where to reach us</h3>
+    <a class="mail" href="mailto:info@customroofingsc.com">info@customroofingsc.com</a>
+    <ul>
+      <li class="main"><a href="tel:8032567005"><span>Columbia Office</span><strong>803-256-7005</strong></a></li>
+      <li><a href="tel:8435547592"><span>Charleston Office</span><strong>843-554-7592</strong></a></li>
+      <li><a href="tel:8438711819"><span>Summerville Office</span><strong>843-871-1819</strong></a></li>
+      <li><a href="tel:18004211630"><span>All other cities call toll free</span><strong>1-800-421-1630</strong></a></li>
+    </ul>
+  </aside>
+</div></section>
+
+<section class="makers" aria-label="Manufacturers"><div class="wrap">
+  <div class="gaf">
+    <img src="img/gaf-authorized.png" alt="GAF Authorized Residential Roofing Installer" width="215" height="59">
+    <p>References Available Upon Request</p>
+  </div>
+  <div class="logos">
+    <figure><img src="img/owens-corning.jpg" alt="Owens Corning" width="91" height="91"></figure>
+    <figure class="hydro"><img src="img/hydro-stop.jpg" alt="Hydro Stop" width="250" height="142"></figure>
+    <figure><img src="img/elk.jpg" alt="Elk Premium Roofing" width="115" height="48"></figure>
+    <figure><img src="img/mule-hide.jpg" alt="Mule-Hide Products" width="80" height="88"></figure>
+    <figure><img src="img/celotex.jpg" alt="Celotex" width="180" height="91"></figure>
+    <figure><img src="img/gs.jpg" alt="GS" width="153" height="102"></figure>
+  </div>
+</div></section>
+
+<section class="estimate" id="estimate"><div class="wrap">
+  <div>
+    <h2>Complete our free estimate request form.</h2>
+    <p>We will be in touch with you soon!</p>
+  </div>
+  <div class="side">
+    <a class="btn btn-copper" href="#" onclick="return false">Estimate Form</a>
+    <div class="pay" aria-label="Cards accepted"><span>Discover</span><span>Visa</span><span>MasterCard</span></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span class="fname">Custom Roofing of South Carolina, Inc.</span>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Commercial</a>
+    <a href="#" onclick="return false">Residential Clients</a>
+    <a href="#" onclick="return false">Sheet Metal Fabrication</a>
+    <a href="#" onclick="return false">Estimate Form</a>
+  </nav>
+  <div class="fine">
+    <span>Columbia Office: <a href="tel:8032567005">803-256-7005</a> · Toll free: <a href="tel:18004211630">1-800-421-1630</a> · <a href="mailto:info@customroofingsc.com">info@customroofingsc.com</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:8032567005"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 803-256-7005</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
