@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RSA Heating &amp; Air Conditioning LLC | Anderson, SC | 864-940-7967</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Fredericka+the+Great&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f1f0eb; --paper:#fbfaf6; --stone:#e6e3d8; --line:#d6d1bf;
+  --taupe:#80745b; --taupe-d:#5b513e; --grey:#a9a49a;
+  --burg:#7d0026; --burg-d:#5a001b; --rose:#b8485a;
+  --ink:#26211d; --body:#4a443b;
+  --cinzel:"Cinzel", "Trajan Pro", Georgia, serif;
+  --fred:"Fredericka the Great", Georgia, serif;
+  --serif:"Noto Serif", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif);color:var(--body);background:var(--cream);font-size:17.5px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* header */
+.masthead{position:relative;background:var(--paper)}
+.masthead::before{content:"";display:block;height:5px;background:linear-gradient(90deg,var(--burg-d),var(--burg) 45%,var(--rose) 70%,var(--burg))}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-top:20px;padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:22px;text-decoration:none;min-width:0}
+.brand img{width:250px;flex:none}
+.brand .name{font:400 27px/1.15 var(--fred);color:var(--taupe);max-width:14em}
+.head-call{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;color:var(--taupe-d);flex:none}
+.head-call strong{font:400 36px/1 var(--fred);color:var(--burg);display:flex;align-items:center;gap:10px}
+.head-call strong .ph{width:24px;height:24px}
+
+nav.bar{background:linear-gradient(#b9b4a8,var(--grey));border-top:1px solid #cfcabd;border-bottom:3px solid var(--taupe)}
+nav.bar ul{display:flex;justify-content:center;list-style:none}
+nav.bar li+li{border-left:1px solid rgba(255,255,255,.35)}
+nav.bar a{display:block;padding:14px 22px 12px;font:600 15.5px/1 var(--cinzel);letter-spacing:.08em;color:#fff;text-decoration:none;text-shadow:0 1px 1px rgba(0,0,0,.25)}
+nav.bar a:hover{background:rgba(255,255,255,.14)}
+nav.bar a.current{background:var(--taupe)}
+.burger{display:none;background:none;border:0;width:48px;height:48px;cursor:pointer;margin-right:-8px;flex:none}
+.burger span{display:block;width:26px;height:2px;background:var(--taupe-d);margin:6px auto}
+
+/* hero */
+.hero{padding:40px 0 0}
+.hero .frame{max-width:969px;margin:0 auto;position:relative}
+.hero .photo{border:8px solid #fff;box-shadow:0 24px 40px -28px rgba(60,40,20,.55)}
+.plaque{position:relative;margin:-110px auto 0;max-width:780px;background:var(--paper);border-top:4px solid var(--burg);box-shadow:0 30px 50px -30px rgba(60,40,20,.5);padding:34px 44px 32px;text-align:center;z-index:2}
+.where{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 var(--cinzel);letter-spacing:.18em;color:var(--taupe);margin-bottom:14px}
+.where .ph{width:15px;height:15px;fill:var(--burg)}
+.plaque h1{font:600 clamp(30px,3.7vw,44px)/1.14 var(--cinzel);color:var(--ink);letter-spacing:.01em;margin-bottom:14px}
+.plaque h1 em{font-style:normal;color:var(--burg)}
+.plaque .sub{font:italic 400 20px/1.4 var(--serif);color:var(--taupe-d);margin-bottom:24px}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;font:700 17px/1 var(--cinzel);letter-spacing:.08em;text-decoration:none;border-radius:2px;transition:background .15s}
+.btn-burg{background:var(--burg);color:#fff;box-shadow:inset 0 -3px 0 var(--burg-d)}
+.btn-burg:hover{background:var(--burg-d)}
+.rating{display:inline-flex;align-items:center;gap:10px;font:400 16px/1.3 var(--serif);color:var(--body)}
+.rating .stars{color:#c79a2e;letter-spacing:2px;font-size:18px}
+.rating strong{color:var(--ink)}
+
+/* badges */
+.badges{padding:46px 0 10px}
+.badges .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:22px 44px}
+.badges img{flex:none}
+.badges .heil{width:199px}
+.badges .elite{width:80px}
+.badges .wf{width:250px;box-shadow:0 10px 20px -14px rgba(0,0,0,.45)}
+
+/* tiles */
+.tiles{padding:56px 0 84px}
+.tiles .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.tile{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.tile h2{font:600 25px/1.15 var(--cinzel);color:var(--taupe-d);text-align:center;padding:24px 18px 20px;border-bottom:1px solid var(--line);letter-spacing:.02em}
+.tile .pic{background:var(--stone);display:flex;align-items:center;justify-content:center;height:236px;padding:24px}
+.tile .pic img{box-shadow:0 12px 22px -14px rgba(0,0,0,.6);border:5px solid #fff}
+.tile p{padding:22px 26px 28px;text-align:center;flex:1}
+.tile:hover h2{color:var(--burg)}
+
+/* contact band */
+.contact{background:var(--burg);color:#f4e9ea;background-image:radial-gradient(120% 140% at 100% 0,rgba(184,72,90,.35),rgba(184,72,90,0) 55%);text-align:center;padding:66px 0 70px}
+.contact .name{font:400 clamp(26px,3vw,36px)/1.2 var(--fred);color:#fff;margin-bottom:20px}
+.contact .q{font:600 16px/1.4 var(--cinzel);letter-spacing:.14em;color:#e7c6cb;margin-bottom:22px}
+.contact .bigphone{display:inline-flex;align-items:center;gap:14px;font:400 clamp(38px,5vw,60px)/1 var(--fred);color:#fff;text-decoration:none}
+.contact .bigphone .ph{width:34px;height:34px}
+.contact .mail{margin-top:18px;font-size:18px}
+.contact .mail a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}
+
+footer{background:var(--ink);color:#b4ab98;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding-top:22px;padding-bottom:24px}
+footer a{color:#e8e2d4;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1000px){
+  .brand img{width:210px}
+  .brand .name{font-size:23px}
+  .head-call strong{font-size:30px}
+  nav.bar a{padding:14px 14px 12px;font-size:14.5px}
+  .tiles .wrap{gap:18px}
+  .tile h2{font-size:22px}
+  .tile p{padding:20px 20px 24px}
+  .plaque{margin-top:-80px}
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .head-call{display:none}
+  nav.bar{border:0;background:none;height:0}
+  nav.bar ul{display:none;position:absolute;left:0;right:0;top:100%;z-index:30;flex-direction:column;background:var(--paper);border-top:1px solid var(--line);border-bottom:3px solid var(--taupe);padding:6px 28px 14px;box-shadow:0 18px 28px -18px rgba(0,0,0,.4)}
+  nav.bar ul.open{display:flex}
+  nav.bar li+li{border-left:0}
+  nav.bar li{border-bottom:1px solid var(--line)}
+  nav.bar a{color:var(--taupe-d);text-shadow:none;padding:16px 0;font-size:16px}
+  nav.bar a.current{background:none;color:var(--burg)}
+  .tiles .wrap{grid-template-columns:1fr;max-width:520px}
+  .plaque{margin:-50px 20px 0;padding:30px 26px 28px}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  header.site .wrap{padding-top:12px;padding-bottom:12px;gap:12px}
+  .brand{gap:12px}
+  .brand img{width:118px}
+  .brand .name{font-size:17px;color:var(--taupe-d)}
+  .hero{padding:0}
+  .hero .photo{border:0;box-shadow:none}
+  .plaque{margin:-26px 12px 0;padding:24px 18px 24px}
+  .where{font-size:12.5px;margin-bottom:10px}
+  .plaque h1{font-size:27px}
+  .plaque .sub{font-size:17.5px;margin-bottom:18px}
+  .btn{width:100%}
+  .badges{padding:34px 0 0}
+  .badges .wrap{gap:18px 26px}
+  .badges .heil{width:150px}
+  .badges .elite{width:66px}
+  .tiles{padding:36px 0 54px}
+  .tile .pic{height:auto;padding:20px}
+  .contact{padding:50px 0 54px}
+  footer .wrap{flex-direction:column}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--burg);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--cinzel);letter-spacing:.08em;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:2px solid var(--rose)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="masthead">
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top" aria-label="RSA Heating &amp; Air Conditioning LLC, home">
+    <img src="img/logo.png" alt="RSA LLC logo" width="648" height="168">
+    <span class="name">RSA Heating &amp; Air Conditioning LLC</span>
+  </a>
+  <a class="head-call" href="tel:8649407967"><strong><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>864-940-7967</strong></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+<nav class="bar" aria-label="Main">
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">ABOUT US</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">OUR WORK</a></li>
+    <li><a href="#" onclick="return false">Equipment</a></li>
+    <li><a href="#" onclick="return false">Quotes</a></li>
+    <li><a href="#" onclick="return false">Financing</a></li>
+  </ul>
+</nav>
+</div>
+
+<section class="hero">
+  <div class="frame">
+    <img class="photo" src="img/house.jpg" alt="Brick two-story home with a front porch and an American flag" width="969" height="502">
+    <div class="plaque">
+      <span class="where"><svg class="ph" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Anderson, SC</span>
+      <h1>Trusted heating and air experts <em>you can count on</em></h1>
+      <p class="sub">Quality service from start to finish</p>
+      <div class="ctas">
+        <a class="btn btn-burg" href="tel:8649407967"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>864-940-7967</a>
+        <span class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.9</strong> on Google · 29 reviews</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="badges" aria-label="Dealer and financing">
+  <div class="wrap">
+    <img class="heil" src="img/heil.png" alt="Heil Heating &amp; Cooling Products" width="199" height="69">
+    <img class="elite" src="img/elite-dealer.jpg" alt="Elite Dealer" width="80" height="72">
+    <a href="https://retailservices.wellsfargo.com/pl/0030094643" target="_blank" rel="noopener"><img class="wf" src="img/wells-fargo-financing.png" alt="Financing provided by Wells Fargo Bank, N.A. with approved credit. Equal Housing Lender. Learn More" width="250" height="90"></a>
+  </div>
+</section>
+
+<section class="tiles" aria-label="Services, our work and about us">
+  <div class="wrap">
+    <a class="tile" href="#" onclick="return false">
+      <h2>Our Services</h2>
+      <div class="pic"><img src="img/water-heater.jpg" alt="Tankless water heater installation" width="188" height="187"></div>
+      <p>Residential and light commercial HVAC services including repairs, maintenance, replacements, duct, and new installation.</p>
+    </a>
+    <a class="tile" href="#" onclick="return false">
+      <h2>View our work</h2>
+      <div class="pic"><img src="img/ac-units.jpg" alt="Two outdoor air conditioning units installed side by side" width="278" height="177"></div>
+      <p>From service to complete system installs, we take pride in quality workmanship on every job.</p>
+    </a>
+    <a class="tile" href="#" onclick="return false">
+      <h2>Learn about us</h2>
+      <div class="pic"><img src="img/owner.jpg" alt="Portrait in an RSA Heating &amp; Air shirt" width="207" height="181"></div>
+      <p>Family owned and operated company started in 2010 with a goal to use our 30 years of experience to provide honest, dependable, affordable service to our local community.</p>
+    </a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="name">RSA Heating &amp; Air Conditioning LLC</p>
+    <a class="bigphone" href="tel:8649407967"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>864-940-7967</a>
+    <p class="mail">E-Mail: <a href="mailto:rsahvac@gmail.com">rsahvac@gmail.com</a></p>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>Copyright 2026. RSA Heating &amp; Air Conditioning LLC. All rights reserved.</span>
+  <a href="tel:8649407967">864-940-7967</a>
+</div></footer>
+
+<a class="callbar" href="tel:8649407967"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 864-940-7967</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
