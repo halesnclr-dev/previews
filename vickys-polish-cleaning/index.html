@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vicky's Polish Cleaning Service | Schaumburg | 630-688-9666</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;0,6..12,800;1,6..12,800;1,6..12,900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --orange:#f47b20; --orange-dk:#d9620c; --orange-lt:#fde3cd; --sun:#faef62; --sun-2:#f8d756;
+  --ink:#2f2b28; --grey:#6d6863; --line:#eee4da; --cream:#fffaf3; --blush:#fff4ea;
+  --display:"Marcellus", "Optima", "Candara", serif;
+  --sans:"Nunito Sans", "Segoe UI", Tahoma, Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:19px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+h1,h2{text-wrap:balance}
+.spk{width:22px;height:22px;flex:none;color:currentColor}
+
+/* header: their orange band with the twin yellow stripes */
+header.top{background:var(--orange);color:#fff;position:relative}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:108px}
+.logo{position:relative;display:inline-block;text-decoration:none;color:#fff;font:400 34px/1 var(--display);letter-spacing:.035em;text-transform:uppercase;font-variant:small-caps;white-space:nowrap}
+.logo .big{font-size:1.25em}
+.logo .spk{position:absolute;color:#fff;width:24px;height:24px}
+.logo .s1{left:75px;top:-17px}
+.logo .s2{right:-18px;top:-22px;width:20px;height:20px}
+.head-call{display:flex;align-items:baseline;gap:12px;text-decoration:none;color:#fff;white-space:nowrap}
+.head-call small{font:400 21px/1 var(--display)}
+.head-call strong{font:400 36px/1 var(--display);letter-spacing:.01em}
+.head-call:hover strong{color:var(--sun)}
+.stripes{height:16px;background:linear-gradient(var(--orange) 0 2px,var(--sun) 2px 6px,var(--orange) 6px 10px,var(--sun) 10px 14px,var(--orange) 14px 16px)}
+
+nav.main{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+nav.main .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px;position:relative}
+nav.main ul{width:100%;justify-content:space-between}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main li a{display:block;padding:20px 15px;font:400 20px/1 var(--display);color:#6f6a66;text-decoration:none;white-space:nowrap}
+nav.main li:first-child a{padding-left:0}
+nav.main li a:hover{color:var(--orange)}
+nav.main li a.current{color:var(--orange)}
+.head-right{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.social{display:flex;gap:8px}
+.social a{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;background:#fff;border:1px solid var(--line);border-radius:30px;font:700 13px/1 var(--sans);color:var(--grey);text-decoration:none}
+.social a:hover{border-color:var(--orange);color:var(--orange-dk)}
+.social svg{width:16px;height:16px}
+.bar-tel{display:none;align-items:center;gap:8px;font:800 18px/1 var(--sans);color:var(--orange-dk);text-decoration:none}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto}
+
+/* hero */
+.hero{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 590px;gap:60px;align-items:center;padding-top:72px;padding-bottom:88px}
+.eyebrow{display:flex;align-items:center;gap:10px;font:800 14px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange-dk);margin-bottom:16px}
+.eyebrow .spk{width:18px;height:18px;color:var(--orange)}
+.hero h1{font:italic 900 clamp(60px,7vw,92px)/.98 var(--sans);letter-spacing:-.02em;color:var(--orange);margin-bottom:26px;position:relative;display:inline-block}
+.hero h1 .spk{position:absolute;right:-30px;top:-16px;width:34px;height:34px;color:var(--sun-2)}
+.hero .lead{font-size:21px;line-height:1.55;color:var(--ink);font-weight:600;max-width:28em}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 28px;border-radius:40px;font:800 18px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-orange{background:var(--orange);color:#fff;box-shadow:0 12px 26px -14px rgba(217,98,12,.9)}
+.btn-orange:hover{background:var(--orange-dk)}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;font:700 15.5px/1.3 var(--sans);color:var(--grey)}
+.trust span{display:inline-flex;align-items:center;gap:8px}
+.trust .spk{width:16px;height:16px;color:var(--orange)}
+.photo{position:relative;isolation:isolate}
+.photo img{width:100%;border-radius:22px;box-shadow:0 34px 60px -36px rgba(90,50,10,.6)}
+.photo::before{content:"";position:absolute;inset:-20px 40px 40px -20px;border-radius:26px;background:var(--sun);opacity:.6;z-index:-1}
+.photo .glint{position:absolute;color:#fff;filter:drop-shadow(0 0 6px rgba(255,255,255,.9))}
+.photo .g1{left:14%;bottom:17%;width:34px;height:34px}
+.photo .g2{right:17%;top:27%;width:22px;height:22px}
+.photo .g3{left:40%;top:5%;width:18px;height:18px}
+
+/* kinds strip */
+.kinds{background:var(--orange);color:#fff}
+.kinds ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;padding:22px 0}
+.kinds li{display:flex;align-items:center;gap:14px;font:400 22px/1.2 var(--display);letter-spacing:.02em}
+.kinds li .spk{width:16px;height:16px;color:var(--sun)}
+.kinds li:first-child .spk{display:none}
+
+/* mission */
+.sec{padding:104px 0}
+.label{display:flex;align-items:center;gap:10px;font:800 14px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange-dk);margin-bottom:18px}
+.label .spk{width:18px;height:18px;color:var(--orange)}
+.mission .statement{font:400 clamp(32px,3.5vw,46px)/1.2 var(--display);color:var(--ink);max-width:22em;margin-bottom:56px}
+.mission .statement em{font-style:normal;color:var(--orange-dk);background:linear-gradient(transparent 64%,var(--orange-lt) 64% 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.trio > div{background:var(--blush);border-radius:18px;padding:32px 30px 34px;border-top:4px solid var(--orange)}
+.trio h3{display:flex;align-items:center;gap:10px;font:400 26px/1.15 var(--display);color:var(--ink);margin-bottom:12px}
+.trio h3 .spk{width:20px;height:20px;color:var(--orange)}
+.trio p{font-size:18px;color:#4a4541}
+.trio .big{font:italic 900 40px/1.05 var(--sans);color:#fff}
+.trio .lead-card{background:var(--orange);border-top-color:var(--sun);display:flex;align-items:center}
+
+/* custom cleanings */
+.custom{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.custom .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+.custom h2{font:400 clamp(32px,3.4vw,44px)/1.15 var(--display);color:var(--ink)}
+.rates{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.rate{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 26px;box-shadow:0 22px 40px -34px rgba(90,50,10,.6)}
+.rate b{display:block;font:italic 900 28px/1.05 var(--sans);color:var(--orange);margin-bottom:8px}
+.rate span{font:700 15.5px/1.35 var(--sans);color:var(--grey)}
+.rates p{grid-column:1/-1;font-size:18px;color:#4a4541}
+.rates p.note{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:14px;padding:16px 20px;border:1px dashed #f2c39b;font-weight:700;color:var(--ink)}
+.rates p.note .spk{width:18px;height:18px;color:var(--orange);margin-top:4px}
+
+/* call band */
+.call{background:var(--orange);color:#fff;text-align:center;padding:80px 0 72px;position:relative}
+.call::before,.call::after{content:"";position:absolute;left:0;right:0;height:16px;background:linear-gradient(var(--orange) 0 2px,var(--sun) 2px 6px,var(--orange) 6px 10px,var(--sun) 10px 14px,var(--orange) 14px 16px)}
+.call::before{top:0}.call::after{bottom:0}
+.call small{display:block;font:400 26px/1.2 var(--display);margin-bottom:8px;color:#fff6ee}
+.call a.num{display:inline-block;font:400 clamp(48px,7vw,84px)/1 var(--display);color:#fff;text-decoration:none;letter-spacing:.01em}
+.call a.num:hover{color:var(--sun)}
+.call .spk{width:30px;height:30px;color:var(--sun);vertical-align:top;margin:0 6px}
+
+footer{background:#fff;color:var(--grey);font:400 15px/1.5 var(--sans);border-top:6px solid var(--orange)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;padding-top:30px;padding-bottom:32px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer nav a{text-decoration:none;font:400 16px/1.4 var(--display);color:#6f6a66}
+footer nav a:hover{color:var(--orange)}
+footer .fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:16px;border-top:1px solid var(--line)}
+footer .fine a{color:var(--orange-dk);font-weight:700;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .logo{font-size:29px}
+  .head-call small{font-size:18px}
+  .head-call strong{font-size:30px}
+  nav.main li a{padding:20px 10px;font-size:18px}
+  .hero .wrap{grid-template-columns:1fr 470px;gap:44px}
+  .kinds li{font-size:19px}
+  .custom .wrap{gap:48px}
+}
+@media (max-width:900px){
+  header.top .wrap{flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding-top:22px;padding-bottom:18px}
+  .head-right{flex-direction:row-reverse;align-items:center;gap:20px}
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:4px 32px 16px;box-shadow:0 18px 26px -18px rgba(0,0,0,.35);border-top:3px solid var(--orange)}
+  nav.main ul.open{display:flex}
+  nav.main li a,nav.main li:first-child a{padding:15px 0;border-bottom:1px solid var(--line);font-size:19px}
+  .burger{display:block}
+  .hero .wrap{grid-template-columns:1fr;gap:56px;padding-top:52px}
+  .photo{max-width:649px}
+  .trio{grid-template-columns:1fr;gap:16px}
+  .custom .wrap{grid-template-columns:1fr;gap:36px}
+  .kinds ul{justify-content:flex-start}
+}
+@media (max-width:600px){
+  body{font-size:17.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{padding-top:18px;padding-bottom:14px;gap:8px}
+  .logo{font-size:25px;letter-spacing:.02em;line-height:1.02}
+  .logo .l{display:block}
+  .logo .s1{left:52px;top:-14px;width:18px;height:18px}
+  .logo .s2{display:none}
+  .head-call small{font-size:15px}
+  .head-call strong{font-size:22px}
+  .stripes{height:12px;background:linear-gradient(var(--orange) 0 1px,var(--sun) 1px 4px,var(--orange) 4px 7px,var(--sun) 7px 10px,var(--orange) 10px 12px)}
+  nav.main .wrap{min-height:54px}
+  nav.main ul{padding:4px 20px 16px}
+  .head-right{display:none}
+  .bar-tel{display:inline-flex}
+  footer .social{flex-wrap:wrap}
+  .hero .wrap{padding-top:30px;padding-bottom:56px;gap:40px}
+  .eyebrow{font-size:12.5px;letter-spacing:.12em;margin-bottom:10px}
+  .hero h1{font-size:56px;margin-bottom:16px}
+  .hero h1 .spk{right:-26px;top:-10px;width:26px;height:26px}
+  .hero .lead{font-size:18px}
+  .ctas{flex-direction:column;margin:24px 0 18px}
+  .trust{font-size:14.5px;gap:8px 16px}
+  .photo::before{inset:-12px 22px 22px -12px}
+  .photo img{border-radius:16px}
+  .kinds ul{flex-direction:column;gap:8px;padding:22px 0}
+  .kinds li{font-size:20px}
+  .kinds li:first-child .spk{display:inline}
+  .sec{padding:64px 0}
+  .mission .statement{margin-bottom:36px}
+  .trio > div{padding:24px 22px 26px}
+  .trio .big{font-size:30px}
+  .rates{grid-template-columns:1fr 1fr;gap:12px}
+  .rate{padding:20px 18px}
+  .rate b{font-size:23px}
+  .rate span{font-size:14.5px}
+  .call{padding:64px 0 58px}
+  .call small{font-size:21px}
+  .call a.num{font-size:44px}
+  .call .spk{width:22px;height:22px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--orange);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.2);border-top:3px solid var(--sun)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="spark" viewBox="0 0 24 24"><g stroke="currentColor" stroke-linecap="round" fill="none"><path d="M12 1v22M1 12h22" stroke-width="2.2"/><path d="M4.6 4.6l14.8 14.8M19.4 4.6L4.6 19.4" stroke-width="1.5"/></g><circle cx="12" cy="12" r="2.4" fill="currentColor"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Vicky's Polish Cleaning Service, home"><svg class="spk s1"><use href="#spark"/></svg><span class="l"><span class="big">V</span>icky's <span class="big">P</span>olish</span> <span class="l"><span class="big">C</span>leaning <span class="big">S</span>ervice</span><svg class="spk s2"><use href="#spark"/></svg></a>
+  <div class="head-right">
+  <div class="social">
+    <a href="http://yelp.com/biz/vickys-polish-cleaning-service-schaumburg" target="_blank" rel="noopener" aria-label="Yelp"><svg viewBox="0 0 24 24" fill="#d32323"><path d="M12.3 2.2c-.6-.3-3.9.6-4.6 1.2-.3.3-.4.6-.3 1l3.8 6.3c.4.7 1.6.5 1.6-.4l.2-7.2c0-.4-.3-.7-.7-.9zM10.5 14.3c.6-.2.6-1 0-1.3l-5.6-2.5c-.4-.2-.8-.1-1 .3-.5.7-.8 3.4-.5 4.4.1.4.5.6.9.5zM12.2 16.1c-.4-.5-1.2-.3-1.3.3l-.6 5.6c0 .4.2.8.6.9.9.3 3.4-.5 4-1.1.3-.3.3-.7.1-1zM19.9 13.2l-5.5-1.7c-.6-.2-1.2.5-.8 1l3.4 4.7c.3.4.7.5 1.1.3.8-.5 2.3-2.6 2.3-3.5 0-.4-.2-.7-.5-.8zM13.7 9.8l3.7-4.4c.3-.3.3-.8 0-1.1-.7-.6-3.1-1.6-4-1.5-.4 0-.7.4-.7.8l.2 5.8c0 .7.4.9.8.4z"/></svg><span>Yelp</span></a>
+    <a href="http://www.facebook.com/pages/Vickys-Polish-Cleaning-Service/156289471063994" target="_blank" rel="noopener" aria-label="Like us on Facebook"><svg viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#3b5998"/><path d="M16.5 24v-9h3l.5-3.5h-3.5V9.3c0-1 .3-1.7 1.8-1.7H20V4.5c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.6h-3V15h3v9z" fill="#fff"/></svg><span>Like us on Facebook</span></a>
+  </div>
+  <a class="head-call" href="tel:6306889666"><small>Call Us Now</small><strong>630-688-9666</strong></a>
+  </div>
+</div><div class="stripes" aria-hidden="true"></div></header>
+
+<nav class="main" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Residential Services</a></li>
+    <li><a href="#" onclick="return false">Commercial Services</a></li>
+    <li><a href="#" onclick="return false">Testimonials</a></li>
+    <li><a href="#" onclick="return false">Free Estimate</a></li>
+    <li><a href="#" onclick="return false">FAQ</a></li>
+    <li><a href="#" onclick="return false">Contact</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:6306889666"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>630-688-9666</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><svg class="spk"><use href="#spark"/></svg>Schaumburg · Chicagoland</p>
+    <h1>Let it shine!<svg class="spk"><use href="#spark"/></svg></h1>
+    <p class="lead">Since 2007, Vicky's Polish Cleaning Service has been servicing Chicagoland for residential, commercial, move-in, move-out and post-construction cleanings.</p>
+    <div class="ctas">
+      <a class="btn btn-orange" href="tel:6306889666"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 630-688-9666</a>
+    </div>
+    <p class="trust"><span><svg class="spk"><use href="#spark"/></svg>Fully insured and bonded</span></p>
+  </div>
+  <figure class="photo">
+    <img src="img/kitchen.jpg" alt="A clean, bright kitchen with an island and stainless appliances" width="649" height="466">
+    <svg class="glint g1" aria-hidden="true"><use href="#spark"/></svg><svg class="glint g2" aria-hidden="true"><use href="#spark"/></svg><svg class="glint g3" aria-hidden="true"><use href="#spark"/></svg>
+  </figure>
+</div></section>
+
+<section class="kinds" aria-label="Cleanings"><div class="wrap"><ul>
+  <li><svg class="spk"><use href="#spark"/></svg>Residential</li>
+  <li><svg class="spk"><use href="#spark"/></svg>Commercial</li>
+  <li><svg class="spk"><use href="#spark"/></svg>Move-in</li>
+  <li><svg class="spk"><use href="#spark"/></svg>Move-out</li>
+  <li><svg class="spk"><use href="#spark"/></svg>Post-construction cleanings</li>
+</ul></div></section>
+
+<section class="sec mission"><div class="wrap">
+  <p class="label"><svg class="spk"><use href="#spark"/></svg>Our mission</p>
+  <p class="statement">Our mission is to provide <em>a quality and professional cleaning</em> at a competitive price.</p>
+  <div class="trio">
+    <div class="lead-card"><p class="big">Your time is valuable!</p></div>
+    <div><h3><svg class="spk"><use href="#spark"/></svg>Trained professionals</h3><p>Our staff of trained professionals is carefully evaluated to ensure you receive service that fits your needs.</p></div>
+    <div><h3><svg class="spk"><use href="#spark"/></svg>Peace of mind</h3><p>Vicky's Polish Cleaning Service is also fully insured and bonded for your peace of mind.</p></div>
+  </div>
+</div></section>
+
+<section class="sec custom"><div class="wrap">
+  <div>
+    <h2>We customize your cleanings to fulfill your needs.</h2>
+  </div>
+  <div class="rates">
+    <div class="rate"><b>Flat rate</b><span>cleanings</span></div>
+    <div class="rate"><b>Hourly</b><span>cleanings</span></div>
+    <p>Flat rate cleanings or hourly cleanings are available for our regular clients.</p>
+    <p class="note"><svg class="spk"><use href="#spark"/></svg>Our first time cleanings are available only by hourly rate.</p>
+  </div>
+</div></section>
+
+<section class="call" id="contact"><div class="wrap">
+  <small>Call Us Now</small>
+  <a class="num" href="tel:6306889666">630-688-9666</a>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Residential Services</a>
+    <a href="#" onclick="return false">Commercial Services</a>
+    <a href="#" onclick="return false">Testimonials</a>
+    <a href="#" onclick="return false">Free Estimate</a>
+    <a href="#" onclick="return false">FAQ</a>
+    <a href="#" onclick="return false">Contact</a>
+  </nav>
+  <div class="social">
+    <a href="http://yelp.com/biz/vickys-polish-cleaning-service-schaumburg" target="_blank" rel="noopener">Check out Vicky's Polish Cleaning Service on Yelp</a>
+    <a href="http://www.facebook.com/pages/Vickys-Polish-Cleaning-Service/156289471063994" target="_blank" rel="noopener">Like us on Facebook</a>
+  </div>
+  <div class="fine">
+    <span>Copyright 2026 Vicky's Polish Cleaning Service All rights reserved</span>
+    <span><a href="tel:6306889666">630-688-9666</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:6306889666"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 630-688-9666</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
