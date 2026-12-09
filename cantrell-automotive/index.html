@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cantrell Automotive Inc. - Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#213d75; --navy-d:#172d58; --navy-dd:#0f2045; --blue:#1d43a6;
+  --red:#c8262c; --red-d:#a81d22;
+  --sky:#e4e6e8; --steel:#cfd1d2; --paper:#f1f1f1; --ink:#1a2233; --muted:#5a6272; --line:#dcdee2;
+  --cond:"Saira Condensed","Arial Narrow",Arial,sans-serif;
+  --sans:"IBM Plex Sans",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1232px;margin:0 auto;padding:0 24px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* header: navy fascia with a red rule, like their old theme */
+header.top{background:var(--navy);color:#fff;border-bottom:4px solid var(--red)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:96px}
+.brand{text-decoration:none;color:#fff;font:700 38px/1 var(--cond);letter-spacing:.005em;white-space:nowrap}
+.brand small{font-size:.62em;font-weight:600;margin-left:4px;color:#c9d3ea}
+.head-info{display:flex;align-items:center;gap:28px;font-size:14.5px;line-height:1.4;color:#c9d3ea}
+.head-info address{font-style:normal;text-align:right}
+.head-info .mail{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
+.head-tel{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;color:#fff;padding-left:28px;border-left:1px solid rgba(255,255,255,.2)}
+.head-tel small{font:600 12px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#9fb0d6}
+.head-tel strong{font:700 30px/1.05 var(--cond)}
+
+nav.main{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+nav.main .wrap{display:flex;align-items:center;justify-content:space-between;min-height:52px;position:relative}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main li a{display:block;padding:15px 20px;font:700 15px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#3a4252;text-decoration:none}
+nav.main li a:hover{color:var(--navy)}
+nav.main li a.current{color:#fff;background:var(--navy)}
+.nav-tel{display:none;align-items:center;gap:8px;font:700 21px/1 var(--cond);color:var(--navy);text-decoration:none}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:var(--navy);margin:5px auto}
+
+/* hero: their own photo, with the welcome line set into its sky */
+.hero{padding:28px 0 0;background:linear-gradient(#fff 0,#fff 72%,var(--navy) 72%)}
+.shot{position:relative;container-type:inline-size;background:var(--sky);border-radius:4px;overflow:hidden;box-shadow:0 30px 50px -34px rgba(15,32,69,.8)}
+.shot img{width:100%}
+.sky{position:absolute;left:3.6cqw;top:4cqw;width:76cqw}
+.sky h1{font:700 3.6cqw/1.07 var(--cond);color:var(--navy-dd);letter-spacing:-.003em}
+.sky h1 em{font-style:normal;color:var(--red)}
+.act{display:flex;align-items:center;flex-wrap:wrap;gap:1.2cqw 2.2cqw;margin-top:2.4cqw}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:3px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 18px -10px rgba(168,29,34,.9)}
+.btn-red:hover{background:var(--red-d)}
+.rating{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;font-size:16px;color:#2f3a52;background:rgba(255,255,255,.72);padding:9px 14px;border-radius:3px}
+.rating .stars{color:#e8a40c;letter-spacing:2px;font-size:18px}
+.rating strong{color:var(--navy-dd);font-size:17px}
+.below{background:var(--navy);height:56px}
+
+/* why choose: a five-line work order */
+.why{padding:74px 0 86px;background:#fff}
+.why .wrap{display:grid;grid-template-columns:330px 1fr;gap:56px;align-items:start}
+.why-head{position:sticky;top:84px}
+.why h2{font:700 46px/1.02 var(--cond);color:var(--navy);margin-bottom:18px}
+.why-head .rule{width:72px;height:4px;background:var(--red);margin-bottom:30px}
+.bays{border:1px solid var(--line);padding:6px;background:#fff;border-radius:3px;box-shadow:0 14px 26px -20px rgba(15,32,69,.7)}
+.bays img{width:100%;border-radius:1px}
+.order{list-style:none;border-top:2px solid var(--navy)}
+.order li{display:grid;grid-template-columns:56px 1fr 190px;gap:0 24px;align-items:start;padding:26px 0 28px;border-bottom:1px solid var(--line)}
+.order .no{font:700 17px/1 var(--cond);color:var(--navy);letter-spacing:.06em;padding-top:7px}
+.order h3{display:inline-block;font:700 19px/1 var(--cond);letter-spacing:.07em;text-transform:uppercase;color:#fff;background:var(--red);padding:7px 14px 6px;border-radius:2px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.14);margin-bottom:12px}
+.order p{color:#343c4c}
+.order .fig{justify-self:end;text-align:right;font:800 34px/1 var(--cond);color:var(--navy);padding-top:2px}
+.order .fig small{display:block;font:600 12px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.order .fig.brands{font:700 17px/1.35 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+
+/* contact */
+.visit{background:var(--paper);border-top:1px solid var(--line);padding:64px 0}
+.card{display:grid;grid-template-columns:1.1fr .9fr 1.2fr;background:#fff;border:1px solid var(--line);border-top:6px solid var(--navy);border-radius:4px}
+.visit .cell{padding:34px 32px;border-left:1px solid var(--line)}
+.visit .cell:first-child{border-left:0}
+.visit .lbl{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.visit .name{font:700 30px/1.05 var(--cond);color:var(--navy)}
+.visit address{font-style:normal;font-size:18px;line-height:1.5}
+.bigphone{font:700 38px/1 var(--cond);color:var(--navy);text-decoration:none}
+.bigphone:hover{color:var(--red)}
+.visit .mail{font-size:17px;font-weight:600;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--red);overflow-wrap:anywhere}
+
+footer{background:var(--navy-dd);color:#a9b6d3;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 28px;padding-top:26px;padding-bottom:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer .fine a{color:#fff;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .head-info address{display:none}
+  .head-tel{border-left:0;padding-left:0}
+  .order li{grid-template-columns:44px 1fr 150px;gap:0 18px}
+  .order .fig{font-size:28px}
+  .card{grid-template-columns:1fr 1fr}
+  .visit .cell:first-child{grid-column:1/-1;border-bottom:1px solid var(--line)}
+  .visit .cell:nth-child(2){border-left:0}
+  .why .wrap{grid-template-columns:260px 1fr;gap:40px}
+  .why h2{font-size:40px}
+}
+@media (max-width:860px){
+  .why .wrap{grid-template-columns:1fr;gap:26px}
+  .why-head{position:static}
+}
+@media (max-width:860px){
+  /* the photo's sky gets too small: text moves onto the navy above it */
+  .hero{padding:0;background:var(--navy)}
+  .hero .wrap{padding:0}
+  .shot{container-type:normal;border-radius:0;display:flex;flex-direction:column-reverse;background:var(--navy);box-shadow:none}
+  .sky{position:static;width:auto;padding:28px 24px 28px}
+  .sky h1{font-size:34px;line-height:1.1;color:#fff}
+  .sky h1 em{color:#ff9396}
+  .act{gap:14px;margin-top:22px}
+  .rating{background:none;padding:0;color:#c9d3ea}
+  .rating strong{color:#fff}
+  .rating .stars{color:#ffc83a}
+  .below{height:0}
+  .bays{display:none}
+  .why-head .rule{margin-bottom:0}
+}
+@media (max-width:760px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:4px 24px 14px;box-shadow:0 16px 24px -14px rgba(15,32,69,.45);border-bottom:3px solid var(--navy)}
+  nav.main ul.open{display:flex}
+  nav.main li a{padding:16px 0;border-bottom:1px solid var(--line)}
+  nav.main li a.current{background:none;color:var(--red)}
+  .burger{display:block}
+  .nav-tel{display:inline-flex}
+  .head-info{display:none}
+  header.top .wrap{min-height:72px}
+  .brand{font-size:31px}
+  .below{display:none}
+}
+@media (max-width:600px){
+  .sky{padding:24px 20px 24px}
+  .sky h1{font-size:30px}
+  .act .btn{width:100%}
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:64px}
+  .brand{font-size:27px}
+  .nav-tel{font-size:19px}
+  nav.main .wrap{min-height:50px}
+  .why{padding:52px 0 56px}
+  .why h2{font-size:36px}
+  .order li{grid-template-columns:30px 1fr;padding:22px 0 24px}
+  .order .no{padding-top:6px}
+  .order .fig{grid-column:2;justify-self:start;text-align:left;margin-top:12px;font-size:26px;display:flex;align-items:baseline;gap:10px}
+  .order .fig small{margin-top:0}
+  .order .fig.brands{font-size:15px}
+  .order h3{font-size:17px}
+  .visit{padding:40px 0}
+  .card{grid-template-columns:1fr}
+  .visit .cell{padding:24px 22px;border-left:0;border-top:1px solid var(--line)}
+  .visit .cell:first-child{border-top:0;border-bottom:0}
+  .bigphone{font-size:34px}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">Cantrell Automotive<small>Inc.</small></a>
+  <div class="head-info">
+    <address>3056 McKelvey Rd.<br>Bridgeton, MO 63044-2517<br><a class="mail" href="mailto:wcantrell@cantrellautomotive.com">wcantrell@cantrellautomotive.com</a></address>
+    <a class="head-tel" href="tel:3142910464"><small>ph:</small><strong>(314) 291-0464</strong></a>
+  </div>
+</div></header>
+
+<nav class="main" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul>
+  <a class="nav-tel" href="tel:3142910464"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(314) 291-0464</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div class="shot">
+    <img src="img/station.jpg" alt="Cantrell Automotive's service bays and fuel islands on McKelvey Rd." width="1229" height="711">
+    <div class="sky">
+      <h1>We've been providing fuel and auto repair service to the residents of <em>Bridgeton and Maryland Heights, Missouri</em> since 1979.</h1>
+      <div class="act">
+        <a class="btn btn-red" href="tel:3142910464"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (314) 291-0464</a>
+        <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0</strong> on Carfax · 40+ reviews</span></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+<div class="below" aria-hidden="true"></div>
+
+<section class="why"><div class="wrap">
+  <div class="why-head">
+    <h2>Why Choose Cantrell Automotive?</h2>
+    <p class="rule" aria-hidden="true"></p>
+    <figure class="bays"><img src="img/bays.jpg" alt="Their three service bays: ASE Certified Mechanic, Tune Up, State Inspection" width="500" height="166"></figure>
+  </div>
+  <ol class="order">
+    <li>
+      <span class="no">01</span>
+      <div><h3>Experience</h3><p>We have been diagnosing and repairing cars and light trucks of all makes and models in the same location for over 45 years.</p></div>
+      <div class="fig">45+<small>years</small></div>
+    </li>
+    <li>
+      <span class="no">02</span>
+      <div><h3>Reputation</h3><p>Feedback from our customers consistently shows 95% to 100% satisfaction with our Service Quality, Timely Completion, Accurate Estimates and Professional Communication.</p></div>
+      <div class="fig">95–100%<small>satisfaction</small></div>
+    </li>
+    <li>
+      <span class="no">03</span>
+      <div><h3>Technical Expertise</h3><p>Our technicians prove their knowledge through voluntary testing and certification with The National Association for Automotive Service Excellence (ASE).</p></div>
+      <div class="fig">ASE<small>certification</small></div>
+    </li>
+    <li>
+      <span class="no">04</span>
+      <div><h3>Quality Products</h3><p>A repair is only as good as the products used. High quality name brand parts and lubricants from companies like Fram, Mobil, Bendix, Walker, Moog, and many others ensure a long lasting repair.</p></div>
+    </li>
+    <li>
+      <span class="no">05</span>
+      <div><h3>Warranty</h3><p>All repairs completed to our high standards carry a minimum 12 month or 12,000 mile warranty on both parts and labor. Many of the parts we install carry longer or even Lifetime warranties.</p></div>
+      <div class="fig">12 / 12,000<small>month / mile warranty</small></div>
+    </li>
+  </ol>
+</div></section>
+
+<section class="visit" id="contact"><div class="wrap"><div class="card">
+  <div class="cell">
+    <p class="lbl">Address</p>
+    <p class="name">Cantrell Automotive Inc.</p>
+    <address>3056 McKelvey Rd.<br>Bridgeton, MO 63044-2517</address>
+  </div>
+  <div class="cell">
+    <p class="lbl">ph:</p>
+    <a class="bigphone" href="tel:3142910464">(314) 291-0464</a>
+  </div>
+  <div class="cell">
+    <p class="lbl">Email</p>
+    <a class="mail" href="mailto:wcantrell@cantrellautomotive.com">wcantrell@cantrellautomotive.com</a>
+  </div>
+</div></div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <p class="fine">Copyright 2026 Cantrell Automotive Inc. All rights reserved. · <a href="tel:3142910464">(314) 291-0464</a></p>
+</div></footer>
+
+<a class="callbar" href="tel:3142910464"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (314) 291-0464</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
