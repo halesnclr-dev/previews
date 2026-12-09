@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>J&amp;H Cleaning Services | (509) 539-3941</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0099ff; --blue-ink:#0068c4; --navy:#073058; --navy-2:#0b3f72;
+  --lime:#8dc643; --lime-deep:#5f9a1f; --lime-soft:#f0f8e6;
+  --sky:#eaf5ff; --ink:#13263b; --muted:#4f6276; --line:#d9e6f2;
+  --head:"Lexend", "Trebuchet MS", Arial, sans-serif;
+  --body:"Nunito Sans", "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* the logo's own device: a lime bar carrying blue spaced capitals */
+.tag{display:inline-block;background:var(--lime);color:var(--navy);font:700 13px/1.3 var(--head);letter-spacing:.24em;text-transform:uppercase;padding:8px 12px 8px 14px}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header.top .wrap{display:flex;align-items:center;gap:28px;min-height:96px;position:relative}
+.logo{flex:none;display:block}
+.logo img{width:200px}
+nav.main{margin-left:auto}
+nav.main>ul{display:flex;list-style:none;align-items:center;gap:2px}
+nav.main li{position:relative}
+nav.main a{display:block;padding:12px 13px;font:500 16px/1 var(--head);color:var(--ink);text-decoration:none;border-radius:4px;white-space:nowrap}
+nav.main a:hover{color:var(--blue-ink);background:var(--sky)}
+nav.main a.current{color:var(--blue-ink);box-shadow:inset 0 -3px 0 var(--lime)}
+nav.main .sub{display:none;position:absolute;top:100%;left:0;list-style:none;background:#fff;border:1px solid var(--line);border-top:3px solid var(--lime);min-width:180px;padding:6px;box-shadow:0 16px 30px -18px rgba(7,48,88,.45)}
+nav.main li:hover>.sub,nav.main li:focus-within>.sub{display:block}
+nav.main .more>a:after{content:"";display:inline-block;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px}
+.head-call{flex:none;display:inline-flex;align-items:center;gap:9px;background:var(--navy);color:#fff;text-decoration:none;font:700 17px/1 var(--head);padding:14px 18px;border-radius:40px}
+.head-call:hover{background:var(--blue-ink)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-8px}
+.burger span{display:block;width:26px;height:3px;border-radius:2px;background:var(--navy);margin:5px auto}
+
+/* hero: their slideshow laid out as one picture wall, the message card over its corner */
+.hero{background:linear-gradient(180deg,var(--sky) 0%,#fff 100%);padding:40px 0 20px}
+.stage{position:relative;display:flow-root}
+.gallery{position:absolute;right:0;top:0;width:min(820px,74%);display:grid;grid-template-columns:1fr 20%;gap:10px}
+.gallery>img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:72% 50%;border-radius:4px;box-shadow:0 26px 50px -30px rgba(7,48,88,.6)}
+.thumbs{display:grid;grid-template-rows:repeat(4,minmax(0,1fr));gap:8px;height:0;min-height:100%}
+.thumbs img{width:100%;height:100%;min-height:0;object-fit:cover;border-radius:4px}
+.card{position:relative;z-index:2;width:520px;max-width:100%;background:#fff;border-top:6px solid var(--blue);padding:36px 40px 32px;margin-top:44px;box-shadow:0 30px 60px -34px rgba(7,48,88,.55)}
+.card h1{font:800 clamp(38px,4.4vw,56px)/1.04 var(--head);letter-spacing:-.025em;color:var(--navy);margin:20px 0 16px}
+.card h1 span{color:var(--blue)}
+.card .lead{font-size:19px;line-height:1.5;color:#24384e}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 22px;border-radius:40px;font:700 17px/1 var(--head);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-main{background:var(--blue-ink);color:#fff}
+.btn-main:hover{background:var(--navy)}
+.btn-line{border:2px solid var(--line);color:var(--navy)}
+.btn-line:hover{border-color:var(--blue)}
+.insured{display:flex;align-items:center;gap:10px;font:600 15.5px/1.3 var(--head);color:var(--muted)}
+.insured:before{content:"";width:18px;height:18px;flex:none;border-radius:50%;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6 11-11-1.4-1.4z' fill='%23073058'/%3E%3C/svg%3E") center/13px no-repeat}
+
+/* sections */
+.sec{padding:84px 0}
+h2{font:800 clamp(30px,3.4vw,42px)/1.08 var(--head);letter-spacing:-.02em;color:var(--navy);margin:16px 0 24px}
+
+/* our services: a picture-menu of their three links */
+.services .wrap{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.frame{width:296px;flex:none;background:#fff;padding:6px;border-radius:4px;box-shadow:14px 14px 0 var(--lime),0 22px 40px -26px rgba(7,48,88,.5)}
+.frame img{border-radius:2px}
+.links{list-style:none;border-top:4px solid var(--lime)}
+.links a{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 4px;border-bottom:1px solid var(--line);font:700 clamp(22px,2.4vw,30px)/1.1 var(--head);color:var(--navy);text-decoration:none;letter-spacing:-.01em}
+.links a i{font-style:normal;font:500 30px/1 var(--head);color:var(--blue)}
+.links a:hover{color:var(--blue-ink)}
+.links a:hover i{color:var(--lime-deep)}
+
+/* we provide */
+.provide{background:var(--navy);color:#e6f1fb}
+.provide .wrap{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center}
+.provide h2{color:#fff}
+.provide .tag{background:var(--lime)}
+ul.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;margin-top:6px}
+ul.checks li{display:flex;gap:14px;align-items:flex-start;font:500 18.5px/1.4 var(--head);color:#fff;padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
+ul.checks li:before{content:"";width:24px;height:24px;flex:none;margin-top:-1px;border-radius:50%;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6 11-11-1.4-1.4z' fill='%23073058'/%3E%3C/svg%3E") center/17px no-repeat}
+.provide .frame{box-shadow:14px 14px 0 var(--blue)}
+
+/* guarantee */
+.guarantee .wrap{display:grid;grid-template-columns:284px 1fr;gap:60px;align-items:start}
+
+.guarantee p{font-size:20px;line-height:1.55;color:#24384e;margin-bottom:18px;max-width:34em}
+.guarantee p.big{font:600 clamp(24px,2.6vw,30px)/1.3 var(--head);color:var(--navy);letter-spacing:-.01em}
+
+/* contact + areas */
+.contact{background:var(--sky);border-top:1px solid var(--line)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
+.panel{background:var(--blue-ink);color:#fff;padding:36px 36px 30px;border-radius:4px;position:relative;overflow:hidden}
+.panel:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:var(--lime)}
+.panel h2{color:#fff;margin-top:0}
+.panel .name{font:700 19px/1.3 var(--head);margin-bottom:20px}
+dl.c dd a.bigphone{display:inline-block;font:800 clamp(34px,4vw,46px)/1.05 var(--head);letter-spacing:-.02em;color:#fff;border:0;margin:2px 0 6px}
+dl.c dd a.bigphone:hover{color:#dff0ff}
+dl.c{display:grid;gap:16px}
+dl.c dt{font:700 12px/1 var(--head);letter-spacing:.2em;text-transform:uppercase;color:#bfe2ff;margin-bottom:6px}
+dl.c dd{font-size:18px;word-break:break-word}
+dl.c dd a{color:#fff;font-weight:700;text-decoration:none;border-bottom:2px solid var(--lime)}
+.areas h3{font:700 21px/1.25 var(--head);color:var(--navy);margin:0 0 6px}
+.areas .group{margin-bottom:34px}
+.areas .region{font:600 15.5px/1.4 var(--body);color:var(--muted);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:10px 16px;font:600 16px/1.2 var(--head);color:var(--navy)}
+.chips span.home{background:var(--navy);border-color:var(--navy);color:#fff}
+
+footer{background:var(--navy);color:#bcd3ea;font:500 15px/1.5 var(--head)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:30px;padding-bottom:30px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer a{color:#fff}
+footer .rule{width:100%;height:4px;background:linear-gradient(90deg,var(--lime) 0 22%,var(--blue) 22% 100%);order:-1;margin-bottom:6px}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .burger{display:block}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-top:3px solid var(--lime);border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(7,48,88,.5);margin:0}
+  nav.main.open{display:block}
+  nav.main>ul{flex-direction:column;align-items:stretch;padding:6px 28px 16px;gap:0}
+  nav.main a{padding:16px 0;border-bottom:1px solid var(--line);border-radius:0;font-size:17px}
+  nav.main a:hover{background:none}
+  nav.main a.current{box-shadow:none}
+  nav.main .more>a:after{display:none}
+  nav.main .sub{display:block;position:static;border:0;box-shadow:none;padding:0 0 0 18px;min-width:0}
+  .head-call{margin-left:auto}
+  .gallery{width:64%}
+}
+@media (max-width:900px){
+  .stage{min-height:0;display:flex;flex-direction:column}
+  .gallery{display:contents}
+  .gallery>img{order:1;aspect-ratio:960/450}
+  .card{order:2}
+  .thumbs{order:3;height:auto;min-height:0;grid-template-rows:none;grid-template-columns:repeat(2,1fr);gap:10px;margin:24px 0 0}
+  .thumbs img{aspect-ratio:960/450;height:auto}
+  .card{width:auto;margin:-50px 24px 0;padding:30px 28px 26px}
+  .services .wrap,.provide .wrap,.guarantee .wrap,.contact .wrap{grid-template-columns:1fr;gap:36px}
+  .services .frame,.provide .frame{order:2}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 18px}
+  header.top .wrap{min-height:70px;gap:12px}
+  .logo img{width:150px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  nav.main>ul{padding:4px 18px 14px}
+  .hero{padding:0 0 8px;background:linear-gradient(180deg,#fff 0%,var(--sky) 40%,#fff 100%)}
+  .hero>.wrap{padding:0}
+  .gallery>img{border-radius:0}
+  .thumbs{padding:0 18px}
+  .card{margin:-34px 14px 0;padding:22px 20px 22px;border-top-width:5px}
+  .tag{font-size:11.5px;letter-spacing:.12em;padding:6px 9px 6px 10px}
+  .card h1{font-size:36px;margin:14px 0 10px}
+  .card .lead{font-size:17px}
+  .ctas{flex-direction:column;margin:18px 0 14px}
+  .sec{padding:56px 0}
+  .frame{width:auto;max-width:296px}
+  .links a{padding:18px 2px}
+  ul.checks{grid-template-columns:1fr;gap:0}
+  ul.checks li{font-size:17.5px}
+  .guarantee p{font-size:18px}
+  .panel{padding:28px 22px 26px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--blue-ink);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--head);text-decoration:none;box-shadow:0 -6px 18px rgba(7,48,88,.3);border-top:4px solid var(--lime)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="J&amp;H Cleaning Services, home"><img src="img/logo.png" alt="J&amp;H Cleaning Services" width="200" height="70"></a>
+  <nav class="main" id="nav" aria-label="Main"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Commercial</a></li>
+    <li><a href="#" onclick="return false">Additional Services</a></li>
+    <li class="more"><a href="#" onclick="return false">More About...</a>
+      <ul class="sub">
+        <li><a href="#" onclick="return false">About Us</a></li>
+        <li><a href="#" onclick="return false">Testimonials</a></li>
+      </ul>
+    </li>
+    <li><a href="#" onclick="return false">Contact</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:5095393941"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(509) 539-3941</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="stage">
+    <div class="gallery">
+      <img src="img/lead-cleaner.jpg" alt="A cleaner pushing a janitorial cart across a polished floor" width="960" height="450">
+      <div class="thumbs">
+        <img src="img/s-office.jpg" alt="A clean open-plan office" width="960" height="450">
+        <img src="img/s-desk.jpg" alt="A clean office with tall windows" width="960" height="450">
+        <img src="img/s-atrium.jpg" alt="A polished lobby staircase" width="960" height="450">
+        <img src="img/s-boardroom.jpg" alt="A clean glass-walled meeting room" width="960" height="450">
+      </div>
+    </div>
+    <div class="card">
+      <span class="tag">Tri-Cities and Surrounding Areas</span>
+      <h1>J&amp;H <span>Cleaning Services</span></h1>
+      <p class="lead">Your satisfaction is guaranteed; you are welcome to call us with any concerns and we will do our best to resolve them.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="tel:5095393941"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (509) 539-3941</a>
+        <a class="btn btn-line" href="mailto:jandhcleaningservices@yahoo.com">Email us</a>
+      </div>
+      <p class="insured">Licensed, bonded, and insured</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec services"><div class="wrap">
+  <figure class="frame"><img src="img/t-buffing.jpg" alt="Buffing a commercial floor" width="284" height="166"></figure>
+  <div>
+    <h2>Our Services</h2>
+    <ul class="links">
+      <li><a href="#" onclick="return false">Commercial <i>»</i></a></li>
+      <li><a href="#" onclick="return false">Additional Services <i>»</i></a></li>
+      <li><a href="#" onclick="return false">Janitorial <i>»</i></a></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="sec provide"><div class="wrap">
+  <div>
+    <h2>We Provide</h2>
+    <ul class="checks">
+      <li>Free Initial Consultation</li>
+      <li>Custom-Designed Package of Services</li>
+      <li>Daily, Weekly, Bi-Weekly, or Monthly Cleaning Schedules</li>
+      <li>Monthly Cleaning Inspection</li>
+      <li>Ongoing Quality Monitoring</li>
+      <li>Use of Environmentally-Safe Products upon request</li>
+    </ul>
+  </div>
+  <figure class="frame"><img src="img/t-wetfloor.jpg" alt="A wet-floor caution sign on a freshly mopped floor" width="284" height="166"></figure>
+</div></section>
+
+<section class="sec guarantee"><div class="wrap">
+  <figure class="frame">
+    <img src="img/t-handshake.jpg" alt="A handshake across a desk" width="284" height="166">
+  </figure>
+  <div>
+    <h2>Our Guarantee</h2>
+    <p class="big">J&amp;H Cleaning Services guarantees your satisfaction.</p>
+    <p>For your peace of mind, J&amp;H Cleaning Services is licensed, bonded, and insured.</p>
+  </div>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+  <div class="panel">
+    <h2>Contact</h2>
+    <p class="name">J&amp;H Cleaning Services</p>
+    <dl class="c">
+      <div><dt>Tel</dt><dd><a class="bigphone" href="tel:5095393941">(509) 539-3941</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:jandhcleaningservices@yahoo.com">jandhcleaningservices@yahoo.com</a></dd></div>
+      <div><dt>Connect</dt><dd><a href="#" onclick="return false">Apply Here</a></dd></div>
+    </dl>
+  </div>
+  <div class="areas">
+    <div class="group">
+      <h3>Residential Service Areas</h3>
+      <p class="region">Tri-Cities and Surrounding Areas</p>
+      <div class="chips"><span>Moses Lake</span><span class="home">Pasco</span><span>Kennewick</span><span>Richland</span><span>Walla Walla</span><span>Sunnyside</span></div>
+    </div>
+    <div class="group">
+      <h3>Commercial Service Areas</h3>
+      <p class="region">Washington State</p>
+      <div class="chips"><span>Seattle</span><span>Spokane</span><span>Tri-Cities</span></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span class="rule" aria-hidden="true"></span>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Commercial</a>
+    <a href="#" onclick="return false">Additional Services</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Testimonials</a>
+    <a href="#" onclick="return false">Contact</a>
+  </nav>
+  <span>©2026 J&amp;H Cleaning Services. All rights reserved. · <a href="tel:5095393941">(509) 539-3941</a></span>
+</div></footer>
+
+<a class="callbar" href="tel:5095393941"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (509) 539-3941</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
