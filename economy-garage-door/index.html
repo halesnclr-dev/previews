@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Economy Garage Door Repair, Inc. | Columbus, OH</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2550; --navy-2:#081c3e; --navy-3:#163a74; --blue:#1446a0; --red:#d7262e; --red-2:#b51d24;
+  --sky:#eaf5fc; --sky-2:#cfe8f7; --ink:#13203a; --text:#34405a; --mute:#66718a; --line:#dbe3ee;
+  --head:"Bricolage Grotesque", "Arial Narrow", sans-serif;
+  --sans:"Public Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:#fff;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* header */
+header{background:#fff;position:relative;z-index:30;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;min-height:84px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand .eco{font:800 34px/.9 var(--head);font-variation-settings:"opsz" 96;letter-spacing:-.01em;text-transform:uppercase;color:var(--navy)}
+.brand .rest{display:flex;align-items:center;gap:8px;font:700 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-top:6px}
+.brand .rest::before{content:"";width:22px;height:4px;background:var(--red)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:4px;list-style:none}
+nav.main a{display:block;padding:10px 14px;border-radius:6px;font:600 15.5px/1 var(--sans);color:var(--ink);text-decoration:none;white-space:nowrap}
+nav.main a:hover{background:var(--sky)}
+nav.main a.current{background:var(--navy);color:#fff}
+.head-tel{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:6px;background:var(--red);color:#fff;font:700 16.5px/1 var(--sans);text-decoration:none;white-space:nowrap}
+.head-tel:hover{background:var(--red-2)}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:6px;width:46px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px auto}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:60px 0 66px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 118px,rgba(0,0,0,.16) 118px 119px,rgba(255,255,255,.035) 119px 120px);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 520px;gap:48px;align-items:center}
+.hero h1{font:800 clamp(36px,3.8vw,48px)/1.06 var(--head);font-variation-settings:"opsz" 96;letter-spacing:-.022em}
+.hero h1 .l2{display:block;color:#ff5a5f;margin-top:4px;padding-left:.6em;white-space:nowrap}
+.lead{font:400 18.5px/1.62 var(--sans);color:#d3ddef;margin:24px 0 30px}
+.lead strong{color:#fff;font-weight:700}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:6px;font:700 18px/1 var(--sans);text-decoration:none;white-space:nowrap}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px -10px rgba(215,38,46,.8)}
+.btn-red:hover{background:var(--red-2)}
+.btn-line{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn-line:hover{border-color:#fff}
+.mosaic{display:grid;grid-template-columns:290px 1fr;grid-template-rows:161px 161px;gap:10px}
+.mosaic figure{overflow:hidden;border-radius:6px;box-shadow:0 24px 40px -24px rgba(0,0,0,.7)}
+.mosaic .wide{grid-column:1/-1}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.rate{border-radius:6px;background:#fff;color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:20px 22px;position:relative;overflow:hidden}
+.rate::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--red)}
+.rate .stars{color:#f2a900;letter-spacing:3px;font-size:20px;line-height:1}
+.rate b{display:block;font:800 52px/1 var(--head);font-variation-settings:"opsz" 96;color:var(--navy);margin:8px 0 4px;letter-spacing:-.02em}
+.rate span{font:600 15px/1.3 var(--sans);color:var(--mute)}
+
+/* dealer strip */
+.dealers{background:#fff;border-bottom:1px solid var(--line)}
+.dealers .row{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid var(--line)}
+.dealers .row>*{display:flex;align-items:center;justify-content:center;height:128px;border-right:1px solid var(--line);padding:0 22px}
+.dealers img{max-height:58px;width:auto}
+.dealers .amarr img{max-height:74px}
+.dealers .genie img{max-height:55px}
+
+/* lists */
+.lists{background:var(--sky);padding:88px 0}
+.lists .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.door{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 30px 50px -36px rgba(11,37,80,.5);display:flex;flex-direction:column}
+.door .top{padding:30px 32px 26px;color:#fff}
+.door.red .top{background:var(--red)}
+.door.blue .top{background:var(--blue)}
+.door h2{font:800 32px/1.05 var(--head);font-variation-settings:"opsz" 96;letter-spacing:-.015em}
+.door .serving{font:600 17px/1.4 var(--sans);margin-top:10px;color:#ffe3e4}
+.door .phones{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:10px}
+.door .phones a{font:700 18px/1.3 var(--sans);color:#fff;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.45)}
+.door ul{list-style:none;flex:1;display:flex;flex-direction:column}
+.door li{flex:1;display:flex;align-items:center;gap:14px;padding:15px 32px;font:600 17.5px/1.3 var(--sans);color:var(--ink);background:linear-gradient(180deg,#fff 0%,#f4f7fb 100%);border-top:1px solid #fff;border-bottom:1px solid #d9e1ec}
+.door li::before{content:"";width:22px;height:22px;border-radius:50%;flex:none;background:var(--sky) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6 11.5l3.2 3.2L16 8' fill='none' stroke='%231446a0' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/22px no-repeat}
+.door.red li::before{background-color:#fdeaea;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6 11.5l3.2 3.2L16 8' fill='none' stroke='%23d7262e' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+
+/* since */
+.since{background:var(--navy-2);color:#d3ddef;padding:84px 0;position:relative;overflow:hidden}
+.since .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:64px;align-items:center}
+.year{font:800 150px/.8 var(--head);font-variation-settings:"opsz" 96;color:#fff;letter-spacing:-.04em;position:relative;padding-bottom:22px}
+.year span{position:absolute;left:4px;bottom:0;width:120px;height:8px;background:var(--red)}
+.since p{font:400 21px/1.6 var(--sans)}
+.since p+p{margin-top:16px}
+.since strong{color:#fff;font-weight:700;background:linear-gradient(180deg,transparent 62%,rgba(215,38,46,.55) 62%)}
+
+/* care */
+.care{padding:88px 0;background:#fff}
+.care .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:start}
+.care p{font-size:18.5px;line-height:1.7}
+.care p+p{margin-top:16px}
+.care strong{color:var(--ink)}
+.care .call{background:var(--sky);border-radius:8px;padding:32px 34px;border-top:6px solid var(--red)}
+.care .call a{color:var(--blue);font-weight:700;text-decoration:underline;text-decoration-color:var(--sky-2);text-decoration-thickness:3px;text-underline-offset:3px;white-space:nowrap}
+
+footer{background:var(--navy);color:#a9b8d3;font:400 15px/1.6 var(--sans)}
+footer .wrap{padding-top:34px;padding-bottom:34px;display:grid;grid-template-columns:auto 1fr;gap:12px 40px;align-items:end}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px;grid-column:1/-1;padding-bottom:20px;margin-bottom:6px;border-bottom:1px solid var(--navy-3)}
+footer nav a{color:#fff;font-weight:600;text-decoration:none}
+footer p a{color:#fff}
+footer .r{text-align:right}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  .head-tel{display:none}
+}
+@media (max-width:1060px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr) 440px;gap:40px}
+  .mosaic{grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto}
+  .mosaic img{height:auto}
+  .mosaic .tall img{height:100%}
+}
+@media (max-width:900px){
+  header{position:sticky;top:0}
+  .burger{display:block}
+  nav.main{position:absolute;top:100%;left:0;right:0;display:none;margin:0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;background:#fff;padding:6px 40px 18px;border-bottom:4px solid var(--red);box-shadow:0 24px 30px -20px rgba(11,37,80,.4)}
+  nav.main a{padding:15px 0;border-radius:0;border-bottom:1px solid var(--line);font-size:17px}
+  nav.main a.current{background:none;color:var(--red)}
+  .dealers .row{grid-template-columns:1fr 1fr}
+  .dealers .row>*{border-bottom:1px solid var(--line)}
+  .lists .wrap,.care .wrap{grid-template-columns:1fr}
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .mosaic{max-width:560px}
+  .since .wrap{grid-template-columns:1fr;gap:34px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header .wrap{min-height:70px}
+  .brand .eco{font-size:29px}
+  .brand .rest{font-size:9.5px;letter-spacing:.14em}
+  .brand .rest::before{width:16px}
+  nav.main ul{padding:6px 20px 16px}
+  .hero{padding:34px 0 44px}
+  .hero h1{font-size:34px}
+  .hero h1 .l2{padding-left:.4em;white-space:normal}
+  .lead{font-size:17px;margin:18px 0 22px}
+  .btn{padding:14px 18px;font-size:16.5px}
+  .ctas .btn{flex:1 1 100%;justify-content:center}
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:8px}
+  .mosaic figure,.rate{border-radius:4px}
+  .mosaic img{height:auto}
+  .mosaic .tall img{height:100%}
+  .rate{padding:14px 14px}
+  .rate .stars{font-size:15px;letter-spacing:2px}
+  .rate b{font-size:38px;margin:6px 0 2px}
+  .rate span{font-size:13px}
+  .dealers .row>*{height:104px;padding:0 14px}
+  .dealers img{max-height:44px}
+  .dealers .amarr img{max-height:60px}
+  .dealers .genie img{max-height:46px}
+  .lists{padding:56px 0}
+  .door .top{padding:24px 22px 20px}
+  .door h2{font-size:27px}
+  .door li{padding:14px 22px;font-size:16.5px}
+  .since{padding:56px 0}
+  .year{font-size:104px}
+  .since p{font-size:18.5px}
+  .care{padding:56px 0}
+  .care .call{padding:26px 22px}
+  footer .wrap{grid-template-columns:1fr}
+  footer .r{text-align:left}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header><div class="wrap">
+  <a class="brand" href="#top" aria-label="Economy Garage Door Repair, Inc., home"><span class="eco">Economy</span><span class="rest">Garage Door Repair, Inc.</span></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <nav class="main" id="nav" aria-label="Main">
+    <ul>
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">Services</a></li>
+      <li><a href="#" onclick="return false">Openers</a></li>
+      <li><a href="#" onclick="return false">About Us</a></li>
+      <li><a href="#" onclick="return false">Garage Door Safety</a></li>
+      <li><a href="#" onclick="return false">Contact</a></li>
+    </ul>
+  </nav>
+  <a class="head-tel" href="tel:6142769689"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>614-276-9689</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1><span class="l1">Experienced Enough <br>to Help You</span><span class="l2">...Small Enough to Care</span></h1>
+    <p class="lead">That is the hallmark of the <strong>Economy Garage Door Repair, Inc.</strong> philosophy. We are committed to providing top quality installation, service and sales of residential garage doors and openers for homes primarily located in Columbus.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:6142769689"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 614-276-9689</a>
+      <a class="btn btn-line" href="tel:6144961780">or 614-496-1780</a>
+    </div>
+  </div>
+  <div class="mosaic">
+    <figure class="wide"><img src="img/carriage-doors-wide.jpg" alt="Wood carriage-house garage doors on a home at dusk" width="560" height="173"></figure>
+    <figure class="tall"><img src="img/house-doors-crop.jpg" alt="White carriage-style garage doors on a shingled home" width="312" height="173"></figure>
+    <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span><b>4.8</b><span>on Angi · 60+ reviews</span></p>
+  </div>
+</div></section>
+
+<section class="dealers" aria-label="Brands"><div class="wrap">
+  <div class="row">
+    <span><img src="img/liftmaster-clean.png" alt="Chamberlain LiftMaster Professional" width="240" height="63"></span>
+    <a href="http://www.clopay.com" target="_blank" rel="noopener"><img src="img/clopay.png" alt="Clopay" width="248" height="61"></a>
+    <span class="genie"><img src="img/genie-clean.png" alt="Genie" width="122" height="55"></span>
+    <a class="amarr" href="http://www.amarr.com" target="_blank" rel="noopener"><img src="img/amarr.jpg" alt="Amarr Garage Doors" width="246" height="101"></a>
+  </div>
+</div></section>
+
+<section class="lists"><div class="wrap">
+  <article class="door red">
+    <div class="top">
+      <h2>Fast, Reliable Service</h2>
+      <p class="serving">"Now serving Lancaster and surrounding areas"</p>
+      <p class="phones"><a href="tel:6142769689">(614) 276-9689</a><a href="tel:6144961780">(614) 496-1780</a></p>
+    </div>
+    <ul>
+      <li>Repairs On All Brand Name Openers</li>
+      <li>Springs Replaced</li>
+      <li>Cables Replaced</li>
+      <li>Tracks Repaired</li>
+      <li>Door Replacement</li>
+      <li>New Doors</li>
+      <li>Hand-Held Remote Openers</li>
+    </ul>
+  </article>
+  <article class="door blue">
+    <div class="top">
+      <h2>Locally Owned &amp; Operated</h2>
+    </div>
+    <ul>
+      <li>Certified Technicians</li>
+      <li>Competitive Pricing</li>
+      <li>Professional &amp; Friendly Technicians</li>
+      <li>Same-Day Service</li>
+      <li>Guaranteed Products</li>
+      <li>Safety Sensors</li>
+      <li>Keyless Entry Pads</li>
+    </ul>
+  </article>
+</div></section>
+
+<section class="since"><div class="wrap">
+  <div class="year" aria-hidden="true">1975<span></span></div>
+  <div>
+    <p>We started this company in 1975 with a plan to provide faster and friendlier service with competitive prices, better value, and integrity.</p>
+    <p>Today, through the tremendous growth we've experienced, we still base every customer relationship on those standards. <strong>In fact, we warranty labor on every job we do for a full year.</strong></p>
+  </div>
+</div></section>
+
+<section class="care"><div class="wrap">
+  <div>
+    <p><strong>Economy Garage Door Repair, Inc.</strong> sells only top quality residential garage doors and openers - names you can trust like Clopay, Amarr and Lift-Master. We offer a wide variety of colors, material choices and window options to choose from.</p>
+    <p>Whether you need to replace an existing door or are looking for a door for a new construction project, we have the products, skills and competitive pricing you are looking for. If you have an existing garage door that needs service, our highly-trained team of technicians provide fast, quality work.</p>
+  </div>
+  <div class="call">
+    <p>At <strong>Economy Garage Door Repair, Inc.</strong> we are dedicated to customer satisfaction. We listen to your needs, find a solution and stand behind it to ensure your satisfaction and confidence. Please call us at <a href="tel:6142769689">614-276-9689</a> or <a href="tel:6144961780">614-496-1780</a>, or fill out our <a href="#" onclick="return false">online contact form</a>, the next time you need a garage door, opener or service.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Openers</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Garage Door Safety</a>
+    <a href="#" onclick="return false">Contact</a>
+  </nav>
+  <p>Economy Garage Doors Tel # <a href="tel:6142769689">(614) 276-9689</a>, <a href="tel:6144961780">(614) 496-1780</a></p>
+  <p class="r">Email <a href="mailto:cweaver3236@wowway.com">cweaver3236@wowway.com</a> · Copyright 2026 All Rights Reserved</p>
+</div></footer>
+
+<a class="callbar" href="tel:6142769689"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 614-276-9689</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
