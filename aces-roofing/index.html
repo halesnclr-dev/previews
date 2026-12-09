@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Aces Roofing | Raleigh, NC | 919.745.7832</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,700;0,900;1,700;1,900&family=Mulish:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#d9161d; --red-2:#b30f15; --red-3:#ffe3e3;
+  --blue:#1a5376; --blue-2:#133b56; --blue-3:#0d2a3e; --sky:#2985b9; --sky-2:#e7f1f8;
+  --char:#2a2d31; --char-2:#1f2124;
+  --ink:#1b1e23; --muted:#5b6270; --line:#e1e5ea; --paper:#f6f8fa;
+  --serif:"Merriweather", Georgia, serif;
+  --sans:"Mulish", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.suit{font-family:"Segoe UI Symbol","DejaVu Sans",Arial,sans-serif;font-style:normal}
+.red{color:var(--red)}
+
+/* header */
+header.top{background:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:100px}
+.logo img{width:297px}
+.head-right{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.util{display:flex;gap:4px;font:600 13.5px/1 var(--sans);color:#9aa2ad}
+.util a{color:var(--muted);text-decoration:none;padding:2px 0}
+.util a:hover{color:var(--blue)}
+.util span{color:#c6cbd2;margin:0 6px}
+.util a.em{color:var(--red)}
+.head-call{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--ink)}
+.head-call small{font:600 15px/1 var(--sans);color:var(--muted)}
+.head-call strong{font:900 27px/1 var(--serif);letter-spacing:-.01em;color:var(--blue-2)}
+.head-call:hover strong{color:var(--red)}
+
+nav.main{background:linear-gradient(180deg,var(--blue) 0%,var(--blue-2) 100%);position:sticky;top:0;z-index:30;box-shadow:0 3px 0 var(--red)}
+nav.main .wrap{display:flex;align-items:center;justify-content:space-between;min-height:58px;position:relative}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main li a{display:block;padding:19px 20px;font:700 15.5px/1 var(--sans);letter-spacing:.06em;color:#d7e6f1;text-decoration:none;white-space:nowrap}
+nav.main li:first-child a{padding-left:0}
+nav.main li a:hover{color:#fff}
+nav.main li a.current{color:#fff;box-shadow:inset 0 -4px 0 #fff}
+.bar-tel{display:none;color:#fff;font:900 18px/1 var(--serif);text-decoration:none;align-items:center;gap:8px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--sky-2) 0%,#f4f8fb 60%,#fff 100%);padding:34px 0 72px}
+.hero .stage{max-width:950px;margin:0 auto;position:relative}
+.strip{border-radius:10px;overflow:hidden;box-shadow:0 22px 40px -28px rgba(13,42,62,.8)}
+.strip img{width:100%}
+.deal{position:relative;margin:-44px 44px 0;background:#fff;border-radius:14px;padding:40px 46px 36px;box-shadow:0 30px 60px -34px rgba(13,42,62,.55),0 0 0 1px rgba(13,42,62,.06)}
+.deal .idx{position:absolute;top:18px;left:20px;display:flex;flex-direction:column;align-items:center;font:900 22px/1 var(--serif);color:var(--red)}
+.deal .idx .suit{font-size:20px;margin-top:2px}
+.deal .idx.br{top:auto;left:auto;bottom:18px;right:20px;transform:rotate(180deg)}
+.deal-in{padding:0 26px}
+.where{font:800 13.5px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:14px}
+.hero h1{font:italic 900 clamp(32px,3.6vw,46px)/1.16 var(--serif);letter-spacing:-.01em;color:var(--ink);margin-bottom:28px}
+.hero h1 em{color:var(--red)}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-bottom:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:999px;font:800 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 22px -12px rgba(217,22,29,.75)}
+.btn-red:hover{background:var(--red-2)}
+.btn-line{border:2px solid #cdd5de;color:var(--blue-2);padding:15px 24px}
+.btn-line:hover{border-color:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:10px 22px;font:700 16px/1.3 var(--sans);color:var(--blue-2)}
+.chips span{display:inline-flex;align-items:center;gap:8px}
+.chips .suit{color:var(--red);font-size:17px}
+
+/* roofing services */
+.roofing{background:var(--blue-3);color:#fff}
+.roofing .wrap{display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding-top:30px;padding-bottom:34px}
+.roofing h2{font:italic 900 26px/1 var(--serif);color:#fff;letter-spacing:-.005em}
+.roofing ul{display:flex;flex-wrap:wrap;list-style:none;gap:10px 8px}
+.roofing li a{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);font:700 14.5px/1.2 var(--sans);color:#e4eef6;text-decoration:none}
+.roofing li a:hover{background:rgba(255,255,255,.13);color:#fff}
+.roofing li .suit{font-size:15px;color:#fff}
+.roofing li:nth-child(2n) .suit{color:#ff6b70}
+
+/* the hand: three playing cards */
+.hand{padding:84px 0 92px;background:#fff}
+.hand .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 22px 26px;box-shadow:0 24px 40px -32px rgba(13,42,62,.6);display:flex;flex-direction:column}
+.card .pic{border-radius:8px;overflow:hidden;margin:0 auto 22px;max-width:290px}
+.card .pic img{width:290px}
+.card .corner{position:absolute;top:-14px;right:18px;display:flex;align-items:center;gap:4px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 9px;font:900 16px/1 var(--serif);box-shadow:0 6px 12px -8px rgba(13,42,62,.5)}
+.card .corner.r{color:var(--red)}
+.card .corner.b{color:var(--ink)}
+.card h2{font:italic 900 25px/1.2 var(--serif);color:var(--blue-2);margin-bottom:12px;padding:0 4px}
+.card p{font-size:16.5px;color:#3d4450;padding:0 4px;margin-bottom:18px}
+.card .more{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-left:4px;font:800 15px/1 var(--sans);color:var(--red);text-decoration:none;border-bottom:2px solid var(--red-3);padding-bottom:5px}
+.card .more:hover{border-color:var(--red)}
+
+/* contact + memberships */
+.contact{background:var(--char);color:#c9ced6;padding:80px 0 84px}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:start}
+.contact h2{font:italic 900 30px/1.15 var(--serif);color:#fff;margin-bottom:22px}
+.member{background:#fff;border-radius:12px;padding:26px 26px 22px;display:inline-block;box-shadow:0 24px 40px -28px rgba(0,0,0,.9)}
+.member img{width:255px}
+.member p{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font:700 14px/1.3 var(--sans);color:var(--muted);display:flex;gap:14px}
+.member p span{display:inline-flex;align-items:center;gap:6px}
+.member .suit{color:var(--red)}
+.bigphone{display:inline-flex;align-items:center;gap:14px;font:900 clamp(38px,4.4vw,56px)/1 var(--serif);color:#fff;text-decoration:none;letter-spacing:-.015em;margin-bottom:28px}
+.bigphone .ph{width:36px;height:36px;color:var(--red)}
+.bigphone:hover{color:#ffd9da}
+dl.c{display:grid;grid-template-columns:auto 1fr;gap:14px 22px;font-size:17px}
+dl.c dt{font:800 12.5px/1.9 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#8e96a3}
+dl.c dd{color:#fff}
+dl.c dd a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+dl.c dd a:hover{border-color:#fff}
+
+footer{background:var(--char-2);color:#9aa1ac;font:500 14.5px/1.55 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding-top:26px;padding-bottom:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+footer nav a{color:#dfe3e8;text-decoration:none;font-weight:700}
+footer nav a:hover{color:#fff}
+footer .fine{width:100%;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+footer .fine a{color:#dfe3e8}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main li a{padding:19px 14px;font-size:15px}
+  .hand .wrap{gap:22px}
+  .card{padding:18px 16px 22px}
+}
+@media (max-width:960px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--blue-3);padding:8px 32px 18px;gap:0;box-shadow:0 18px 24px -16px rgba(0,0,0,.6)}
+  nav.main ul.open{display:flex}
+  nav.main li a,nav.main li:first-child a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:16.5px}
+  nav.main li a.current{box-shadow:none;color:#ff9ea1}
+  .burger{display:block}
+  .bar-tel{display:inline-flex}
+  .hand .wrap{grid-template-columns:1fr 1fr}
+  .contact .wrap{grid-template-columns:1fr;gap:44px}
+}
+@media (max-width:700px){
+  .hand .wrap{grid-template-columns:1fr;max-width:420px}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:76px}
+  .logo img{width:224px}
+  .head-right{display:none}
+  nav.main .wrap{min-height:54px}
+  nav.main ul{padding:6px 20px 16px}
+  .hero{padding:0 0 48px}
+  .strip{border-radius:0;box-shadow:none}
+  .strip img{height:150px;object-fit:cover;object-position:62% 50%}
+  .deal{margin:-34px 14px 0;padding:30px 20px 26px;border-radius:12px}
+  .deal .idx{top:12px;left:12px;font-size:17px}
+  .deal .idx .suit{font-size:15px}
+  .deal .idx.br{display:none}
+  .deal-in{padding:0 0 0 18px}
+  .where{font-size:12px;letter-spacing:.13em;margin-bottom:10px}
+  .hero h1{font-size:28px;margin-bottom:22px}
+  .ctas{flex-direction:column;align-items:stretch;margin-bottom:18px}
+  .chips{gap:8px 18px;font-size:15px}
+  .roofing .wrap{padding-top:26px;padding-bottom:28px;gap:14px}
+  .roofing li a{font-size:14.5px;padding:10px 14px}
+  .hand{padding:56px 0 60px}
+  .contact{padding:56px 0 60px}
+  .member{padding:20px 18px 18px}
+  .bigphone{font-size:40px}
+  .bigphone .ph{width:28px;height:28px}
+  dl.c{grid-template-columns:1fr;gap:4px}
+  dl.c dd{margin-bottom:12px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--blue-2)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Aces Roofing, home"><img src="img/logo.png" alt="Aces Roofing" width="297" height="64"></a>
+  <div class="head-right">
+    <nav class="util" aria-label="Quick links"><a href="#top">Home</a><span>|</span><a href="#" onclick="return false">About Us</a><span>|</span><a href="#" onclick="return false">Contact Us</a><span>|</span><a class="em" href="#" onclick="return false">Emergency Services</a></nav>
+    <a class="head-call" href="tel:9197457832"><small>Call Us Today:</small><strong>919.745.7832</strong></a>
+  </div>
+</div></header>
+
+<nav class="main" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About</a></li>
+    <li><a href="#" onclick="return false">Gallery</a></li>
+    <li><a href="#" onclick="return false">Roofing</a></li>
+    <li><a href="#" onclick="return false">Maintenance</a></li>
+    <li><a href="#" onclick="return false">Testimonials</a></li>
+    <li><a href="#" onclick="return false">Contact</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:9197457832"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>919.745.7832</a>
+</div></nav>
+
+<section class="hero">
+  <div class="stage">
+    <div class="strip"><img src="img/roofline.jpg" alt="Gables of a new architectural shingle roof against a blue sky" width="950" height="164"></div>
+    <div class="deal">
+      <span class="idx" aria-hidden="true">A<i class="suit">♥</i></span>
+      <span class="idx br" aria-hidden="true">A<i class="suit">♥</i></span>
+      <div class="deal-in">
+        <p class="where">Raleigh and its surrounding areas</p>
+        <h1>We will deliver not just a quality project, but <em>an enjoyable experience</em></h1>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:9197457832"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 919.745.7832</a>
+          <a class="btn btn-line" href="#" onclick="return false">Emergency Services</a>
+        </div>
+        <p class="chips"><span><i class="suit">♠</i>Bonded &amp; Insured</span><span><i class="suit">♦</i>Free Estimates</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="roofing" aria-label="Roofing"><div class="wrap">
+  <h2>Roofing</h2>
+  <ul>
+    <li><a href="#" onclick="return false"><i class="suit">♠</i>Residential Roofing</a></li>
+    <li><a href="#" onclick="return false"><i class="suit">♥</i>Emergency Services</a></li>
+    <li><a href="#" onclick="return false"><i class="suit">♣</i>Commercial Roofing and Waterproofing</a></li>
+    <li><a href="#" onclick="return false"><i class="suit">♦</i>Siding &amp; Trim</a></li>
+    <li><a href="#" onclick="return false"><i class="suit">♠</i>Gutters &amp; Downspouts</a></li>
+  </ul>
+</div></section>
+
+<section class="hand"><div class="wrap">
+  <article class="card">
+    <span class="corner b" aria-hidden="true">A<i class="suit">♠</i></span>
+    <div class="pic"><img src="img/about.jpg" alt="A large stone and siding home with a new shingle roof" width="290" height="124"></div>
+    <h2>About Us</h2>
+    <p>For all your roofing needs, contact Aces Roofing. Family owned and operated, our company provides expert residential and commercial roof construction and roofing services to Raleigh and its surrounding areas.</p>
+    <p>We specialize in storm damage repair. With licensed and insured roof specialists, we can assure you quality service.</p>
+    <a class="more" href="#" onclick="return false">Learn More <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="card">
+    <span class="corner r" aria-hidden="true">A<i class="suit">♦</i></span>
+    <div class="pic"><img src="img/renovations.jpg" alt="A roofer laying shingles" width="290" height="124"></div>
+    <h2>Renovations</h2>
+    <p>Providing professional renovation and additions in new and older homes.</p>
+    <p>Renovations Specialist believes in working closely with the Homeowner and to understand their vision for their home.</p>
+    <a class="more" href="#" onclick="return false">Learn More <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="card">
+    <span class="corner b" aria-hidden="true">A<i class="suit">♣</i></span>
+    <div class="pic"><img src="img/quality.jpg" alt="A couple looking at their home" width="290" height="124"></div>
+    <h2>Quality &amp; Service</h2>
+    <p>Aces Roofing offers a wide array of services. Our number one priority has always been to provide the highest quality craftsmanship alongside unparalleled customer service and support.</p>
+    <p>We have a knowledgeable staff that has all the necessary qualifications to perform everything from small repair work to the construction of a completely new roof.</p>
+    <a class="more" href="#" onclick="return false">Learn More <span aria-hidden="true">→</span></a>
+  </article>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Memberships</h2>
+    <div class="member">
+      <img src="img/memberships.jpg" alt="GAF Materials Corporation, Bonded &amp; Insured, Free Estimates, CertainTeed, Owens Corning" width="255" height="57">
+    </div>
+  </div>
+  <div>
+    <h2>Contact Us</h2>
+    <a class="bigphone" href="tel:9197457832"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>919.745.7832</a>
+    <dl class="c">
+      <dt>Address</dt><dd>514 Daniels St. Suite 199 Raleigh, NC 27605</dd>
+      <dt>Email</dt><dd><a href="mailto:AcesRoof@gmail.com">AcesRoof@gmail.com</a></dd>
+    </dl>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About</a>
+    <a href="#" onclick="return false">Gallery</a>
+    <a href="#" onclick="return false">Roofing</a>
+    <a href="#" onclick="return false">Maintenance</a>
+    <a href="#" onclick="return false">Testimonials</a>
+    <a href="#" onclick="return false">Contact</a>
+  </nav>
+  <div class="fine">Copyright 2005-2026 Aces Roofing, llc All Rights Reserved. | <a href="#" onclick="return false">Privacy Policy</a></div>
+</div></footer>
+
+<a class="callbar" href="tel:9197457832"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 919.745.7832</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
