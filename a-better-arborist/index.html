@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A Better Arborist® | Dallas Tree Surgery | (972) 745-8855</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,WONK@0,9..144,600..800,0;1,9..144,600..800,0&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0f3b22; --green-2:#185130; --green-3:#235f39; --leaf:#2e8a3e; --yellow:#f6c318; --yellow-2:#ffd94d;
+  --cream:#faf6ea; --paper:#f3ecd8; --bark:#7a4a26; --ink:#17251b; --muted:#56675a; --line:#e3dbc4;
+  --serif:"Fraunces", Georgia, serif;
+  --sans:"Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0;font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+sup{font-size:.5em;vertical-align:.9em;line-height:0;margin-left:.04em;font-style:normal}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* growth-ring mark (signature) */
+.rings{width:22px;height:22px;flex:none;border-radius:50%;background:
+  radial-gradient(circle,currentColor 0 2px,transparent 2.6px 4.6px,currentColor 5.2px 6.2px,transparent 6.8px 8.4px,currentColor 9px 10px,transparent 10.6px)}
+
+/* header */
+header.top{background:var(--cream);position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--green)}
+.logo .rings{width:30px;height:30px;color:var(--leaf);background:radial-gradient(circle,currentColor 0 2.5px,transparent 3.2px 5.8px,currentColor 6.4px 7.6px,transparent 8.2px 10.6px,currentColor 11.2px 12.4px,transparent 13px)}
+.logo span{font:italic 800 31px/1 var(--serif);letter-spacing:-.01em;white-space:nowrap}
+.head-r{display:flex;align-items:center;gap:26px}
+.head-tel{display:flex;gap:22px;font:600 13px/1.25 var(--sans);color:var(--muted);letter-spacing:.02em}
+.head-tel a{display:block;text-decoration:none;color:var(--green);font:700 19px/1.2 var(--sans);letter-spacing:0}
+.menu-btn{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:var(--yellow);border:0;border-radius:999px;padding:12px 20px;font:700 15px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.menu-btn i{display:grid;gap:4px}
+.menu-btn i b{display:block;width:18px;height:2px;background:currentColor;border-radius:2px}
+nav.mega{position:absolute;left:0;right:0;top:100%;background:var(--green);box-shadow:0 30px 40px -24px rgba(0,0,0,.5);display:none}
+nav.mega.open{display:block}
+nav.mega ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;padding:26px 0 30px}
+nav.mega a{display:block;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1);color:#e9f1e6;text-decoration:none;font:600 16px/1.3 var(--sans)}
+nav.mega a:hover{color:var(--yellow)}
+nav.mega a.current{color:var(--yellow)}
+
+/* hero: photo + signboard */
+.hero{background:var(--cream);padding-bottom:70px}
+.hero-photo{max-width:1500px;margin:0 auto;height:520px;overflow:hidden;background:var(--green)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.hero .wrap{position:relative;margin-top:-190px;display:grid;grid-template-columns:minmax(0,720px) 1fr;gap:40px;align-items:end}
+.sign{background:var(--yellow);color:var(--green);border-radius:10px;padding:10px;box-shadow:0 30px 50px -30px rgba(15,59,34,.65)}
+.sign-in{border:3px solid var(--green);border-radius:6px;padding:36px 40px 38px;position:relative}
+.sign-in::before{content:"";position:absolute;inset:5px;border:1px solid rgba(15,59,34,.45);border-radius:3px;pointer-events:none}
+.eyebrow{display:flex;align-items:center;gap:10px;font:700 13.5px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px}
+.eyebrow .rings{color:var(--green)}
+.hero h1{font:italic 800 clamp(46px,5.6vw,72px)/.98 var(--serif);letter-spacing:-.02em;margin-bottom:10px}
+.hero h1 small{display:block;font:italic 600 clamp(22px,2.3vw,29px)/1.2 var(--serif);letter-spacing:-.005em;margin-top:12px;color:var(--green-3)}
+.hero .lead{font-size:19px;line-height:1.55;color:#24381f;max-width:31em;margin:20px 0 26px;font-weight:500}
+.calls{display:flex;flex-wrap:wrap;gap:12px}
+.call{display:inline-flex;align-items:center;gap:12px;background:var(--green);color:#fff;text-decoration:none;border-radius:8px;padding:12px 20px 12px 16px;transition:background .15s}
+.call:hover{background:var(--green-3)}
+.call .ph{width:20px;height:20px;color:var(--yellow)}
+.call span{display:flex;flex-direction:column;font:600 12.5px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#bcd6c0}
+.call strong{font:700 20px/1.2 var(--sans);letter-spacing:0;text-transform:none;color:#fff}
+.trust{display:grid;gap:14px;padding-bottom:6px}
+.trust div{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;font:600 16.5px/1.4 var(--sans);color:var(--green)}
+.trust .rings{color:var(--leaf);margin-top:1px}
+.trust b{display:block;font:italic 700 22px/1.15 var(--serif);margin-bottom:2px}
+
+/* about */
+.sec{padding:96px 0}
+.kicker{display:flex;align-items:center;gap:10px;font:700 13.5px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);margin-bottom:16px}
+.kicker .rings{color:var(--leaf)}
+h2{font:italic 700 clamp(32px,3.6vw,46px)/1.08 var(--serif);letter-spacing:-.015em;color:var(--green);margin-bottom:26px}
+.about{padding-top:40px}
+.about .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:76px;align-items:center}
+.about p{margin-bottom:18px;color:#2c3b30}
+.about p.first{font-size:21px;line-height:1.55;color:var(--ink)}
+.about p strong{color:var(--green)}
+.framed{position:relative;padding:0 0 18px 18px}
+.framed::before{content:"";position:absolute;left:0;bottom:0;width:72%;height:72%;background:var(--yellow);border-radius:10px}
+.framed img{position:relative;border-radius:8px;width:100%;max-width:460px;box-shadow:0 26px 40px -26px rgba(15,59,34,.6)}
+
+/* removals */
+.work{background:var(--green);color:#e7efe4;position:relative;overflow:hidden}
+.work::before{content:"";position:absolute;right:-240px;top:-240px;width:640px;height:640px;border-radius:50%;opacity:.07;background:repeating-radial-gradient(circle,#fff 0 2px,transparent 2px 22px,#fff 22px 23px,transparent 23px 37px)}
+.work .wrap{position:relative}
+.work h2{color:#fff;max-width:20em}
+.work .kicker{color:var(--yellow)}.work .kicker .rings{color:var(--yellow)}
+.work .cols{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.work p{margin-bottom:18px;color:#d4e2d4}
+.work p strong{color:#fff}
+.vanfig{background:#fff;padding:8px;border-radius:10px;max-width:616px;margin-top:8px;box-shadow:0 30px 40px -28px rgba(0,0,0,.7)}
+.vanfig img{border-radius:5px}
+.neat{margin-top:56px;padding-top:36px;border-top:1px solid rgba(255,255,255,.14);display:flex;align-items:center;gap:22px}
+.neat p{font:italic 700 clamp(26px,3vw,38px)/1.2 var(--serif);color:var(--yellow);margin:0}
+
+/* reel (their homepage slideshow) */
+.reel{background:var(--paper);padding:56px 0}
+.reel .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,171px));justify-content:space-between;gap:18px}
+.reel figure{aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--green);box-shadow:0 14px 24px -18px rgba(15,59,34,.6)}
+.reel figure img{width:100%;height:100%;object-fit:cover}
+.reel .medal{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:var(--cream);border:1px solid var(--line);position:relative;padding:10px}
+.medal .disc{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;background:
+  repeating-radial-gradient(circle,#e9dcb5 0 4px,#d5c18f 4px 5px,#ecdfba 5px 9px,#cdb57d 9px 10px);box-shadow:inset 0 0 0 3px var(--bark)}
+.medal .disc img{width:104px;height:104px;border-radius:50%;object-fit:contain;padding:9px 12px 10px;border:3px solid var(--bark);background:#fff}
+.medal p{font:italic 700 15px/1.15 var(--serif);color:var(--green);text-align:center}
+
+/* areas */
+.areas .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.areas h2{margin-bottom:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font:600 16px/1.2 var(--sans);color:var(--green)}
+.chips span.home{background:var(--green);border-color:var(--green);color:var(--yellow)}
+.chips span.more{background:none;border-style:dashed;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--green-2);color:#e7efe4;padding:92px 0}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.contact h2{color:#fff}
+.lines{display:grid;gap:0;margin-top:6px}
+.lines a,.lines div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14);text-decoration:none}
+.lines span{font:600 13px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#a9c7ae}
+.lines strong{font:700 26px/1.1 var(--sans);color:#fff}
+.lines a:hover strong{color:var(--yellow)}
+.lines .fax strong{font-size:20px;color:#d4e2d4;font-weight:600}
+.estimate{background:var(--yellow);color:var(--green);border-radius:10px;padding:10px}
+.estimate .sign-in{padding:34px 34px 30px;text-align:center}
+.estimate p.big{font:italic 800 clamp(28px,3vw,36px)/1.1 var(--serif);margin-bottom:22px}
+.btn-mail{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#fff;text-decoration:none;border-radius:8px;padding:16px 26px;font:700 17px/1 var(--sans)}
+.btn-mail svg{width:20px;height:20px;fill:none;stroke:var(--yellow);stroke-width:2}
+.btn-mail:hover{background:var(--green-3)}
+.cards{display:flex;justify-content:center;gap:10px;margin-top:24px}
+.cards img{width:40px;height:27px;border-radius:3px;box-shadow:0 0 0 1px rgba(15,59,34,.25)}
+
+footer{background:#0a2a18;color:#9fb8a5;font:500 14.5px/1.5 var(--sans)}
+footer .wrap{padding-top:44px;padding-bottom:34px}
+footer .ftop{display:grid;grid-template-columns:280px 1fr;gap:40px;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.08)}
+footer .name{font:italic 800 26px/1.1 var(--serif);color:#fff;text-decoration:none}
+footer .name+p{margin-top:10px}
+footer ul{list-style:none;columns:4;column-gap:24px}
+footer li{break-inside:avoid}
+footer li a{display:block;padding:4px 0;color:#dbe7dc;text-decoration:none;font-weight:500}
+footer li a:hover{color:var(--yellow)}
+footer .fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:20px}
+footer .fine a{color:#fff;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .head-tel{display:none}
+  .hero .wrap{grid-template-columns:1fr;margin-top:-160px}
+  .trust{grid-template-columns:1fr 1fr}
+  .about .wrap{gap:48px}
+  footer ul{columns:3}
+}
+@media (max-width:860px){
+  nav.mega ul{grid-template-columns:repeat(2,1fr)}
+  .hero-photo{height:420px}
+  .about .wrap,.work .cols,.areas .wrap,.contact .wrap{grid-template-columns:1fr;gap:40px}
+  .framed img{max-width:420px}
+  footer .ftop{grid-template-columns:1fr}
+  footer ul{columns:2}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 18px}
+  header.top .wrap{min-height:64px;gap:10px}
+  .logo{gap:9px}
+  .logo .rings{width:24px;height:24px;background:radial-gradient(circle,currentColor 0 2px,transparent 2.6px 4.6px,currentColor 5.2px 6.2px,transparent 6.8px 8.4px,currentColor 9px 10px,transparent 10.6px)}
+  .logo span{font-size:24px}
+  .menu-btn{padding:11px 14px;font-size:0;gap:0}
+  .menu-btn i b{width:20px}
+  nav.mega{max-height:calc(100vh - 64px);overflow-y:auto}
+  nav.mega ul{grid-template-columns:1fr;padding:8px 0 16px}
+  nav.mega a{padding:13px 0}
+  .hero{padding-bottom:44px}
+  .hero-photo{height:230px}
+  .hero-photo img{object-position:72% 40%}
+  .hero .wrap{margin-top:-46px;padding:0 12px}
+  .sign{padding:7px}
+  .sign-in{padding:24px 20px 22px}
+  .sign-in::before{inset:4px}
+  .eyebrow{font-size:12px;letter-spacing:.12em;margin-bottom:12px}
+  .hero h1{font-size:44px}
+  .hero h1 small{font-size:21px;margin-top:8px}
+  .hero .lead{font-size:16.5px;margin:14px 0 18px}
+  .calls{flex-direction:column;gap:10px}
+  .call{width:100%}
+  .trust{grid-template-columns:1fr;gap:10px;padding:0 6px}
+  .trust div{padding:15px 16px;font-size:15.5px}
+  .trust b{font-size:20px}
+  .sec{padding:60px 0}
+  .about{padding-top:20px}
+  .about p.first{font-size:19px}
+  .framed{padding:0 0 12px 12px}
+  .work .cols{gap:28px}
+  .neat{margin-top:36px;padding-top:28px}
+  .reel{padding:40px 0}
+  .reel .grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:18px;margin:0 -18px;padding:4px 18px 16px;scrollbar-width:thin}
+  .reel figure{flex:0 0 150px;scroll-snap-align:start}
+  .medal .disc{width:136px;height:136px}
+  .medal .disc img{width:96px;height:96px}
+  .chips span{font-size:15px;padding:9px 14px}
+  .contact{padding:60px 0}
+  .lines strong{font-size:21px}
+  .lines span{font-size:11.5px;letter-spacing:.1em}
+  .estimate .sign-in{padding:26px 18px 24px}
+  footer ul{columns:2}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--yellow);color:var(--green);justify-content:center;align-items:center;gap:10px;height:62px;font:700 19px var(--sans);text-decoration:none;box-shadow:0 -8px 20px rgba(15,59,34,.3);border-top:3px solid var(--green)}
+  .callbar .ph{width:21px;height:21px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="A Better Arborist, home"><i class="rings" aria-hidden="true"></i><span>A Better Arborist<sup>®</sup></span></a>
+  <div class="head-r">
+    <div class="head-tel">
+      <div>Dallas County<a href="tel:9727458855">(972) 745-8855</a></div>
+      <div>Tarrant County<a href="tel:8174420700">(817) 442-0700</a></div>
+    </div>
+    <button class="menu-btn" aria-label="Menu" aria-controls="mega" onclick="document.getElementById('mega').classList.toggle('open')"><i aria-hidden="true"><b></b><b></b><b></b></i>Menu</button>
+  </div>
+  <nav class="mega" id="mega" aria-label="Main"><div class="wrap">
+    <ul>
+      <li><a class="current" href="#top">About Us</a></li>
+      <li><a href="#" onclick="return false">Tree Planting</a></li>
+      <li><a href="#" onclick="return false">Tree Selection</a></li>
+      <li><a href="#" onclick="return false">Tree Removal</a></li>
+      <li><a href="#" onclick="return false">Sick Tree Diagnosis</a></li>
+      <li><a href="#" onclick="return false">Pruning</a></li>
+      <li><a href="#" onclick="return false">Stump Removal</a></li>
+      <li><a href="#" onclick="return false">Crane Service</a></li>
+      <li><a href="#" onclick="return false">Tree Cabling and Bolting</a></li>
+      <li><a href="#" onclick="return false">Fertilization</a></li>
+      <li><a href="#" onclick="return false">Storm Damage</a></li>
+      <li><a href="#" onclick="return false">Arborist Tree Bolting and Cabling Supplies</a></li>
+      <li><a href="#" onclick="return false">Arborist Tree Climbing Supplies</a></li>
+      <li><a href="#" onclick="return false">Firewood Sales</a></li>
+      <li><a href="#" onclick="return false">Products for Sale</a></li>
+      <li><a href="#" onclick="return false">Equipment for Sale</a></li>
+      <li><a href="#" onclick="return false">Landscape Materials</a></li>
+      <li><a href="#" onclick="return false">Contact A Better Arborist®</a></li>
+      <li><a href="#" onclick="return false">Specials</a></li>
+    </ul>
+  </div></nav>
+</div></header>
+
+<section class="hero">
+  <div class="hero-photo"><img src="img/trucks.jpg" alt="A Better Arborist tree service trucks and brush chippers at work on a Dallas street" width="1500" height="800"></div>
+  <div class="wrap">
+    <div class="sign"><div class="sign-in">
+      <p class="eyebrow"><i class="rings" aria-hidden="true"></i>A Better Arborist® · Since 1988</p>
+      <h1>Dallas Tree Surgery<small>Tree Preservation &amp; Landscape Services</small></h1>
+      <p class="lead">Put your tree surgery and other tree service needs in the hands of a qualified professional tree surgeon.</p>
+      <div class="calls">
+        <a class="call" href="tel:9727458855"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Dallas County<strong>(972) 745-8855</strong></span></a>
+        <a class="call" href="tel:8174420700"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Tarrant County<strong>(817) 442-0700</strong></span></a>
+      </div>
+    </div></div>
+    <div class="trust">
+      <div><i class="rings" aria-hidden="true"></i><span><b>More Than 50 Years'</b>Combined Experience</span></div>
+      <div><i class="rings" aria-hidden="true"></i><span><b>Insured, Friendly,</b>and Professional Tree Service at Affordable Prices</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec about"><div class="wrap">
+  <div>
+    <h2>Providing a Variety of Services to Help Maintain Your Valuable Investment.</h2>
+    <p class="first"><strong>A Better Arborist® Tree Service</strong> offers complete tree care to residential and commercial customers in the Dallas - Fort Worth area.</p>
+    <p>Our company prides itself on being an environmental specialist and for more than 35 years has dedicated itself to the health, longevity, and beauty of trees.</p>
+    <p>Unlike some of our competitors who merely chop off limbs, we know trees and would like to share our expertise in enhancing the beauty of your property. Our crews are experienced specialists who know that each type of tree is unique and requires attention relative to its species.</p>
+  </div>
+  <div class="framed"><img src="img/red-maple.jpg" alt="October Glory red maple in full autumn colour beside a stone house" width="800" height="1000"></div>
+</div></section>
+
+<section class="sec work"><div class="wrap">
+  <p class="kicker"><i class="rings" aria-hidden="true"></i>A Better Arborist®</p>
+  <h2>We specialize in large difficult removals, dangerous removals in difficult areas that most competitors would not even attempt to handle.</h2>
+  <div class="cols">
+    <div>
+      <p>Our company offers <strong>tree pruning, stump removal, tree cabling, deep root fertilization, sick tree diagnosis and remedy.</strong> We offer emergency service to homeowners that have downed trees in their yard or any type of storm damage.</p>
+      <p>A Better Arborist® is capable of hauling off any size of tree in any situation. We have some of the newest state of the art tree trucks, large brush chippers, stump grinders, and tree equipment.</p>
+      <p>With over 50 years of combined worker experience, no job is too difficult for our experienced crew members to accomplish.</p>
+    </div>
+    <figure class="vanfig"><img src="img/van.jpg" alt="A Better Arborist Tree Service van lettered 972-745-8855" width="600" height="276"></figure>
+  </div>
+  <div class="neat"><p>In short, we do a neat, thorough, and professional job.</p></div>
+</div></section>
+
+<section class="reel" aria-label="Photos"><div class="wrap">
+  <div class="grid">
+    <figure><img src="img/g-truck-sign.jpg" alt="A Better Arborist truck sign: Tree Pruning, Removal, Stump Grinding" width="240" height="320"></figure>
+    <figure><img src="img/g-crane.jpg" alt="Crane lifting a tree section over a roof" width="420" height="560" loading="lazy"></figure>
+    <figure><img src="img/g-crane-2.jpg" alt="Crane and cut trunk sections on a closed street" width="420" height="560" loading="lazy"></figure>
+    <figure><img src="img/g-tree-planting.jpg" alt="Crew planting a large balled tree" width="420" height="560" loading="lazy"></figure>
+    <figure><img src="img/g-japanese-maple.jpg" alt="Japanese maple in pink and orange leaf" width="420" height="560" loading="lazy"></figure>
+    <figure><img src="img/g-seasons-1.jpg" alt="Oaks reflected in a pond" width="409" height="545" loading="lazy"></figure>
+    <figure><img src="img/g-seasons-2.jpg" alt="Trees over a creek" width="420" height="560" loading="lazy"></figure>
+    <figure><img src="img/g-seasons-3.jpg" alt="Flowering trees along a city walk" width="398" height="530" loading="lazy"></figure>
+    <figure><img src="img/g-seasons-4.jpg" alt="Autumn trees in a park" width="420" height="560" loading="lazy"></figure>
+    <figure><img src="img/g-seasons-5.jpg" alt="Autumn canopy" width="420" height="560" loading="lazy"></figure>
+    <figure><img src="img/g-house.jpg" alt="Landscaped front walk under shade trees" width="171" height="229" loading="lazy"></figure>
+    <figure class="medal"><div class="disc"><img src="img/logo.jpg" alt="A Better Arborist emblem: two tree surgeons at work" width="307" height="337"></div><p>A Better Arborist®</p></figure>
+  </div>
+</div></section>
+
+<section class="sec areas"><div class="wrap">
+  <div>
+    <p class="kicker"><i class="rings" aria-hidden="true"></i>Dallas County · Tarrant County</p>
+    <h2>Proudly Serving the Dallas - Fort Worth area</h2>
+  </div>
+  <div class="chips"><span class="home">Dallas</span><span>Southlake</span><span>Westlake</span><span>Farmers Branch</span><span>Carrollton</span><span>Las Colinas</span><span>Garland</span><span>Plano</span><span>Rockwall</span><span>Lewisville</span><span>Highland Park</span><span>University Park</span><span>Coppell</span><span class="more">and other North Texas cities</span></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <p class="kicker" style="color:var(--yellow)"><i class="rings" aria-hidden="true" style="color:var(--yellow)"></i>Contact</p>
+    <h2>Call A Better Arborist®</h2>
+    <div class="lines">
+      <a href="tel:9727458855"><span>Dallas County</span><strong>(972) 745-8855</strong></a>
+      <a href="tel:8174420700"><span>Tarrant County</span><strong>(817) 442-0700</strong></a>
+      <a href="tel:8664558733"><span>Toll Free</span><strong>(866) 455-8733</strong></a>
+      <div class="fax"><span>Fax</span><strong>972-393-5579</strong></div>
+    </div>
+  </div>
+  <div class="estimate"><div class="sign-in">
+    <p class="big">Request a free estimate today</p>
+    <a class="btn-mail" href="mailto:wesavetrees@yahoo.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>E-mail A Better Arborist®</a>
+    <div class="cards"><img src="img/mclogo.gif" alt="MasterCard" width="40" height="27"><img src="img/visalogo.gif" alt="Visa" width="40" height="27"><img src="img/discoverlogo.gif" alt="Discover" width="40" height="27"><img src="img/amex.gif" alt="American Express" width="41" height="27"></div>
+  </div></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="ftop">
+    <div><a class="name" href="#top">A Better Arborist®</a><p>Since 1988</p></div>
+    <ul>
+      <li><a href="#top">About Us</a></li>
+      <li><a href="#" onclick="return false">Tree Planting</a></li>
+      <li><a href="#" onclick="return false">Tree Selection</a></li>
+      <li><a href="#" onclick="return false">Tree Removal</a></li>
+      <li><a href="#" onclick="return false">Sick Tree Diagnosis</a></li>
+      <li><a href="#" onclick="return false">Pruning</a></li>
+      <li><a href="#" onclick="return false">Stump Removal</a></li>
+      <li><a href="#" onclick="return false">Crane Service</a></li>
+      <li><a href="#" onclick="return false">Tree Cabling and Bolting</a></li>
+      <li><a href="#" onclick="return false">Fertilization</a></li>
+      <li><a href="#" onclick="return false">Storm Damage</a></li>
+      <li><a href="#" onclick="return false">Arborist Tree Bolting and Cabling Supplies</a></li>
+      <li><a href="#" onclick="return false">Arborist Tree Climbing Supplies</a></li>
+      <li><a href="#" onclick="return false">Firewood Sales</a></li>
+      <li><a href="#" onclick="return false">Products for Sale</a></li>
+      <li><a href="#" onclick="return false">Equipment for Sale</a></li>
+      <li><a href="#" onclick="return false">Landscape Materials</a></li>
+      <li><a href="#" onclick="return false">Contact A Better Arborist®</a></li>
+      <li><a href="#" onclick="return false">Specials</a></li>
+    </ul>
+  </div>
+  <div class="fine">
+    <span>Copyright 2026 by Todd Brown</span>
+    <span><a href="tel:9727458855">(972) 745-8855</a> · <a href="tel:8174420700">(817) 442-0700</a> · <a href="mailto:wesavetrees@yahoo.com">E-mail A Better Arborist®</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:9727458855"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (972) 745-8855</a>
+
+<script>
+document.querySelectorAll('#mega a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mega').classList.remove('open')));
+</script>
+</body>
+</html>
