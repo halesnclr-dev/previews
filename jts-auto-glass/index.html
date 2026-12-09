@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>JT'S Auto &amp; Truck Glass | Chillicothe, Ohio | 740-703-3922</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1233d8; --blue-2:#2a54ee; --navy:#0a1538; --navy-2:#13235a; --sky:#6dbdf9; --sky-soft:#e9f5ff;
+  --orange:#f07a12; --orange-2:#ff8d2a; --char:#24282f; --ink:#141a2b; --muted:#566079; --line:#dde5f0;
+  --script:"Kaushan Script", "Brush Script MT", cursive;
+  --sans:"Quicksand", "Avenir Next", "Segoe UI", sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:500;color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:19px;height:19px;fill:currentColor;flex:none}
+
+/* header */
+header.top{background:#fff;position:sticky;top:0;z-index:30;box-shadow:0 1px 0 var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:88px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--blue)}
+.logo img{width:46px;height:auto}
+.logo span{font:400 33px/1 var(--script);letter-spacing:.005em;white-space:nowrap;padding-top:4px}
+.right{display:flex;align-items:center;gap:30px}
+nav.menu ul{display:flex;list-style:none;gap:4px}
+nav.menu a{display:block;padding:10px 14px;font:600 15px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#5b6170;text-decoration:none;border-radius:6px}
+nav.menu a:hover{color:var(--blue)}
+nav.menu a.current{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:999px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,transform .15s}
+.btn-call{background:var(--orange);color:var(--navy)}
+.btn-call:hover{background:var(--orange-2)}
+.top .btn-call{padding:12px 20px;font-size:16px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;border-radius:8px}
+.burger span{display:block;width:24px;height:2.5px;border-radius:2px;background:var(--navy);margin:5px auto}
+
+/* hero: tinted glass */
+.hero{position:relative;background:
+  linear-gradient(112deg,rgba(255,255,255,0) 0 52%,rgba(255,255,255,.045) 52% 61%,rgba(255,255,255,0) 61% 64%,rgba(255,255,255,.03) 64% 67%,rgba(255,255,255,0) 67%),
+  radial-gradient(120% 90% at 85% 0%,#1b3376 0%,rgba(27,51,118,0) 60%),
+  var(--navy);color:#fff;padding:76px 0 116px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 503px;gap:60px;align-items:center;position:relative;z-index:1}
+.eyebrow{display:flex;flex-wrap:wrap;gap:4px 14px;font:700 14px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange-2);margin-bottom:22px}
+.eyebrow span{display:inline-flex;align-items:center;gap:14px}
+.eyebrow span+span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sky)}
+.hero h1{font:700 clamp(42px,5.2vw,68px)/1.02 var(--sans);letter-spacing:-.025em;margin-bottom:22px;max-width:9.5em}
+.hero h1 em{font-style:normal;color:var(--sky)}
+.hero .lead{font-size:21px;color:#c9d6f2;max-width:26em}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin:34px 0 30px}
+.btn-ghost{border:2px solid rgba(109,189,249,.55);color:#fff}
+.btn-ghost:hover{border-color:var(--sky);background:rgba(109,189,249,.08)}
+.trust{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;font:600 16px/1.3 var(--sans);color:#c9d6f2}
+.trust .stars{color:#ffc23d;letter-spacing:2px;font-size:18px;margin-right:8px}
+.trust strong{color:#fff}
+.trust .ins{display:inline-flex;align-items:center;gap:9px}
+.trust .ins svg{width:20px;height:20px;fill:none;stroke:var(--sky);stroke-width:2.2;flex:none}
+
+/* windshield frame (signature) */
+.shield{position:relative;width:100%;max-width:503px;justify-self:end;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+.shield .glass{position:relative;clip-path:url(#ws);-webkit-clip-path:url(#ws);background:#05070c;padding:16px 16px 18px}
+.shield .glass img{width:100%;clip-path:url(#ws);-webkit-clip-path:url(#ws)}
+.shield .frit{position:absolute;inset:16px 16px 18px;clip-path:url(#ws);-webkit-clip-path:url(#ws);pointer-events:none;
+  background:radial-gradient(circle,#05070c 1.7px,transparent 2.1px) 0 0/7px 7px;
+  -webkit-mask-image:linear-gradient(#000 0,rgba(0,0,0,.85) 8px,transparent 30px,transparent calc(100% - 22px),#000 100%);
+  mask-image:linear-gradient(#000 0,rgba(0,0,0,.85) 8px,transparent 30px,transparent calc(100% - 22px),#000 100%)}
+.shield .glare{position:absolute;inset:0;clip-path:url(#ws);-webkit-clip-path:url(#ws);pointer-events:none;
+  background:linear-gradient(118deg,rgba(255,255,255,0) 0 34%,rgba(255,255,255,.16) 40%,rgba(255,255,255,0) 47%,rgba(255,255,255,0) 52%,rgba(255,255,255,.08) 55%,rgba(255,255,255,0) 59%)}
+.shield figcaption{margin-top:18px;text-align:center;font:600 14px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#8fa3cf}
+
+/* frit band: dot-matrix edge, like a windshield border */
+.fritband{position:absolute;left:0;right:0;bottom:0;height:64px;z-index:0;
+  background:radial-gradient(circle,#fff 2.2px,transparent 2.6px) 0 0/10px 10px;
+  -webkit-mask-image:linear-gradient(transparent,#000 92%);mask-image:linear-gradient(transparent,#000 92%)}
+.fritband::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:#fff}
+
+/* welcome */
+.sec{padding:96px 0}
+.kicker{font:700 13.5px/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
+h2{font:700 clamp(30px,3.4vw,44px)/1.1 var(--sans);letter-spacing:-.02em;color:var(--navy);margin-bottom:22px}
+h2 .script{font:400 1.08em/1 var(--script);letter-spacing:0;color:var(--blue);display:inline-block;padding-top:.06em}
+.welcome .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:72px;align-items:start}
+.welcome .big{font-size:25px;line-height:1.5;color:#2a3350;font-weight:500}
+.welcome .big b{color:var(--blue);font-weight:700}
+.welcome .cards{display:grid;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 30px;box-shadow:0 18px 36px -28px rgba(10,21,56,.4)}
+.card h3{display:flex;align-items:center;gap:12px;font:700 21px/1.2 var(--sans);color:var(--navy);margin-bottom:10px}
+.card p{color:#3c4560}
+.ws-ico{width:30px;height:20px;flex:none}
+.pay{display:flex;align-items:center;gap:14px;background:var(--sky-soft);border-radius:18px;padding:20px 26px;font:700 17px/1.35 var(--sans);color:var(--navy)}
+.pay svg{width:34px;height:34px;flex:none;fill:none;stroke:var(--blue);stroke-width:1.8}
+
+/* services */
+.services{background:linear-gradient(180deg,var(--sky-soft),#f6fbff);border-top:1px solid #d6e9fb}
+.services .head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:38px}
+.services .head h2{margin-bottom:0}
+.services ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.services li{position:relative;display:flex;align-items:center;gap:18px;background:#fff;border-radius:18px;padding:26px 26px;min-height:104px;font:700 19px/1.3 var(--sans);color:var(--navy);box-shadow:0 1px 0 #d6e9fb,0 16px 30px -26px rgba(10,21,56,.45);overflow:hidden}
+.services li .ws-ico{width:46px;height:30px}
+
+/* heavy */
+.heavy{background:var(--char);color:#fff;position:relative;overflow:hidden}
+.heavy .wrap{display:grid;grid-template-columns:250px 1fr;gap:56px;align-items:center}
+.heavy .kicker{color:var(--orange-2)}
+.heavy .tag{font:400 44px/1 var(--script);color:var(--sky);white-space:nowrap}
+.heavy p.state{font:600 clamp(26px,3vw,38px)/1.28 var(--sans);letter-spacing:-.012em;color:#eef2fb}
+.heavy p.state b{color:var(--orange-2);font-weight:700}
+.heavy .stripe{position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--blue) 0 70%,var(--orange) 70%)}
+
+/* contact */
+.contact{background:var(--navy);color:#dfe7fa;padding:92px 0;position:relative}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.contact h2{color:#fff}
+.bigphone{display:inline-flex;align-items:center;gap:14px;font:700 clamp(40px,5vw,64px)/1 var(--sans);letter-spacing:-.02em;color:#fff;text-decoration:none;margin:6px 0 34px}
+.bigphone svg{width:.75em;height:.75em;fill:var(--orange)}
+.bigphone:hover{color:var(--sky)}
+dl.c{display:grid;gap:20px}
+dl.c dt{font:700 12.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--sky);margin-bottom:7px}
+dl.c dd{font-size:18px;color:#fff}
+dl.c dd a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(109,189,249,.5)}
+.hours{background:rgba(255,255,255,.05);border:1px solid rgba(109,189,249,.22);border-radius:22px;padding:32px 34px}
+.hours h3{font:700 22px/1.2 var(--sans);color:#fff;margin-bottom:18px}
+.hours table{width:100%;border-collapse:collapse;font-size:17px}
+.hours td{padding:13px 0;border-top:1px solid rgba(109,189,249,.18);color:#fff}
+.hours tr:first-child td{border-top:0}
+.hours td:first-child{color:#aebce0;padding-right:16px}
+.hours td:last-child{text-align:right;font-weight:700}
+
+footer{background:#060d24;color:#93a2c7;font:500 15px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;padding-top:30px;padding-bottom:32px}
+footer .name{font:400 26px/1 var(--script);color:#fff;text-decoration:none}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:13.5px}
+footer .fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}
+footer .fine a{color:#fff;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:1fr 420px;gap:44px}
+  .eyebrow{flex-direction:column;gap:7px}
+  .eyebrow span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sky)}
+  .services ul{grid-template-columns:repeat(2,1fr)}
+  .burger{display:block}
+  nav.menu{position:absolute;top:100%;left:0;right:0}
+  nav.menu ul{display:none;flex-direction:column;gap:0;background:#fff;padding:6px 32px 18px;box-shadow:0 18px 26px -18px rgba(10,21,56,.4);border-top:1px solid var(--line)}
+  nav.menu ul.open{display:flex}
+  nav.menu a{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;border-radius:0}
+  .right{gap:14px}
+}
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:48px}
+  .shield{justify-self:start}
+  .welcome .wrap,.contact .wrap{grid-template-columns:1fr;gap:44px}
+  .services ul{grid-template-columns:repeat(2,1fr)}
+  .heavy .wrap{grid-template-columns:1fr;gap:18px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:66px;gap:10px}
+  .logo{gap:8px}
+  .logo img{width:30px}
+  .logo span{font-size:22px}
+  .top .btn-call{display:none}
+  nav.menu ul{padding:4px 20px 14px}
+  .hero{padding:34px 0 84px}
+  .eyebrow{font-size:12px;letter-spacing:.12em;flex-direction:column;gap:6px;margin-bottom:18px}
+  .eyebrow span{gap:10px}
+  .hero h1{font-size:42px;margin-bottom:16px}
+  .hero .lead{font-size:18px}
+  .ctas{margin:24px 0 22px;gap:12px}
+  .ctas .btn{width:100%;padding:17px 20px;font-size:18px}
+  .ctas .btn-ghost{display:none}
+  .trust{gap:10px;font-size:15px;flex-direction:column;align-items:flex-start}
+  .shield .glass{padding:10px 10px 12px}
+  .shield .frit{inset:10px 10px 12px}
+  .shield figcaption{font-size:12px;margin-top:12px}
+  .fritband{height:44px;background-size:8px 8px;background-image:radial-gradient(circle,#fff 1.8px,transparent 2.2px)}
+  .sec{padding:60px 0}
+  .welcome .big{font-size:21px}
+  .card{padding:22px 22px;border-radius:16px}
+  .pay{padding:18px 20px;font-size:16px}
+  .services .head{margin-bottom:24px}
+  .services ul{grid-template-columns:1fr;gap:12px}
+  .services li{min-height:0;padding:18px 20px;font-size:17.5px;border-radius:14px}
+  .services li .ws-ico{width:38px;height:25px}
+  .heavy .tag{font-size:36px}
+  .contact{padding:60px 0}
+  .hours{padding:24px 22px;border-radius:18px}
+  .hours table{font-size:16px}
+  .hours td:last-child{white-space:normal}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--orange);color:var(--navy);justify-content:center;align-items:center;gap:10px;height:62px;font:700 19px var(--sans);text-decoration:none;box-shadow:0 -8px 20px rgba(10,21,56,.3)}
+  .callbar .ph{width:21px;height:21px}
+}
+</style>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="ws" clipPathUnits="objectBoundingBox"><path d="M.075,.07 C.3,.005 .7,.005 .925,.07 C.955,.08 .97,.1 .975,.13 L.998,.89 C1,.93 .985,.955 .95,.962 C.65,1.005 .35,1.005 .05,.962 C.015,.955 0,.93 .002,.89 L.025,.13 C.03,.1 .045,.08 .075,.07 Z"/></clipPath>
+    <symbol id="wsi" viewBox="0 0 46 30"><path d="M5,3.5 C15,0.8 31,0.8 41,3.5 C42.6,3.9 43.3,4.9 43.4,6.4 L45,25 C45.1,26.6 44.2,27.5 42.6,27.7 C29.6,29.5 16.4,29.5 3.4,27.7 C1.8,27.5 .9,26.6 1,25 L2.6,6.4 C2.7,4.9 3.4,3.9 5,3.5 Z" fill="#6dbdf9"/><path d="M5,3.5 C15,0.8 31,0.8 41,3.5 C42.6,3.9 43.3,4.9 43.4,6.4 L45,25 C45.1,26.6 44.2,27.5 42.6,27.7 C29.6,29.5 16.4,29.5 3.4,27.7 C1.8,27.5 .9,26.6 1,25 L2.6,6.4 C2.7,4.9 3.4,3.9 5,3.5 Z" fill="none" stroke="#0a1538" stroke-width="2.4"/><path d="M27,6 L17,24 M33,7 L25,21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="JT'S Auto &amp; Truck Glass, home"><img src="img/crack.png" alt="" width="77" height="92"><span>JT'S Auto &amp; Truck Glass</span></a>
+  <div class="right">
+    <nav class="menu" aria-label="Main">
+      <ul id="menu">
+        <li><a class="current" href="#top">Home</a></li>
+        <li><a href="#" onclick="return false">About</a></li>
+        <li><a href="#" onclick="return false">Services</a></li>
+        <li><a href="#" onclick="return false">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-call" href="tel:7407033922"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>740-703-3922</a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><span>Automotive glass replacement</span><span>Mobile chip repair</span></p>
+    <h1>Customer care at <em>its best!</em></h1>
+    <p class="lead">Experience the difference in customer service</p>
+    <div class="ctas">
+      <a class="btn btn-call" href="tel:7407033922"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 740-703-3922</a>
+      <a class="btn btn-ghost" href="#services">Services we offer</a>
+    </div>
+    <div class="trust">
+      <span><span class="stars" aria-hidden="true">★★★★★</span><strong>5.0</strong> on Google · 30+ reviews</span>
+      <span class="ins"><svg viewBox="0 0 24 24"><path d="M12 2.8 4.5 5.6v6.1c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V5.6z"/><path d="m8.6 12.2 2.4 2.4 4.6-4.8"/></svg>We work with all Insurance.</span>
+      <span class="ins"><svg viewBox="0 0 24 24"><path d="M12 21.5s-6.8-6.2-6.8-11.6a6.8 6.8 0 0 1 13.6 0c0 5.4-6.8 11.6-6.8 11.6z"/><circle cx="12" cy="9.9" r="2.4"/></svg>Chillicothe, Ohio</span>
+    </div>
+  </div>
+  <figure class="shield">
+    <div class="glass"><img src="img/vans.jpg" alt="Three JT'S Glass service vans lined up, one lettered 740-703-3922" width="503" height="251"><div class="frit"></div></div>
+    <div class="glare"></div>
+  </figure>
+</div>
+<div class="fritband" aria-hidden="true"></div>
+</section>
+
+<section class="sec welcome"><div class="wrap">
+  <div>
+    <h2>Welcome to <span class="script">JT'S Auto &amp; Truck Glass</span></h2>
+    <p class="big">Our years of experience and commitment to quality have earned us <b>thousands of loyal customers</b> throughout the area.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3><svg class="ws-ico" aria-hidden="true"><use href="#wsi"/></svg>Customer Satisfaction</h3>
+      <p>We are proud to be providing auto glass service in Ross County and many surrounding areas.</p>
+    </div>
+    <div class="pay"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="3" y="8" width="28" height="19" rx="3"/><path d="M3 13.5h28M8 21.5h7"/></svg>Accept Cash, Check, &amp; Major Credit Cards</div>
+  </div>
+</div></section>
+
+<section class="sec services" id="services"><div class="wrap">
+  <div class="head">
+    <h2>Services we offer</h2>
+  </div>
+  <ul>
+    <li><svg class="ws-ico" aria-hidden="true"><use href="#wsi"/></svg>Mobile Chip Repair</li>
+    <li><svg class="ws-ico" aria-hidden="true"><use href="#wsi"/></svg>Windshield Replacement</li>
+    <li><svg class="ws-ico" aria-hidden="true"><use href="#wsi"/></svg>GlassParency Treatment</li>
+    <li><svg class="ws-ico" aria-hidden="true"><use href="#wsi"/></svg>Rear Glass Replacement</li>
+    <li><svg class="ws-ico" aria-hidden="true"><use href="#wsi"/></svg>Side &amp; Vent Glass Replacement</li>
+    <li><svg class="ws-ico" aria-hidden="true"><use href="#wsi"/></svg>Door Motor &amp; Regulator Replacement</li>
+  </ul>
+</div></section>
+
+<section class="sec heavy"><div class="stripe"></div><div class="wrap">
+  <div><p class="kicker">Quality Service</p><p class="tag">Auto &amp; Truck</p></div>
+  <p class="state">Along with all of your automotive glass needs we specialize in <b>Semi-trucks, dump trucks, and heavy equipment.</b></p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <p class="kicker" style="color:var(--orange-2)">Contact</p>
+    <a class="bigphone" href="tel:7407033922"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>740-703-3922</a>
+    <dl class="c">
+      <div><dt>Email</dt><dd><a href="mailto:jtsglass@yahoo.com">jtsglass@yahoo.com</a></dd></div>
+      <div><dt>Located in</dt><dd>Chillicothe, Ohio 45601</dd></div>
+    </dl>
+  </div>
+  <div class="hours">
+    <h3>Hours of Operation</h3>
+    <table>
+      <tr><td>Monday-Friday</td><td>8:00 AM - 5:00 PM</td></tr>
+      <tr><td>Saturday</td><td>9:00 AM - 12:00 PM</td></tr>
+      <tr><td>Sunday</td><td>By appointment only</td></tr>
+    </table>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="name" href="#top">JT'S Auto &amp; Truck Glass</a>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Contact</a>
+  </nav>
+  <div class="fine">
+    <span>Copyright 2026. All rights reserved.</span>
+    <span>Chillicothe, Ohio 45601 · <a href="tel:7407033922">740-703-3922</a> · <a href="mailto:jtsglass@yahoo.com">jtsglass@yahoo.com</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:7407033922"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 740-703-3922</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
