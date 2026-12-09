@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Modern Carpet Cleaning | Gaffney, SC | (864) 489-1225</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --royal:#1f4c9a; --navy:#0f2a57; --deep:#0b1f42; --bubble:#2f7fd6; --ice:#a9d3fb;
+  --steel:#37628f; --cream:#f5f5eb; --khaki:#e9ead3; --orange:#d2771a;
+  --ink:#1a2333; --muted:#566070; --line:#dedfcb;
+  --slab:"Arvo", Rockwell, "Roboto Slab", Georgia, serif;
+  --sans:"Work Sans", "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* the van's glossy bubbles: the page's one device */
+.bub{border-radius:50%;background:radial-gradient(circle at 32% 28%,#e8f4ff 0,#9ccbf7 9%,#3a8ae0 30%,#1f5fb8 62%,#123f86 100%);box-shadow:inset -6px -8px 14px rgba(5,25,70,.35),0 10px 22px -12px rgba(15,42,87,.6)}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header.top .wrap{display:flex;align-items:center;gap:26px;min-height:88px;position:relative}
+.word{font:700 25px/1 var(--slab);color:var(--royal);text-decoration:none;letter-spacing:-.005em;white-space:nowrap}
+nav.main{margin-left:auto}
+nav.main>ul{display:flex;list-style:none;align-items:center}
+nav.main li{position:relative}
+nav.main a{display:block;padding:12px 14px;font:500 16.5px/1 var(--sans);color:var(--ink);text-decoration:none;white-space:nowrap}
+nav.main a:hover{color:var(--royal)}
+nav.main a.current{color:var(--royal);font-weight:700}
+nav.main .has>a:after{content:"";display:inline-block;width:6px;height:6px;border-right:2px solid var(--bubble);border-bottom:2px solid var(--bubble);transform:rotate(45deg);margin:0 0 3px 8px}
+nav.main .sub{display:none;position:absolute;top:100%;left:4px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:10px;min-width:200px;padding:8px;box-shadow:0 18px 34px -20px rgba(15,42,87,.5)}
+nav.main .sub a{border-radius:6px;padding:11px 12px}
+nav.main .sub a:hover{background:var(--cream)}
+nav.main li:hover>.sub,nav.main li:focus-within>.sub{display:block}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--royal);color:#fff;text-decoration:none;font:700 18px/1 var(--slab);letter-spacing:.02em;padding:15px 22px;border-radius:40px;white-space:nowrap;transition:background .15s}
+.pill:hover{background:var(--navy)}
+.head-pill{font-size:16.5px;padding:13px 18px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin:0 -8px 0 auto}
+.burger span{display:block;width:26px;height:3px;border-radius:2px;background:var(--navy);margin:5px auto}
+
+/* hero */
+.hero{background:var(--cream);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:84px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 14px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--steel)}
+.eyebrow i{width:12px;height:12px}
+.hero h1{font:700 clamp(44px,5.6vw,74px)/1 var(--slab);color:var(--royal);letter-spacing:-.02em;margin:20px 0 14px}
+.slogan{font:italic 400 clamp(24px,2.5vw,31px)/1.25 var(--slab);color:var(--navy);margin-bottom:22px}
+.lead{font-size:19.5px;line-height:1.55;color:#2c3546;max-width:31em}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin:30px 0 0}
+.mail{font:600 16.5px/1.3 var(--sans);color:var(--royal);text-decoration:none;border-bottom:2px solid var(--ice)}
+.mail:hover{border-color:var(--royal)}
+.photo{position:relative;justify-self:center;width:100%;max-width:420px}
+.photo .card{background:#fff;padding:10px 10px 14px;border-radius:14px;box-shadow:0 30px 50px -30px rgba(15,42,87,.55);position:relative;z-index:2}
+.photo .card img{border-radius:8px;width:100%;max-width:400px}
+.photo .card span{display:block;font:500 14px/1.3 var(--sans);color:var(--muted);padding:12px 6px 0}
+.photo .b1{position:absolute;width:170px;height:170px;right:-46px;top:-54px;z-index:1}
+.photo .b2{position:absolute;width:62px;height:62px;left:-34px;top:42%;z-index:3}
+.photo .b3{position:absolute;width:34px;height:34px;left:16%;bottom:-30px;z-index:1}
+.rate{position:absolute;z-index:4;left:-48px;bottom:-34px;width:150px;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;text-decoration:none}
+.rate b{font:700 40px/1 var(--slab)}
+.rate .st{font-size:15px;letter-spacing:2px;color:#ffd35a;margin:4px 0 4px}
+.rate small{font:600 12.5px/1.25 var(--sans);letter-spacing:.02em;color:#e6f2ff}
+.mrate{display:none;align-items:center;gap:8px;font:500 15.5px/1.3 var(--sans);color:var(--muted);margin:-4px 0 16px}
+.mrate .st{color:#e3a400;letter-spacing:2px}
+.mrate strong{color:var(--ink)}
+.hero .float{position:absolute;opacity:.16}
+.hero .f1{width:300px;height:300px;left:-120px;bottom:-150px}
+.hero .f2{width:90px;height:90px;left:44%;top:30px}
+
+/* why */
+.sec{padding:96px 0}
+.kicker{font:600 14px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:16px;display:block}
+h2{font:700 clamp(32px,3.5vw,44px)/1.1 var(--slab);color:var(--navy);letter-spacing:-.015em;margin-bottom:26px}
+.why .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.why .big{font:400 clamp(23px,2.3vw,28px)/1.4 var(--slab);color:var(--royal)}
+.why p{color:#2c3546;margin-bottom:18px}
+.why p.years{font-size:19px}
+.why .years strong{color:var(--navy)}
+.pair{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.pair article{background:var(--cream);border-radius:16px;padding:34px 34px 30px;position:relative}
+.pair article .bub{position:absolute;top:-18px;left:30px;width:40px;height:40px}
+.pair h3{font:700 23px/1.25 var(--slab);color:var(--navy);margin:8px 0 12px}
+.pair p{color:#2c3546;font-size:17.5px}
+.sign{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;border-top:2px solid var(--line);margin-top:40px;padding-top:32px}
+.sign .who small{display:block;font:600 14px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--steel);margin-bottom:10px}
+.sign .who b{font:italic 400 34px/1 var(--slab);color:var(--royal)}
+
+/* five reasons */
+.reasons{background:var(--navy);color:#dfe8f6;position:relative;overflow:hidden}
+.reasons h2{color:#fff;max-width:20em}
+.reasons .kicker{color:var(--ice)}
+.reasons ol{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:22px 48px;margin-top:20px;counter-reset:r}
+.reasons li{display:grid;grid-template-columns:64px 1fr;gap:22px;align-items:start;padding:24px 0;border-top:1px solid rgba(255,255,255,.14)}
+.reasons li .bub{width:64px;height:64px;display:flex;align-items:center;justify-content:center;font:700 28px/1 var(--slab);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.reasons li strong{display:block;font:700 21px/1.3 var(--slab);color:#fff;margin-bottom:8px}
+.reasons li p{font-size:17px;line-height:1.6;color:#c9d6ea}
+.reasons li:last-child{grid-column:1/-1;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:28px 30px;margin-top:10px}
+.reasons li:last-child strong{font-size:clamp(23px,2.4vw,30px);margin-bottom:6px}
+.reasons li:last-child p{font-size:18px}
+.reasons .float{position:absolute;opacity:.12}
+.reasons .f3{width:380px;height:380px;right:-140px;top:-120px}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.contact .intro{font-size:19px;color:#2c3546;max-width:30em}
+.cardc{background:var(--cream);border-radius:20px;padding:40px;position:relative;overflow:hidden}
+.cardc .bub{position:absolute;right:-40px;bottom:-40px;width:150px;height:150px;opacity:.9}
+.cardc .name{font:700 26px/1.2 var(--slab);color:var(--royal);margin-bottom:22px}
+dl.c{display:grid;gap:18px;position:relative;z-index:1}
+dl.c dt{font:600 12.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--steel);margin-bottom:7px}
+dl.c dd{font-size:18px;color:var(--ink)}
+dl.c dd a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:2px solid var(--ice)}
+dl.c dd a.tel{font:700 32px/1.1 var(--slab);border:0;color:var(--royal)}
+
+footer{background:var(--deep);color:#9fb0cc;font:400 15px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 30px;padding-top:34px;padding-bottom:34px}
+footer .word{color:#fff;font-size:22px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:500}
+footer .fine{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+footer a{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .burger{display:block}
+  .head-pill{margin-left:auto}
+  .burger{margin-left:0}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 24px 30px -24px rgba(15,42,87,.5);margin:0}
+  nav.main.open{display:block}
+  nav.main>ul{flex-direction:column;align-items:stretch;padding:6px 28px 18px}
+  nav.main a{padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}
+  nav.main .has>a:after{display:none}
+  nav.main .sub{display:block;position:static;border:0;box-shadow:none;padding:0 0 0 18px;min-width:0;border-radius:0}
+  nav.main .sub a{border-radius:0;padding:14px 0}
+}
+@media (max-width:900px){
+  .hero .wrap,.why .wrap,.contact .wrap{grid-template-columns:1fr;gap:44px}
+  .photo{max-width:420px;margin:10px 0 30px 40px;justify-self:start}
+  .reasons ol{grid-template-columns:1fr;gap:0}
+  .reasons li:last-child{padding:24px 20px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:66px;gap:10px}
+  .word{font-size:20px}
+  .head-pill{display:none}
+  .burger{margin-left:auto}
+  nav.main>ul{padding:4px 20px 16px}
+  .hero .wrap{padding-top:34px;padding-bottom:56px;gap:34px}
+  .eyebrow{font-size:12.5px}
+  .hero h1{font-size:42px;margin:14px 0 10px}
+  .slogan{font-size:23px;margin-bottom:16px}
+  .lead{font-size:17.5px}
+  .ctas{margin-top:22px;flex-direction:column;align-items:stretch}
+  .ctas .pill{font-size:19px;padding:16px 20px}
+  .ctas .mail{align-self:center}
+  .photo{margin:6px 0 26px 22px;max-width:calc(100% - 22px)}
+  .photo .b1{width:120px;height:120px;right:-30px;top:-40px}
+  .photo .b2{display:none}
+  .rate{display:none}
+  .mrate{display:flex}
+  .hero .f2{display:none}
+  .sec{padding:64px 0}
+  .pair{grid-template-columns:1fr;gap:34px;margin-top:44px}
+  .pair article{padding:30px 22px 24px}
+  .reasons li{grid-template-columns:50px 1fr;gap:16px}
+  .reasons li .bub{width:50px;height:50px;font-size:23px}
+  .reasons li strong{font-size:19px}
+  .cardc{padding:30px 22px 70px}
+  .cardc .bub{width:110px;height:110px;right:-34px;bottom:-44px}
+  dl.c dd a.tel{font-size:28px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--royal);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 19px var(--slab);letter-spacing:.02em;text-decoration:none;box-shadow:0 -6px 18px rgba(15,42,87,.3)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="word" href="#top">Modern Carpet Cleaning</a>
+  <nav class="main" id="nav" aria-label="Main"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li class="has"><a href="#" onclick="return false">Services</a>
+      <ul class="sub">
+        <li><a href="#" onclick="return false">Carpet Cleaning</a></li>
+        <li><a href="#" onclick="return false">Tile and Grout</a></li>
+        <li><a href="#" onclick="return false">Upholstery</a></li>
+        <li><a href="#" onclick="return false">Rugs</a></li>
+      </ul>
+    </li>
+    <li class="has"><a href="#" onclick="return false">Tips</a>
+      <ul class="sub">
+        <li><a href="#" onclick="return false">Spot Removal guide</a></li>
+      </ul>
+    </li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul></nav>
+  <a class="pill head-pill" href="tel:8644891225"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>864-489-1225</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero">
+  <i class="bub float f1" aria-hidden="true"></i>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><i class="bub" aria-hidden="true"></i>Gaffney, SC</span>
+      <h1>Modern Carpet Cleaning</h1>
+      <p class="slogan">A company that really cares!</p>
+      <p class="mrate"><span class="st">★★★★★</span><strong>4.9</strong> on Google · 15+ reviews</p>
+      <p class="lead">Modern Carpet Cleaning offers high quality carpet, upholstery, and tile cleaning in the upstate area. We offer a variety of cleaning services for your residential and commercial needs: reliable service at an affordable price.</p>
+      <div class="ctas">
+        <a class="pill" href="tel:8644891225"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 864-489-1225</a>
+        <a class="mail" href="mailto:ModernCarpetCleaning@yahoo.com">ModernCarpetCleaning@yahoo.com</a>
+      </div>
+    </div>
+    <div class="photo">
+      <i class="bub b1" aria-hidden="true"></i><i class="bub b2" aria-hidden="true"></i><i class="bub b3" aria-hidden="true"></i>
+      <figure class="card"><img src="img/van.jpg" alt="The Modern Carpet Cleaning van, lettered with 864-489-1225" width="400" height="268"></figure>
+      <div class="rate bub" role="img" aria-label="Rated 4.9 out of 5 on Google, 15+ reviews"><b>4.9</b><span class="st">★★★★★</span><small>on Google<br>15+ reviews</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec why"><div class="wrap">
+  <div>
+    <span class="kicker">Why choose us ?</span>
+    <h2>We promise personal attention to each customer's needs.</h2>
+  </div>
+  <div>
+    <p class="big">Over the past 25 years, we have been able to establish our reputation thanks to our hard work ethic which reflects our demand to offer prompt and professional service.</p>
+    <p class="years">Our business success is due to return customers and their referrals, which is why we know that this business was built on customer satisfaction.</p>
+  </div>
+  <div class="pair">
+    <article>
+      <i class="bub" aria-hidden="true"></i>
+      <h3>High standard → Best result</h3>
+      <p>My company is committed to providing high quality cleaning service. Our specialty products allow us to effectively deal with all types of cleaning challenges in the most efficient way.</p>
+    </article>
+    <article>
+      <i class="bub" aria-hidden="true"></i>
+      <h3>Every customer is important</h3>
+      <p>My personal commitment to meeting the highest standards in the industry comes with a 100% satisfaction guarantee on all of our cleaning services. We understand that every customer is important to our business reputation; therefore my company will serve you with professionalism, courtesy, and integrity to ensure a long term relationship with our business.</p>
+    </article>
+  </div>
+  <div class="sign">
+    <div class="who"><small>Your local carpet cleaner</small><b>Chad Bright</b></div>
+    <a class="pill" href="tel:8644891225"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 864-489-1225</a>
+  </div>
+</div></section>
+
+<section class="sec reasons">
+  <i class="bub float f3" aria-hidden="true"></i>
+  <div class="wrap">
+    <span class="kicker">Five Reasons</span>
+    <h2>Why Modern Carpet Cleaning is the upstate's company of choice.</h2>
+    <ol>
+      <li><span class="bub">1</span><div><strong>Because you get prompt service.</strong><p>We can usually schedule your cleaning within a week.</p></div></li>
+      <li><span class="bub">2</span><div><strong>Because we answer the phone live.</strong><p>You will only get a voice message when the office is closed or if all the phones are ringing at once. Leave a message; we will return your call promptly.</p></div></li>
+      <li><span class="bub">3</span><div><strong>Because you get the best carpet cleaning method possible.</strong><p>We provide a low moisture, deep steam cleaning process with a 45 min. to 4 hour drying time depending on the need of your carpet.</p></div></li>
+      <li><span class="bub">4</span><div><strong>Because we are a locally owned family business.</strong><p>Chad Bright, the owner of Modern Carpet Cleaning, will be the one in your house. Our company is insured and bonded.</p></div></li>
+      <li><span class="bub">5</span><div><strong>Because we don't cut corners, we clean them.</strong><p>We take extra measures to ensure your satisfaction, spending as much time as necessary to get the job done right.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+  <div>
+    <span class="kicker">Contact Us</span>
+    <h2>We are happy to assist you with any questions.</h2>
+    <p class="intro">You can learn more about what services we offer here on our website. Call 864 489 1225 or email moderncarpetcleaning@yahoo.com for more information.</p>
+  </div>
+  <div class="cardc">
+    <i class="bub" aria-hidden="true"></i>
+    <p class="name">Modern Carpet Cleaning</p>
+    <dl class="c">
+      <div><dt>Phone</dt><dd><a class="tel" href="tel:8644891225">(864) 489-1225</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:ModernCarpetCleaning@yahoo.com">ModernCarpetCleaning@yahoo.com</a></dd></div>
+      <div><dt>Located in</dt><dd>Gaffney, SC 29340</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="word" href="#top">Modern Carpet Cleaning</a>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Tips</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <div class="fine">
+    <span>Copyright 2026 Modern Carpet Cleaning. All rights reserved.</span>
+    <span>Gaffney, SC 29340 · <a href="tel:8644891225">(864) 489-1225</a> · <a href="mailto:ModernCarpetCleaning@yahoo.com">ModernCarpetCleaning@yahoo.com</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:8644891225"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 864-489-1225</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
