@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Novato, Marin County Landscape Contractor, Felix Landscape</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..900;1,9..144,500..900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#1f4a2c; --forest-2:#163a22; --leaf:#3b8754; --leaf-2:#2f7044; --moss:#e4ebdc;
+  --cream:#f7f4ec; --stone:#ece6d8; --line:#ddd5c4; --ink:#1d241e; --muted:#5d665e; --red:#9a1b12;
+  --serif:"Fraunces", Georgia, serif; --sans:"Figtree", system-ui, sans-serif;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:17.5px;line-height:1.68;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* flagstone path: the signature edge */
+.path{height:40px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='40'%3E%3Cpolygon points='3,4 44,2 47,20 43,37 2,35' fill='%238f9a95'/%3E%3Cpolygon points='50,3 93,5 96,22 92,38 48,36 51,19' fill='%23a8998a'/%3E%3Cpolygon points='99,2 141,4 139,21 142,37 100,38 97,18' fill='%237f8b93'/%3E%3Cpolygon points='145,4 188,2 191,19 186,36 146,38' fill='%23b0a48e'/%3E%3Cpolygon points='194,3 237,5 238,22 236,37 190,37 193,20' fill='%2394a097'/%3E%3C/svg%3E") repeat-x center/240px 40px,var(--stone)}
+
+/* logo, redrawn */
+.logo{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;line-height:1}
+.logo .top{display:flex;align-items:flex-end;gap:12px}
+.logo .pine{width:26px;height:44px;fill:#2a6a3b;flex:none}
+.logo .felix{font:italic 900 52px/0.9 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--leaf);text-shadow:2px 2px 0 #0f1a12,-1px -1px 0 #0f1a12,1px -1px 0 #0f1a12,-1px 1px 0 #0f1a12;letter-spacing:.01em;padding:0 2px 4px}
+.logo .band{margin-top:2px;background:var(--forest);padding:6px 16px 7px;border-radius:3px 18px 3px 3px;font:italic 800 23px/1 var(--serif);font-variation-settings:"SOFT" 100;letter-spacing:.07em;color:#fff;text-shadow:1.5px 1.5px 0 #000}
+
+/* header */
+header.top{background:var(--cream)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-top:20px;padding-bottom:18px}
+.h-right{text-align:right;line-height:1.3}
+.h-right .tel{display:block;font:italic 800 34px/1.1 var(--serif);color:var(--forest);text-decoration:none;letter-spacing:.01em}
+.h-right .tel:hover{color:var(--leaf)}
+.h-right small{font:600 14px/1.4 var(--sans);color:var(--muted);letter-spacing:.04em}
+
+nav.bar{background:var(--forest);position:sticky;top:0;z-index:30;box-shadow:0 3px 0 var(--leaf)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:52px;position:relative}
+nav.bar ul{display:flex;list-style:none;margin:0 auto;flex-wrap:nowrap}
+nav.bar li a{display:block;padding:16px 13px;font:600 15px/1 var(--sans);color:#d8e6d6;text-decoration:none;white-space:nowrap}
+nav.bar li a:hover{color:#fff}
+nav.bar li a.current{color:#fff;box-shadow:inset 0 -3px 0 #a9d18e}
+.burger{display:none;background:none;border:0;width:48px;height:48px;cursor:pointer;margin-left:-12px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+.bar-tel{display:none;color:#fff;font:700 17px/1 var(--sans);text-decoration:none;align-items:center;gap:8px}
+
+/* hero */
+.hero{padding:56px 0 76px}
+.hero .wrap{display:grid;grid-template-columns:1fr 600px;gap:60px;align-items:center}
+.eyebrow{font:700 14px/1.35 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:16px}
+.hero h1{font:800 clamp(38px,4.2vw,56px)/1.05 var(--serif);font-variation-settings:"SOFT" 50;color:var(--forest);letter-spacing:-.01em;margin-bottom:22px}
+.hero h1 em{font-style:italic;color:var(--leaf-2)}
+.tagline{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:30px}
+.chip{display:inline-block;background:var(--moss);color:var(--forest);border-radius:30px;padding:7px 15px;font:700 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.tagline strong{font:800 17px/1.3 var(--sans);letter-spacing:.04em;color:var(--leaf-2)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:40px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-g{background:var(--forest);color:#fff;box-shadow:0 12px 22px -14px rgba(31,74,44,.9)}
+.btn-g:hover{background:var(--leaf-2)}
+.btn-l{border:2px solid var(--leaf);color:var(--forest)}
+.btn-l:hover{background:var(--moss)}
+.rating{display:flex;align-items:center;gap:10px;font-size:15.5px;color:var(--muted)}
+.rating .stars{color:#e0a21b;letter-spacing:2px;font-size:18px}
+.rating strong{color:var(--ink)}
+.hero figure{position:relative}
+.hero figure::before{content:"";position:absolute;inset:22px -18px -18px 22px;background:var(--stone);border-radius:var(--r);z-index:-1}
+.hero figure img{border-radius:var(--r);box-shadow:0 26px 46px -28px rgba(29,36,30,.6);width:100%}
+.hero figure figcaption{position:absolute;left:18px;bottom:18px;background:rgba(22,58,34,.88);color:#fff;border-radius:30px;padding:8px 16px;font:600 14px/1.2 var(--sans)}
+
+/* intro */
+.intro{background:#fff;padding:80px 0 84px}
+.intro .wrap{max-width:900px;text-align:center}
+.intro p{font-size:19px;color:#333b34;margin-bottom:20px}
+.intro p b{color:var(--forest)}
+.intro p a{color:var(--forest);font-weight:700}
+.statement{font:italic 700 clamp(28px,3vw,38px)/1.2 var(--serif);font-variation-settings:"SOFT" 100;color:var(--forest);margin-top:44px}
+.statement::before{content:"";display:block;width:64px;height:3px;background:var(--leaf);margin:0 auto 28px}
+
+/* feature rows */
+.feature{padding:88px 0}
+.feature .wrap{display:grid;grid-template-columns:600px 1fr;gap:64px;align-items:center}
+.feature.flip .wrap{grid-template-columns:1fr 600px}
+.feature.flip figure{order:2}
+.feature figure img{border-radius:var(--r);box-shadow:0 26px 46px -30px rgba(29,36,30,.6);width:100%}
+h2{font:800 clamp(30px,3.2vw,42px)/1.1 var(--serif);font-variation-settings:"SOFT" 50;color:var(--forest);margin-bottom:18px;letter-spacing:-.01em}
+.k{font:700 13px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.feature p{color:#3a423b;margin-bottom:18px}
+.feature p b{color:var(--ink)}
+.list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.list li{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px 16px;font-weight:700;color:var(--ink)}
+.list li svg{width:20px;height:20px;flex:none;fill:var(--leaf)}
+.feature.white{background:#fff}
+
+/* guarantee band */
+.band{background:var(--forest);color:#fff;padding:72px 0;text-align:center;position:relative}
+.band p{font:italic 600 clamp(24px,2.6vw,32px)/1.4 var(--serif);font-variation-settings:"SOFT" 100;max-width:860px;margin:0 auto;color:#f2f7ee}
+.band p b{font-style:normal;font-weight:800;color:#bfe0a7;display:block;font-size:.8em;letter-spacing:.02em;margin-bottom:10px}
+
+/* estimates */
+.est{padding:86px 0 92px}
+.est .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.est p{color:#3a423b;font-size:18px}
+.est p b{color:var(--forest)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:38px 36px;text-align:center;box-shadow:0 24px 44px -30px rgba(29,36,30,.5)}
+.card .big{font:900 40px/1 var(--serif);color:var(--forest);letter-spacing:.01em;margin-bottom:8px}
+.card .bigtel{display:inline-block;font:italic 800 38px/1.1 var(--serif);color:var(--leaf-2);text-decoration:none;margin:12px 0 20px}
+.card .lic{font-size:14.5px;color:var(--muted);margin-top:16px}
+
+footer{background:var(--forest-2);color:#c6d6c4;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px;padding-top:40px;padding-bottom:40px}
+footer .logo .felix{font-size:40px}
+footer .logo .band{font-size:18px;background:#0e2716}
+footer .logo .pine{width:20px;height:34px;fill:#6fae7c}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px;max-width:560px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer .info{line-height:1.6}
+footer .info a{color:#fff;font-weight:700;text-decoration:none}
+.fine{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:14px;color:#9fb59d}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  nav.bar li a{padding:16px 9px;font-size:14.5px}
+  .hero .wrap{grid-template-columns:1fr minmax(0,520px);gap:48px}
+  .feature .wrap{grid-template-columns:minmax(0,520px) 1fr;gap:48px}
+  .feature.flip .wrap{grid-template-columns:1fr minmax(0,520px)}
+}
+@media (max-width:1040px){
+  .burger{display:block}
+  .bar-tel{display:inline-flex}
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--forest-2);padding:6px 32px 16px;box-shadow:0 18px 26px -16px rgba(0,0,0,.6);border-bottom:3px solid var(--leaf)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:16.5px}
+  nav.bar li a.current{box-shadow:none;color:#bfe0a7}
+}
+@media (max-width:900px){
+  .hero .wrap,.feature .wrap,.feature.flip .wrap,.est .wrap{grid-template-columns:1fr;gap:40px}
+  .feature.flip figure{order:0}
+  .hero figure,.feature figure{max-width:600px}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{padding-top:14px;padding-bottom:12px}
+  .logo .felix{font-size:38px}
+  .logo .band{font-size:17px;padding:5px 12px 6px}
+  .logo .pine{width:19px;height:32px}
+  .logo .top{gap:8px}
+  .h-right{display:none}
+  nav.bar ul{padding:6px 20px 14px}
+  .hero{padding:30px 0 56px}
+  .eyebrow{font-size:12.5px;letter-spacing:.1em;margin-bottom:12px}
+  .hero h1{font-size:35px;margin-bottom:16px}
+  .tagline{margin-bottom:22px;gap:8px 10px}
+  .tagline strong{font-size:15px}
+  .chip{font-size:12.5px}
+  .ctas{flex-direction:column;gap:10px;margin-bottom:20px}
+  .ctas .btn-l{display:none}
+  .rating{font-size:14.5px}
+  .hero figure::before{inset:14px -10px -10px 14px}
+  .hero figure figcaption{left:12px;bottom:12px;font-size:12.5px}
+  .intro,.feature,.est{padding:56px 0}
+  .intro p{font-size:17px}
+  .intro .wrap{text-align:left}
+  .statement::before{margin:0 0 24px}
+  .statement{margin-top:32px}
+  .list{grid-template-columns:1fr 1fr;gap:8px}
+  .list li{padding:11px 12px;font-size:15px;gap:8px}
+  .band{padding:52px 0}
+  .card{padding:28px 22px}
+  .card .big{font-size:32px}
+  .card .bigtel{font-size:32px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--forest);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--leaf)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Felix Landscape, home">
+    <span class="top"><svg class="pine" viewBox="0 0 24 40" aria-hidden="true"><path d="M12 0l7 10h-4l6 9h-5l7 11H1l7-11H3l6-9H5z"/><rect x="10.5" y="30" width="3" height="10"/></svg><span class="felix">Felix</span><svg class="pine" viewBox="0 0 24 40" aria-hidden="true"><path d="M12 0l7 10h-4l6 9h-5l7 11H1l7-11H3l6-9H5z"/><rect x="10.5" y="30" width="3" height="10"/></svg></span>
+    <span class="band">LANDSCAPE</span>
+  </a>
+  <div class="h-right">
+    <a class="tel" href="tel:4158472824">415.847.2824</a>
+    <small>CA Lic # 831295</small>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Softscapes</a></li>
+    <li><a href="#" onclick="return false">Concrete</a></li>
+    <li><a href="#" onclick="return false">Pavers</a></li>
+    <li><a href="#" onclick="return false">Fences</a></li>
+    <li><a href="#" onclick="return false">Lighting</a></li>
+    <li><a href="#" onclick="return false">Retaining Walls</a></li>
+    <li><a href="#" onclick="return false">Installation</a></li>
+    <li><a href="#" onclick="return false">Photo Gallery</a></li>
+    <li><a href="#" onclick="return false">Contact</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:4158472824"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>415.847.2824</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Serving Marin County and Sonoma County</p>
+    <h1>Novato, Marin County <em>Landscaping Contractor</em></h1>
+    <div class="tagline"><span class="chip">Residential</span><strong>NO JOB TOO BIG OR TOO SMALL!</strong></div>
+    <div class="ctas">
+      <a class="btn btn-g" href="tel:4158472824"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 415.847.2824</a>
+      <a class="btn btn-l" href="#estimates">Free Estimates</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on HomeAdvisor · 10+ reviews</span></p>
+  </div>
+  <figure>
+    <img src="img/pergola-patio.jpg" alt="A wood pergola over a paver patio with new plantings and a curved paver path" width="600" height="386">
+  </figure>
+</div></section>
+
+<div class="path" aria-hidden="true"></div>
+
+<section class="intro"><div class="wrap">
+  <p>Contact <b>Felix Landscape</b>, in Novato. An experienced landscaping contractor you can depend on. <b>We offer landscape design, concrete, pavers, masonry and patio covers.</b></p>
+  <p>Whether you're looking for exterior softscape or hardscapes installation, or need a little of both, our team of professionals is here to help you decide which changes and upgrades are right for you. <b>Contact us today at <a href="tel:4158472824">415.847.2824</a> or fill out our <a href="#" onclick="return false">online request form</a></b> with your building ideas or to discuss your renovation needs.</p>
+  <p class="statement">With Felix Landscape, you know you're getting the best.</p>
+</div></section>
+
+<section class="feature"><div class="wrap">
+  <figure><img src="img/flagstone-pool-deck.jpg" alt="A flagstone pool deck with a diving board, lawn and planted terraces" width="600" height="386" loading="lazy"></figure>
+  <div>
+    <h2>We're Ready for You</h2>
+    <p>No matter what you have in mind for your exterior needs, <b>Felix Landscape</b> can handle it all. Contact us for all your construction needs.</p>
+    <ul class="list">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3C10 3 4 8 4 16c0 1.4.3 2.9.8 4.2L3 22l1.4 1.4 2-2C7.6 21.8 8.8 22 10 22c8 0 11-7 10-19zM8 18c1-5 4-8 9-10-4 3-6 6-9 10z"/></svg>Landscape Installation</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3C10 3 4 8 4 16c0 1.4.3 2.9.8 4.2L3 22l1.4 1.4 2-2C7.6 21.8 8.8 22 10 22c8 0 11-7 10-19zM8 18c1-5 4-8 9-10-4 3-6 6-9 10z"/></svg>Custom Design</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3C10 3 4 8 4 16c0 1.4.3 2.9.8 4.2L3 22l1.4 1.4 2-2C7.6 21.8 8.8 22 10 22c8 0 11-7 10-19zM8 18c1-5 4-8 9-10-4 3-6 6-9 10z"/></svg>Masonry</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3C10 3 4 8 4 16c0 1.4.3 2.9.8 4.2L3 22l1.4 1.4 2-2C7.6 21.8 8.8 22 10 22c8 0 11-7 10-19zM8 18c1-5 4-8 9-10-4 3-6 6-9 10z"/></svg>Brick Pavers</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3C10 3 4 8 4 16c0 1.4.3 2.9.8 4.2L3 22l1.4 1.4 2-2C7.6 21.8 8.8 22 10 22c8 0 11-7 10-19zM8 18c1-5 4-8 9-10-4 3-6 6-9 10z"/></svg>BBQs</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3C10 3 4 8 4 16c0 1.4.3 2.9.8 4.2L3 22l1.4 1.4 2-2C7.6 21.8 8.8 22 10 22c8 0 11-7 10-19zM8 18c1-5 4-8 9-10-4 3-6 6-9 10z"/></svg>Patio Covers</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="feature flip white"><div class="wrap">
+  <figure><img src="img/slate-steps.jpg" alt="Slate tile steps laid on the diagonal between brick walls" width="600" height="386" loading="lazy"></figure>
+  <div>
+    <h2>Remarkable Customer Service</h2>
+    <p><b>Felix Landscape</b> is locally owned and operated and has an excellent reputation and references to match in Novato.</p>
+    <p><b>With plenty of references and a large portion of our business coming from referrals, we still stay humbled and know that we are only as good as our last job!</b></p>
+    <a class="btn btn-g" href="tel:4158472824" style="margin-top:6px"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 415.847.2824</a>
+  </div>
+</div></section>
+
+<div class="path" aria-hidden="true"></div>
+
+<section class="band"><div class="wrap">
+  <p><b>No job is too large or too small.</b>Customer satisfaction is guaranteed with a professionally trained staff and top-quality workmanship.</p>
+</div></section>
+
+<section class="est" id="estimates"><div class="wrap">
+  <div>
+    <p>We're fully insured and offer computerized estimates for you to peruse before making any construction or remodeling decisions.</p>
+    <p style="margin-top:18px">Don't go with just anyone for your construction needs because your house is perhaps the greatest and most important investment you'll ever make. Choose the best when you need a landscape contractor. <b>Felix Landscape</b> is ready to serve you.</p>
+  </div>
+  <div class="card">
+    <p class="big">FREE ESTIMATES!</p>
+    <a class="bigtel" href="tel:4158472824">415.847.2824</a><br>
+    <a class="btn btn-g" href="#" onclick="return false">Online request form</a>
+    <p class="lic">Email <a href="mailto:felixlandscape@yahoo.com" style="color:var(--forest);font-weight:700">felixlandscape@yahoo.com</a><br>CA Lic # 831295</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="logo" href="#top" aria-label="Felix Landscape, home">
+    <span class="top"><svg class="pine" viewBox="0 0 24 40" aria-hidden="true"><path d="M12 0l7 10h-4l6 9h-5l7 11H1l7-11H3l6-9H5z"/><rect x="10.5" y="30" width="3" height="10"/></svg><span class="felix">Felix</span><svg class="pine" viewBox="0 0 24 40" aria-hidden="true"><path d="M12 0l7 10h-4l6 9h-5l7 11H1l7-11H3l6-9H5z"/><rect x="10.5" y="30" width="3" height="10"/></svg></span>
+    <span class="band">LANDSCAPE</span>
+  </a>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Softscapes</a>
+    <a href="#" onclick="return false">Concrete</a>
+    <a href="#" onclick="return false">Pavers</a>
+    <a href="#" onclick="return false">Fences</a>
+    <a href="#" onclick="return false">Lighting</a>
+    <a href="#" onclick="return false">Retaining Walls</a>
+    <a href="#" onclick="return false">Installation</a>
+    <a href="#" onclick="return false">Photo Gallery</a>
+    <a href="#" onclick="return false">Contact</a>
+  </nav>
+  <div class="info">Felix Landscape Tel #<a href="tel:4158472824">(415)847.2824</a> CA Lic # 831295<br>Email <a href="mailto:felixlandscape@yahoo.com">felixlandscape@yahoo.com</a></div>
+  <div class="fine">Copyright 2026 All Rights Reserved</div>
+</div></footer>
+
+<a class="callbar" href="tel:4158472824"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 415.847.2824</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
