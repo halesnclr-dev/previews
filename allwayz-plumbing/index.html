@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AllWayz Plumbing Services, Inc. - Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maroon:#7d0a0f; --maroon-2:#5c070b; --rust:#9a3410;
+  --navy:#0d3553; --navy-2:#0a2940; --blue:#2c5aa0; --sky:#8fb4d9;
+  --steel:#8d9aa7; --steel-2:#c3ccd5; --steel-3:#5f6c79;
+  --paper:#f7f1e6; --paper-2:#efe4d1; --sand:#e3cfae;
+  --ink:#24201d; --ink-2:#4b4440; --line:#e4d8c4;
+  --serif:"Gelasio", Georgia, "Times New Roman", serif;
+  --sans:"Public Sans", "Helvetica Neue", Arial, sans-serif;
+  --r:4px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:18px;line-height:1.62;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* pipe run: the signature (a steel pipe with couplings, from the P-trap on their sign) */
+.pipe{display:block;height:10px;width:150px;border-radius:5px;margin:16px 0 26px;
+  background:
+    linear-gradient(90deg,transparent 0 26px,var(--steel-3) 26px 36px,transparent 36px calc(100% - 36px),var(--steel-3) calc(100% - 36px) calc(100% - 26px),transparent 0),
+    linear-gradient(180deg,#d9e0e6 0%,#a7b3be 45%,#7b8894 100%)}
+.pipe.light{background:
+    linear-gradient(90deg,transparent 0 26px,#5a6f84 26px 36px,transparent 36px calc(100% - 36px),#5a6f84 calc(100% - 36px) calc(100% - 26px),transparent 0),
+    linear-gradient(180deg,#eef2f5 0%,#bfcad4 45%,#93a2b0 100%)}
+
+/* header */
+header.top{background:#fff;border-top:5px solid var(--maroon)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:104px}
+.mark{display:flex;flex-direction:column;text-decoration:none;color:var(--maroon);font-family:var(--serif);line-height:1}
+.mark b{font-weight:700;font-size:34px;letter-spacing:-.005em}
+.mark span{font-weight:600;font-size:21px;margin-top:5px;padding-left:2px;color:var(--maroon)}
+.head-call{display:flex;align-items:center;gap:14px;text-decoration:none}
+.head-call .ring{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--maroon);color:#fff}
+.head-call .ring .ph{width:21px;height:21px}
+.head-call small{display:block;font:600 13px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--steel-3)}
+.head-call strong{display:block;font:700 28px/1.1 var(--serif);color:var(--navy)}
+.icon-call{display:none}
+
+nav.bar{background:var(--navy);position:sticky;top:0;z-index:30;border-bottom:4px solid var(--maroon)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:52px;position:relative}
+nav.bar ul{display:flex;list-style:none}
+nav.bar li a{display:block;padding:16px 22px;font:600 16px/1.2 var(--serif);color:#dbe6f2;text-decoration:none;letter-spacing:.01em}
+nav.bar li a:hover{color:#fff;background:var(--navy-2)}
+nav.bar li a.current{background:var(--blue);color:#fff}
+.burger{display:none;background:none;border:0;width:48px;height:48px;cursor:pointer;margin-left:-12px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:var(--paper);padding:56px 0 60px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1fr 380px;gap:56px;align-items:center}
+.hero h1{font:700 clamp(38px,4.4vw,56px)/1.08 var(--serif);color:var(--maroon);letter-spacing:-.012em;margin-bottom:18px}
+.slogan{font:italic 600 clamp(22px,2.3vw,28px)/1.3 var(--serif);color:var(--rust)}
+.slogan .sep{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--steel);vertical-align:middle;margin:0 14px 4px}
+.trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;list-style:none}
+.trust li{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:40px;padding:8px 15px;font:600 15px/1.2 var(--sans);color:var(--ink-2)}
+.trust li svg{width:16px;height:16px;fill:var(--navy)}
+/* sign card: their yard sign, rebuilt (white panel, maroon phone band) */
+.sign{background:#fff;border:1px solid var(--steel-2);border-radius:var(--r);box-shadow:0 26px 44px -26px rgba(13,53,83,.55);overflow:hidden}
+.sign-top{padding:26px 26px 22px;text-align:center}
+.sign-top p{font:700 25px/1.2 var(--serif);color:var(--maroon)}
+.sign-top .pipe{margin:16px auto 0;width:120px}
+.sign-call{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--maroon);color:#fff;text-decoration:none;padding:20px 16px;font:700 29px/1 var(--serif);letter-spacing:.01em;transition:background .15s}
+.sign-call .ph{width:24px;height:24px}
+.sign-call:hover{background:var(--maroon-2)}
+.sign-foot{display:flex;justify-content:center;padding:12px 20px;background:var(--paper-2);font:700 14px/1.3 var(--sans);color:var(--ink-2);letter-spacing:.12em}
+
+/* photo band */
+.band{background:var(--navy-2)}
+.band img{width:100%;max-width:2200px;margin:0 auto;height:520px;object-fit:cover;object-position:50% 62%}
+
+/* what we do */
+.sec{padding:92px 0}
+h2{font:700 clamp(32px,3.4vw,44px)/1.1 var(--serif);color:var(--maroon);letter-spacing:-.01em}
+.what .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:center}
+.what .big{font:500 24px/1.45 var(--serif);color:var(--ink);margin-bottom:18px}
+.what .big strong{color:var(--maroon);font-weight:700}
+.what p{color:var(--ink-2);margin-bottom:16px;max-width:31em}
+.goal{margin:0 0 18px;padding:20px 24px;border-left:5px solid var(--maroon);background:var(--paper);border-radius:0 var(--r) var(--r) 0;font:italic 500 20px/1.45 var(--serif);color:var(--ink)}
+.goal b{font-style:normal;font-weight:700;color:var(--maroon)}
+.jobs{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.jobs li{position:relative;display:flex;align-items:flex-start;gap:14px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 20px 18px;font:600 18px/1.3 var(--serif);color:var(--ink);box-shadow:0 10px 18px -16px rgba(36,32,29,.5)}
+.jobs li svg{width:30px;height:30px;flex:none;margin-top:-3px}
+
+/* call us today */
+.call{background:var(--navy);color:#dbe6f2;padding:92px 0;position:relative}
+.call::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(180deg,#bfcad4,#7b8894)}
+.call .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:start}
+.call h2{color:#fff}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;align-items:baseline;margin:6px 0 32px}
+.hours p{font-size:19px;color:#dbe6f2;grid-column:1/-1;max-width:30em}
+.hours strong{color:#fff}
+.after{background:var(--navy-2);border:1px solid rgba(255,255,255,.1);border-top:4px solid var(--maroon);border-radius:var(--r);padding:24px 26px}
+.after p{font-size:17.5px;color:#c8d6e6;margin-bottom:16px}
+.after .nums{display:flex;flex-wrap:wrap;gap:12px}
+.after .nums a{display:inline-flex;align-items:center;gap:10px;background:var(--maroon);color:#fff;text-decoration:none;font:700 20px/1 var(--serif);padding:15px 20px;border-radius:var(--r)}
+.after .nums a:hover{background:#930d13}
+.after .nums small{font:600 13px/1 var(--sans);color:#c8d6e6;align-self:center}
+.card{background:#fff;color:var(--ink);border-radius:var(--r);padding:34px 34px 30px;box-shadow:0 30px 50px -30px rgba(0,0,0,.7)}
+.card .co{font:700 24px/1.15 var(--serif);color:var(--maroon);margin-bottom:20px}
+dl.c{display:grid;gap:16px;margin-bottom:24px}
+dl.c div{display:grid;grid-template-columns:70px 1fr;gap:14px;align-items:baseline;padding-bottom:14px;border-bottom:1px solid var(--line)}
+dl.c dt{font:700 12px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--steel-3)}
+dl.c dd{font-size:18px;line-height:1.45}
+dl.c dd a{color:var(--navy);font-weight:600;text-decoration:none}
+dl.c dd a:hover{text-decoration:underline}
+.card .look{font:italic 500 19px/1.4 var(--serif);color:var(--ink-2);margin-bottom:16px}
+.btn-line{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--maroon);color:var(--maroon);text-decoration:none;font:700 16px/1 var(--sans);padding:13px 20px;border-radius:var(--r)}
+.btn-line:hover{background:var(--maroon);color:#fff}
+
+footer{background:var(--navy-2);color:#a9bbd0;font:500 15px/1.5 var(--sans);border-top:4px solid var(--maroon)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;padding-top:34px;padding-bottom:34px}
+footer .mark b{color:#fff;font-size:24px}
+footer .mark span{color:#d6c3b8;font-size:16px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 24px}
+footer nav a{color:#e3ecf6;text-decoration:none;font:600 15px/1.4 var(--serif)}
+footer .copy{width:100%;padding-top:16px;border-top:1px solid rgba(255,255,255,.1);font-size:14px}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .hero .wrap{grid-template-columns:1fr 340px;gap:40px}
+  .what .wrap{gap:48px}
+  .band img{height:440px}
+}
+@media (max-width:900px){
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--navy-2);padding:6px 32px 16px;box-shadow:0 16px 24px -16px rgba(0,0,0,.6)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:17px}
+  nav.bar li a.current{background:none;color:#fff}
+  .burger{display:block}
+  .burger-top{display:none}
+  .hero .wrap,.what .wrap,.call .wrap{grid-template-columns:1fr}
+  .sign{max-width:460px}
+  .band img{height:380px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:74px;gap:8px}
+  .mark{margin-right:auto}
+  .mark b{font-size:24px}
+  .mark span{font-size:16px;margin-top:3px}
+  .head-call{display:none}
+  .burger-top{display:block;margin:0}
+  .burger-top span{background:var(--navy)}
+  .icon-call{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--maroon);color:#fff;flex:none}
+  .icon-call .ph{width:20px;height:20px}
+  nav.bar{position:static;height:4px;border-bottom:4px solid var(--maroon);background:var(--maroon)}
+  nav.bar .wrap{min-height:0;padding:0}
+  nav.bar .burger{display:none}
+  nav.bar ul{top:4px;z-index:50}
+  .hero{padding:30px 0 34px}
+  .hero h1{font-size:33px;margin-bottom:12px}
+  .slogan{font-size:20px}
+  .slogan span{display:block}
+  .slogan .sep{display:none}
+  .trust{margin-top:18px;gap:8px}
+  .trust li{font-size:14px;padding:7px 12px}
+  .hero .wrap{gap:24px}
+  .sign-top{padding:18px 18px 16px}
+  .sign-top p{font-size:21px}
+  .sign-top .pipe{display:none}
+  .sign-call{font-size:26px;padding:18px 12px}
+  .sign-foot{padding:11px 14px;font-size:12.5px}
+  .band img{height:250px;object-position:42% 70%}
+  .sec,.call{padding:60px 0}
+  .what .big{font-size:21px}
+  .goal{font-size:18px;padding:16px 18px}
+  .jobs{grid-template-columns:1fr;gap:10px}
+  .jobs li{padding:15px 16px;font-size:17px}
+        .hours p{font-size:17.5px}
+  .after{padding:20px 18px}
+  .after .nums a{flex:1 1 100%;justify-content:center}
+  .card{padding:26px 20px 24px}
+  dl.c div{grid-template-columns:1fr;gap:4px}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:62px;background:var(--maroon);color:#fff;text-decoration:none;align-items:center;justify-content:center;gap:12px;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--steel-2)}
+  .callbar small{font:600 12px/1.15 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#f1d6d6}
+  .callbar b{display:flex;align-items:center;gap:8px;font:700 21px/1 var(--serif)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="mark" href="#top" aria-label="AllWayz Plumbing Services, Inc., home"><b>AllWayz Plumbing</b><span>Services, Inc.</span></a>
+  <a class="head-call" href="tel:8138313426"><span class="ring"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span><strong>813-831-3426</strong></a>
+  <button class="burger burger-top" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <a class="icon-call" href="tel:8138313426" aria-label="Call 813-831-3426"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Quality Commercial and Residential Plumbing Services</h1>
+    <p class="slogan"><span>“AllWayz” Professional</span><span class="sep" aria-hidden="true"></span><span>“AllWayz” Clean</span></p>
+    <ul class="trust">
+      <li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Tampa, FL 33611</li>
+      <li><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/></svg>A rating on BBB</li>
+    </ul>
+  </div>
+  <div class="sign">
+    <div class="sign-top"><p>Competitive Pricing and Free Estimates!</p><span class="pipe" aria-hidden="true"></span></div>
+    <a class="sign-call" href="tel:8138313426"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(813) 831-3426</a>
+    <div class="sign-foot"><span>CFC 057115</span></div>
+  </div>
+</div></section>
+
+<div class="band"><img src="img/shop-trucks.jpg" alt="AllWayz Plumbing trucks and van outside the shop" width="2200" height="995"></div>
+
+<section class="sec what"><div class="wrap">
+  <div>
+    <h2>What We Do</h2>
+    <span class="pipe" aria-hidden="true"></span>
+    <p class="big">AllWayz Plumbing has <strong>more than 40 years</strong> experience in all phases of the plumbing industry.</p>
+    <p>From large commercial projects to the smallest of residential repairs, we will guarantee your satisfaction.</p>
+  </div>
+  <div>
+  <p class="goal"><b>“Doing it right the first time”</b> is our professional goal on each and every project:</p>
+  <ul class="jobs">
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3v11a9 9 0 0 0 9 9h12" fill="none" stroke="#9aa7b3" stroke-width="7"/><path d="M3.5 7h9M20 18.5v9" stroke="#7d0a0f" stroke-width="3.2"/></svg>New Construction</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3v11a9 9 0 0 0 9 9h12" fill="none" stroke="#9aa7b3" stroke-width="7"/><path d="M3.5 7h9M20 18.5v9" stroke="#7d0a0f" stroke-width="3.2"/></svg>Remodels</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3v11a9 9 0 0 0 9 9h12" fill="none" stroke="#9aa7b3" stroke-width="7"/><path d="M3.5 7h9M20 18.5v9" stroke="#7d0a0f" stroke-width="3.2"/></svg>Residential and Commercial Service and Repairs</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3v11a9 9 0 0 0 9 9h12" fill="none" stroke="#9aa7b3" stroke-width="7"/><path d="M3.5 7h9M20 18.5v9" stroke="#7d0a0f" stroke-width="3.2"/></svg>Water Heater Repair/ Replacement</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3v11a9 9 0 0 0 9 9h12" fill="none" stroke="#9aa7b3" stroke-width="7"/><path d="M3.5 7h9M20 18.5v9" stroke="#7d0a0f" stroke-width="3.2"/></svg>Water Service Repipes</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3v11a9 9 0 0 0 9 9h12" fill="none" stroke="#9aa7b3" stroke-width="7"/><path d="M3.5 7h9M20 18.5v9" stroke="#7d0a0f" stroke-width="3.2"/></svg>Sewer Replacements</li>
+  </ul>
+  </div>
+</div></section>
+
+<section class="call" id="contact"><div class="wrap">
+  <div>
+    <h2>Call Us Today!</h2>
+    <span class="pipe light" aria-hidden="true"></span>
+    <div class="hours">
+      <p>We can be reached between the hours of <strong>7:30 AM and 4:30 PM Monday through Friday!</strong></p>
+    </div>
+    <div class="after">
+      <p>Should you have an after hours plumbing emergency please call</p>
+      <div class="nums">
+        <a href="tel:8139173011"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(813) 917-3011</a>
+        <small>or</small>
+        <a href="tel:8132670751"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(813) 267-0751</a>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <p class="co">AllWayz Plumbing Services, Inc.</p>
+    <dl class="c">
+      <div><dt>Address</dt><dd>4307 W. Pearl Avenue, Suite H<br>Tampa, FL 33611</dd></div>
+      <div><dt>ph</dt><dd><a href="tel:8138313426">813-831-3426</a></dd></div>
+      <div><dt>fax</dt><dd>813-831-0425</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:lori@allwayzplumbing.com">lori@allwayzplumbing.com</a></dd></div>
+    </dl>
+    <p class="look">We look forward to hearing from you!</p>
+    <a class="btn-line" href="#" onclick="return false">Contact Us</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="mark" href="#top"><b>AllWayz Plumbing</b><span>Services, Inc.</span></a>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <p class="copy">Copyright 2026 AllWayz Plumbing Services, Inc. All rights reserved.</p>
+</div></footer>
+
+<a class="callbar" href="tel:8138313426"><small>Call</small><b><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>813-831-3426</b></a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
