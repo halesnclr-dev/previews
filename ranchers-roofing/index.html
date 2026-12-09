@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rancher's Roofing - Roof repair | Re roof | Amherst, OH</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;500;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2a2c37; --ink-2:#4a4d5c; --muted:#5f6475;
+  --cobalt:#2531d8; --cobalt-2:#1b25a8; --cobalt-ink:#121a7a;
+  --sky:#8db9f6; --sky-2:#cfe1fb; --sky-3:#eaf2fd;
+  --lime:#86e21c; --lime-2:#a6f04a;
+  --slate:#2e3038; --slate-2:#3a3d47; --slate-3:#24262d;
+  --line:#dbe3ef;
+  --slab:"Roboto Slab", Rockwell, Georgia, serif;
+  --sans:"Source Sans 3", "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
+  --r:3px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:18px;line-height:1.6;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* ridge chevron: the roof line, used as the page's mark */
+.ridge{display:inline-block;width:30px;height:15px;flex:none}
+.ridge path{fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:square;stroke-linejoin:miter}
+
+/* shingle courses: the signature band (eave line under the hero, top of the footer) */
+.courses{height:40px;background-color:var(--slate-3);
+  background-image:
+    linear-gradient(rgba(0,0,0,.45) 0 2px, transparent 2px 20px, rgba(0,0,0,.45) 20px 22px, transparent 22px),
+    repeating-linear-gradient(90deg, transparent 0 52px, rgba(0,0,0,.55) 52px 54px),
+    repeating-linear-gradient(90deg, #3d404b 0 54px, #353843 54px 108px, #41444f 108px 162px, #383b45 162px 216px, #3f424c 216px 270px),
+    repeating-linear-gradient(90deg, transparent 0 25px, rgba(0,0,0,.55) 25px 27px, transparent 27px 54px),
+    repeating-linear-gradient(90deg, #3a3d47 0 54px, #42454f 54px 108px, #363944 108px 162px, #3e414b 162px 216px);
+  background-size:100% 100%, 100% 20px, 100% 20px, 100% 20px, 100% 20px;
+  background-position:0 0, 0 0, 0 0, 0 20px, 0 20px;
+  background-repeat:no-repeat;
+  box-shadow:inset 0 -3px 0 rgba(0,0,0,.35)}
+
+/* header */
+header.top{background:#fff;position:relative;z-index:31}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:96px}
+.mark{display:inline-flex;align-items:baseline;gap:.3em;text-decoration:none;color:var(--ink);font:800 33px/1 var(--slab);letter-spacing:.01em;white-space:nowrap}
+.mark span{font-weight:300;letter-spacing:.02em}
+.head-call{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.2}
+.head-call small{font:700 14px/1.2 var(--sans);letter-spacing:.06em;color:var(--ink-2)}
+.head-call strong{display:flex;align-items:center;gap:9px;font:800 28px/1.15 var(--slab);color:var(--cobalt);margin-top:4px}
+.head-call strong .ph{width:22px;height:22px}
+.head-call:hover strong{color:var(--cobalt-2)}
+.icon-call{display:none}
+
+nav.bar{background:var(--cobalt);position:sticky;top:0;z-index:30;box-shadow:0 2px 0 var(--cobalt-ink)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:54px;position:relative}
+nav.bar ul{display:flex;list-style:none}
+nav.bar li a{display:block;padding:17px 22px;font:700 15px/1.3 var(--sans);letter-spacing:.09em;color:#e6e8ff;text-decoration:none}
+nav.bar li a:hover{color:#fff;background:var(--cobalt-2)}
+nav.bar li a.current{background:var(--lime);color:var(--ink)}
+.burger{display:none;background:none;border:0;width:48px;height:48px;cursor:pointer;margin-left:-12px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#86b3f4 0%,#a9cbf8 46%,#d9e8fc 100%)}
+.hero .wrap{position:relative;z-index:2;min-height:470px;display:flex;align-items:center;padding-top:44px;padding-bottom:52px}
+.hero-photo{position:absolute;right:0;bottom:0;z-index:1;width:min(1150px,92vw);max-width:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.12) 24%,#000 50%),linear-gradient(180deg,transparent 0,#000 18%);
+  -webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.12) 24%,#000 50%),linear-gradient(180deg,transparent 0,#000 18%);mask-composite:intersect}
+.hero-copy{max-width:520px}
+.eyebrow{display:flex;align-items:center;gap:12px;font:700 15px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--cobalt-ink);margin-bottom:18px}
+.eyebrow .ridge{color:var(--cobalt)}
+.hero h1{font:800 clamp(40px,5vw,64px)/1.02 var(--slab);letter-spacing:-.015em;color:var(--ink);margin-bottom:24px}
+.checks{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin-bottom:30px}
+.checks li{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.82);border:1px solid rgba(37,49,216,.16);border-radius:40px;padding:8px 16px 8px 9px;font:600 17px/1.2 var(--sans);color:var(--ink)}
+.checks li b{font-weight:800}
+.tick{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--lime);flex:none}
+.tick svg{width:13px;height:13px;fill:none;stroke:var(--ink);stroke-width:3}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:var(--r);font:700 18px/1 var(--slab);text-decoration:none;transition:background .15s,color .15s}
+.btn-main{background:var(--cobalt);color:#fff;box-shadow:0 10px 22px -12px rgba(18,26,122,.8)}
+.btn-main:hover{background:var(--cobalt-2)}
+.rating{display:inline-flex;align-items:center;gap:10px;font:600 16px/1.3 var(--sans);color:var(--ink-2);background:rgba(255,255,255,.82);border-radius:40px;padding:9px 16px}
+.stars{color:#f2a900;letter-spacing:2px;font-size:18px}
+.rating strong{color:var(--ink);font-weight:800}
+
+/* emergency */
+.emergency{background:var(--slate);color:#e9ebf2;padding:84px 0}
+.emergency .wrap{display:grid;grid-template-columns:1fr 580px;gap:64px;align-items:center}
+h2{font:800 clamp(30px,3.4vw,42px)/1.12 var(--slab);letter-spacing:-.01em;margin-bottom:20px}
+.emergency h2{color:#fff}
+.emergency p{font-size:19px;color:#d3d6e0;max-width:30em;margin-bottom:30px}
+.btn-lime{background:var(--lime);color:var(--ink)}
+.btn-lime:hover{background:var(--lime-2)}
+.emergency figure{position:relative}
+.emergency figure img{border-radius:var(--r);box-shadow:0 26px 40px -24px rgba(0,0,0,.8)}
+.emergency figure::before{content:"";position:absolute;left:-14px;top:-14px;width:84px;height:84px;border-left:4px solid var(--lime);border-top:4px solid var(--lime)}
+
+/* experienced */
+.exp{padding:92px 0;background:#fff}
+.exp .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center}
+.exp h2{display:flex;align-items:center;gap:14px;color:var(--ink)}
+.exp h2 .ridge{color:var(--cobalt);width:34px;height:17px}
+.exp .lead{font-size:21px;line-height:1.5;color:var(--ink-2);max-width:24em;margin-bottom:30px}
+.exp .lead strong{color:var(--ink)}
+.services{background:var(--sky-3);border:1px solid var(--line);border-top:5px solid var(--cobalt);border-radius:var(--r);padding:34px}
+.badge-photo{width:120px;height:120px;margin:0 0 28px 3px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 0 0 3px var(--cobalt),0 14px 22px -14px rgba(18,26,122,.7)}
+.services ul{list-style:none;display:grid;gap:12px}
+.services li{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:17px 20px;font:700 21px/1.2 var(--slab);color:var(--ink);max-width:calc(100% - 0px)}
+.services li .ridge{color:var(--cobalt);width:24px;height:12px}
+
+/* highly recommended */
+.reco{background:var(--sky-3);border-top:1px solid var(--line);padding:84px 0 92px}
+.reco .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;align-items:stretch;max-width:1080px}
+.reco-tile{background:var(--lime);border-radius:var(--r);display:flex;flex-direction:column;justify-content:space-between;padding:22px 20px;min-height:220px;color:var(--ink)}
+.reco-tile .ridge{width:40px;height:20px}
+.reco-tile p{font:800 27px/1.05 var(--slab);text-transform:uppercase;letter-spacing:.01em}
+.reco-tile p span{display:block;font-weight:300;font-size:23px;letter-spacing:.03em}
+.reco figure{background:#fff;padding:6px;border-radius:var(--r);box-shadow:0 18px 28px -20px rgba(18,26,122,.55);justify-self:center;width:100%;max-width:192px}
+.reco figure img{width:100%;max-width:180px;border-radius:2px}
+
+/* footer */
+footer{background:var(--slate);color:#c9ccd7;font:500 15.5px/1.5 var(--sans)}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:28px 40px;align-items:center;padding-top:46px;padding-bottom:40px}
+footer .mark{color:#fff;font-size:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:16px}
+footer nav a{color:#e6e8f0;text-decoration:none;font-weight:700;letter-spacing:.08em;font-size:14px}
+footer nav a:hover{color:#fff}
+.foot-call{text-align:right;text-decoration:none;display:block}
+.foot-call small{display:block;font:700 13px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.foot-call strong{font:800 34px/1.2 var(--slab);color:#fff}
+.fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:14px;color:#a9adba}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .emergency .wrap{grid-template-columns:1fr 1fr;gap:48px}
+  .exp .wrap{gap:48px}
+  .reco .wrap{grid-template-columns:repeat(4,1fr)}
+  .reco-tile{grid-column:1/-1;min-height:0;flex-direction:row;align-items:center;justify-content:flex-start;gap:18px;padding:20px 24px}
+  .reco-tile p span{display:inline;margin-left:.3em}
+}
+@media (max-width:900px){
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--cobalt-2);padding:6px 32px 16px;box-shadow:0 16px 24px -16px rgba(0,0,0,.6)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:16px}
+  nav.bar li a.current{background:none;color:var(--lime)}
+  .burger{display:block}
+  .burger-top{display:none}
+  .hero .wrap{min-height:0;padding-top:40px;padding-bottom:0;display:block}
+  .hero-copy{max-width:600px;padding-bottom:30px}
+  .hero-photo{position:static;width:100%;height:300px;object-fit:cover;object-position:52% 100%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%);mask-image:linear-gradient(180deg,transparent 0,#000 30%)}
+  .emergency .wrap,.exp .wrap{grid-template-columns:1fr}
+  .emergency figure{max-width:580px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:66px}
+  .mark{font-size:22px}
+  .head-call{display:none}
+  .icon-call{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--cobalt);color:#fff;flex:none}
+  header.top .wrap{gap:6px}
+  .mark{margin-right:auto}
+  .burger-top{display:block;margin:0}
+  .burger-top span{background:var(--ink)}
+  nav.bar{position:static;box-shadow:none;height:0}
+  nav.bar .wrap{min-height:0;padding:0}
+  nav.bar .burger{display:none}
+  nav.bar ul{top:0;z-index:50}
+  .icon-call .ph{width:20px;height:20px}
+  .hero .wrap{padding-top:30px}
+  .eyebrow{font-size:13px;letter-spacing:.1em;margin-bottom:14px}
+  .eyebrow .ridge{width:24px;height:12px}
+  .hero h1{font-size:40px;margin-bottom:18px}
+  .checks{margin-bottom:22px;gap:8px}
+  .checks li{font-size:16px;padding:7px 14px 7px 8px}
+  .ctas{flex-direction:column;align-items:stretch;gap:14px}
+  .btn{padding:17px 20px}
+  .rating{justify-content:center}
+  .hero-copy{padding-bottom:22px}
+  .hero-photo{height:200px}
+  .courses{height:30px;background-size:100% 100%, 100% 15px, 100% 15px, 100% 15px, 100% 15px;background-position:0 0,0 0,0 0,0 15px,0 15px;
+    background-image:
+    linear-gradient(rgba(0,0,0,.45) 0 2px, transparent 2px 15px, rgba(0,0,0,.45) 15px 17px, transparent 17px),
+    repeating-linear-gradient(90deg, transparent 0 40px, rgba(0,0,0,.55) 40px 42px),
+    repeating-linear-gradient(90deg, #3d404b 0 42px, #353843 42px 84px, #41444f 84px 126px, #383b45 126px 168px, #3f424c 168px 210px),
+    repeating-linear-gradient(90deg, transparent 0 19px, rgba(0,0,0,.55) 19px 21px, transparent 21px 42px),
+    repeating-linear-gradient(90deg, #3a3d47 0 42px, #42454f 42px 84px, #363944 84px 126px, #3e414b 126px 168px)}
+  .emergency{padding:56px 0 60px}
+  .emergency .wrap{gap:36px}
+  .emergency p{font-size:17.5px}
+  .emergency figure::before{left:-8px;top:-8px;width:56px;height:56px;border-width:3px}
+  .emergency .btn{width:100%}
+  .exp{padding:60px 0}
+  .exp .wrap{gap:32px}
+  .exp .lead{font-size:19px}
+  .badge-photo{width:96px;height:96px;margin-bottom:22px}
+  .services{padding:22px 16px}
+  .exp .btn{width:100%}
+  .services li{font-size:18px;padding:13px 14px}
+  .reco{padding:56px 0 60px}
+  .reco .wrap{grid-template-columns:1fr 1fr;gap:14px}
+  .reco-tile{padding:18px 18px;gap:14px}
+  .reco-tile p{font-size:22px}
+  .reco-tile p span{font-size:19px}
+  .reco figure{max-width:none;padding:5px}
+  footer .wrap{grid-template-columns:1fr;padding-top:38px}
+  footer .mark{font-size:23px}
+  .foot-call{text-align:left}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:62px;background:var(--cobalt);color:#fff;text-decoration:none;align-items:center;justify-content:center;gap:12px;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--lime)}
+  .callbar small{font:700 11px/1.15 var(--sans);letter-spacing:.06em;color:#dfe2ff;max-width:118px}
+  .callbar b{display:flex;align-items:center;gap:8px;font:800 20px/1 var(--slab)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="mark" href="#top" aria-label="Rancher's Roofing, home">RANCHER’S <span>ROOFING</span></a>
+  <a class="head-call" href="tel:4403152449"><small>CALL NOW FOR YOUR FREE ESTIMATE!</small><strong><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>440-315-2449</strong></a>
+  <button class="burger burger-top" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <a class="icon-call" href="tel:4403152449" aria-label="Call 440-315-2449"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">HOME</a></li>
+    <li><a href="#" onclick="return false">ROOFING</a></li>
+    <li><a href="#" onclick="return false">ABOUT US</a></li>
+    <li><a href="#" onclick="return false">CONTACT US</a></li>
+  </ul>
+</div></nav>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><svg class="ridge" viewBox="0 0 30 15" aria-hidden="true"><path d="M2 13 15 2.5 28 13"/></svg>Rancher’s Roofing · Amherst, OH</p>
+      <h1>Excellent roofing service</h1>
+      <ul class="checks">
+        <li><span class="tick"><svg viewBox="0 0 14 14"><path d="M2 7.5 5.5 11 12 3.5"/></svg></span>Quality work</li>
+        <li><span class="tick"><svg viewBox="0 0 14 14"><path d="M2 7.5 5.5 11 12 3.5"/></svg></span><span><b>FREE</b> estimates</span></li>
+      </ul>
+      <div class="ctas">
+        <a class="btn btn-main" href="tel:4403152449"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 440-315-2449</a>
+        <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.8</strong> on Google · 15+ reviews</span></p>
+      </div>
+    </div>
+  </div>
+  <img class="hero-photo" src="img/house.jpg" alt="Roofing" width="1150" height="403">
+</section>
+<div class="courses" aria-hidden="true"></div>
+
+<section class="emergency"><div class="wrap">
+  <div>
+    <h2>24/7 emergency service</h2>
+    <p>Rancher’s Roofing is available for all your roofing emergencies 24 hours a day, 7 days a week so you don’t have to worry about damage to your property due to a leaky roof.</p>
+    <a class="btn btn-lime" href="tel:4403152449"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 440-315-2449</a>
+  </div>
+  <figure><img src="img/roofer.jpg" alt="Roofing contractor" width="580" height="200"></figure>
+</div></section>
+
+<section class="exp"><div class="wrap">
+  <div>
+    <img class="badge-photo" src="img/roofers.jpg" alt="Roofers" width="180" height="180">
+    <h2><svg class="ridge" viewBox="0 0 30 15" aria-hidden="true"><path d="M2 13 15 2.5 28 13"/></svg>Experienced roofers</h2>
+    <p class="lead">With <strong>over 25 years</strong> in the roofing business; your roof is in good hands.</p>
+    <a class="btn btn-main" href="tel:4403152449"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>CALL US</a>
+  </div>
+  <div class="services">
+    <ul>
+      <li><svg class="ridge" viewBox="0 0 30 15" aria-hidden="true"><path d="M2 13 15 2.5 28 13"/></svg>Re roof</li>
+      <li><svg class="ridge" viewBox="0 0 30 15" aria-hidden="true"><path d="M2 13 15 2.5 28 13"/></svg>Roof repair</li>
+      <li><svg class="ridge" viewBox="0 0 30 15" aria-hidden="true"><path d="M2 13 15 2.5 28 13"/></svg>Emergency service</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="reco" aria-label="Highly recommended"><div class="wrap">
+  <div class="reco-tile">
+    <svg class="ridge" viewBox="0 0 30 15" aria-hidden="true"><path d="M2 13 15 2.5 28 13"/></svg>
+    <p>Highly <span>recommended</span></p>
+  </div>
+  <figure><img src="img/tile-roof.jpg" alt="Roofer installing tile" width="180" height="220"></figure>
+  <figure><img src="img/metal-roof.jpg" alt="Roofers installing metal roof" width="180" height="220"></figure>
+  <figure><img src="img/re-roof.jpg" alt="Re roofing" width="180" height="220"></figure>
+  <figure><img src="img/shingles.jpg" alt="Attaching roof shingles" width="180" height="220"></figure>
+</div></section>
+
+<div class="courses" aria-hidden="true"></div>
+<footer><div class="wrap">
+  <div>
+    <a class="mark" href="#top">RANCHER’S <span>ROOFING</span></a>
+    <nav aria-label="Footer">
+      <a href="#top">HOME</a>
+      <a href="#" onclick="return false">ROOFING</a>
+      <a href="#" onclick="return false">ABOUT US</a>
+      <a href="#" onclick="return false">CONTACT US</a>
+    </nav>
+  </div>
+  <a class="foot-call" href="tel:4403152449"><small>Call us</small><strong>440-315-2449</strong></a>
+  <p class="fine">© 2026 Rancher’s Roofing</p>
+</div></footer>
+
+<a class="callbar" href="tel:4403152449"><small>CALL NOW FOR YOUR FREE ESTIMATE!</small><b><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>440-315-2449</b></a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
