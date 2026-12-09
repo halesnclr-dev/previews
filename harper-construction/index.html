@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Harper Construction: Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#16130e; --night-2:#211b12; --brown:#3b2d14; --ochre:#b8860b; --amber:#ff9d00; --hat:#ffb81c;
+  --cream:#fbf6ec; --paper:#f3ebdb; --ink:#1e1a13; --muted:#665d4f; --line:#e4d9c4;
+  --cond:"Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --sans:"Public Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:17.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 30px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* header */
+header.top{background:var(--night);color:#fff;position:sticky;top:0;z-index:30;border-bottom:3px solid var(--amber)}
+header.top .wrap{display:flex;align-items:center;gap:30px;min-height:76px;position:relative}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.brand b{font:800 27px/1 var(--cond);letter-spacing:.04em;color:#fff}
+.brand small{font:600 13px/1 var(--sans);letter-spacing:.06em;color:var(--hat);margin-top:5px}
+nav.menu{margin-left:auto}
+nav.menu ul{display:flex;list-style:none;gap:4px}
+nav.menu a{display:block;padding:10px 14px;font:700 17px/1 var(--cond);letter-spacing:.09em;color:#d8cfbf;text-decoration:none}
+nav.menu a:hover{color:#fff}
+nav.menu a.current{color:var(--night);background:var(--hat);border-radius:3px}
+.top-call{display:inline-flex;align-items:center;gap:9px;font:700 22px/1 var(--cond);letter-spacing:.03em;color:#fff;text-decoration:none;white-space:nowrap}
+.top-call .ph{color:var(--hat);width:20px;height:20px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-8px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero: their sunburst header, redrawn as rays */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(115deg,var(--night) 0%,var(--night-2) 55%,#2d2213 100%)}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 95deg at -6% -20%,rgba(255,157,0,.06) 0deg 3.2deg,transparent 3.2deg 8deg);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:60px;align-items:center;padding-top:66px;padding-bottom:74px}
+.eyebrow{display:inline-block;font:700 15px/1.3 var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--hat);margin-bottom:18px}
+.hero h1{font:800 clamp(44px,5.4vw,70px)/.98 var(--cond);letter-spacing:.005em;text-transform:none;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.trade{font:500 19px/1.4 var(--sans);color:#d9cfbd;margin-bottom:30px}
+.trade{display:flex;align-items:center;gap:8px}
+.trade .pin{width:20px;height:20px;fill:var(--hat);flex:none}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:4px;font:700 21px/1 var(--cond);letter-spacing:.05em;text-decoration:none;transition:background .15s,border-color .15s}
+.btn-amber{background:var(--amber);color:var(--night)}
+.btn-amber:hover{background:var(--hat)}
+.btn-line{border:2px solid rgba(255,255,255,.28);color:#fff}
+.btn-line:hover{border-color:var(--hat)}
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;font-size:15.5px;color:#cfc5b3}
+.trust .stars{color:var(--hat);letter-spacing:2px}
+.trust strong{color:#fff}
+.trust .lic{border:1px solid rgba(255,184,28,.45);border-radius:3px;padding:3px 9px;font:700 14px/1.2 var(--cond);letter-spacing:.12em;color:var(--hat)}
+
+/* breaker panel: their three promises as switched-on circuits */
+.panel{background:linear-gradient(#2a2724,#1d1b18);border:1px solid #4a4339;border-radius:10px;padding:22px 22px 18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.06)}
+.panel .lbl{display:flex;justify-content:space-between;align-items:center;font:700 13px/1 var(--cond);letter-spacing:.2em;color:#a99f8c;padding:0 4px 14px;border-bottom:1px dashed #4a4339;margin-bottom:8px}
+.panel .lbl i{width:9px;height:9px;border-radius:50%;background:#7dff8a;box-shadow:0 0 10px #7dff8a;display:inline-block}
+.circuit{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:center;padding:14px 4px;border-bottom:1px solid #35302a}
+.circuit:last-child{border-bottom:0}
+.sw{position:relative;width:40px;height:56px;border-radius:5px;background:#0e0d0b;border:1px solid #4a4339}
+.sw::after{content:"";position:absolute;left:6px;right:6px;top:6px;height:24px;border-radius:3px;background:linear-gradient(var(--hat),var(--amber));box-shadow:0 2px 0 #7a4f00}
+.sw span{position:absolute;bottom:5px;left:0;right:0;text-align:center;font:700 10px/1 var(--cond);letter-spacing:.1em;color:#8d8475}
+.circuit p{font-size:16.5px;line-height:1.45;color:#eee6d6}
+.circuit p strong{color:#fff}
+
+/* clients */
+.clients{padding:84px 0 80px}
+.clients .wrap{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
+.clients h2{font:800 40px/1.02 var(--cond);color:var(--ink);letter-spacing:.005em}
+.clients h2::after{content:"";display:block;width:64px;height:5px;background:var(--amber);margin-top:18px}
+.clients ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.clients li{background:#fff;border:1px solid var(--line);border-top:5px solid var(--ochre);border-radius:4px;padding:24px 22px 22px;font:700 25px/1.12 var(--cond);letter-spacing:.01em;color:var(--ink)}
+.clients li small{display:block;font:500 15px/1.4 var(--sans);color:var(--muted);margin-top:8px;letter-spacing:0}
+
+/* contact */
+.contact{background:var(--brown);color:#f3ead9;padding:70px 0;background-image:linear-gradient(135deg,#3b2d14,#2a200f)}
+.contact .wrap{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:40px;align-items:start}
+.contact .k{font:700 14px/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:var(--hat);margin-bottom:12px}
+.bigphone{display:inline-flex;align-items:center;gap:12px;font:800 44px/1 var(--cond);letter-spacing:.02em;color:#fff;text-decoration:none}
+.bigphone .ph{width:30px;height:30px;color:var(--hat)}
+.bigphone:hover{color:var(--hat)}
+.contact p{font-size:19px;line-height:1.55}
+.contact a.mail{color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid var(--amber);word-break:break-all}
+
+footer{background:var(--night);color:#a59c8b;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding-top:26px;padding-bottom:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{font:700 15px/1.2 var(--cond);letter-spacing:.1em;color:#e2d9c8;text-decoration:none}
+footer nav a:hover{color:var(--hat)}
+
+.callbar{display:none}
+
+@media (max-width:1060px){
+  .hero .wrap{grid-template-columns:1fr 1fr;gap:40px}
+  .clients .wrap{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:860px){
+  .burger{display:block}
+  nav.menu{position:absolute;top:100%;left:0;right:0;background:var(--night-2);display:none;box-shadow:0 16px 24px -16px rgba(0,0,0,.7);border-top:1px solid #3a3226}
+  nav.menu.open{display:block}
+  nav.menu ul{flex-direction:column;gap:0;padding:8px 30px 16px}
+  nav.menu a{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:18px}
+  nav.menu a.current{background:none;color:var(--hat)}
+  .top-call{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:44px;padding-bottom:56px}
+  .panel{max-width:560px}
+  .contact .wrap{grid-template-columns:1fr 1fr}
+  .contact .wrap>div:first-child{grid-column:1/-1}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:64px;gap:12px}
+  .brand b{font-size:23px}
+  .brand small{font-size:11.5px}
+  .top-call{display:none}
+  .burger{margin-left:auto}
+  .hero .wrap{padding-top:30px;padding-bottom:44px}
+  .eyebrow{font-size:13.5px;letter-spacing:.12em;margin-bottom:12px}
+  .hero h1{font-size:41px;margin-bottom:16px}
+  .trade{font-size:16.5px;margin-bottom:22px}
+  .ctas{flex-direction:column}
+  .btn{width:100%}
+  .trust{font-size:14.5px;gap:8px 14px}
+  .panel{padding:16px 14px 10px}
+  .circuit{grid-template-columns:36px 1fr;gap:14px;padding:12px 2px}
+  .sw{width:34px;height:48px}
+  .sw::after{height:20px}
+  .circuit p{font-size:15.5px}
+  .clients{padding:56px 0}
+  .clients h2{font-size:33px}
+  .clients ul{grid-template-columns:1fr;gap:12px}
+  .clients li{font-size:23px;padding:18px 18px 16px}
+  .contact{padding:52px 0}
+  .contact .wrap{grid-template-columns:1fr;gap:28px}
+  .bigphone{font-size:38px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--amber);color:var(--night);justify-content:center;align-items:center;gap:10px;height:60px;font:700 22px var(--cond);letter-spacing:.05em;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Harper Construction, home"><b>HARPER CONSTRUCTION</b><small>General &amp; Electrical Contractor</small></a>
+  <nav class="menu" id="menu" aria-label="Main"><ul>
+    <li><a class="current" href="#top">HOME</a></li>
+    <li><a href="#" onclick="return false">ABOUT US</a></li>
+    <li><a href="#" onclick="return false">SERVICES</a></li>
+    <li><a href="#" onclick="return false">CONTACT US</a></li>
+  </ul></nav>
+  <a class="top-call" href="tel:6503685226"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(650) 368-5226</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Welcome to HARPER CONSTRUCTION</p>
+    <h1>Whatever your electrical need may be, big or small, <em>we do them all!</em></h1>
+    <p class="trade"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Redwood City, CA</p>
+    <div class="ctas">
+      <a class="btn btn-amber" href="tel:6503685226"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (650) 368-5226</a>
+      <a class="btn btn-line" href="mailto:steve@harperconstruction.us">Send an email</a>
+    </div>
+    <p class="trust"><span><span class="stars">★★★★★</span> <strong>5.0</strong> on Yelp</span><span class="lic">LIC #714282</span></p>
+  </div>
+  <div class="panel" aria-label="Why Harper Construction">
+    <p class="lbl"><span>HARPER CONSTRUCTION</span><i aria-hidden="true"></i></p>
+    <div class="circuit"><div class="sw" aria-hidden="true"><span>ON</span></div><p>We use the best, most long lasting products in the industry that are appropriate for your job.</p></div>
+    <div class="circuit"><div class="sw" aria-hidden="true"><span>ON</span></div><p>We've been in business for <strong>over 30 years</strong></p></div>
+    <div class="circuit"><div class="sw" aria-hidden="true"><span>ON</span></div><p>We are reliable, timely and finish all jobs according to schedule (as Mother Nature permits)</p></div>
+  </div>
+</div></section>
+
+<section class="clients"><div class="wrap">
+  <h2>Some Past and Present Clients:</h2>
+  <ul>
+    <li>Century Theatres</li>
+    <li>Redeemer Lutheran School<small>Redwood City</small></li>
+    <li>San Mateo High School District</li>
+  </ul>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <p class="k">Phone</p>
+    <a class="bigphone" href="tel:6503685226"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(650) 368-5226</a>
+  </div>
+  <div>
+    <p class="k">Email</p>
+    <p><a class="mail" href="mailto:steve@harperconstruction.us">steve@harperconstruction.us</a></p>
+  </div>
+  <div>
+    <p class="k">Fax · Location</p>
+    <p>Fax: (650) 368-5660<br>Redwood City, CA 94062</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">HOME</a>
+    <a href="#" onclick="return false">ABOUT US</a>
+    <a href="#" onclick="return false">SERVICES</a>
+    <a href="#" onclick="return false">CONTACT US</a>
+  </nav>
+  <span>Copyright 2026. All rights reserved.</span>
+</div></footer>
+
+<a class="callbar" href="tel:6503685226"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (650) 368-5226</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
