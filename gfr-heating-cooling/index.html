@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>GFR Heating, Cooling, &amp; Electric | (206) 244-3996</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,600..900,50&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --char:#161b1e; --char-2:#20272b; --char-3:#2c353a; --sun:#fed916; --orange:#ff7a01; --amber:#ffa600; --blue:#1f6cb0; --blue-2:#2f86cf;
+  --ink:#171c1f; --text:#3a4247; --muted:#667077; --cream:#fffaf0; --line:#e8e1d2; --ice:#eaf3fa;
+  --serif:"Fraunces", "Bookman Old Style", Georgia, serif;
+  --sans:"Work Sans", Arial, Helvetica, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:#fff;font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* sunburst header (their yellow sun band, redrawn) */
+.sunband{position:relative;overflow:hidden;background:linear-gradient(180deg,#ffe23a 0%,#fed916 55%,#ffc21a 100%)}
+.sunband::before{content:"";position:absolute;left:50%;top:100%;width:2400px;height:2400px;margin-left:-1200px;margin-top:-1200px;background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.28) 0deg 4deg,transparent 4deg 10deg);pointer-events:none}
+.sunband .wrap{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;padding-top:18px;padding-bottom:18px}
+.sunband .left{font:600 14px/1.45 var(--sans);color:#3d3000}
+.sunband .left b{display:block;font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#7a5a00;margin-bottom:6px}
+.logo{display:block;background:#fff;border-radius:16px;padding:10px 16px;box-shadow:0 10px 26px -14px rgba(90,60,0,.55)}
+.logo img{width:196px}
+.head-call{justify-self:end;display:inline-flex;align-items:center;gap:10px;background:var(--char);color:#fff;text-decoration:none;padding:13px 20px;border-radius:40px;font:700 19px/1 var(--sans);box-shadow:0 10px 22px -14px rgba(0,0,0,.6)}
+.head-call .ph{color:var(--sun)}
+.head-call:hover{background:var(--char-3)}
+
+nav.bar{background:var(--char);position:sticky;top:0;z-index:30;box-shadow:0 2px 0 rgba(0,0,0,.25)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:center;min-height:56px;position:relative}
+#menu{list-style:none;display:flex;gap:6px}
+#menu a{display:block;padding:11px 20px;border-radius:4px;font:700 15.5px/1 var(--sans);color:#fff;text-decoration:none}
+#menu a:hover{background:var(--char-3)}
+#menu a.current{background:var(--sun);color:#000}
+.bar-tel{display:none;color:#fff;font:700 17px/1 var(--sans);text-decoration:none;align-items:center;gap:8px}
+.bar-tel .ph{color:var(--sun)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2.5px;background:var(--sun);margin:5px auto;border-radius:2px}
+
+/* hero: their photo leads */
+.hero{background:var(--char);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:560px}
+.hero .copy{padding:72px 56px 72px max(32px,calc((100vw - 1180px)/2 + 32px));display:flex;flex-direction:column;justify-content:center;position:relative}
+.hero .copy::after{content:"";position:absolute;left:max(32px,calc((100vw - 1180px)/2 + 32px));bottom:0;width:120px;height:6px;background:linear-gradient(90deg,var(--orange),var(--amber) 50%,var(--blue) 50%,var(--blue-2))}
+.hero h1{font:800 clamp(34px,3.7vw,52px)/1.08 var(--serif);font-variation-settings:"SOFT" 50;letter-spacing:-.01em;margin-bottom:24px}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero .lead{font-size:19px;color:#d7dcdf;max-width:31em}
+.estimate{margin-top:30px;font:600 15px/1.3 var(--sans);color:var(--sun);letter-spacing:.01em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:6px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-sun{background:var(--sun);color:#000}
+.btn-sun:hover{background:#ffe85c}
+.btn-line{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn-line:hover{border-color:#fff}
+.rating{display:flex;align-items:center;gap:10px;font:500 15.5px/1.3 var(--sans);color:#c5ccd0}
+.rating .stars{color:var(--amber);letter-spacing:2px;font-size:17px}
+.rating strong{color:#fff}
+.hero .photo{position:relative;overflow:hidden;background:#333}
+.hero .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 60%}
+
+/* about */
+.sec{padding:88px 0}
+.kicker{display:flex;align-items:center;gap:12px;font:700 13px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:16px}
+.kicker::before{content:"";width:28px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--orange) 50%,var(--blue) 50%)}
+h2{font:800 clamp(29px,3vw,40px)/1.12 var(--serif);font-variation-settings:"SOFT" 50;color:var(--ink);margin-bottom:22px;letter-spacing:-.005em}
+.about .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.about p{margin-bottom:18px}
+.about p:last-child{margin-bottom:0}
+.about strong{color:var(--ink)}
+.about figure{position:relative}
+.about figure img{border-radius:10px;box-shadow:0 30px 44px -30px rgba(0,0,0,.55)}
+.about figure::before{content:"";position:absolute;right:-18px;bottom:-18px;width:62%;height:62%;border-radius:12px;background:var(--ice);z-index:-1}
+.about figure::after{content:"";position:absolute;left:-18px;top:-18px;width:38%;height:38%;border-radius:12px;background:#fff2c6;z-index:-1}
+.about figure{z-index:0}
+
+/* contact card band */
+.cardband{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cardband .wrap{display:grid;grid-template-columns:420px 1fr;gap:64px;align-items:center}
+.bizcard{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 26px 44px -30px rgba(40,30,0,.5);border:1px solid var(--line)}
+.bizcard .top{height:8px;background:linear-gradient(90deg,var(--orange),var(--amber) 50%,var(--blue) 50%,var(--blue-2))}
+.bizcard .in{padding:30px 32px 32px;text-align:center}
+.owners{display:grid;gap:4px;margin-bottom:18px}
+.owners span{font:700 21px/1.3 var(--serif);font-variation-settings:"SOFT" 50;color:var(--ink)}
+.bizcard .tel{display:inline-block;font:800 30px/1.1 var(--sans);color:var(--ink);text-decoration:none;margin:4px 0 14px}
+.bizcard .tel:hover{color:var(--blue)}
+.bizcard .addr{font:600 17px/1.5 var(--sans);color:var(--text);margin-bottom:12px}
+.bizcard .mail{font:700 18px/1.3 var(--sans);color:var(--blue);text-decoration:none;border-bottom:2px solid #cfe2f2}
+.bizcard .hours{margin-top:20px;padding-top:16px;border-top:1px dashed var(--line);font:500 15.5px/1.4 var(--sans);color:var(--muted)}
+.bizcard .hours b{display:block;font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:6px}
+.closing p{font:700 clamp(24px,2.5vw,32px)/1.3 var(--serif);font-variation-settings:"SOFT" 50;color:var(--ink);max-width:20em}
+.closing p a{color:var(--blue);text-decoration:none;border-bottom:2px solid #cfe2f2;white-space:nowrap}
+.closing .ctas{margin:28px 0 0}
+.closing .btn-sun{box-shadow:0 10px 20px -14px rgba(0,0,0,.5)}
+.closing .btn-dark{background:var(--char);color:#fff}
+.closing .btn-dark:hover{background:var(--char-3)}
+
+/* work photos */
+.work .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.work figure{border-radius:8px;overflow:hidden;background:#ddd}
+.work figure img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .3s}
+.work figure:hover img{transform:scale(1.03)}
+
+footer{background:var(--char);color:#b9c1c6;font:500 15px/1.55 var(--sans)}
+footer .sunline{height:5px;background:linear-gradient(90deg,var(--orange),var(--amber) 50%,var(--blue) 50%,var(--blue-2))}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:30px;padding-bottom:32px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:700}
+footer nav a:hover{color:var(--sun)}
+footer a{color:var(--sun);white-space:nowrap}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .hero .copy{padding:60px 40px 60px 32px}
+  .hero .copy::after{left:32px}
+  .about .wrap{gap:48px}
+  .cardband .wrap{grid-template-columns:380px 1fr;gap:44px}
+}
+@media (max-width:900px){
+  .sunband .wrap{grid-template-columns:auto 1fr;gap:18px}
+  .sunband .left{display:none}
+  .head-call{justify-self:end}
+  nav.bar .wrap{justify-content:space-between}
+  #menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--char-2);padding:6px 28px 16px;box-shadow:0 16px 24px -16px rgba(0,0,0,.6);border-bottom:3px solid var(--sun)}
+  #menu.open{display:flex}
+  #menu a{padding:16px 4px;border-bottom:1px solid rgba(255,255,255,.1);border-radius:0;font-size:16px}
+  #menu li:last-child a{border-bottom:0}
+  #menu a.current{background:none;color:var(--sun)}
+  .burger{display:block}
+  .bar-tel{display:inline-flex}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero .photo{height:380px}
+  .about .wrap,.cardband .wrap{grid-template-columns:1fr}
+  .about figure{max-width:640px}
+  .bizcard{max-width:460px}
+  .work .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  .sunband .wrap{padding-top:12px;padding-bottom:12px}
+  .logo{padding:6px 10px;border-radius:12px}
+  .logo img{width:118px}
+  .head-call{display:none}
+  .sunband .wrap{grid-template-columns:1fr;justify-items:center}
+  nav.bar .wrap{min-height:52px}
+  .hero .copy{padding:32px 20px 40px}
+  .hero .copy::after{left:20px}
+  .hero h1{font-size:31px;margin-bottom:16px}
+  .hero .lead{font-size:17px}
+  .estimate{margin-top:22px}
+  .ctas{flex-direction:column}
+  .rating{font-size:14.5px}
+  .hero .photo{height:260px}
+  .sec{padding:58px 0}
+  .about figure::before{right:-10px;bottom:-10px}
+  .about figure::after{left:-10px;top:-10px}
+  .bizcard .in{padding:24px 20px 26px}
+  .work .grid{gap:10px}
+  .closing p{font-size:23px}
+  footer .wrap{padding-top:26px;padding-bottom:28px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--sun);color:#000;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--char)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="sunband"><div class="wrap">
+  <span class="left"></span>
+  <a class="logo" href="#top" aria-label="GFR Heating, Cooling, &amp; Electric, home"><img src="img/logo.png" alt="GFR Heating, Cooling, &amp; Electric" width="556" height="393"></a>
+  <a class="head-call" href="tel:2062443996"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(206) 244-3996</a>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" aria-controls="menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Heating &amp; Cooling</a></li>
+    <li><a href="#" onclick="return false">Electrical</a></li>
+    <li><a href="#" onclick="return false">Testimonials</a></li>
+    <li><a href="#" onclick="return false">Contact</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:2062443996"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(206) 244-3996</a>
+</div></nav>
+
+<section class="hero">
+  <div class="copy">
+    <h1>Expert solutions, <em>reliable comfort,</em> and honest service you can count on.</h1>
+    <p class="lead">For over 25 years, GFR has been designing residential and commercial HVAC systems for Pierce, King and Snohomish counties.</p>
+    <p class="estimate">Call us today for a free estimate!</p>
+    <div class="ctas">
+      <a class="btn btn-sun" href="tel:2062443996"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (206) 244-3996</a>
+      <a class="btn btn-line" href="mailto:gfrheat@comcast.net">Email gfrheat@comcast.net</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on Google · 11 reviews</span></p>
+  </div>
+  <div class="photo"><img src="img/hero-condenser.jpg" alt="A new outdoor condenser installed by GFR beside a home" width="1400" height="1199"></div>
+</section>
+
+<section class="sec about"><div class="wrap">
+  <div>
+    <span class="kicker">Locally-owned-and-operated</span>
+    <h2>Your project, your budget, and your needs.</h2>
+    <p>From new installations to remodels, we will tailor our services to your project, your budget, and your needs. With our exceptional team and mobile equipment, we can fabricate your system on-site, significantly speeding up the installation process and ensuring the new system will fit perfectly.</p>
+    <p>GFR Heating &amp; Cooling is a locally-owned-and-operated business, and we take pride in our personal approach and attention to detail. With honest, dependable service for over two decades, our highly trained professionals will deliver top-quality results with the care and integrity you deserve. Our company runs primarily through referrals, so we strive for customer satisfaction from start to finish. <strong>We are fully licensed, bonded, and insured.</strong></p>
+  </div>
+  <figure><img src="img/heat-pump-brick.jpg" alt="A heat pump installed by GFR beside a brick home" width="1280" height="960"></figure>
+</div></section>
+
+<section class="sec cardband"><div class="wrap">
+  <div class="bizcard">
+    <div class="top"></div>
+    <div class="in">
+      <div class="owners"><span>Corey Tolmich, owner</span><span>Erik Sorensen, owner</span></div>
+      <a class="tel" href="tel:2062443996">(206) 244-3996</a>
+      <p class="addr">PO Box 367<br>Milton, WA 98001</p>
+      <a class="mail" href="mailto:gfrheat@comcast.net">gfrheat@comcast.net</a>
+      <p class="hours"><b>Hours of Operation</b>Monday–Friday, 7 a.m.–5 p.m.</p>
+    </div>
+  </div>
+  <div class="closing">
+    <span class="kicker">Contact</span>
+    <p>Contact us at <a href="mailto:gfrheat@comcast.net">gfrheat@comcast.net</a> or <a href="tel:2062443996">(206) 244-3996</a> for custom services from a team with experience.</p>
+    <div class="ctas">
+      <a class="btn btn-dark" href="tel:2062443996"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (206) 244-3996</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec work" aria-label="Our work"><div class="wrap">
+  <div class="grid">
+    <figure><img src="img/g-ductless-bedroom.jpg" alt="Ductless mini-split head in a bedroom" width="600" height="800" loading="lazy"></figure>
+    <figure><img src="img/g-furnace.jpg" alt="Furnace and ductwork installed in a basement" width="600" height="800" loading="lazy"></figure>
+    <figure><img src="img/g-house.jpg" alt="Outdoor unit going in at the back of a house" width="600" height="800" loading="lazy"></figure>
+    <figure><img src="img/g-floor-unit.jpg" alt="Floor-mounted ductless unit in a living room" width="600" height="800" loading="lazy"></figure>
+    <figure><img src="img/g-furnace-water-heater.jpg" alt="Furnace and water heater with new venting" width="600" height="800" loading="lazy"></figure>
+    <figure><img src="img/g-mini-split.jpg" alt="Mini-split outdoor unit on a dark-sided home" width="600" height="800" loading="lazy"></figure>
+    <figure><img src="img/g-heat-pump.jpg" alt="Large heat pump outdoor unit beside a house" width="600" height="800" loading="lazy"></figure>
+    <figure><img src="img/g-condenser-garden.jpg" alt="Condenser installed under a window in a garden" width="600" height="800" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<footer>
+  <div class="sunline"></div>
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="#top">Home</a>
+      <a href="#" onclick="return false">Heating &amp; Cooling</a>
+      <a href="#" onclick="return false">Electrical</a>
+      <a href="#" onclick="return false">Testimonials</a>
+      <a href="#" onclick="return false">Contact</a>
+    </nav>
+    <span>© 2026 GFR Heating &amp; Cooling, LLC · <a href="tel:2062443996">(206) 244-3996</a></span>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:2062443996"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (206) 244-3996</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
