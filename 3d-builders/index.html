@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>3D Builders, LLC · Florida State Certified Residential &amp; Roofing Contractor · De Leon Springs, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bp:#1c5888;        /* their bar blue */
+  --bp-deep:#123f66;
+  --bp-ink:#0b2741;
+  --royal:#004ccc;     /* logo blue */
+  --hi:#fcf06c;        /* their yellow panel */
+  --cream:#fcfcb8;     /* their "What's new" panel */
+  --navy:#000080;      /* their dashed outline */
+  --paper:#f4f6f9;
+  --ink:#14202d;
+  --muted:#4a5868;
+  --slab:'Zilla Slab',Georgia,serif;
+  --sans:'Public Sans',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.6 var(--sans);color:var(--ink);background:#fff}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.grid-bp{
+  background-color:var(--bp);
+  background-image:
+    linear-gradient(rgba(255,255,255,.14) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.14) 1px,transparent 1px),
+    linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px;
+  background-position:-1px -1px;
+}
+.grid-paper{
+  background-color:var(--paper);
+  background-image:
+    linear-gradient(rgba(28,88,136,.09) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(28,88,136,.09) 1px,transparent 1px);
+  background-size:24px 24px;
+}
+
+/* ticker */
+.ticker{background:var(--bp-ink);color:#cfe0ef;font:500 11.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:8px 16px}
+.ticker span+span::before{content:"";display:inline-block;width:5px;height:5px;background:var(--hi);margin:0 12px 2px;vertical-align:middle}
+
+/* header */
+.head{background:#fff}
+.head .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:112px}
+.brand{flex:0 0 auto;display:block}
+.brand img{width:140px}
+.navbar{background:var(--bp);position:sticky;top:0;z-index:30;border-top:1px solid var(--bp-ink);border-bottom:1px solid var(--bp-ink);box-shadow:0 3px 0 rgba(11,39,65,.18)}
+.menu{list-style:none;margin:0;padding:0;display:flex;gap:2px;align-items:center}
+.menu a{display:block;padding:15px 16px 13px;text-decoration:none;font:600 15.5px/1.2 var(--sans);color:#fff;border-bottom:3px solid transparent;white-space:nowrap}
+.menu a:hover{border-bottom-color:rgba(252,240,108,.6)}
+.menu a.on{border-bottom-color:var(--hi)}
+.menu .sub::after{content:"";display:inline-block;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px;opacity:.65}
+.menu li+li a::before{content:none}
+.phone-btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:9px;background:var(--royal);color:#fff;text-decoration:none;font:700 16px/1 var(--sans);padding:13px 18px;border-radius:3px}
+.phone-btn:hover{background:var(--bp-ink)}
+.ph{width:17px;height:17px;fill:currentColor;flex:0 0 auto}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:auto}
+.burger span{display:block;width:24px;height:2.5px;background:var(--bp-ink);margin:5px auto}
+
+/* hero */
+.hero{color:#fff;padding:72px 0 120px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:64px;align-items:center}
+.eyebrow{font:600 13px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--hi);display:flex;align-items:center;gap:12px;margin:0 0 22px}
+.eyebrow::before{content:"";width:34px;height:9px;border-left:1.5px solid var(--hi);border-right:1.5px solid var(--hi);background:linear-gradient(var(--hi),var(--hi)) center/100% 1.5px no-repeat;flex:0 0 auto}
+h1{font:700 clamp(40px,5.4vw,66px)/1.03 var(--slab);margin:0 0 24px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--hi)}
+.lead{font-size:19px;line-height:1.6;color:rgba(255,255,255,.9);max-width:33em;margin:0 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 17px/1 var(--sans);text-decoration:none;padding:17px 24px;border-radius:3px}
+.btn-hi{background:var(--hi);color:var(--bp-ink);box-shadow:0 4px 0 #c9bd3a}
+.btn-hi:hover{background:#fff6a0}
+.rating{display:inline-flex;align-items:center;gap:10px;font:500 15px/1.3 var(--sans);color:#fff;white-space:nowrap}
+.stars{color:var(--hi);letter-spacing:2px;font-size:17px}
+.sheet{position:relative;background:#fff;padding:10px;box-shadow:0 26px 50px rgba(5,25,45,.45);justify-self:end;max-width:560px;width:calc(100% - 34px);margin:0 34px 0 0}
+.sheet img{width:100%}
+.sheet::before{content:"";position:absolute;left:0;right:0;top:-30px;height:11px;border-left:1.5px solid rgba(255,255,255,.7);border-right:1.5px solid rgba(255,255,255,.7);background:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)) center/100% 1.5px no-repeat}
+.sheet::after{content:"";position:absolute;top:0;bottom:0;right:-30px;width:11px;border-top:1.5px solid rgba(255,255,255,.7);border-bottom:1.5px solid rgba(255,255,255,.7);background:linear-gradient(90deg,rgba(255,255,255,.7),rgba(255,255,255,.7)) center/1.5px 100% no-repeat}
+.hero-mark{position:absolute;right:-40px;bottom:-60px;font:700 380px/1 var(--slab);color:rgba(255,255,255,.05);pointer-events:none;letter-spacing:-.04em}
+
+/* title block */
+.tblock{position:relative;z-index:2;margin-top:-64px}
+.tb{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr 1fr;gap:1px;background:var(--bp-ink);border:2px solid var(--bp-ink);box-shadow:0 18px 40px rgba(11,39,65,.18)}
+.tb>div{padding:18px 20px;background:#fff}
+.tb .name{font:700 22px/1.15 var(--slab);color:var(--royal);margin:0 0 6px}
+.tb .po{font-style:italic;font-size:14.5px;color:var(--muted);margin:0}
+.tb .tel{font:700 20px/1.2 var(--sans);color:var(--bp-ink);text-decoration:none;white-space:nowrap}
+.tb .tel small{font-weight:500;font-style:italic;font-size:14px;color:var(--muted)}
+.tb .fax{font-size:14px;color:var(--muted);margin:6px 0 0;white-space:nowrap}
+.tb .lic-t{font-size:13.5px;line-height:1.35;color:var(--ink);margin:0 0 8px}
+.tb .lic-n{font:600 16px/1 var(--mono);color:var(--royal);letter-spacing:.04em}
+
+/* welcome */
+.welcome{padding:96px 0 90px}
+.welcome .wrap{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:64px;align-items:start}
+h2{font:700 clamp(30px,3.4vw,42px)/1.1 var(--slab);color:var(--bp-ink);margin:0 0 20px;letter-spacing:-.005em}
+.welcome p{font-size:18px;color:#2a3746;margin:0;max-width:36em}
+.news{background:var(--cream);border:2px solid var(--bp);border-radius:4px;position:relative;margin-top:14px}
+.news .tab{position:absolute;top:-17px;right:18px;background:var(--bp);color:#fff;font:700 14px/1 var(--sans);padding:9px 14px;border-radius:3px 3px 0 0}
+.news .in{display:grid;grid-template-columns:153px 1fr;gap:22px;padding:28px 24px 24px;align-items:center}
+.news img{width:153px}
+.news .thanks{font:700 20px/1.2 var(--slab);color:var(--bp-ink);margin:0 0 10px}
+.news p{font-size:15px;line-height:1.5;margin:0 0 12px;color:#2a3746}
+.news ul{margin:0;padding:0;list-style:none}
+.news li{font:700 16px/1.3 var(--slab);color:var(--royal);padding:5px 0 5px 24px;position:relative}
+.news li::before{content:"★";position:absolute;left:0;color:#c8a400;font-size:14px;top:6px}
+
+/* services + family */
+.svc{padding:90px 0}
+.svc .wrap{display:grid;grid-template-columns:440px minmax(0,1fr);gap:64px;align-items:start}
+.sched{background:var(--hi);border:2px dashed var(--navy);border-radius:4px 4px 30px 4px;padding:28px 28px 24px;box-shadow:8px 8px 0 rgba(11,39,65,.12)}
+.sched h2{font-size:26px;margin-bottom:16px}
+.sched ol{list-style:none;margin:0;padding:0;counter-reset:s}
+.sched li{counter-increment:s;border-top:1px solid rgba(0,0,128,.22)}
+.sched li:last-child{border-bottom:1px solid rgba(0,0,128,.22)}
+.sched a{display:flex;gap:14px;align-items:baseline;padding:7px 0;text-decoration:none;font:600 15.5px/1.3 var(--sans);color:var(--bp-ink)}
+.sched a::before{content:counter(s,decimal-leading-zero);font:600 12px/1 var(--mono);color:var(--navy);opacity:.7;width:20px;flex:0 0 auto}
+.sched a:hover{color:var(--royal)}
+.family .state{font:600 clamp(25px,2.6vw,32px)/1.25 var(--slab);color:var(--bp-ink);margin:0 0 22px;padding-left:22px;border-left:5px solid var(--royal)}
+.family p{font-size:17.5px;color:#2a3746;margin:0 0 30px;max-width:36em}
+.areas h3{font:600 13px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--bp);margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{background:#fff;border:1.5px solid var(--bp);color:var(--bp-ink);font:600 14.5px/1 var(--sans);padding:10px 14px;border-radius:999px}
+
+/* blueprint band */
+.band{color:#fff;padding:84px 0}
+.band .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:center}
+.band h2{color:#fff;font-size:clamp(34px,4vw,50px)}
+.band p{font-size:19px;color:rgba(255,255,255,.9);margin:0;max-width:40em}
+.band .go{font:700 24px/1.3 var(--slab);color:var(--hi);margin:0 0 18px;text-align:center}
+
+/* 90 day */
+.ninety{padding:96px 0 48px}
+.ninety .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:28px 56px;align-items:start}
+.ninety h2{grid-column:1/-1;margin:0}
+.proj{display:grid;grid-template-columns:304px minmax(0,1fr);gap:30px;align-items:start}
+.proj figure{margin:0;background:#fff;padding:8px;border:1px solid #c9d4df;box-shadow:0 10px 24px rgba(11,39,65,.12)}
+.proj figure img{width:286px}
+.proj p{margin:0;font-size:16.5px;color:#2a3746}
+.proj b{color:var(--bp-ink)}
+.proj a{color:var(--royal)}
+.quote{background:var(--bp-ink);color:#fff;border-radius:4px;padding:34px 34px 30px;position:relative;margin:0}
+.quote .lbl{font:600 12.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--hi);margin:0 0 16px}
+.quote blockquote{margin:0;font:500 22px/1.45 var(--slab)}
+.quote cite{display:block;margin-top:18px;font:600 15px/1.3 var(--sans);font-style:normal;color:#cfe0ef}
+.quote cite span{font-weight:400;font-style:italic}
+
+/* gallery */
+.gallery{padding:40px 0 96px}
+.gal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.gal li{background:#fff;padding:6px;border:1px solid #d3dce6}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* credentials */
+.creds{margin-top:40px;background:#fff;border:1px solid #cfd9e4;border-top:4px solid var(--bp);display:flex;flex-wrap:wrap;justify-content:space-around;align-items:center;gap:26px 30px;padding:26px 28px}
+
+/* footer */
+.foot{color:#cfe0ef;padding:56px 0 40px}
+.foot .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:40px;align-items:center}
+.foot .logo-tile{background:#fff;padding:12px 14px;border-radius:3px;justify-self:start}
+.foot .logo-tile img{width:112px}
+.fnav{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0}
+.fnav a{color:#fff;text-decoration:none;font:600 15px/1.4 var(--sans)}
+.fnav a:hover{color:var(--hi)}
+.fcall{text-align:right}
+.fcall a.tel{display:block;color:#fff;font:700 24px/1.2 var(--slab);text-decoration:none;white-space:nowrap}
+.fcall .nl{display:inline-block;margin-top:8px;color:var(--hi);font-size:14.5px}
+.copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font:500 12.5px/1.5 var(--mono);letter-spacing:.04em;color:#a9c1d8}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .menu a{padding:9px 8px;font-size:14.5px}
+  .tb{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .tb>div:nth-child(-n+2){grid-column:span 3}
+  .tb>div:nth-child(n+3){grid-column:span 2}
+  .ninety .wrap{grid-template-columns:1fr}
+  .quote{max-width:680px}
+  .creds{display:grid;grid-template-columns:repeat(2,auto);justify-content:space-around;justify-items:center}
+}
+@media (max-width:960px){
+  .burger{display:block}
+  .head{position:sticky;top:0;z-index:31;border-bottom:3px solid var(--bp)}
+  .head .wrap{min-height:88px;gap:14px}
+  .brand img{width:116px}
+  .navbar{position:sticky;top:91px;z-index:30;height:0;border:0;box-shadow:none}
+  .navbar .wrap{padding:0;position:relative}
+  .menu{display:none;position:absolute;top:0;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bp);box-shadow:0 14px 26px rgba(11,39,65,.3);padding:4px 0 8px;gap:0}
+  .menu.open{display:flex}
+  .menu a{padding:15px 28px;font-size:16.5px;border-bottom:1px solid rgba(255,255,255,.14)}
+  .menu a.on{border-bottom-color:rgba(255,255,255,.14);box-shadow:inset 5px 0 0 var(--hi)}
+  .phone-btn{margin-left:auto}
+  .burger{margin-left:0}
+  .hero .wrap,.welcome .wrap,.svc .wrap,.ninety .wrap{grid-template-columns:1fr}
+  .hero .wrap{gap:56px}
+  .sheet{justify-self:start;margin-right:30px}
+  .welcome .wrap,.svc .wrap{gap:48px}
+  .news{max-width:520px}
+  .sched{max-width:520px}
+  .band .wrap{grid-template-columns:1fr}
+  .band .go{text-align:left}
+  .foot .wrap{grid-template-columns:1fr;gap:26px}
+  .fcall{text-align:left}
+}
+@media (max-width:760px){
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:60px}
+  .wrap{padding:0 20px}
+  .ticker{font-size:10px;padding:7px 12px;letter-spacing:.05em}
+  .ticker span+span::before{margin:0 7px 2px}
+  .head .wrap{min-height:76px}
+  .navbar{top:79px}
+  .brand img{width:96px}
+  .phone-btn{padding:11px 13px;font-size:14.5px;gap:7px}
+  .phone-btn .ph{width:15px;height:15px}
+  .burger{margin-right:-10px}
+  .hero{padding:44px 0 96px}
+  .hero .wrap{gap:50px}
+  .eyebrow{font-size:11px;letter-spacing:.1em;margin-bottom:16px}
+  .eyebrow::before{width:24px}
+  .lead{font-size:17px;margin-bottom:26px}
+  .btn{width:100%;justify-content:center;padding:17px 18px}
+  .rating{font-size:14px;gap:8px}
+  .stars{font-size:15px;letter-spacing:1px}
+  .sheet{padding:6px;margin-right:24px;width:calc(100% - 24px)}
+  .sheet::before{top:-22px;height:9px}
+  .sheet::after{right:-22px;width:9px}
+  .hero-mark{font-size:220px;right:-30px;bottom:-30px}
+  .tb{grid-template-columns:1fr}
+  .tb>div,.tb>div:nth-child(-n+2),.tb>div:nth-child(n+3){grid-column:auto;padding:14px 16px}
+  .tb>div:nth-child(n+3){display:flex;justify-content:space-between;align-items:center;gap:14px}
+  .tb>div:nth-child(n+3) .lic-t{margin:0}
+  .tb .name{font-size:20px}
+  .tb .lic-t{font-size:13px}
+  .tb .lic-n{font-size:14.5px}
+  .welcome{padding:64px 0 60px}
+  .welcome p,.family p{font-size:16.5px}
+  .news .in{grid-template-columns:1fr;justify-items:start;padding:30px 20px 20px}
+  .news .tab{right:12px;font-size:13px}
+  .svc{padding:60px 0}
+  .sched{padding:24px 18px 18px}
+  .sched a{font-size:15px}
+  .band{padding:62px 0}
+  .band p{font-size:17px}
+  .ninety{padding:64px 0 36px}
+  .proj{grid-template-columns:1fr}
+  .proj figure{justify-self:start}
+  .quote{padding:28px 22px 24px}
+  .quote blockquote{font-size:19px}
+  .gallery{padding:28px 0 64px}
+  .gal{gap:8px}
+  .gal li{padding:4px}
+  .creds{padding:22px 16px;gap:22px 24px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:60px;align-items:center;justify-content:center;gap:10px;background:var(--hi);color:var(--bp-ink);font:700 18px var(--sans);text-decoration:none;border-top:3px solid var(--bp-ink);box-shadow:0 -6px 18px rgba(0,0,0,.2)}
+  .callbar .ph{width:19px;height:19px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="ticker"><span>Custom Homes</span><span>Affordable Homes</span><span>Detached Garages</span><span>Additions</span><span>Remodels</span><span>Deland Builder</span></div>
+
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="3D Builders, LLC"><img src="img/logo.png" width="195" height="129" alt="3D Builders"></a>
+    <a class="phone-btn" href="tel:3867171792"><svg class="ph" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(386) 717-1792</a>
+    <button class="burger" aria-label="Menu" aria-controls="menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="navbar" aria-label="Main">
+  <div class="wrap">
+    <ul class="menu" id="menu">
+      <li><a class="on" href="#top">Homepage</a></li>
+      <li><a class="sub" href="#" onclick="return false">Construction Services</a></li>
+      <li><a class="sub" href="#" onclick="return false">Inspections</a></li>
+      <li><a href="#" onclick="return false">Energy Star</a></li>
+      <li><a href="#" onclick="return false">Project Blog</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero grid-bp">
+  <div class="hero-mark" aria-hidden="true">3D</div>
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">General Residential · Home Inspections</p>
+      <h1>We’ll Build You <em>A Home,</em> Not A House!</h1>
+      <p class="lead">From the ground up, let our contractor help design then build the house of your dreams. From affordable to custom we can build the right house for you!</p>
+      <div class="ctas">
+        <a class="btn btn-hi" href="tel:3867171792"><svg class="ph" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (386) 717-1792</a>
+      </div>
+      <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span>5.0 on Google · 3 reviews</p>
+    </div>
+    <figure class="sheet"><img src="img/home-craftsman.jpg" width="720" height="540" alt="Finished home with attached garage built by 3D Builders"></figure>
+  </div>
+</section>
+
+<section class="tblock">
+  <div class="wrap">
+    <div class="tb">
+      <div>
+        <p class="name">3D Builders, LLC</p>
+        <p class="po">Po Box 789 De Leon Springs, FL 32130</p>
+      </div>
+      <div>
+        <a class="tel" href="tel:3867171792">(386) 717-1792 <small>ph</small></a>
+        <p class="fax">fax: (866) 920-1959</p>
+      </div>
+      <div>
+        <p class="lic-t">Florida State Certified Residential Contractor</p>
+        <span class="lic-n">CRC1329160</span>
+      </div>
+      <div>
+        <p class="lic-t">Florida State Certified Roofing Contractor</p>
+        <span class="lic-n">CCC1327975</span>
+      </div>
+      <div>
+        <p class="lic-t">Florida State Licensed Home Inspector</p>
+        <span class="lic-n">HI572</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="welcome">
+  <div class="wrap">
+    <div>
+      <h2>Welcome to the 3D Builders, LLC web site.</h2>
+      <p>We are a Deland, FL based construction company. We are a State Certified Roofing &amp; Residential construction contractor. We are also a State Certified Home &amp; Property Inspector. With years of construction experience we have the knowledge to get the job done!</p>
+    </div>
+    <aside class="news">
+      <span class="tab">What’s new at 3D Builders?</span>
+      <div class="in">
+        <img src="img/best-of-the-west.jpg" width="153" height="172" alt="2011 West Volusia’s Best of the West award">
+        <div>
+          <p class="thanks">Thank you for your vote!</p>
+          <p>2011 Winner of the Daytona Beach News Journal’s Readers Choice award “Best of the West”:</p>
+          <ul>
+            <li>Best Home Builder</li>
+            <li>Best Kitchen &amp; Baths</li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="svc grid-paper">
+  <div class="wrap">
+    <div class="sched">
+      <h2>Construction Services &amp; Inspections</h2>
+      <ol>
+        <li><a href="#" onclick="return false">Affordable Built Homes</a></li>
+        <li><a href="#" onclick="return false">Custom Built Homes</a></li>
+        <li><a href="#" onclick="return false">Detached Buildings</a></li>
+        <li><a href="#" onclick="return false">Garages</a></li>
+        <li><a href="#" onclick="return false">Home &amp; Property Inspections</a></li>
+        <li><a href="#" onclick="return false">Wind &amp; 4 Point Insurance Inspection</a></li>
+        <li><a href="#" onclick="return false">Additions to your Home</a></li>
+        <li><a href="#" onclick="return false">2-3 Unit Multi Family Homes</a></li>
+        <li><a href="#" onclick="return false">Modular Homes</a></li>
+        <li><a href="#" onclick="return false">Panelized Built Homes</a></li>
+        <li><a href="#" onclick="return false">Bank &amp; Lender Rehabs</a></li>
+        <li><a href="#" onclick="return false">Shingle &amp; Metal Roofing</a></li>
+        <li><a href="#" onclick="return false">Design &amp; Build Services</a></li>
+        <li><a href="#" onclick="return false">Owner Builder Consulting</a></li>
+        <li><a href="#" onclick="return false">Project Management</a></li>
+        <li><a href="#" onclick="return false">Energy Star Rated Builder</a></li>
+      </ol>
+    </div>
+    <div class="family">
+      <p class="state">We are a family owned and operated local West Volusia contractor and will treat your home as if it was our own.</p>
+      <p>We will do what it takes to make sure you are completely satisfied with our services. We can help you with all your general residential construction needs. We are located in De Leon Springs, FL near Deland, FL in the heart of West Volusia County. We work in West Volusia county including De Leon Springs, DeLand, Orange City, and Debary as well as Lake and northern Seminole county.</p>
+      <div class="areas">
+        <h3>Service Areas</h3>
+        <ul class="chips">
+          <li>Deland, FL</li>
+          <li>Debary, FL</li>
+          <li>Deltona, FL</li>
+          <li>Orange City, FL</li>
+          <li>De Leon Springs, FL</li>
+          <li>Lake Helen, FL</li>
+          <li>Pierson, FL</li>
+          <li>Daytona Beach, FL</li>
+          <li>Ormond Beach, FL</li>
+          <li>New Smyrna Beach, FL</li>
+          <li>Volusia County</li>
+        </ul>
+      </div>
+      <div class="creds">
+        <img src="img/acicp.png" width="78" height="163" alt="Association of Construction Industry Certified Professionals">
+        <img src="img/energy-star.jpg" width="70" height="83" alt="Energy Star Partner">
+        <img src="img/home-advantage.png" width="142" height="61" alt="Home Advantage energy-efficient homes, certified by Progress Energy">
+        <img src="img/buildmycustomhome-seal.png" width="95" height="97" alt="BuildMyCustomHome.com certified contractor seal">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band grid-bp">
+  <div class="wrap">
+    <div>
+      <h2>Why wait any longer?</h2>
+      <p>We can build your dream home from your blueprints, from one of our floor plans, or we can help you design the home you’ve always wanted from scratch.</p>
+    </div>
+    <div>
+      <p class="go">Let’s get started on your home today!</p>
+      <a class="btn btn-hi" href="tel:3867171792"><svg class="ph" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (386) 717-1792</a>
+    </div>
+  </div>
+</section>
+
+<section class="ninety">
+  <div class="wrap">
+    <h2>The 90 Day Custom Home!</h2>
+    <div>
+      <div class="proj">
+        <figure><img src="img/ninety-day-home.jpg" width="286" height="170" alt="The Debary custom house"></figure>
+        <p><b>Debary Custom House</b> A 3200 Sqft Custom home in Debary, FL. We recently got our final inspection and Certificate of Occupancy on this home. We completed it, Permit-to-Final Inspection in 93 days. Our home owner wanted to beat the June 30 tax credit deadline, so we did! You can see its progress on our <a href="#" onclick="return false">blog</a>.</p>
+      </div>
+    </div>
+    <figure class="quote">
+      <p class="lbl">Customer Comment:</p>
+      <blockquote>Donnie, I’ve been living in our new house about a week and I just wanted you to know that this is one awesome house. Thanks again for your great efforts!</blockquote>
+      <cite>Jerry <span>(Debary Custom Home)</span></cite>
+    </figure>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="wrap">
+    <ul class="gal">
+      <li><img src="img/home-porch.jpg" width="720" height="540" alt="Home with covered front porch" loading="lazy"></li>
+      <li><img src="img/home-two-story.jpg" width="720" height="540" alt="Two-story custom home" loading="lazy"></li>
+      <li><img src="img/kitchen-maple.jpg" width="720" height="540" alt="Kitchen with maple cabinets" loading="lazy"></li>
+      <li><img src="img/garage-brick.jpg" width="720" height="540" alt="Brick detached garage" loading="lazy"></li>
+      <li><img src="img/home-stucco.jpg" width="720" height="540" alt="Stucco home at sunset" loading="lazy"></li>
+      <li><img src="img/framing.jpg" width="640" height="480" alt="Home under construction" loading="lazy"></li>
+      <li><img src="img/kitchen-black.jpg" width="720" height="540" alt="Kitchen with black appliances" loading="lazy"></li>
+      <li><img src="img/garage-stucco.jpg" width="720" height="540" alt="Detached garage" loading="lazy"></li>
+      <li><img src="img/home-ranch.jpg" width="720" height="540" alt="Ranch home with garage" loading="lazy"></li>
+      <li><img src="img/wine-room.jpg" width="694" height="520" alt="Custom wine room" loading="lazy"></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="foot grid-bp">
+  <div class="wrap">
+    <div class="logo-tile"><img src="img/logo.png" width="195" height="129" alt="3D Builders"></div>
+    <ul class="fnav">
+      <li><a href="#top">Homepage</a></li>
+      <li><a href="#" onclick="return false">Construction Services</a></li>
+      <li><a href="#" onclick="return false">Inspections</a></li>
+      <li><a href="#" onclick="return false">Energy Star</a></li>
+      <li><a href="#" onclick="return false">Project Blog</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+    <div class="fcall">
+      <a class="tel" href="tel:3867171792">(386) 717-1792</a>
+      <a class="nl" href="http://visitor.r20.constantcontact.com/d.jsp?llr=49xbvaeab&amp;p=oi&amp;m=1103828672351" target="_blank" rel="noopener">Sign up for our Email Newsletter</a>
+    </div>
+    <p class="copy">© Copyright 2026 3D Builders, LLC. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:3867171792"><svg class="ph" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (386) 717-1792</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
