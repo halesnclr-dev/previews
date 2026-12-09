@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Green Bay Roofing | Custom Renovations &amp; CR Construction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --leaf:#6db33f; --leaf-2:#5c9c31; --leaf-lite:#99ce75; --sage:#d7ecc8; --sage-2:#e9f4e0;
+  --forest:#1d3320; --forest-2:#16271a; --olive:#4b4b25; --moss:#5b654e;
+  --ink:#1b2416; --text:#33402c; --muted:#5d6955; --line:#d5e3c9; --paper:#f7f9f3;
+  --serif:"Merriweather", Georgia, "Times New Roman", serif;
+  --sans:"Work Sans", "Helvetica Neue", Arial, sans-serif;
+  --r:6px;
+  --shingles:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='56'%3E%3Cpath d='M0 27.5H88M0 55.5H88M22 0V28M66 0V28M0 28V56M44 28V56' stroke='%23ffffff' stroke-opacity='.07' stroke-width='2' fill='none'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 17px,rgba(0,0,0,.22) 26px 28px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--text);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+h2{font:900 clamp(28px,3.2vw,40px)/1.18 var(--serif);color:var(--forest);letter-spacing:-.01em}
+.kicker{display:inline-block;font:700 12.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--leaf-2);margin-bottom:14px}
+
+/* header: their leaf-green bar */
+header.site{background:var(--leaf);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 rgba(0,0,0,.12)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:78px;position:relative}
+.brand{display:flex;flex-direction:column;text-decoration:none;color:var(--forest-2);line-height:1}
+.brand b{font:900 25px/1 var(--serif);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.brand i{font:italic 700 14.5px/1.2 var(--serif);margin-top:5px;color:#20381f}
+nav.main{display:flex;align-items:center;gap:6px}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main ul a{display:block;white-space:nowrap;padding:10px 14px;font:600 15.5px/1 var(--sans);color:var(--forest-2);text-decoration:none;border-radius:var(--r)}
+nav.main ul a:hover{background:rgba(255,255,255,.22)}
+.head-call{display:inline-flex;align-items:center;gap:9px;margin-left:10px;padding:12px 18px;background:var(--forest);color:#fff;border-radius:var(--r);font:700 16px/1 var(--sans);text-decoration:none;white-space:nowrap}
+.head-call:hover{background:var(--forest-2)}
+.burger{display:none;background:var(--forest);border:0;border-radius:var(--r);width:46px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto}
+
+/* hero: shingle courses */
+.hero{background:var(--shingles),var(--forest);color:#fff;padding:72px 0 80px;position:relative}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:var(--leaf)}
+.hero .wrap{display:grid;grid-template-columns:1fr 600px;gap:56px;align-items:center}
+.hero .kicker{color:var(--leaf-lite)}
+.hero h1{font:900 clamp(40px,4.6vw,58px)/1.08 var(--serif);letter-spacing:-.015em;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--leaf-lite)}
+.hero .lead{font-size:19px;line-height:1.6;color:#dbe7d3;max-width:31em}
+.hero .lead b{color:#fff;font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:var(--r);font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-leaf{background:var(--leaf);color:var(--forest-2)}
+.btn-leaf:hover{background:#7cc24c}
+.btn-ghost{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:#fff}
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font:500 15px/1.3 var(--sans);color:#c9d8bf}
+.trust .stars{color:#f5c542;letter-spacing:2px;font-size:16px;margin-right:6px}
+.trust .stars s{text-decoration:none;color:rgba(255,255,255,.28)}
+.trust strong{color:#fff;font-weight:700}
+.trust span.tick{display:inline-flex;align-items:center;gap:8px}
+.trust span.tick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--leaf)}
+.hero figure{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -28px rgba(0,0,0,.8);border:5px solid #fff}
+.hero figure img{width:100%}
+
+/* intro */
+.intro{padding:88px 0 80px;background:#fff}
+.intro .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:72px;align-items:start}
+.intro .first{font:400 18px/1.6 var(--sans);color:var(--muted);margin-bottom:18px}
+.pull{font:900 clamp(30px,3.3vw,42px)/1.2 var(--serif);color:var(--forest);letter-spacing:-.01em}
+.pull em{font-style:normal;background:linear-gradient(transparent 62%,var(--sage) 62%)}
+.intro .body p{font-size:18px;color:var(--text);margin-bottom:16px}
+.intro .body p:first-child{padding-top:10px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.facts div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.facts b{display:block;font:900 22px/1.1 var(--serif);color:var(--forest);margin-bottom:4px}
+.facts span{font-size:14.5px;line-height:1.4;color:var(--muted)}
+
+/* storms */
+.storms{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:84px 0}
+.storms .wrap{display:grid;grid-template-columns:560px 1fr;gap:64px;align-items:center}
+.storms figure{position:relative}
+.storms figure img{width:100%;border-radius:var(--r);box-shadow:0 22px 44px -26px rgba(20,40,20,.55)}
+.storms figure::before{content:"";position:absolute;inset:22px -22px -22px 22px;border-radius:var(--r);background:var(--shingles),var(--leaf);z-index:-1}
+.storms figure{z-index:0}
+.storms h2{margin-bottom:20px}
+.storms p{font-size:18px;margin-bottom:16px}
+
+/* hail */
+.hail{background:var(--shingles),var(--forest);color:#dbe7d3;padding:88px 0}
+.hail .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.hail h2{color:#fff;margin-bottom:20px}
+.hail p{font-size:18px;margin-bottom:16px}
+.adjuster{background:#fff;color:var(--text);border-radius:var(--r);padding:36px 34px 32px;border-top:8px solid var(--leaf);box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.adjuster h3{font:900 25px/1.3 var(--serif);color:var(--forest);margin-bottom:14px}
+.adjuster p{font-size:18px;color:var(--text);margin-bottom:22px}
+.adjuster .btn{background:var(--forest);color:#fff}
+.adjuster .btn:hover{background:var(--forest-2)}
+
+/* family */
+.family{background:var(--sage-2);padding:92px 0}
+.family .wrap{display:grid;grid-template-columns:380px 1fr;gap:72px;align-items:center}
+.family figure img{width:100%;border-radius:var(--r);border:6px solid #fff;box-shadow:0 24px 48px -28px rgba(20,40,20,.6)}
+.family blockquote{font:italic 400 clamp(23px,2.5vw,31px)/1.5 var(--serif);color:var(--forest)}
+.family blockquote::before{content:"\201C";display:block;font:900 110px/.6 var(--serif);color:var(--leaf);margin-bottom:12px}
+.family blockquote strong{font-weight:700;font-style:italic}
+
+/* prices / contact */
+.prices{background:#fff;padding:92px 0 84px}
+.prices .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.prices h2{margin-bottom:20px}
+.prices p{font-size:18px;margin-bottom:16px}
+.prices .note{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--leaf);border-radius:var(--r);padding:16px 18px;font-weight:500;color:var(--ink)}
+.callcard{background:var(--shingles),var(--forest);color:#fff;border-radius:var(--r);padding:40px 38px;box-shadow:0 30px 60px -32px rgba(0,0,0,.75)}
+.callcard .kicker{color:var(--leaf-lite)}
+.bigphone{display:block;font:900 clamp(38px,4.4vw,54px)/1.05 var(--serif);color:#fff;text-decoration:none;letter-spacing:-.01em;margin:2px 0 22px}
+.bigphone small{display:block;font:700 18px/1.2 var(--sans);color:var(--leaf-lite);letter-spacing:.02em;margin-bottom:8px}
+.bigphone:hover{color:var(--leaf-lite)}
+.callcard .mail{display:block;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:16px;color:#c9d8bf}
+.callcard .mail a{display:inline-block;margin-top:4px;color:#fff;font-weight:700;font-size:18px;text-decoration:none;border-bottom:2px solid var(--leaf);overflow-wrap:anywhere}
+.callcard .area{margin-top:20px;font-size:15px;color:#c9d8bf}
+
+/* badges */
+.badges{border-top:1px solid var(--line);padding:56px 0 60px;background:#fff}
+.badges .wrap{display:grid;grid-template-columns:1.6fr auto 1fr;gap:44px;align-items:center}
+.badges .lbl{display:block;font:700 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+.makers{display:flex;align-items:center;gap:30px;flex-wrap:wrap}
+.makers a{display:block;transition:opacity .15s}
+.makers a:hover{opacity:.8}
+.makers .mk-malarkey{width:190px}
+.makers .mk-oc{width:84px}
+.makers .mk-rhino{width:150px}
+.bbb img{width:96px}
+.pay{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.pay img{height:36px;width:auto}
+.pay .lbl{width:100%;margin-bottom:6px}
+
+footer{background:var(--forest-2);color:#aebda4;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;padding-top:30px;padding-bottom:32px}
+footer .brand{color:#fff}
+footer .brand i{color:var(--leaf-lite)}
+footer a{color:#fff;text-decoration:none;font-weight:600}
+footer .fb{display:inline-flex;align-items:center;gap:8px}
+footer .fb svg{width:20px;height:20px}
+.fine{width:100%;padding-top:16px;border-top:1px solid rgba(255,255,255,.1)}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:1fr 480px;gap:44px}
+  .storms .wrap{grid-template-columns:460px 1fr;gap:56px}
+  .badges .wrap{grid-template-columns:1fr auto;gap:36px}
+  .pay{grid-column:1/-1}
+}
+@media (max-width:1080px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--forest);padding:6px 32px 14px;box-shadow:0 18px 26px -16px rgba(0,0,0,.5)}
+  nav.main ul.open{display:flex}
+  nav.main ul a{color:#fff;padding:16px 0;border-radius:0;border-bottom:1px solid rgba(255,255,255,.12);font-size:17px}
+  nav.main ul a:hover{background:none;color:var(--leaf-lite)}
+  .burger{display:block}
+}
+@media (max-width:920px){
+  .hero{padding:0 0 56px}
+  .hero .wrap{grid-template-columns:1fr;gap:34px;padding:0}
+  .hero .wrap>div{padding:0 32px}
+  .hero figure{order:-1;border:0;border-radius:0;box-shadow:none;max-height:420px}
+  .hero figure img{height:420px;object-fit:cover;object-position:50% 70%}
+  .intro .wrap,.storms .wrap,.hail .wrap,.prices .wrap{grid-template-columns:1fr;gap:40px}
+  .storms figure{max-width:560px;margin-right:22px}
+  .family .wrap{grid-template-columns:260px 1fr;gap:44px}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.site .wrap{min-height:64px}
+  .brand b{font-size:19px;letter-spacing:.05em}
+  .brand i{font-size:12.5px;margin-top:4px}
+  .head-call{display:none}
+  nav.main ul{padding:4px 20px 12px}
+  .hero{padding:0 0 46px}
+  .hero .wrap{gap:22px}
+  .hero .wrap>div{padding:0 20px}
+  .hero figure img{height:200px;object-position:60% 72%}
+  .hero .kicker{font-size:11.5px;letter-spacing:.16em;margin-bottom:10px}
+  .hero h1{font-size:31px;margin-bottom:12px}
+  .hero .lead{font-size:16px;line-height:1.55}
+  .ctas{flex-direction:column;gap:10px;margin:20px 0 16px}
+  .ctas .btn{width:100%;padding:15px 18px}
+  .trust{gap:8px 16px;padding-top:14px;font-size:14px}
+  .intro,.storms,.hail,.family,.prices{padding:58px 0}
+  .intro .wrap,.storms .wrap,.hail .wrap,.prices .wrap{gap:30px}
+  .intro .body p,.storms p,.hail p,.prices p{font-size:16.5px}
+  .facts{grid-template-columns:1fr 1fr;gap:10px}
+  .facts b{font-size:19px}
+  .storms figure{margin-right:14px}
+  .storms figure::before{inset:14px -14px -14px 14px}
+  .adjuster{padding:28px 22px 24px}
+  .adjuster h3{font-size:21px}
+  .adjuster p{font-size:16.5px}
+  .family .wrap{grid-template-columns:1fr;gap:30px}
+  .family figure{max-width:260px}
+  .family blockquote::before{font-size:84px}
+  .callcard{padding:30px 22px}
+  .callcard .mail a{font-size:16px}
+  .badges{padding:44px 0 48px}
+  .badges .wrap{grid-template-columns:auto 1fr;gap:30px 24px}
+  .badges .wrap>div:first-child{grid-column:1/-1}
+  .pay{grid-column:auto}
+  .makers{gap:16px;flex-wrap:nowrap}
+  .makers .mk-malarkey{width:128px}
+  .makers .mk-oc{width:56px}
+  .makers .mk-rhino{width:104px}
+  .bbb img{width:78px}
+  .pay img{height:30px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--leaf);color:var(--forest-2);justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--forest)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Custom Renovations &amp; CR Construction, home"><b>Custom Renovations</b><i>&amp; CR Construction</i></a>
+  <nav class="main" aria-label="Main">
+    <ul id="menu">
+      <li><a href="#storms">Storm Damage</a></li>
+      <li><a href="#hail">Hail Damage Roof</a></li>
+      <li><a href="#prices">Roofing Prices</a></li>
+    </ul>
+    <a class="head-call" href="tel:9207919440"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>920-791-9440</a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="kicker">Servicing all of Wisconsin</p>
+    <h1>Your Wisconsin <em>Roofing Contractor</em></h1>
+    <p class="lead"><b>Custom Renovations</b> is a professional Green Bay Roofing company using the highest quality materials when doing any Roof Replacement.</p>
+    <div class="ctas">
+      <a class="btn btn-leaf" href="tel:9207919440"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Now! 920-791-9440</a>
+      <a class="btn btn-ghost" href="mailto:CustomRenovations98@yahoo.com">Email me</a>
+    </div>
+    <div class="trust">
+      <span class="tick">Visa, Master, Discover Friendly</span>
+    </div>
+  </div>
+  <figure><img src="img/trucks-onsite.jpg" alt="Custom Renovations pickup trucks at a roofing job" width="640" height="480"></figure>
+</div></section>
+
+<section class="intro"><div class="wrap">
+  <div>
+    <p class="first">This is where you can find a roofing contractor in Green Bay, Wisconsin.</p>
+    <p class="pull">Storm damage roof repair is <em>no problem</em> for our roofing company.</p>
+  </div>
+  <div class="body">
+    <p>We have specialists ready to handle your complicated insurance claim. Yes your hail damaged roof is repairable and Custom Renovations has been doing it for over 25 years.</p>
+    <div class="facts">
+      <div><b>Over 25 years</b><span>Roofing · Green Bay, WI</span></div>
+      <div><b>We are fully licensed,</b><span>insured and approved for working with lead and asbestos.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="storms" id="storms"><div class="wrap">
+  <figure><img src="img/stonehouse.jpg" alt="A stone-front two-storey home in Green Bay" width="640" height="480"></figure>
+  <div>
+    <p class="kicker">Roof Replacement</p>
+    <h2>Wisconsin Storms Cause Roof Damage</h2>
+    <p>Many Green Bay roofing contractors use materials that are safe and resistant to roof storm damage. At Custom Renovations we go beyond this and use a superior exterior system with the newest roofing materials.</p>
+    <p>We have worked with roofing contractors in Green Bay to teach them this roof repair system. We have also collaborated with roofing contractors all over Wisconsin to come up with the best roof replacement system for our unique weather.</p>
+  </div>
+</div></section>
+
+<section class="hail" id="hail"><div class="wrap">
+  <div>
+    <h2>Hail Damage Roof</h2>
+    <p>Hail damage is serious roof damage that should be quickly and properly repaired. A roof damaged by hail can lose its ability to keep out rain and ice causing mildew and rot.</p>
+    <p>Hail damage causes cracks in the shingles that can let water penetrate the wooden panels below.</p>
+  </div>
+  <div class="adjuster">
+    <h3>Customers with complicated insurance claims on roof storm damage need not worry!</h3>
+    <p>We have an ex insurance adjuster on staff to help you through the process getting your roof back to original condition.</p>
+    <a class="btn" href="tel:9207919440"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Green Bay: 920-791-9440</a>
+  </div>
+</div></section>
+
+<section class="family"><div class="wrap">
+  <figure><img src="img/family.jpg" alt="The owner's family at home" width="480" height="640"></figure>
+  <blockquote>A roof is your family's first defense from the elements and also protects the entire home. <strong>That is why my crew and I install every roof as if our own loved ones were living beneath it.</strong></blockquote>
+</div></section>
+
+<section class="prices" id="prices"><div class="wrap">
+  <div>
+    <h2>Roofing Prices</h2>
+    <p>Give us a call and talk directly to the owner or a certified roof replacement cost estimator. You’ll find our roofing prices competitive with our service fast and professional.</p>
+    <p class="note">Don’t forget to ask for our complete referral list of homes in your area.</p>
+  </div>
+  <div class="callcard">
+    <a class="bigphone" href="tel:9207919440"><small>Call Now!</small>920-791-9440</a>
+    <p class="mail">Email me at<br><a href="mailto:CustomRenovations98@yahoo.com">CustomRenovations98@yahoo.com</a></p>
+    <p class="area">Custom Renovations · Roofing · Green Bay, WI</p>
+  </div>
+</div></section>
+
+<section class="badges" aria-label="Materials and credentials"><div class="wrap">
+  <div>
+    <span class="lbl">The highest quality materials</span>
+    <div class="makers">
+      <a href="https://www.malarkeyroofing.com/" target="_blank" rel="noopener"><img class="mk-malarkey" src="img/malarkey.png" alt="Malarkey Roofing Products" width="960" height="260"></a>
+      <a href="http://www.owenscorning.com/" target="_blank" rel="noopener"><img class="mk-oc" src="img/owens-corning.png" alt="Owens Corning" width="92" height="92"></a>
+      <a href="http://www.interwrap.com/RhinoRoof/" target="_blank" rel="noopener"><img class="mk-rhino" src="img/rhinoroof.png" alt="RhinoRoof synthetic roofing underlayment" width="627" height="312"></a>
+    </div>
+  </div>
+  <div class="bbb"><img src="img/bbb.jpg" alt="BBB Accredited Business" width="181" height="279"></div>
+  <div class="pay">
+    <span class="lbl">Visa, Master, Discover Friendly</span>
+    <img src="img/visa.png" alt="Visa" width="130" height="84"><img src="img/mastercard.png" alt="MasterCard" width="160" height="106"><img src="img/discover.png" alt="Discover" width="168" height="54">
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="brand" href="#top"><b>Custom Renovations</b><i>&amp; CR Construction</i></a>
+  <span><a href="tel:9207919440">Green Bay: 920-791-9440</a> · <a href="mailto:CustomRenovations98@yahoo.com">CustomRenovations98@yahoo.com</a></span>
+  <a class="fb" href="https://www.facebook.com/yourcustomRenovations" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#6db33f"/><path d="M16.5 24v-9h3l.5-3.5h-3.5V9.3c0-1 .3-1.7 1.8-1.7H20V4.5c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.6h-3V15h3v9z" fill="#16271a"/></svg>Facebook</a>
+  <div class="fine">Copyright © 2010-2026 Custom Renovations &amp; CR Construction</div>
+</div></footer>
+
+<a class="callbar" href="tel:9207919440"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Now! 920-791-9440</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
