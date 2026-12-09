@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>M&amp;W Home Improvement | Pewaukee, WI | 414-333-9593</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0b0b0b; --black-2:#161513; --yellow:#ffd200; --yellow-2:#f2c400;
+  --navy:#024b81; --navy-2:#013a65; --navy-3:#0b5c99;
+  --tan:#ebdfbd; --tan-2:#f5eedb; --paper:#fbf8f0;
+  --ink:#1a1916; --muted:#5e5a50; --line:#e4dccb;
+  --serif:"Gelasio", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* header */
+header.top{background:var(--black);color:#fff;position:sticky;top:0;z-index:30;border-bottom:1px solid #000}
+header.top .wrap{display:flex;align-items:center;gap:28px;min-height:84px;position:relative}
+.brand{font:700 29px/1 var(--serif);color:#fff;text-decoration:none;white-space:nowrap;letter-spacing:-.005em}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;padding:10px 13px;font:500 16px/1 var(--sans);color:#d9d6cf;text-decoration:none;white-space:nowrap;border-radius:3px}
+nav.main a:hover{color:#fff}
+nav.main a.current{color:var(--yellow)}
+.head-call{display:inline-flex;align-items:center;gap:9px;background:var(--yellow);color:var(--black);font:700 17px/1 var(--sans);padding:13px 18px;border-radius:4px;text-decoration:none;white-space:nowrap}
+.head-call:hover{background:#fff}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:var(--black);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);min-height:620px}
+.hero-text{display:flex;flex-direction:column;justify-content:center;padding:64px 56px 64px max(32px,calc((100vw - 1180px)/2 + 32px))}
+.where{display:flex;align-items:center;gap:12px;font:600 14px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:24px}
+.where::before{content:"";width:34px;height:3px;background:var(--yellow)}
+.hero h1{font:700 clamp(38px,4.3vw,58px)/1.08 var(--serif);letter-spacing:-.012em;max-width:12.5em;margin-bottom:34px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 24px;border-radius:4px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-y{background:var(--yellow);color:var(--black)}
+.btn-y:hover{background:#fff}
+.btn-o{border:2px solid rgba(255,255,255,.32);color:#fff;padding:15px 22px}
+.btn-o:hover{border-color:var(--yellow);color:var(--yellow)}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font:500 16px/1.3 var(--sans);color:#bdb8ad}
+.rating .stars{color:var(--yellow);letter-spacing:3px;font-size:18px}
+.rating strong{color:#fff;font-weight:700}
+.hero-photo{position:relative;overflow:hidden;border-left:6px solid var(--yellow)}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 50%}
+
+/* award band */
+.award{background:var(--yellow);color:var(--black)}
+.award .wrap{display:flex;align-items:center;justify-content:space-between;gap:36px;padding-top:34px;padding-bottom:34px}
+.award p{font:600 22px/1.25 var(--serif)}
+.award p b{display:block;font:700 46px/1.05 var(--serif);letter-spacing:-.015em}
+.award a.angi{flex:none;display:inline-flex;align-items:center;gap:10px;font:700 16px/1 var(--sans);color:var(--black);text-decoration:none;border-bottom:2px solid var(--black);padding-bottom:5px}
+.award a.angi:hover{color:var(--navy);border-color:var(--navy)}
+
+/* promises: a divided-light window */
+.promise{background:var(--navy);padding:76px 0 80px;position:relative}
+.promise .wrap{display:grid;grid-template-columns:1fr;gap:0}
+.sash{background:#f4f6f5;padding:16px;border-radius:3px;box-shadow:0 30px 60px -30px rgba(0,0,0,.65),inset 0 0 0 1px rgba(0,0,0,.08)}
+.lights{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;background:#f4f6f5}
+.lights li{list-style:none;position:relative;min-height:152px;display:flex;align-items:flex-end;padding:46px 22px 20px;font:600 20px/1.3 var(--serif);color:var(--navy-2);
+  background:linear-gradient(118deg,rgba(255,255,255,.75) 0 14%,rgba(255,255,255,0) 14% 26%,rgba(255,255,255,.45) 26% 31%,rgba(255,255,255,0) 31%),linear-gradient(180deg,#dfe9ef,#cfdde6);
+  box-shadow:inset 0 2px 5px rgba(1,58,101,.22),inset 0 0 0 1px rgba(1,58,101,.12)}
+.lights li::before{content:"";position:absolute;left:22px;top:22px;width:26px;height:3px;background:var(--navy)}
+.lights li.lead{background:linear-gradient(118deg,rgba(255,255,255,.12) 0 14%,rgba(255,255,255,0) 14% 26%,rgba(255,255,255,.08) 26% 31%,rgba(255,255,255,0) 31%),linear-gradient(180deg,#0e2f4c,#082640);color:#fff;font-size:22px}
+.lights li.lead::before{background:var(--yellow)}
+.lights li.lead em{font-style:normal;color:var(--yellow)}
+.sill{height:14px;margin:0 -10px;background:#e5e9e8;border-radius:0 0 3px 3px;box-shadow:0 10px 20px -12px rgba(0,0,0,.6)}
+
+/* product lines */
+.lines{background:#fff;border-bottom:1px solid var(--line)}
+.lines .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.lines a{display:flex;align-items:center;justify-content:center;min-height:140px;padding:28px 32px;text-decoration:none;border-left:1px solid var(--line)}
+.lines a:first-child{border-left:0}
+.lines a:hover{background:var(--paper)}
+.lines .plygem{width:262px}
+.lines .albany{width:200px}
+.lines .provia{font:italic 700 30px/1 var(--sans);letter-spacing:-.01em;color:#1d4f86}
+
+/* contact */
+.contact{background:var(--tan-2);padding:84px 0 92px;border-top:1px solid var(--line)}
+.contact .head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px 48px;flex-wrap:wrap;margin-bottom:34px}
+.contact h2{font:700 clamp(36px,4.4vw,56px)/1.02 var(--serif);letter-spacing:-.012em}
+.contact .note{font-size:19px;color:#3f3c35;max-width:24em;padding-bottom:6px}
+.card{display:grid;grid-template-columns:1.25fr 1.1fr .9fr;background:var(--black);color:#fff;border-radius:6px;box-shadow:0 30px 50px -30px rgba(0,0,0,.55);border-top:6px solid var(--yellow)}
+.card>div{padding:32px 36px 32px;border-left:1px solid #2b2924}
+.card>div:first-child{border-left:0}
+.card dt{font:700 12.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#9d978a;margin-bottom:12px}
+.card .big{font:700 clamp(34px,3.6vw,44px)/1 var(--serif);color:var(--yellow);text-decoration:none;letter-spacing:-.01em}
+.card .big:hover{color:#fff}
+.card .mail{font:600 19px/1.3 var(--sans);color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
+.card .mail:hover{border-color:var(--yellow)}
+.card .loc{font:500 19px/1.3 var(--sans)}
+
+footer{background:var(--navy);color:#cfe0ee;font:500 14.5px/1.55 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:30px;padding-bottom:32px}
+footer .fname{font:700 20px/1 var(--serif);color:#fff}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer a{color:#fff}
+footer .fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18)}
+footer .fine a{color:var(--yellow)}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main a{padding:10px 9px;font-size:15.5px}
+  .brand{font-size:26px}
+}
+@media (max-width:1000px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--black-2);border-top:1px solid #2a2824;box-shadow:0 18px 24px -16px rgba(0,0,0,.7)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:6px 32px 16px;gap:0}
+  nav.main a{padding:16px 0;border-bottom:1px solid #2a2824;font-size:17px;border-radius:0}
+  .burger{display:block;order:3}
+  .head-call{margin-left:auto}
+  .hero{grid-template-columns:1fr 1fr;min-height:560px}
+  .hero-text{padding:56px 40px 56px 32px}
+  .card{grid-template-columns:1fr 1fr}
+  .card>div:first-child{grid-column:1/-1;border-bottom:1px solid #2b2924}
+  .card>div:nth-child(2){border-left:0}
+}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-photo{border-left:0;border-top:6px solid var(--yellow);aspect-ratio:16/10}
+  .lights{grid-template-columns:repeat(2,1fr)}
+  .card{grid-template-columns:1fr}
+  .card>div{border-left:0;border-top:1px solid #2b2924}
+  .card>div:first-child{border-top:0;border-bottom:0}
+  .award .wrap{flex-direction:column;align-items:flex-start;gap:18px}
+  .lines .wrap{grid-template-columns:1fr}
+  .lines a{border-left:0;border-top:1px solid var(--line);min-height:104px;padding:22px 20px}
+  .lines a:first-child{border-top:0}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:66px;gap:10px}
+  .brand{font-size:23px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  nav.main ul{padding:4px 20px 14px}
+  .hero-text{padding:34px 20px 34px}
+  .where{font-size:12.5px;letter-spacing:.12em;margin-bottom:16px}
+  .where::before{width:24px}
+  .hero h1{font-size:36px;margin-bottom:24px}
+  .ctas{flex-direction:column;margin-bottom:20px}
+  .ctas .btn{width:100%}
+  .rating{font-size:15px}
+  .award .wrap{padding-top:28px;padding-bottom:28px}
+  .award p{font-size:19px}
+  .award p b{font-size:36px}
+  .promise{padding:52px 0 56px}
+  .sash{padding:10px}
+  .lights{gap:8px}
+  .lights li{min-height:124px;padding:36px 14px 14px;font-size:16.5px}
+  .lights li::before{left:14px;top:16px;width:20px}
+  .lights li.lead{font-size:17.5px}
+  .sill{height:10px;margin:0 -6px}
+  .contact{padding:56px 0}
+  .contact .note{font-size:17.5px}
+  .card>div{padding:24px 24px 22px}
+  .contact .head{margin-bottom:26px}
+  .card .big{font-size:36px}
+  .card .mail{font-size:17px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--yellow);color:var(--black);justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:2px solid var(--black)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="M&amp;W Home Improvement, home">M&amp;W Home Improvement</a>
+  <nav class="main" id="menu" aria-label="Main">
+    <ul>
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">Services</a></li>
+      <li><a href="#" onclick="return false">About Us</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+      <li><a href="#" onclick="return false">Photo Gallery</a></li>
+    </ul>
+  </nav>
+  <a class="head-call" href="tel:4143339593"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>414-333-9593</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="where">Pewaukee, WI 53188</p>
+    <h1>We care about the families and their homes that we remodel.</h1>
+    <div class="ctas">
+      <a class="btn btn-y" href="tel:4143339593"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 414-333-9593</a>
+      <a class="btn btn-o" href="mailto:mwhi@milwpc.com">Email us</a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.9</strong> on Angi · 200+ reviews</span></p>
+  </div>
+  <div class="hero-photo"><img src="img/house.jpg" alt="A ranch home with a new gabled portico, windows and board-and-batten siding" width="1600" height="1020"></div>
+</section>
+
+<section class="award" aria-label="Award"><div class="wrap">
+  <p>Angie's List Super Service award winners for <b>10 consecutive years</b></p>
+  <a class="angi" href="https://www.angi.com/companylist/us/wi/waukesha/m-and-w-home-improvement-reviews-65161.htm" target="_blank" rel="noopener">Read our reviews on Angi<svg class="ph" viewBox="0 0 24 24"><path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></a>
+</div></section>
+
+<section class="promise" aria-label="Why M&amp;W"><div class="wrap">
+  <div class="sash">
+    <ul class="lights">
+      <li class="lead"><span>Over <em>40 years</em> of home improvement experience</span></li>
+      <li>Personalized service</li>
+      <li>No hidden costs</li>
+      <li>Wisconsin state licensed</li>
+      <li>Wisconsin Department of Health lead certified</li>
+      <li>Insured &amp; Bonded</li>
+      <li>Free estimates</li>
+      <li>Senior discounts</li>
+    </ul>
+  </div>
+  <div class="sill" aria-hidden="true"></div>
+</div></section>
+
+<section class="lines" aria-label="Product lines"><div class="wrap">
+  <a href="https://www.plygem.com/windows/" target="_blank" rel="noopener"><img class="plygem" src="img/plygem.jpg" alt="Ply Gem Windows" width="560" height="141"></a>
+  <a href="http://albanydoor.com/" target="_blank" rel="noopener"><img class="albany" src="img/albany-door.jpg" alt="Albany Door: Doors finished with pride." width="216" height="67"></a>
+  <a href="http://www.proviadoor.com/doors/" target="_blank" rel="noopener"><span class="provia">ProVia Doors</span></a>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="head">
+    <h2>Call Us Today!</h2>
+    <p class="note">Please contact us anytime! We look forward to hearing from you.</p>
+  </div>
+  <dl class="card">
+    <div><dt>Mark's cell</dt><dd><a class="big" href="tel:4143339593">414-333-9593</a></dd></div>
+    <div><dt>Email</dt><dd><a class="mail" href="mailto:mwhi@milwpc.com">mwhi@milwpc.com</a></dd></div>
+    <div><dt>Located in</dt><dd class="loc">Pewaukee, WI 53188</dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <span class="fname">M&amp;W Home Improvement</span>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+    <a href="#" onclick="return false">Photo Gallery</a>
+  </nav>
+  <div class="fine">
+    <span>Copyright 2026 M&amp;W Home Improvement. All rights reserved.</span>
+    <span>Pewaukee, WI 53188 · ph: <a href="tel:4143339593">414-333-9593</a> · <a href="mailto:mwhi@milwpc.com">mwhi@milwpc.com</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:4143339593"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 414-333-9593</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
