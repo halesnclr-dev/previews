@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Daniel J Bacon Continuous Gutters, LLC | (541) 890-5943</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lime:#8ef000; --lime-2:#a8ff2e; --lime-ink:#2f5200;
+  --ink:#111311; --ink-2:#1b1e1b; --grey:#5f625c;
+  --blue:#005fbf; --blue-2:#0068b0; --blue-d:#0b3f78;
+  --paper:#f3f5ef; --line:#dde2d6;
+  --cond:"Fira Sans Condensed", "Arial Narrow", sans-serif;
+  --sans:"Fira Sans", "Helvetica Neue", Arial, sans-serif;
+  --r:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+h1,h2{text-wrap:balance}
+
+/* the continuous rail: lime over black, from the logo */
+.rail{height:8px;background:linear-gradient(var(--lime) 0 5px,var(--ink) 5px 8px)}
+
+/* header */
+header.site{background:#fff;position:relative;z-index:30}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-top:12px;padding-bottom:12px}
+.logo{display:block;flex:none}
+.logo img{width:178px;height:auto}
+.head-right{display:flex;align-items:center;gap:26px}
+.head-call{display:inline-flex;align-items:center;gap:10px;font:700 21px/1 var(--sans);color:var(--ink);text-decoration:none;letter-spacing:-.005em}
+.head-call .ic{width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--lime);display:flex;align-items:center;justify-content:center}
+.head-call:hover{color:var(--blue)}
+nav.main ul{display:flex;list-style:none;border-radius:var(--r);overflow:hidden;box-shadow:0 2px 0 var(--blue-d)}
+nav.main li+li{border-left:1px solid rgba(0,0,0,.25)}
+nav.main a{display:block;background:var(--blue-2);color:#fff;font:500 16px/1 var(--sans);padding:14px 20px;text-decoration:none}
+nav.main a:hover{background:var(--blue)}
+nav.main a.current{background:var(--blue-d)}
+.burger{display:none;background:var(--blue-2);border:0;border-radius:var(--r);width:48px;height:46px;cursor:pointer;flex:none}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto}
+
+/* hero: dark field + their house photo hung from the rail */
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.hero .wrap{position:relative;z-index:2;min-height:486px;display:flex;align-items:center}
+.hero-text{width:560px;padding:46px 0 50px}
+.eyebrow{display:flex;align-items:center;gap:12px;font:600 14px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#b9bdb5}
+.eyebrow i{display:block;width:34px;height:8px;background:linear-gradient(var(--lime) 0 5px,#000 5px 8px);flex:none}
+.hero h1{margin-top:18px;font:800 58px/.98 var(--cond);text-transform:uppercase;letter-spacing:.005em}
+.hero h1 em{font-style:normal;color:var(--lime);display:block}
+.lic{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.lic span{display:inline-flex;align-items:center;gap:8px;font:600 15px/1 var(--sans);padding:10px 14px;border:1.5px solid rgba(255,255,255,.35);border-radius:var(--r);color:#fff}
+.lic span svg{width:16px;height:16px;color:var(--lime)}
+.lic span.ccb{background:var(--lime);border-color:var(--lime);color:var(--ink);letter-spacing:.02em}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:18px 28px;border-radius:var(--r);font:700 20px/1 var(--sans);text-decoration:none;transition:background .15s,transform .15s}
+.btn-lime{background:var(--lime);color:var(--ink);box-shadow:0 4px 0 #4f8a00}
+.btn-lime:hover{background:var(--lime-2);transform:translateY(-1px)}
+.rating{display:flex;align-items:center;gap:8px;font:500 15.5px/1.3 var(--sans);color:#c4c8c0}
+.rating .stars{color:#ffc93c;letter-spacing:2px;font-size:17px}
+.rating strong{color:#fff}
+.photo{position:absolute;top:0;bottom:0;right:0;left:calc(50% - 590px + 40px + 600px);max-width:998px;margin-left:auto;z-index:1}
+.photo img{width:100%;height:100%;max-height:486px;object-fit:cover;object-position:0 50%}
+.photo:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0,rgba(17,19,17,0) 90px);z-index:1}
+
+/* call band (their blue band over their rain picture) */
+.band{position:relative;display:block;background:var(--blue-d) url(img/rain.jpg) 70% 30%/cover no-repeat;color:#fff;text-decoration:none}
+.band::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,79,166,.97) 0%,rgba(0,95,191,.92) 55%,rgba(0,95,191,.6) 100%)}
+.band .wrap{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:30px;padding-bottom:30px}
+.band p{font:600 34px/1.15 var(--cond);letter-spacing:.005em}
+.band p b{font-weight:800;white-space:nowrap;color:#fff;border-bottom:4px solid var(--lime)}
+.band .go{flex:none;display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--blue-d);font:700 17px/1 var(--sans);padding:16px 22px;border-radius:var(--r);box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.band:hover .go{background:var(--lime)}
+
+/* picture tiles (inert, like the menu) */
+.tiles{background:var(--paper);padding:88px 0 92px}
+.tiles ul{list-style:none;display:grid;grid-template-columns:repeat(3,271px);justify-content:space-between;max-width:960px;margin:0 auto}
+.tiles a{display:block;text-decoration:none;color:var(--ink);cursor:default}
+.tiles figure{position:relative;background:#fff;padding:10px;border-radius:var(--r);box-shadow:0 1px 0 var(--line),0 18px 30px -22px rgba(0,0,0,.55)}
+.tiles figure img{width:251px;border-radius:3px}
+.tiles h2{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding-bottom:12px;font:800 27px/1 var(--cond);text-transform:uppercase;letter-spacing:.01em;border-bottom:4px solid var(--ink);position:relative}
+.tiles h2:after{content:"";position:absolute;left:0;bottom:-4px;width:64px;height:4px;background:var(--lime)}
+.tiles h2 svg{width:22px;height:22px;color:var(--blue)}
+
+/* guarantee */
+.guar{position:relative;background:#fff;padding:96px 0 100px;text-align:center}
+.guar .wrap{max-width:980px}
+.gutter-art{width:150px;margin:0 auto 26px}
+.guar h2{font:800 66px/.98 var(--cond);text-transform:uppercase;color:var(--ink);letter-spacing:.005em}
+.guar h2 em{font-style:normal;display:block;color:var(--blue)}
+.bigcall{display:inline-flex;align-items:center;gap:16px;margin-top:38px;padding:20px 34px 20px 22px;background:var(--ink);color:#fff;border-radius:var(--r);text-decoration:none;box-shadow:0 4px 0 #000}
+.bigcall .ic{width:48px;height:48px;border-radius:50%;background:var(--lime);color:var(--ink);display:flex;align-items:center;justify-content:center}
+.bigcall .ic .ph{width:24px;height:24px}
+.bigcall b{font:800 40px/1 var(--cond);letter-spacing:.01em}
+.bigcall:hover{background:var(--blue-d)}
+.appt{margin-top:18px;font:500 17px/1.4 var(--sans);color:var(--grey);letter-spacing:.02em}
+
+footer{background:var(--ink);color:#c8ccc4;font:400 14.5px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:30px;padding-bottom:30px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 24px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer nav a:hover{color:var(--lime)}
+footer .tel{color:var(--lime);font-weight:700;text-decoration:none;font-size:17px}
+.fine{width:100%;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);color:#9ea39a}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  .photo{left:600px}
+}
+@media (max-width:1060px){
+  nav.main a{padding:13px 15px;font-size:15px}
+  .head-call{font-size:19px}
+  .hero-text{width:500px}
+  .hero h1{font-size:52px}
+  .photo{left:560px}
+}
+@media (max-width:900px){
+  header.site .wrap{gap:16px}
+  .head-right{gap:14px}
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%}
+  nav.main ul{display:none;flex-direction:column;border-radius:0;background:var(--blue-d);box-shadow:0 18px 28px -18px rgba(0,0,0,.55)}
+  nav.main ul.open{display:flex}
+  nav.main li+li{border-left:0;border-top:1px solid rgba(255,255,255,.16)}
+  nav.main a{padding:17px 40px;font-size:17px}
+  .hero .wrap{min-height:0;display:block}
+  .photo{position:relative;left:auto;height:380px}
+  .photo img{height:380px;object-position:20% 50%}
+  .photo:before{background:linear-gradient(0deg,var(--ink) 0,rgba(17,19,17,0) 70px)}
+  .hero-text{width:auto;padding:30px 0 48px}
+  .band .wrap{flex-direction:column;align-items:flex-start}
+  .tiles ul{grid-template-columns:repeat(2,271px);justify-content:center;gap:40px 48px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.site .wrap{padding-top:8px;padding-bottom:8px}
+  .logo img{width:118px}
+  .head-call{display:none}
+  nav.main a{padding:16px 20px}
+  .photo{height:196px}
+  .photo img{height:196px;object-position:0 40%}
+  .hero-text{padding:18px 0 34px}
+  .eyebrow{font-size:11.5px;gap:10px;letter-spacing:.1em}
+  .eyebrow i{width:24px}
+  .hero h1{font-size:36px;margin-top:12px;text-wrap:wrap}
+  .lic{margin-top:18px;gap:8px}
+  .lic span{font-size:13.5px;padding:8px 10px}
+  .ctas{flex-direction:column;align-items:stretch;gap:14px;margin-top:20px}
+  .btn{padding:17px 20px;font-size:19px}
+  .rating{justify-content:center}
+  .band .wrap{padding-top:26px;padding-bottom:26px;gap:16px}
+  .band p{font-size:27px}
+  .band .go{align-self:stretch;justify-content:center}
+  .tiles{padding:56px 0 60px}
+  .tiles ul{grid-template-columns:1fr;gap:14px}
+  .tiles a{display:grid;grid-template-columns:136px 1fr;align-items:center;gap:16px;background:#fff;border-radius:var(--r);padding:8px 16px 8px 8px;box-shadow:0 1px 0 var(--line),0 12px 22px -18px rgba(0,0,0,.5)}
+  .tiles figure{padding:0;box-shadow:none}
+  .tiles figure img{width:136px}
+  .tiles h2{margin:0;font-size:22px;padding-bottom:9px;border-bottom-width:3px}
+  .tiles h2:after{height:3px;bottom:-3px;width:40px}
+  .tiles h2 svg{width:18px;height:18px}
+  .guar{padding:64px 0 68px}
+  .gutter-art{width:110px;margin-bottom:20px}
+  .guar h2{font-size:42px}
+  .bigcall{padding:16px 22px 16px 16px;gap:12px}
+  .bigcall .ic{width:40px;height:40px}
+  .bigcall b{font-size:30px}
+  footer .wrap{padding-top:24px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--ink);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:4px solid var(--lime)}
+  .callbar .ph{width:20px;height:20px;color:var(--lime)}
+}
+@media (max-width:370px){
+  .hero h1{font-size:34px}
+  .guar h2{font-size:37px}
+}
+</style>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5 10-11"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h13M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<div class="rail" aria-hidden="true"></div>
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top" aria-label="DJB Continuous Gutters, home"><img src="img/logo.svg" alt="DJB Continuous Gutters" width="526" height="304"></a>
+  <div class="head-right">
+    <a class="head-call" href="tel:5418905943"><span class="ic"><svg class="ph"><use href="#ph"/></svg></span>(541) 890-5943</a>
+    <nav class="main" aria-label="Main">
+      <ul id="menu">
+        <li><a class="current" href="#top">Home</a></li>
+        <li><a href="#" onclick="return false">Free Information</a></li>
+        <li><a href="#" onclick="return false">Testimonials</a></li>
+        <li><a href="#" onclick="return false">Contact Us</a></li>
+      </ul>
+    </nav>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</div></header>
+<div class="rail" aria-hidden="true"></div>
+
+<section class="hero">
+  <figure class="photo"><img src="img/house.jpg" alt="Gutters on a two-story home with a wraparound porch" width="998" height="486"></figure>
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="eyebrow"><i></i>Daniel J Bacon Continuous Gutters, LLC</p>
+      <h1>Gutter Installation &amp; Repair <em>in Southern Oregon</em></h1>
+      <p class="lic"><span><svg><use href="#ok"/></svg>Licensed, Bonded, &amp; Insured</span><span class="ccb">CCB:246024</span></p>
+      <div class="ctas">
+        <a class="btn btn-lime" href="tel:5418905943"><svg class="ph"><use href="#ph"/></svg>Call (541) 890-5943</a>
+        <p class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on Birdeye · 25+ reviews</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<a class="band" href="tel:5418905943"><div class="wrap">
+  <p>Call to get your FREE Estimate <b>(541) 890-5943</b></p>
+  <span class="go"><svg class="ph"><use href="#ph"/></svg>Call now</span>
+</div></a>
+
+<section class="tiles" aria-label="More about us"><div class="wrap">
+  <ul>
+    <li><a href="#" onclick="return false"><figure><img src="img/t-services.jpg" alt="Gutters on a timber-framed public building" width="251" height="147"></figure><h2>Our Services<svg><use href="#arr"/></svg></h2></a></li>
+    <li><a href="#" onclick="return false"><figure><img src="img/t-work.jpg" alt="Seamless gutter along a columned porch" width="251" height="147"></figure><h2>View Our Work<svg><use href="#arr"/></svg></h2></a></li>
+    <li><a href="#" onclick="return false"><figure><img src="img/t-about.jpg" alt="On a job site beside a new building" width="251" height="147"></figure><h2>Learn About Us<svg><use href="#arr"/></svg></h2></a></li>
+  </ul>
+</div></section>
+
+<div class="rail" aria-hidden="true"></div>
+<section class="guar" id="contact"><div class="wrap">
+  <svg class="gutter-art" viewBox="0 0 150 64" aria-hidden="true"><polygon points="4,8 146,2 146,8 22,16" fill="#111"/><polygon points="4,8 22,16 34,60 18,58" fill="#111"/><polygon points="22,16 146,8 144,40 34,60" fill="#fff" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/><path d="M25 25 145 16M29 41 144.5 28" stroke="#111" stroke-width="1.4"/><path d="M146 2v38" stroke="#8ef000" stroke-width="0"/></svg>
+  <h2>Quality Construction <em>Guaranteed</em></h2>
+  <a class="bigcall" href="tel:5418905943"><span class="ic"><svg class="ph"><use href="#ph"/></svg></span><b>(541) 890-5943</b></a>
+  <p class="appt">* Meetings By Appointment Only *</p>
+</div></section>
+
+<footer>
+  <div class="rail" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="#top">Home</a>
+      <a href="#" onclick="return false">Free Information</a>
+      <a href="#" onclick="return false">Testimonials</a>
+      <a href="#" onclick="return false">Contact Us</a>
+    </nav>
+    <a class="tel" href="tel:5418905943">(541) 890-5943</a>
+    <div class="fine">Copyright 2026. Daniel J Bacon Continuous Gutters. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:5418905943"><svg class="ph"><use href="#ph"/></svg>Call (541) 890-5943</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
