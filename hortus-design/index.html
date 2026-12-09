@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hortus Design Sustainable Landscapes | Ecological Landscape Design &amp; Installation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#1f3a28; --forest-2:#16301f; --leaf:#416f30; --green:#50823a; --lime:#9cbd47; --sage:#cfdbcb; --mist:#e7ede5;
+  --cream:#f6f3ec; --stone:#ebe6da; --ink:#1a241d; --text:#2e3a31; --mute:#5e6b61; --line:#d9d6cb;
+  --serif:"Fraunces", Georgia, serif;
+  --sans:"Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:#fff;font-size:17.5px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.ic{width:18px;height:18px;fill:currentColor;flex:none}
+.eyebrow{display:flex;align-items:center;gap:12px;font:600 12px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--leaf)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--lime);flex:none}
+
+/* header */
+header.top{background:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px;min-height:96px}
+.logo img{width:250px}
+.head-r{text-align:right}
+.head-r .line{font:italic 400 15px/1.45 var(--serif);color:var(--mute)}
+.tels{display:flex;justify-content:flex-end;gap:26px;margin-top:4px}
+.tels a{font:600 22px/1.2 var(--sans);color:var(--forest);text-decoration:none;letter-spacing:.01em}
+nav.bar{background:var(--forest-2);position:relative;z-index:30}
+nav.bar .wrap{display:flex;align-items:center}
+nav.bar ul{display:flex;justify-content:space-between;flex:1;list-style:none}
+nav.bar a{display:block;padding:15px 0 14px;font:600 12px/1 var(--sans);letter-spacing:.08em;color:#e6ece2;text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent}
+nav.bar a:hover{color:#fff}
+nav.bar a.current{color:#fff;border-bottom-color:var(--lime)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto}
+nav.bar .bar-tel{display:none}
+
+/* hero */
+.hero{background:radial-gradient(900px 380px at 85% 0%,#2b4c35 0%,rgba(43,76,53,0) 70%),var(--forest);padding:48px 0 60px;border-top:1px solid #2f5039}
+.hero .eyebrow{color:var(--lime)}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:56px;align-items:end;margin-bottom:34px}
+.hero h1{font:600 clamp(40px,4.5vw,58px)/1.03 var(--serif);font-variation-settings:"opsz" 144;letter-spacing:-.02em;color:#f6f3ec;margin-top:16px}
+.hero h1 em{display:block;font-style:italic;font-weight:500;color:#b9d36f;white-space:nowrap}
+.sub{font:italic 400 21px/1.45 var(--serif);color:#d3ddce;margin-top:18px;max-width:600px}
+.hero-act{padding:26px 0 2px 34px;border-left:1px solid rgba(255,255,255,.16)}
+.hero .btn{background:var(--lime);color:var(--forest-2)}
+.hero .btn:hover{background:#b4d35e}
+.hero .alt-tel{color:#fff}
+.hero .consult{color:#cfe39a}
+.hero .rating{color:#b9c6b4}
+.hero .rating strong{color:#fff}
+.hero .rating .stars{color:#e0b440}
+.callrow{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;background:var(--forest);color:#fff;font:600 16px/1 var(--sans);text-decoration:none;letter-spacing:.01em}
+.btn:hover{background:var(--leaf)}
+.alt-tel{font:600 16px/1 var(--sans);color:var(--forest);text-decoration:none;border-bottom:1.5px solid var(--lime);padding-bottom:3px}
+.consult{display:inline-flex;align-items:center;gap:10px;margin-top:16px;font:600 15px/1.35 var(--sans);color:var(--leaf);text-decoration:none}
+.consult svg{width:30px;height:30px;padding:7px;border-radius:50%;background:var(--lime);fill:var(--forest);flex:none}
+.consult:hover span{text-decoration:underline}
+.rating{display:flex;align-items:center;gap:10px;margin-top:14px;font:500 14.5px/1.3 var(--sans);color:var(--mute)}
+.rating .stars{color:#c9962a;letter-spacing:2px;font-size:15px}
+.rating strong{color:var(--ink)}
+.diptych{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.diptych figure{border-radius:4px;overflow:hidden;box-shadow:0 30px 50px -30px rgba(0,0,0,.6)}
+.diptych img{width:100%;max-width:637px}
+
+/* who */
+.sec{padding:96px 0}
+.who{background:#fff}
+.who .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:72px;align-items:start}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font:600 12px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-bottom:28px}
+.jump a{color:var(--leaf);text-decoration:none}
+.jump a:hover{text-decoration:underline}
+.jump span{color:#b9c2b5}
+h2{font:600 clamp(32px,3.4vw,46px)/1.06 var(--serif);font-variation-settings:"opsz" 144;letter-spacing:-.018em;color:var(--forest)}
+.who h2{margin-bottom:22px}
+.standfirst{font:400 23px/1.55 var(--serif);color:var(--ink)}
+.standfirst a{color:var(--leaf);text-decoration:underline;text-decoration-color:#b8cdb1;text-decoration-thickness:2px;text-underline-offset:5px}
+.buzz{background:var(--forest);color:#e6ece2;border-radius:4px;padding:38px 36px 34px;position:relative;margin-top:62px}
+.buzz::before{content:"\201C";position:absolute;right:28px;top:4px;font:500 110px/1 var(--serif);color:var(--lime);opacity:.9}
+.buzz .eyebrow{color:var(--lime)}
+.buzz .eyebrow::before{background:var(--lime)}
+.buzz b{display:block;font:italic 500 34px/1.15 var(--serif);color:#fff;margin:20px 0 12px}
+.buzz p{font:400 17px/1.6 var(--sans)}
+.buzz cite{display:block;margin-top:16px;font:normal 600 13px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+
+/* offer */
+.offer{background:var(--cream)}
+.offer>.wrap>h2{margin-bottom:48px}
+.row{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;padding:40px 0;border-top:1px solid var(--line)}
+.row h3{font:500 27px/1.15 var(--serif);color:var(--forest);letter-spacing:-.01em;position:sticky;top:28px;align-self:start}
+.prose{max-width:760px}
+.prose p+p{margin-top:14px}
+.team .tp p+p{margin-top:16px}
+.plants{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.plants p{padding:16px 0 18px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.62}
+.plants strong{display:block;font:600 16.5px/1.35 var(--sans);color:var(--forest);margin-bottom:4px}
+.sust{background:var(--forest);color:#dfe7da;border-radius:4px;padding:48px 48px 44px;margin:16px 0 40px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px 36px}
+.sust .st{grid-column:1/-1;font:500 32px/1.1 var(--serif);color:#fff;margin-bottom:10px;border-top:0;padding-top:0}
+.sust .st strong{font-weight:500}
+.sust p{font-size:16px;line-height:1.66;padding-top:18px;border-top:2px solid var(--lime)}
+.row.last{border-bottom:1px solid var(--line)}
+
+/* portfolio */
+.portfolio{background:#fff}
+.pf-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.inprog{display:flex;flex-wrap:wrap;gap:10px}
+.inprog a{font:600 13.5px/1 var(--sans);padding:10px 14px;border-radius:999px;border:1px solid var(--sage);color:var(--leaf);text-decoration:none;background:var(--mist)}
+.inprog a::after{content:" \2192"}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid figure{border-radius:4px;overflow:hidden;background:var(--mist)}
+.grid img{width:100%;transition:transform .5s ease}
+.grid figure:hover img{transform:scale(1.03)}
+.pf-links{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;list-style:none;margin-top:36px;border-top:1px solid var(--line)}
+.pf-links a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 0;border-bottom:1px solid var(--line);font:600 15px/1.3 var(--sans);color:var(--forest);text-decoration:none}
+.pf-links a::after{content:"\2192";color:var(--green)}
+.pf-links a:hover{color:var(--leaf)}
+
+/* team */
+.team{background:var(--stone)}
+.team .wrap{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:start}
+.team p{font:400 21px/1.6 var(--serif);color:var(--ink);max-width:820px}
+.team strong{font-weight:600;color:var(--forest)}
+
+/* tools */
+.tools{background:var(--stone);padding:0 0 96px}
+.tools .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.box{background:#fff;border-radius:4px;padding:26px 26px 24px;display:flex;flex-direction:column;gap:12px;justify-content:space-between;min-height:150px}
+.box svg{width:30px;height:30px;fill:var(--green)}
+.box .eyebrow{font-size:11px}
+.box p a{font:500 21px/1.3 var(--serif);color:var(--forest);text-decoration:none}
+.box p a:hover{text-decoration:underline}
+
+/* areas */
+.areas{background:#fff}
+.areas .lead{font:600 13px/1.4 var(--sans);letter-spacing:.18em;color:var(--leaf);margin-bottom:34px;display:flex;align-items:center;gap:12px}
+.areas .lead::before{content:"";width:28px;height:2px;background:var(--lime)}
+.areas .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.areas h3{font:500 26px/1.15 var(--serif);color:var(--forest);margin-bottom:18px;letter-spacing:.02em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font:500 14.5px/1 var(--sans);padding:10px 14px;border-radius:999px;background:var(--cream);border:1px solid var(--line);color:var(--text)}
+.chips span.home{background:var(--forest);border-color:var(--forest);color:#fff}
+
+/* contact */
+.contact{background:var(--forest);color:#dfe7da;padding:88px 0}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:72px;align-items:start}
+.contact .eyebrow{color:var(--lime)}
+.big{display:flex;flex-wrap:wrap;gap:4px 34px;margin:16px 0 26px}
+.big a{font:500 clamp(36px,4vw,54px)/1.1 var(--serif);color:#fff;text-decoration:none;letter-spacing:-.01em}
+.big a:hover{color:var(--lime)}
+.contact .about{font:400 19px/1.6 var(--serif);max-width:600px}
+dl.c{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.18)}
+dl.c div{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+dl.c dt{font:600 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--lime);margin-bottom:8px}
+dl.c dd{font:500 17px/1.5 var(--sans);color:#fff}
+dl.c a{color:#fff}
+
+footer{background:var(--forest-2);color:#a9b8a6;font:400 14px/1.6 var(--sans)}
+footer .wrap{padding-top:30px;padding-bottom:32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 30px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#e6ece2;text-decoration:none;font-weight:500}
+footer nav a:hover{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.bar .wrap{justify-content:space-between}
+  .burger{display:block;margin-left:-10px}
+  nav.bar .bar-tel{display:inline-flex;padding:0;border:0;letter-spacing:.01em;align-items:center;gap:8px;color:#fff;font:600 16px var(--sans);text-decoration:none}
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--forest);padding:6px 40px 18px;box-shadow:0 24px 30px -20px rgba(0,0,0,.45);border-bottom:3px solid var(--lime)}
+  nav.bar ul.open{display:flex}
+  nav.bar a{padding:15px 0;font-size:13px;border-bottom:1px solid rgba(255,255,255,.12)}
+  nav.bar a.current{border-bottom-color:rgba(255,255,255,.12);color:var(--lime)}
+}
+@media (max-width:980px){
+  .hero-top{grid-template-columns:1fr;gap:22px}
+  .hero-act{padding:0;border:0}
+  .who .wrap{grid-template-columns:1fr;gap:40px}
+  .buzz{margin-top:0}
+  .row,.team .wrap{grid-template-columns:1fr;gap:18px}
+  .sust{grid-template-columns:1fr;padding:38px 32px}
+  .pf-links{grid-template-columns:1fr 1fr}
+  .contact .wrap{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:700px){
+  .head-r{display:none}
+  .grid{grid-template-columns:1fr 1fr;gap:10px}
+  .tools .wrap{grid-template-columns:1fr}
+  .areas .cols{grid-template-columns:1fr;gap:36px}
+  .plants{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:76px}
+  .logo img{width:200px}
+  nav.bar ul{padding:6px 20px 16px}
+  .hero{padding:28px 0 40px}
+  .hero h1{font-size:38px;margin-top:12px}
+  .hero .eyebrow{font-size:11px;letter-spacing:.13em;gap:10px}
+  .hero .eyebrow::before{width:20px}
+  .sub{font-size:18px;margin-bottom:16px}
+  .btn{padding:13px 20px;font-size:15.5px}
+  .consult{font-size:14px;margin-top:14px}
+  .rating{font-size:14px}
+  .hero-top{margin-bottom:24px}
+  .diptych{grid-template-columns:1fr;gap:12px;margin:0 -20px}
+  .diptych figure{border-radius:0}
+  .sec{padding:64px 0}
+  .standfirst{font-size:20px}
+  .buzz{padding:30px 24px 26px}
+  .buzz b{font-size:28px}
+  .row{padding:30px 0}
+  .row h3{font-size:24px}
+  .sust{padding:30px 22px;margin-left:-6px;margin-right:-6px}
+  .sust .st{font-size:27px}
+  .pf-head{flex-direction:column;align-items:flex-start;gap:18px}
+  .grid{grid-template-columns:1fr;gap:12px}
+  .pf-links{grid-template-columns:1fr}
+  .team p{font-size:18.5px}
+  .tools{padding-bottom:64px}
+  .box p a{font-size:19px}
+  .contact{padding:64px 0}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--forest);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:600 17px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--lime)}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><img src="img/logo.png" alt="Hortus Design Sustainable Landscapes" width="314" height="101"></a>
+  <div class="head-r">
+    <p class="line">Custom Residential Landscape Contractor providing<br>Ecological Landscape Design &amp; Landscape Installation</p>
+    <div class="tels"><a href="tel:6502657596">650.265.7596</a><a href="tel:4083311983">408.331.1983</a></div>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">HOME</a></li>
+    <li><a href="#" onclick="return false">SUSTAINABLE LANDSCAPING</a></li>
+    <li><a href="#" onclick="return false">LANDSCAPING SERVICES</a></li>
+    <li><a href="#" onclick="return false">LANDSCAPING PORTFOLIO</a></li>
+    <li><a href="#" onclick="return false">ABOUT US</a></li>
+    <li><a href="#" onclick="return false">LINKS &amp; RESOURCES</a></li>
+    <li><a href="#" onclick="return false">CONTACT</a></li>
+    <li><a href="#" onclick="return false">EVENTS</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:6502657596"><svg class="ic" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>650.265.7596</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div class="hero-top">
+    <div>
+      <p class="eyebrow">Serving the San Francisco Bay Area</p>
+      <h1>Sustainable Landscaping: <em>The Win-Win Solution!</em></h1>
+      <p class="sub">Hortus Design Sustainable Landscapes—Delivering Beauty with Ecological Sensitivity</p>
+    </div>
+    <div class="hero-act">
+      <div class="callrow">
+        <a class="btn" href="tel:6502657596"><svg class="ic" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 650.265.7596</a>
+        <a class="alt-tel" href="tel:4083311983">408.331.1983</a>
+      </div>
+      <a class="consult" href="mailto:info@hortusdesign.com?subject=Free%20Consultation%20Request"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>FREE 30-minute phone consultation for New Clients ›</span></a>
+      <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0</strong> on Houzz · 10 reviews</span></p>
+    </div>
+  </div>
+  <div class="diptych">
+    <figure><img src="img/garden-arbor-swing.jpg" alt="A backyard with an arbor, a swing bench, a brick patio and planting by Hortus Design" width="637" height="350"></figure>
+    <figure><img src="img/garden-front-walk.jpg" alt="Front yard with brick walk, boulders and planting" width="637" height="350"></figure>
+  </div>
+</div></section>
+
+<section class="sec who" id="who"><div class="wrap">
+  <div>
+    <p class="jump"><a href="#who">Who we are</a><span>:</span><a href="#what">What we offer</a><span>:</span><a href="#team">Our Team</a></p>
+    <h2>Who we are</h2>
+    <p class="standfirst">Hortus Design is a licensed Custom Design-build Landscape Contractor specializing in imaginative and practical Garden Design and Residential Landscaping installation with emphasis on <a href="#" onclick="return false">Sustainable &amp; Eco-Friendly Landscapes</a>, <a href="#" onclick="return false">California native plant gardening</a>, <a href="#" onclick="return false">Integrated Pest Management</a>, <a href="#" onclick="return false">Water Management</a> and other sustainable practices in landscaping. Our landscape design-build procedures are unique and customized to each client’s needs and hence no two gardens are alike.</p>
+  </div>
+  <aside class="buzz">
+    <span class="eyebrow">Client Buzz</span>
+    <b>I love my garden.</b>
+    <p>I am really enjoying watching it develop. Everyone who sees the garden says the yard looks so much bigger than it did before.</p>
+    <cite>—Willow Glen Client</cite>
+  </aside>
+</div></section>
+
+<section class="sec offer" id="what"><div class="wrap">
+  <h2>What we offer</h2>
+  <div class="row">
+    <h3>Landscape Design</h3>
+    <div class="prose"><p>For clients looking for Landscape Architect’s &amp; professional landscape planning services, we offer detailed traditional on-site &amp; interactive Landscape Design and create Conceptual plans &amp; Blueprints, landscape structural details including irrigation plans &amp; planting plans necessary for city permits for small, medium, large residences or premium estate gardens.</p><p>For those clients looking to save money and time through do-it-yourself projects, we provide sketches &amp; Blueprints (on-site or off-site/web based garden design) and assistance in obtaining city permits for appropriate landscaping components.</p><p>We offer on site landscape consultations to those customers looking for just a few hours of inspiration &amp; landscaping ideas from an expert or to review the design that they already have.</p></div>
+  </div>
+  <div class="row">
+    <h3>Landscape Installations</h3>
+    <div class="plants">
+      <p><strong>All Masonry &amp; Hardscape</strong>items like driveways, pathways, patios, walkways, seating areas, landscaping patios. (Either plain, colored, stamped, or aggregate concrete, brick, pavers, travertine, cobblestone, natural and pre-cast stone, recycled crushed base rock, permeable paving)</p>
+      <p><strong>Retaining Walls, Entry Columns, Seating Walls &amp; Steps</strong>using Rock, pre-cast, concrete, block, stucco, wood, dry stack or mortared materials.</p>
+      <p><strong>Water features, Pools and Spas:</strong>Swimming pool landscaping, Garden fountains, landscape ponds, water falls, water fountains</p>
+      <p><strong>Carpentry: Fences, Decks, Gates, Arbors, Pergolas, Gazebos</strong>and raised vegetable beds (wood, trex, custom wrought iron, powder coated aluminum fencing)</p>
+      <p><strong>Rock Work &amp; special effects:</strong>landscaping hills, landscape rocks/boulders, benches, containers and pots, garden accents, terracotta pottery</p>
+      <p><strong>Low voltage Lighting:</strong>Residential landscape lighting design, outdoor lighting, automatic &amp; time sensitive transformers, low voltage fixtures, path lights, up lights, accent lights, arbor or trellis lights, wall lights, deck lights, entry column lights for security</p>
+      <p><strong>Grading &amp; Drainage:</strong>flex drain pipe to connect downspouts, French drains, solid drains, sump pumps, percolation pits, dry creek beds, swales, Geotextile, erosion control on slopes</p>
+      <p><strong>Outdoor structures:</strong>Barbeque islands &amp; BBQ grills, outdoor kitchen islands either pre-cast or custom made, outdoor heating, outdoor sinks, fire pits &amp; fire places</p>
+      <p><strong>Irrigation &amp; Water Management:</strong>Residential irrigation design, automatic irrigation controllers, sprinklers, drip emitters, soaker hose, bubblers, irrigation repair, water-saving &amp; conservation techniques</p>
+      <p><strong>Lawns &amp; Lawn Alternatives:</strong>low-maintenance lawns, non-toxic materials, lawn alternates like ground covers, no-mow lawns and hydroseeding with natural or wildflower mixes, grasspave, grasscrete, drivable lawns</p>
+      <p><strong>Planting &amp; Tree Work:</strong>Environmental &amp; eco-friendly planting keeping in view low maintenance, drought tolerance, kid &amp; wildlife friendly for all styles of gardening, specialty gardens</p>
+      <p><strong>Edging:</strong>for pathways and lawns using wood, aluminium, permaloc, trex, recycled plastic, concrete, paver, stone materials</p>
+      <p><strong>Play Areas:</strong>Tree houses, Rubberific Play Surface, SoftPave/PlayGuard, Gold fines or DG, sports court, bocce court, play structures, basketball courts</p>
+    </div>
+  </div>
+  <div class="sust">
+    <p class="st"><strong>Sustainable Landscaping:</strong></p>
+    <p>California native plants, recycled paving materials, pervious concrete, highly-efficient subsurface drip irrigation, evaporation-transpiration controllers, grey-water irrigation, non-toxic amendments, recyclable materials that can be recycled in the future;</p>
+    <p>Minimizing inputs especially harmful chemical inputs such as toxic pressure-treated wood, herbicides, insecticides, and chemical fertilizers, but also scarce resources such as water, wood, paving materials, and petroleum products, minimizing wastage of green materials, water runoff, and construction wastes;</p>
+    <p>Maximizing natural resources, such as solar energy, reusable materials, mature vegetation, pleasant views, as well as on-site water preservation, improve soil structure; and maximize benefits such as aesthetic beauty, organic produce, cut flowers, play areas, and wildlife habitats</p>
+  </div>
+  <div class="row last">
+    <h3>Specialty Maintenance</h3>
+    <p class="prose">We offer quality landscape maintenance only to the client projects installed by us. The services include landscape enhancement services to upgrade, enhance and repair existing landscape and irrigation systems, season specific pruning &amp; weeding, seasonal flower design &amp; planting, tree management and plant healthcare.</p>
+  </div>
+</div></section>
+
+<section class="sec portfolio"><div class="wrap">
+  <div class="pf-head">
+    <h2>Portfolio</h2>
+    <p class="inprog"><a href="#" onclick="return false">Almaden Valley in Progress</a><a href="#" onclick="return false">Palo Alto in Progress</a><a href="#" onclick="return false">Willow Glen in Progress</a></p>
+  </div>
+  <div class="grid">
+    <figure><img src="img/garden-trellis.jpg" alt="Cedar trellis screen with lawn and stepping stones" width="637" height="350" loading="lazy"></figure>
+    <figure><img src="img/garden-pergola-patio.jpg" alt="Pergola over a patio with seating" width="637" height="350" loading="lazy"></figure>
+    <figure><img src="img/garden-raised-bed.jpg" alt="Wood raised vegetable bed with squash" width="637" height="350" loading="lazy"></figure>
+    <figure><img src="img/garden-native-border.jpg" alt="Flowering border beside a paved path" width="637" height="350" loading="lazy"></figure>
+    <figure><img src="img/garden-stone-bed.jpg" alt="Raised stone planting bed with pots" width="637" height="350" loading="lazy"></figure>
+    <figure><img src="img/garden-paver-circle.jpg" alt="Circular paver patio" width="637" height="350" loading="lazy"></figure>
+  </div>
+  <ul class="pf-links">
+    <li><a href="#" onclick="return false">Landscape Design &amp; Blueprints</a></li>
+    <li><a href="#" onclick="return false">Landscape Features I</a></li>
+    <li><a href="#" onclick="return false">Landscape Features II</a></li>
+    <li><a href="#" onclick="return false">Landscape Features III</a></li>
+    <li><a href="#" onclick="return false">Landscape Project Profiles I</a></li>
+    <li><a href="#" onclick="return false">Landscape Project Profiles II</a></li>
+    <li><a href="#" onclick="return false">Landscape Projects in Progress</a></li>
+    <li><a href="#" onclick="return false">Sustainable Landscaping</a></li>
+  </ul>
+</div></section>
+
+<section class="sec team" id="team"><div class="wrap">
+  <h2>Our Team</h2>
+  <div class="tp"><p>We have experienced residential landscape designers &amp; landscape architects on our team creating unique professional custom landscape designs. Our specialty installation professionals handle all aspects of landscape installation and our seasoned horticulturists maintain your garden’s aesthetics.</p><p>We have been in the Horticulture &amp; Landscape industry for about 35 years. We are members of <strong>California Landscape Contractors Association</strong>.</p><p>We look forward to meeting with you and your family and helping you to achieve beauty with ecological sensitivity.</p></div>
+</div></section>
+
+<section class="tools"><div class="wrap">
+  <div class="box">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l6 6v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm7 1.5V9h5.5zM8 13v1.6h8V13zm0 3.6v1.6h8v-1.6z"/></svg>
+    <p><a href="#" onclick="return false">What we do to enhance your property value</a></p>
+  </div>
+  <div class="box">
+    <span class="eyebrow">Tips &amp; Tools</span>
+    <p><a href="#" onclick="return false">Top 10 Tips for Great Landscaping</a></p>
+  </div>
+  <div class="box">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.6L4.4 7H4v.9l8 5.9 8-5.9V7h-.4z"/></svg>
+    <p><a href="mailto:info@hortusdesign.com?subject=Sustainable%20Landscaping%20Newsletter%20Sign%20Up">SIGN UP for the Sustainable Landscaping Newsletter</a></p>
+  </div>
+</div></section>
+
+<section class="sec areas"><div class="wrap">
+  <p class="lead">SERVING THE SILICON VALLEY, PENINSULA &amp; SAN FRANCISCO BAY AREAS</p>
+  <div class="cols">
+    <div>
+      <h3>SILICON VALLEY</h3>
+      <div class="chips"><span>Santa Clara</span><span>San Jose</span><span>Willow Glen</span><span>Almaden Valley</span><span>Saratoga</span><span>Sunnyvale</span><span>Milpitas</span><span>Cupertino</span><span>Campbell</span><span>Los Gatos</span><span>Monte Sereno</span><span>Los Altos</span><span>Los Altos Hills</span><span>Mountain View</span></div>
+    </div>
+    <div>
+      <h3>PENINSULA</h3>
+      <div class="chips"><span>Atherton</span><span class="home">Palo Alto</span><span>Stanford</span><span>Menlo Park</span><span>San Carlos</span><span>Belmont</span><span>Burlingame</span><span>Portola Valley</span><span>Ladera</span><span>Emerald Hills</span><span>Foster City</span><span>San Mateo</span><span>Hillsborough</span><span>Redwood City</span><span>Redwood Shores</span><span>Woodside</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <span class="eyebrow">Call to Schedule</span>
+    <div class="big"><a href="tel:6502657596">650.265.7596</a><a href="tel:4083311983">408.331.1983</a></div>
+    <p class="about">Hortus Design is a Sustainable Landscape Design, Build &amp; Maintenance company. We specialize in Low Maintenance Landscapes, California Native Gardens, Lawn Alternative &amp; Water-efficient Gardens.</p>
+  </div>
+  <dl class="c">
+    <div><dt>Address</dt><dd>2085 E. Bayshore Road, #51924, Palo Alto, CA 94303</dd></div>
+    <div><dt>License</dt><dd>Lic # C-27 912752</dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:info@hortusdesign.com">info@hortusdesign.com</a></dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Sustainable Landscaping</a>
+    <a href="#" onclick="return false">Landscaping Services</a>
+    <a href="#" onclick="return false">Landscape Portfolio</a>
+    <a href="#" onclick="return false">About Us &amp; Philosophy</a>
+    <a href="#" onclick="return false">Links &amp; Resources</a>
+    <a href="#" onclick="return false">Contact Us &amp; Careers</a>
+  </nav>
+  <span>© 2026 Hortus Design Sustainable Landscapes. All Rights Reserved.</span>
+</div></footer>
+
+<a class="callbar" href="tel:6502657596"><svg class="ic" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 650.265.7596</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
