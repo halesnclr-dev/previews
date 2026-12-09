@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Steven Wood Plumbing &amp; Heating LLC | Bellmore, NY | (516) 409-0070</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2545; --navy-2:#13315c; --royal:#3953a4; --blue:#1f6fc0; --red:#d7262e; --red-d:#b51d24;
+  --water:#eaf2f9; --water-2:#d7e6f3; --ink:#14223a; --muted:#4f5d73; --line:#d6e0ea; --white:#fff;
+  --slab:"Zilla Slab", Rockwell, Georgia, serif;
+  --sans:"Figtree", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:19px;height:19px;fill:currentColor;flex:none}
+.nw{white-space:nowrap}
+
+/* twin hot/cold lines: the signature */
+.pex{height:12px;background:linear-gradient(var(--red) 0 4px,transparent 4px 8px,var(--blue) 8px 12px)}
+.twin{display:inline-flex;flex-direction:column;gap:4px;width:38px;flex:none}
+.twin::before,.twin::after{content:"";height:4px;border-radius:2px;background:var(--red)}
+.twin::after{background:var(--blue)}
+
+/* header */
+header.top{background:#fff;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:28px;min-height:86px;position:relative}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:44px;height:auto}
+.brand .n{display:block;font:700 27px/1 var(--slab);color:var(--navy);letter-spacing:-.005em}
+.brand .s{display:block;font:700 12.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--royal);margin-top:6px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;padding:10px 14px;font:600 16px/1 var(--sans);color:var(--ink);text-decoration:none;border-radius:4px}
+nav.main a:hover{background:var(--water)}
+nav.main a.current{color:var(--royal);box-shadow:inset 0 -3px 0 var(--red);border-radius:0}
+nav.main li.sub{display:none}
+.head-tel{display:inline-flex;align-items:center;gap:9px;background:var(--red);color:#fff;text-decoration:none;font:700 18px/1 var(--sans);padding:14px 18px;border-radius:4px;white-space:nowrap}
+.head-tel:hover{background:var(--red-d)}
+.burger{display:none;margin-left:auto;background:none;border:0;width:46px;height:46px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--navy);margin:5px auto}
+
+/* hero */
+.hero{background:radial-gradient(70% 90% at 15% 20%,#173d6e 0%,transparent 60%),var(--navy);color:#e6eef8;padding:72px 0 96px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 470px;gap:80px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font:700 14.5px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#9cc3ec;margin-bottom:18px}
+.hero h1{font:700 clamp(42px,5vw,62px)/1.04 var(--slab);color:#fff;letter-spacing:-.01em;margin-bottom:22px}
+.hero h1 span{display:block;color:#8fb8e8}
+.lead{font:600 clamp(20px,1.9vw,23px)/1.4 var(--sans);color:#fff;max-width:26em;padding-left:18px;border-left:4px solid var(--red)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:4px;font:700 18px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-ghost{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:#fff}
+.rating{display:flex;align-items:center;gap:12px;font:500 16px/1.3 var(--sans);color:#b9cce3}
+.rating .stars{color:#ffc53d;letter-spacing:2px;font-size:18px}
+.rating strong{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin-top:22px}
+.chips li{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:40px;padding:9px 16px 9px 12px;font:600 15.5px/1.2 var(--sans);color:#fff}
+.chips svg{width:18px;height:18px;flex:none;fill:none;stroke:#7fb2ea;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.shot{position:relative;isolation:isolate;margin:0 0 30px 30px}
+.shot img{border-radius:6px;box-shadow:0 30px 50px -20px rgba(0,0,0,.6);width:100%}
+.shot::before,.shot::after{content:"";position:absolute;z-index:-1;border-style:solid;border-width:0 0 5px 5px;border-bottom-left-radius:26px}
+.shot::before{left:-18px;bottom:-18px;width:88%;height:70%;border-color:var(--red)}
+.shot::after{left:-30px;bottom:-30px;width:calc(88% + 12px);height:calc(70% + 12px);border-color:var(--blue);border-bottom-left-radius:38px}
+
+/* what we do */
+.sec{padding:96px 0}
+.kicker{display:flex;align-items:center;gap:14px;font:700 14.5px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--royal);margin-bottom:12px}
+h2{font:700 clamp(32px,3.8vw,48px)/1.08 var(--slab);color:var(--navy);letter-spacing:-.01em}
+.what .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:80px;align-items:center}
+.what h2{margin-bottom:22px}
+.what p{font-size:19px;color:var(--muted);margin-bottom:16px;max-width:32em}
+.what p strong{color:var(--ink)}
+.emerg{position:relative;justify-self:center;background:var(--water);border-radius:10px;padding:56px 64px 48px 84px}
+.emerg figure{background:#fff;padding:8px 8px 10px;border-radius:4px;box-shadow:0 18px 30px -18px rgba(11,37,69,.45);transform:rotate(1.5deg)}
+.emerg figure img{width:199px;height:185px}
+.emerg figcaption{font:600 14px/1.3 var(--sans);color:var(--muted);text-align:center;padding-top:8px}
+.stamp{position:absolute;z-index:2;left:14px;top:14px;width:132px;height:132px;border-radius:50%;background:var(--red);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 5px #fff,0 0 0 7px var(--red),0 14px 24px -8px rgba(0,0,0,.35);transform:rotate(-10deg)}
+.stamp small{font:800 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.stamp b{font:700 40px/1 var(--slab);margin:4px 0 2px}
+.stamp i{font:800 normal 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+
+/* gallery */
+.work{background:var(--water)}
+.work .head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:40px}
+.work h2{max-width:none}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;grid-auto-flow:dense}
+.grid figure{position:relative;border-radius:6px;overflow:hidden;background:#cdd9e5;aspect-ratio:4/5}
+.grid figure.w{grid-column:span 2;aspect-ratio:auto;min-height:100%}
+.grid figure.w img{position:absolute;inset:0}
+.grid figure.fit{background:#20262d}
+.grid figure.fit img{object-fit:contain}
+.grid img{width:100%;height:100%;object-fit:cover}
+.grid .video{display:block;position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/5;text-decoration:none;background:#000}
+.grid .video img{opacity:.8;position:absolute;inset:0}
+.grid .video .play{position:absolute;left:50%;top:44%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.grid .video .play svg{width:28px;height:28px;fill:#fff;margin-left:4px}
+.grid .video span.t{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font:700 16px/1.25 var(--sans)}
+.grid .video span.t small{display:block;font:500 13px/1.3 var(--sans);color:#cfdcec;margin-top:3px}
+.grid .cert{background:#fff;border:1px solid var(--line);border-radius:6px;aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:20px}
+.grid .cert img{width:96px;height:auto;object-fit:contain}
+.grid .cert p{font:700 24px/1.15 var(--slab);color:var(--royal)}
+
+/* call + contact */
+.call{background:var(--navy);color:#dce7f4}
+.call .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center}
+.call h2{color:#fff;margin-bottom:18px}
+.call .kicker{color:#9cc3ec}
+.bigphone{display:inline-flex;align-items:center;gap:14px;margin-top:6px;font:700 clamp(38px,4.4vw,56px)/1 var(--slab);color:#fff;text-decoration:none}
+.bigphone small{display:block;font:600 16px/1.2 var(--sans);color:#9cc3ec;margin-bottom:8px;letter-spacing:.02em}
+.bigphone:hover{color:#ffd7d8}
+.card{background:#fff;color:var(--ink);border-radius:8px;padding:34px 34px 30px;box-shadow:0 30px 50px -26px rgba(0,0,0,.6);position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:linear-gradient(var(--red) 0 4px,transparent 4px 8px,var(--blue) 8px 12px)}
+.card address{font-style:normal;font-size:18px;line-height:1.55;margin-bottom:18px}
+.card address strong{display:block;font:700 22px/1.2 var(--slab);color:var(--navy);margin-bottom:6px}
+.card .lines{display:grid;gap:8px;font-size:17.5px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.card .lines a{color:var(--royal);font-weight:700;text-decoration:none}
+.card h3{font:700 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.areas span{background:var(--water);border:1px solid var(--line);border-radius:40px;padding:8px 15px;font:600 15.5px/1.2 var(--sans)}
+.follow{display:flex;align-items:center;gap:12px;font:600 15.5px/1 var(--sans);color:var(--muted)}
+.follow a{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--water);align-items:center;justify-content:center}
+.follow a:hover{background:var(--water-2)}
+.follow svg{width:18px;height:18px;fill:var(--navy)}
+
+footer{background:#081a31;color:#9fb1c9;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;padding-top:30px;padding-bottom:32px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#e6eef8;text-decoration:none;font-weight:600}
+footer .fine{width:100%;padding-top:16px;border-top:1px solid rgba(255,255,255,.1)}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main a{padding:10px 10px;font-size:15.5px}
+  .hero .wrap{grid-template-columns:1fr 400px;gap:60px}
+  .what .wrap{gap:48px}
+  .emerg{padding:52px 40px 44px 70px}
+}
+@media (max-width:980px){
+  nav.main{position:absolute;top:100%;left:0;right:0;margin:0;background:#fff;display:none;padding:6px 32px 16px;box-shadow:0 18px 24px -18px rgba(0,0,0,.35);border-top:1px solid var(--line)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0}
+  nav.main a{padding:16px 0;border-bottom:1px solid var(--line);font-size:17px;border-radius:0}
+  nav.main a.current{box-shadow:none}
+  nav.main li.sub{display:block}
+  nav.main li.sub a{padding-left:20px;font-weight:500;color:var(--muted)}
+  .burger{display:block}
+  .head-tel{display:none}
+  .hero .wrap,.what .wrap,.call .wrap{grid-template-columns:1fr;gap:48px}
+  .shot{max-width:470px}
+  .emerg{justify-self:start}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .work .head{flex-direction:column;align-items:start}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:70px}
+  .brand{gap:11px}
+  .brand img{width:34px}
+  .brand .n{font-size:22px}
+  .brand .s{font-size:10.5px;letter-spacing:.12em;margin-top:5px}
+  nav.main{padding:4px 20px 14px}
+  .hero{padding:34px 0 64px}
+  .eyebrow{font-size:12.5px;letter-spacing:.12em;margin-bottom:12px;gap:10px}
+  .eyebrow .twin{width:26px}
+  .eyebrow .dk{display:none}
+  .kicker{font-size:12.5px;letter-spacing:.1em;gap:10px}
+  .kicker .twin{width:26px}
+  .hero h1{font-size:41px;margin-bottom:16px}
+  .lead{font-size:18.5px;padding-left:14px}
+  .ctas{margin:24px 0 18px}
+  .ctas .btn{flex:1 1 100%}
+  .ctas .btn-ghost{display:none}
+  .rating{font-size:15px}
+  .chips{gap:8px;margin-top:18px}
+  .chips li{font-size:14px;padding:7px 12px 7px 10px}
+  .shot{margin:0 6px 26px 26px}
+  .sec{padding:64px 0}
+  .what p{font-size:17.5px}
+  .emerg{padding:44px 26px 34px 52px;justify-self:stretch;display:flex;justify-content:center}
+  .stamp{width:108px;height:108px;left:8px;top:8px}
+  .stamp b{font-size:32px}
+  .stamp small,.stamp i{font-size:10.5px}
+  .work .head{margin-bottom:26px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .grid figure.w{aspect-ratio:16/10}
+  .grid .video .play{width:58px;height:58px;margin:-29px 0 0 -29px}
+  .grid .video span.t{font-size:14px;padding:30px 12px 10px}
+  .grid .cert img{width:64px}
+  .grid .cert p{font-size:19px}
+  .call .wrap{gap:36px}
+  .card{padding:30px 22px 24px}
+  footer .wrap{padding-top:26px;padding-bottom:28px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;height:62px;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font:700 19px/1 var(--sans);box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:4px solid var(--blue)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Steven Wood Plumbing &amp; Heating LLC, home"><img src="img/logo-s.png" alt="" width="144" height="192"><span><span class="n">Steven Wood</span><span class="s">Plumbing &amp; Heating LLC</span></span></a>
+  <nav class="main" id="menu" aria-label="Main">
+    <ul>
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">Services</a></li>
+      <li class="sub"><a href="#" onclick="return false">Photo Gallery</a></li>
+      <li><a href="#" onclick="return false">About Us</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+      <li><a href="#" onclick="return false">Testimonials</a></li>
+    </ul>
+  </nav>
+  <a class="head-tel" href="tel:5164090070"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(516) 409-0070</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+<div class="pex" aria-hidden="true"></div>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><span class="twin" aria-hidden="true"></span>Bellmore, NY<span class="dk">&nbsp;· Nassau and Suffolk County</span></p>
+    <h1>Steven Wood <span>Plumbing &amp; Heating</span></h1>
+    <p class="lead">The Licensed Plumber does all the work, personally!</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:5164090070"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (516) 409-0070</a>
+      <a class="btn btn-ghost" href="mailto:swoodplumbing@gmail.com">Email us</a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0</strong> on Google · 5 reviews</span></p>
+    <ul class="chips">
+      <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Licensed Master Plumber</li>
+      <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Uponor Certified</li>
+      <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Serving Nassau and Suffolk County</li>
+    </ul>
+  </div>
+  <div class="shot"><img src="img/hero-range.jpg" alt="Kitchen with a new professional gas range under a carved hood" width="1100" height="1224"></div>
+</div></section>
+
+<section class="sec what"><div class="wrap">
+  <div>
+    <p class="kicker"><span class="twin" aria-hidden="true"></span>Steven Wood Plumbing &amp; Heating</p>
+    <h2>What We Do</h2>
+    <p>Welcome to Steven Wood Plumbing &amp; Heating website. If you're in need of a plumber who is reliable and affordable, call us…</p>
+    <p>We have <strong>24 hour Emergency Service</strong> available and provide prompt, courteous service. Your satisfaction is our top priority.</p>
+  </div>
+  <div class="emerg">
+    <div class="stamp" role="img" aria-label="Emergency 24/7 Service"><small>Emergency</small><b>24/7</b><i>Service</i></div>
+    <figure><img src="img/tech.jpg" alt="Servicing a boiler" width="199" height="185"></figure>
+  </div>
+</div></section>
+
+<section class="sec work"><div class="wrap">
+  <div class="head">
+    <div>
+      <p class="kicker"><span class="twin" aria-hidden="true"></span>Photo Gallery</p>
+      <h2>Get the job done right… the first time around.</h2>
+    </div>
+  </div>
+  <div class="grid">
+    <figure><img src="img/kitchen-island.jpg" alt="White kitchen with a marble-topped island" width="800" height="1000" loading="lazy"></figure>
+    <figure><img src="img/boiler-navien.jpg" alt="Navien wall-hung boiler with copper piping" width="572" height="715" loading="lazy"></figure>
+    <figure class="w"><img src="img/fireplace-corner.jpg" alt="Corner gas fireplace with a stacked-stone surround" width="750" height="469" loading="lazy"></figure>
+    <figure><img src="img/shower.jpg" alt="Gray glass-tile shower with rain head" width="629" height="786" loading="lazy"></figure>
+    <a class="video" href="https://www.youtube.com/watch?v=FokT8kciwz8" target="_blank" rel="noopener"><img src="img/faucet-video.jpg" alt="" width="453" height="604" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span><span class="t">Steven Wood Plumbing &amp; Heating<small>Watch on YouTube</small></span></a>
+    <figure><img src="img/tub.jpg" alt="Freestanding tub set under a picture window" width="727" height="909" loading="lazy"></figure>
+    <figure><img src="img/faucet-black.jpg" alt="Matte black kitchen faucet" width="640" height="800" loading="lazy"></figure>
+    <figure class="w fit"><img src="img/mini-split.jpg" alt="Ductless mini-split wall unit" width="936" height="445" loading="lazy"></figure>
+    <figure><img src="img/vanity.jpg" alt="Double vanity with twin sinks" width="710" height="888" loading="lazy"></figure>
+    <div class="cert"><img src="img/logo-s.png" alt="Steven Wood logo" width="144" height="192"><p>Uponor Certified</p></div>
+    <figure><img src="img/boiler-manifold.jpg" alt="Radiant heat manifold and boiler installation" width="470" height="588" loading="lazy"></figure>
+    <figure><img src="img/fireplace-northport.jpg" alt="Gas fireplace framed in blue mosaic tile" width="800" height="1000" loading="lazy"></figure>
+    <figure><img src="img/kitchen-white.jpg" alt="Bright white kitchen with double wall ovens" width="750" height="938" loading="lazy"></figure>
+    <figure><img src="img/kitchen-bellmore.jpg" alt="Kitchen with cherry cabinets in Bellmore" width="261" height="326" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="sec call" id="contact"><div class="wrap">
+  <div>
+    <p class="kicker"><span class="twin" aria-hidden="true"></span>Call Us Today!</p>
+    <h2>For all your plumbing and heating needs…</h2>
+    <a class="bigphone" href="tel:5164090070"><span><small>Call us at:</small>(516) 409-0070</span></a>
+  </div>
+  <div class="card">
+    <address><strong>Steven Wood Plumbing &amp; Heating LLC</strong>1671 Newbridge Road<br>Bellmore, NY 11710<br>United States</address>
+    <div class="lines">
+      <span>ph: <a href="tel:5164090070">(516) 409-0070</a></span>
+      <a href="mailto:swoodplumbing@gmail.com">swoodplumbing@gmail.com</a>
+    </div>
+    <h3>Serving</h3>
+    <div class="areas"><span>Nassau County</span><span>Suffolk County</span></div>
+    <p class="follow">Follow us:
+      <a href="http://twitter.com/PlumberSteveW" target="_blank" rel="noopener" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.9 2.3h7l4.8 6.4zm-1.2 17.9h1.9L7 4.2H5z"/></svg></a>
+      <a href="http://facebook.com/stevenwoodplumbingandheating" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.3H7.7V14h2.7v8z"/></svg></a>
+    </p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Photo Gallery</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+    <a href="#" onclick="return false">Testimonials</a>
+  </nav>
+  <span>ph: <a href="tel:5164090070" style="color:#fff;text-decoration:none;font-weight:600">(516) 409-0070</a></span>
+  <div class="fine">All rights reserved. Steven Wood. Copyright 2026</div>
+</div></footer>
+
+<a class="callbar" href="tel:5164090070"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (516) 409-0070</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
