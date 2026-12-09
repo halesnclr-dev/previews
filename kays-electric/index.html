@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kays Electric | New Jersey and Pennsylvania Electrical Contractor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --g:#006600; --g2:#0a7a12; --gd:#0b3d12; --night:#0b130c; --night2:#121d13;
+  --spark:#c8f27a; --glow:#fff4b8;
+  --ink:#141a15; --body:#38403a; --muted:#66706a; --steel:#e9ece8; --steel2:#d7dbd5; --line:#e0e4de;
+  --disp:"Oswald", "Arial Narrow", Arial, sans-serif;
+  --sans:"Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:18.5px;line-height:1.6;color:var(--body);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.eyebrow{font:600 14px/1.2 var(--disp);letter-spacing:.2em;text-transform:uppercase}
+
+/* header */
+header.top{background:#fff;position:sticky;top:0;z-index:30;border-bottom:4px solid var(--g)}
+header.top .wrap{display:flex;align-items:center;gap:28px;min-height:92px}
+.logo{display:block;flex:none}
+.logo img{width:300px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main a{display:block;white-space:nowrap;padding:10px 15px;font:500 17px/1 var(--disp);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-radius:3px}
+nav.main a:hover{color:var(--g)}
+nav.main a.current{background:var(--g);color:#fff}
+.head-call{white-space:nowrap;display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--g);font:600 22px/1 var(--disp);letter-spacing:.01em;padding-left:22px;border-left:1px solid var(--line)}
+.head-call .ph{width:20px;height:20px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-8px}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto}
+
+/* hero */
+.hero{position:relative;background:var(--night);color:#cfd8cf;overflow:hidden}
+.hero:before{content:"";position:absolute;width:900px;height:900px;right:-260px;top:-320px;background:radial-gradient(circle,rgba(255,244,184,.16) 0,rgba(200,242,122,.06) 32%,transparent 62%);pointer-events:none}
+.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 70%)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:center;padding-top:80px;padding-bottom:88px}
+.hero .eyebrow{color:var(--spark);margin-bottom:24px;display:flex;gap:12px;flex-wrap:wrap}
+.hero .eyebrow i{font-style:normal;color:#56705a}
+.hero h1{font:700 clamp(48px,6.4vw,84px)/.98 var(--disp);text-transform:uppercase;letter-spacing:-.005em;color:#fff;margin-bottom:28px}
+.hero h1 .q{color:#56705a}
+.hero h1 .bright{color:var(--glow);text-shadow:0 0 18px rgba(255,244,184,.55),0 0 52px rgba(255,236,140,.35)}
+.hero .lead{font-size:21px;line-height:1.5;color:#c9d3c9;max-width:31em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:3px;font:600 19px/1 var(--disp);letter-spacing:.04em;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-g{background:var(--g);color:#fff;box-shadow:0 0 0 1px rgba(200,242,122,.25)}
+.btn-g:hover{background:var(--g2)}
+.btn-line{border:2px solid #34453a;color:#fff;padding:15px 22px}
+.btn-line:hover{border-color:var(--spark);color:var(--spark)}
+.rating{display:flex;align-items:center;gap:10px;font:400 16px/1.3 var(--sans);color:#aeb9ae}
+.rating .stars{color:#ffd54a;letter-spacing:2px;font-size:18px}
+.rating strong{color:#fff;font-weight:700}
+
+/* switch-plate phone card */
+.plate{background:linear-gradient(160deg,#f6f7f4,#e3e7e1);border-radius:14px;padding:34px 30px 38px;color:var(--ink);box-shadow:0 34px 60px -30px rgba(0,0,0,.9),inset 0 1px 0 #fff;position:relative}
+.plate:before,.plate:after{content:"";position:absolute;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff,#a9aea6 70%);box-shadow:inset 0 0 0 1px #9aa097}
+.plate:before{top:11px}.plate:after{bottom:11px}
+.plate .eyebrow{color:var(--g);justify-content:center;margin:6px 0 18px}
+.plate ul{list-style:none;display:grid;gap:10px}
+.plate a{display:flex;flex-direction:column;background:#fff;border:1px solid var(--steel2);border-radius:8px;padding:13px 16px 12px;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.plate a:hover{border-color:var(--g);box-shadow:0 0 0 3px rgba(0,102,0,.12)}
+.plate small{font:600 13px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.plate b{font:600 26px/1.15 var(--disp);color:var(--g);letter-spacing:.01em;margin-top:3px}
+
+/* promise */
+.promise{background:#fff;border-bottom:1px solid var(--line)}
+.promise .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:center;padding-top:64px;padding-bottom:64px}
+.promise p{font:400 24px/1.45 var(--sans);color:var(--ink)}
+.promise ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.promise li{border-top:4px solid var(--g);background:var(--steel);border-radius:0 0 4px 4px;padding:18px 18px 20px;font:600 19px/1.22 var(--disp);text-transform:uppercase;letter-spacing:.02em;color:var(--ink)}
+.promise li svg{display:block;width:26px;height:26px;color:var(--g);margin-bottom:14px}
+
+/* services panel */
+.sec{padding:92px 0}
+h2{font:700 clamp(34px,3.8vw,50px)/1.02 var(--disp);text-transform:uppercase;color:var(--ink);letter-spacing:.005em}
+.services{background:var(--steel)}
+.services .head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:40px}
+.services .head .eyebrow{color:var(--g);display:block;margin-bottom:12px}
+.panel{background:linear-gradient(180deg,#fbfcfa,#eef1ec);border:1px solid #c9cec6;border-radius:10px;padding:34px;box-shadow:0 40px 60px -44px rgba(0,0,0,.55),inset 0 1px 0 #fff;position:relative}
+.panel .screw{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff,#a3a89f 70%);box-shadow:inset 0 0 0 1px #8f958b}
+.panel .screw:after{content:"";position:absolute;left:2px;right:2px;top:5px;height:2px;background:#7d8379;transform:rotate(35deg)}
+.s1{left:12px;top:12px}.s2{right:12px;top:12px}.s3{left:12px;bottom:12px}.s4{right:12px;bottom:12px}
+.rows{display:grid;grid-template-columns:1fr 22px 1fr;gap:0 18px;background:#1d241e;border-radius:6px;padding:14px;}
+.bus{background:repeating-linear-gradient(180deg,#8d6a2f 0 3px,#b88b3e 3px 8px);border-radius:3px;opacity:.85}
+.rows ol{list-style:none;display:grid;gap:8px}
+.rows li{display:grid;align-items:center;gap:14px;background:#283029;border:1px solid #333d34;border-radius:4px;padding:11px 14px;color:#e8eee8;font:600 17.5px/1.25 var(--sans)}
+.rows .left li{grid-template-columns:26px 1fr 54px}
+.rows .right li{grid-template-columns:54px 1fr 26px}
+.rows .n{font:500 14px/1 var(--disp);color:#7e8c80;letter-spacing:.04em}
+.rows .left .n{text-align:left}.rows .right .n{text-align:right}
+.brk{height:30px;background:#0f1410;border-radius:3px;border:1px solid #3e4a40;position:relative}
+.brk i{position:absolute;top:5px;bottom:5px;width:24px;border-radius:2px;background:linear-gradient(180deg,#1ea52a,#0c6f14);box-shadow:0 0 8px rgba(130,230,120,.45)}
+.left .brk i{right:5px}.right .brk i{left:5px}
+.panel .more{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:4px 6px 0}
+.panel .more p{font:400 20px/1.4 var(--sans);color:var(--ink)}
+.panel .more p b{font:600 20px/1 var(--disp);text-transform:uppercase;letter-spacing:.03em;color:var(--g)}
+
+/* areas */
+.areas .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.areas .eyebrow{color:var(--g);display:block;margin-bottom:12px}
+.areas .zips{margin-top:22px;color:var(--muted);font-size:17px}
+.areas .zips b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);background:#fff;border-radius:30px;padding:8px 15px;font:600 15.5px/1.2 var(--sans);color:var(--ink)}
+.chips span.nj{border-color:#b7d3b7;background:#f1f8f0}
+.chips span.home{background:var(--g);border-color:var(--g);color:#fff}
+.chips span.more{border-style:dashed;color:var(--muted);background:none}
+
+/* contact */
+.contact{background:var(--night);color:#cdd6cd;position:relative;overflow:hidden}
+.contact:before{content:"";position:absolute;width:700px;height:700px;left:-300px;bottom:-380px;background:radial-gradient(circle,rgba(255,244,184,.12),transparent 60%)}
+.contact .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.contact h2{color:#fff}
+.contact .eyebrow{color:var(--spark);display:block;margin-bottom:12px}
+.bigphone{display:inline-block;font:700 clamp(44px,5.4vw,70px)/1 var(--disp);color:var(--glow);text-decoration:none;margin:22px 0 8px;text-shadow:0 0 26px rgba(255,236,140,.25)}
+.bigphone:hover{color:#fff}
+.contact .sub{color:#93a094;font-size:17px}
+dl.c{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #243026;border-radius:8px;overflow:hidden;background:var(--night2)}
+dl.c>div{padding:20px 24px;border-bottom:1px solid #243026}
+dl.c>div:nth-child(odd){border-right:1px solid #243026}
+dl.c>div.wide{grid-column:1/-1;border-right:0}
+dl.c>div:last-child{border-bottom:0}
+dl.c dt{font:500 13px/1 var(--disp);letter-spacing:.18em;text-transform:uppercase;color:#7f9481;margin-bottom:9px}
+dl.c dd{font:600 19px/1.35 var(--sans);color:#fff}
+dl.c dd a{text-decoration:none}
+dl.c dd a:hover{color:var(--spark)}
+
+footer{background:#060a06;color:#7d877e;font:400 15px/1.6 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 32px;padding-top:28px;padding-bottom:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font:500 15px/1.6 var(--disp);letter-spacing:.08em;text-transform:uppercase}
+footer nav a:hover{color:var(--spark)}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .logo img{width:250px}
+  nav.main a{padding:10px 11px;font-size:16px}
+  .head-call{display:none}
+  .hero .wrap{gap:40px}
+}
+@media (max-width:960px){
+  .burger{display:block}
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#fff;padding:6px 32px 18px;box-shadow:0 18px 26px -18px rgba(0,0,0,.35);border-bottom:4px solid var(--g)}
+  nav.main ul.open{display:flex}
+  nav.main a{padding:16px 0;border-bottom:1px solid var(--line);font-size:18px;border-radius:0}
+  nav.main a.current{background:none;color:var(--g)}
+  .head-call{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:48px}
+  .plate{max-width:460px}
+  .promise .wrap,.areas .wrap,.contact .wrap{grid-template-columns:1fr;gap:32px}
+  .services .head{flex-direction:column;align-items:flex-start;gap:16px}
+}
+@media (max-width:760px){
+  .rows{grid-template-columns:1fr;gap:8px;padding:10px}
+  .bus{display:none}
+  .rows .right li{grid-template-columns:26px 1fr 54px}
+  .rows .right .n{order:-1;text-align:left}
+  .rows .right .brk{order:2}
+  .right .brk i{left:auto;right:5px}
+}
+@media (max-width:600px){
+  body{font-size:17.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:70px}
+  .logo img{width:206px}
+  nav.main ul{padding:4px 20px 14px}
+  .hero .wrap{padding-top:36px;padding-bottom:52px;gap:38px}
+  .hero .eyebrow{font-size:12px;letter-spacing:.14em;gap:8px;margin-bottom:16px}
+  .hero h1{font-size:46px;margin-bottom:18px}
+  .hero .lead{font-size:18px}
+  .ctas{margin:24px 0 16px}
+  .ctas .btn{width:100%}
+  .btn-line{display:none}
+  .rating{font-size:15px}
+  .plate{padding:32px 18px 34px}
+  .plate b{font-size:24px}
+  .promise .wrap{padding-top:48px;padding-bottom:48px}
+  .promise p{font-size:20px}
+  .promise ul{grid-template-columns:1fr;gap:8px}
+  .promise li{display:flex;align-items:center;gap:14px;padding:14px 16px;font-size:18px}
+  .promise li svg{margin:0;width:22px;height:22px;flex:none}
+  .sec{padding:60px 0}
+  .panel{padding:26px 12px 34px;border-radius:8px}
+  .rows li{padding:10px 10px;gap:10px;font-size:16px}
+  .rows .left li,.rows .right li{grid-template-columns:22px 1fr 46px}
+  .brk{height:26px}
+  .brk i{width:20px;top:4px;bottom:4px}
+  .panel .more p,.panel .more p b{font-size:18px}
+  .panel .more .btn{width:100%}
+  .chips span{font-size:14.5px;padding:7px 12px}
+  dl.c{grid-template-columns:1fr}
+  dl.c>div{border-right:0 !important;padding:16px 18px}
+  .bigphone{font-size:46px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:62px;align-items:center;justify-content:center;gap:10px;background:var(--g);color:#fff;font:600 20px var(--disp);letter-spacing:.04em;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3);border-top:3px solid var(--night)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="tel" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="bolt" viewBox="0 0 24 24"><path d="M13.5 2L4 13.5h6.5L9 22l10-12h-6.6z" fill="currentColor"/></symbol>
+</defs></svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Kays Electric, home"><img src="img/kays-logo.png" alt="Kays Electric" width="719" height="147"></a>
+  <nav class="main" aria-label="Main">
+    <ul id="menu">
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">Catalogs</a></li>
+      <li><a href="#" onclick="return false">Referrals</a></li>
+      <li><a href="#" onclick="return false">Employment</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+  </nav>
+  <a class="head-call" href="tel:9088591331"><svg class="ph"><use href="#tel"/></svg>(908) 859-1331</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Residential <i>•</i> Commercial <i>•</i> Industrial</p>
+    <h1><span class="q">“</span>Our Job is Making Things <span class="bright">Brighter!</span><span class="q">”</span></h1>
+    <p class="lead">Kays Electric is a family owned and operated electrical contracting business serving homes, businesses, industries and municipalities in New Jersey and Pennsylvania.</p>
+    <div class="ctas">
+      <a class="btn btn-g" href="tel:9088591331"><svg class="ph"><use href="#tel"/></svg>Call (908) 859-1331</a>
+      <a class="btn btn-line" href="#contact">Contact Us</a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.5</strong> on Birdeye · 20 reviews</span></p>
+  </div>
+  <div class="plate">
+    <p class="eyebrow">Phone</p>
+    <ul>
+      <li><a href="tel:9088591331"><small>Phillipsburg, NJ</small><b>(908) 859-1331</b></a></li>
+      <li><a href="tel:9089959488"><small>Milford, NJ</small><b>(908) 995-9488</b></a></li>
+      <li><a href="tel:6102586675"><small>Easton, PA</small><b>(610) 258-6675</b></a></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="promise"><div class="wrap">
+  <p>All of our work is performed with quality craftsmanship, special attention to detail and completed in a clean, courteous and professional manner.</p>
+  <ul>
+    <li><svg><use href="#bolt"/></svg>Quality craftsmanship</li>
+    <li><svg><use href="#bolt"/></svg>Special attention to detail</li>
+    <li><svg><use href="#bolt"/></svg>Clean, courteous and professional</li>
+  </ul>
+</div></section>
+
+<section class="sec services"><div class="wrap">
+  <div class="head">
+    <h2><span class="eyebrow">Kays Electric</span>Our Services</h2>
+  </div>
+  <div class="panel">
+    <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+    <div class="rows">
+      <ol class="left">
+        <li><span class="n">1</span><span>Parking Lot &amp; Site Lighting</span><span class="brk"><i></i></span></li>
+        <li><span class="n">3</span><span>New Construction &amp; Renovations</span><span class="brk"><i></i></span></li>
+        <li><span class="n">5</span><span>100 to 4000 Amp Services</span><span class="brk"><i></i></span></li>
+        <li><span class="n">7</span><span>Troubleshooting &amp; Repairs</span><span class="brk"><i></i></span></li>
+        <li><span class="n">9</span><span>Code Updates</span><span class="brk"><i></i></span></li>
+        <li><span class="n">11</span><span>Motor Controls</span><span class="brk"><i></i></span></li>
+        <li><span class="n">13</span><span>Emergency Lighting &amp; Generators</span><span class="brk"><i></i></span></li>
+        <li><span class="n">15</span><span>Security &amp; Landscape Lighting</span><span class="brk"><i></i></span></li>
+      </ol>
+      <div class="bus" aria-hidden="true"></div>
+      <ol class="right">
+        <li><span class="brk"><i></i></span><span>Recessed &amp; Track Lighting</span><span class="n">2</span></li>
+        <li><span class="brk"><i></i></span><span>Design Build Projects</span><span class="n">4</span></li>
+        <li><span class="brk"><i></i></span><span>Ceiling &amp; Exhaust Fans</span><span class="n">6</span></li>
+        <li><span class="brk"><i></i></span><span>Home Theatre Audio &amp; Video</span><span class="n">8</span></li>
+        <li><span class="brk"><i></i></span><span>Computer Networks &amp; Phone Systems</span><span class="n">10</span></li>
+        <li><span class="brk"><i></i></span><span>Central Vacuum Installs &amp; Repair</span><span class="n">12</span></li>
+        <li><span class="brk"><i></i></span><span>Electric Water Heaters</span><span class="n">14</span></li>
+        <li><span class="brk"><i></i></span><span>Low Voltage Window Candles</span><span class="n">16</span></li>
+      </ol>
+    </div>
+    <div class="more">
+      <p><b>And More...</b> Contact us for all of your electrical needs.</p>
+      <a class="btn btn-g" href="tel:9088591331"><svg class="ph"><use href="#tel"/></svg>(908) 859-1331</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec areas"><div class="wrap">
+  <div>
+    <h2><span class="eyebrow">New Jersey and Pennsylvania</span>We proudly serve</h2>
+    <p class="zips">as well as the following zip codes <b>08865, 18040, 18042, 18045, 08848, 08840</b> &amp; more.</p>
+  </div>
+  <div class="chips">
+    <span class="home">Phillipsburg NJ</span><span>Easton PA</span><span class="nj">Milford NJ</span><span>Bethlehem PA</span><span>Allentown PA</span><span>Whitehall PA</span><span>Bangor PA</span><span>Nazareth PA</span><span>Forks PA</span><span>Palmer PA</span><span>Wilson PA</span><span>Northampton PA</span><span class="nj">Annandale NJ</span><span>Hellertown PA</span><span class="nj">High Bridge NJ</span><span class="nj">Holland NJ</span><span class="nj">Bethlehem NJ</span><span>Mount Bethel PA</span><span>Bath PA</span><span class="nj">Stewartsville NJ</span><span class="nj">Clinton NJ</span><span class="nj">Bloomsbury NJ</span><span class="nj">Alpha NJ</span><span class="nj">Lopatcong NJ</span><span class="nj">Pohatcong NJ</span><span class="nj">Washington NJ</span><span class="nj">Frenchtown NJ</span>
+  </div>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+  <div>
+    <h2><span class="eyebrow">Kays Electric</span>Contact Us</h2>
+    <a class="bigphone" href="tel:9088591331">(908) 859-1331</a>
+    <p class="sub">Phillipsburg, NJ 08865</p>
+  </div>
+  <dl class="c">
+    <div><dt>Milford, NJ</dt><dd><a href="tel:9089959488">(908) 995-9488</a></dd></div>
+    <div><dt>Easton, PA</dt><dd><a href="tel:6102586675">(610) 258-6675</a></dd></div>
+    <div><dt>Fax</dt><dd>(908) 859-5244</dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:info@kayselectric.com">info@kayselectric.com</a></dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Catalogs</a>
+    <a href="#" onclick="return false">Referrals</a>
+    <a href="#" onclick="return false">Employment</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <span>© 2026 Kays Electric All Rights Reserved</span>
+</div></footer>
+
+<a class="callbar" href="tel:9088591331"><svg class="ph"><use href="#tel"/></svg>Call (908) 859-1331</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
