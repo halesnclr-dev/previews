@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RoofRoof.Biz Inc. | Roofing Contractor, San Diego, CA | 619-697-1024</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tile:#da6e30; --tile-dk:#b4531c; --tile-lt:#f39a5f; --clay:#fbeee4;
+  --coal:#121212; --coal-2:#1d1d1d; --coal-3:#2a2a2a; --ash:#d0d0d0;
+  --ink:#1b1b1b; --muted:#5d5752; --line:#e6ddd5; --paper:#faf6f2;
+  --display:"Anton", Impact, "Arial Narrow", sans-serif;
+  --sans:"Open Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* ridge caps: the half-round tiles along a roof ridge (signature device) */
+.ridge{height:16px;background:
+  radial-gradient(circle at 50% 100%,var(--tile) 0 13px,var(--tile-dk) 13.5px 15px,transparent 15.5px) 0 0/30px 16px repeat-x}
+.cap{display:inline-block;width:20px;height:11px;border-radius:11px 11px 0 0;background:var(--tile);box-shadow:inset 0 -2px 0 var(--tile-dk);flex:none}
+
+/* header */
+header.top{background:var(--coal);color:#fff;position:sticky;top:0;z-index:30;border-bottom:1px solid #000}
+header.top .wrap{display:flex;align-items:center;gap:40px;min-height:84px}
+.brand{text-decoration:none;font:400 33px/1 var(--display);letter-spacing:.01em;color:#fff;white-space:nowrap}
+.brand span{color:var(--tile)}
+.brand{display:inline-flex;align-items:center;gap:12px}
+.brand .wm{font-weight:inherit}
+.dog{display:inline-grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--tile);overflow:hidden;flex:none;font-style:normal}
+.dog img{width:46px;height:auto;display:block;margin-top:4px}
+.dog-lg{width:132px;height:132px;margin-bottom:22px;box-shadow:0 0 0 4px var(--tile),0 18px 30px -18px rgba(0,0,0,.6)}
+.dog-lg img{width:112px;margin-top:8px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:6px}
+nav.main a{display:block;padding:10px 14px;font:600 17px/1 var(--sans);color:#e9e9e9;text-decoration:none;border-radius:3px}
+nav.main a:hover{color:#fff;background:var(--coal-3)}
+nav.main a.current{color:var(--tile)}
+.head-tel{display:inline-flex;align-items:center;gap:10px;font:700 24px/1 var(--sans);color:var(--tile);text-decoration:none;white-space:nowrap}
+.head-tel .ph{width:20px;height:20px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:#0b0b0b url(img/shingles.jpg) center top/cover no-repeat;color:#fff;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1fr 600px;gap:56px;align-items:center;padding-top:72px;padding-bottom:80px}
+.eyebrow{display:flex;align-items:center;gap:14px;font:700 15px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--tile-lt);margin-bottom:22px}
+.eyebrow i{width:40px;height:2px;background:var(--tile);flex:none}
+.hero h1{font:400 clamp(40px,4.6vw,60px)/1.06 var(--display);letter-spacing:.005em;text-transform:none}
+.hero h1 span{display:block}
+.hero h1 span+span{color:var(--tile);margin-top:10px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin:36px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:4px;font:700 18px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-tile{background:var(--tile);color:#fff;box-shadow:0 10px 24px -12px rgba(218,110,48,.9)}
+.btn-tile:hover{background:var(--tile-dk)}
+.btn-line{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn-line:hover{border-color:#fff}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font:400 16px/1.3 var(--sans);color:#cfcfcf}
+.rating .stars{color:#f5b335;letter-spacing:2px;font-size:19px}
+.rating strong{color:#fff;font-weight:700}
+.lic{display:flex;align-items:center;gap:12px;margin-top:14px;font:600 15px/1.3 var(--sans);color:#bdbdbd;letter-spacing:.02em}
+.lic .cap{width:16px;height:9px}
+.shot{position:relative}
+.shot img{width:100%;aspect-ratio:600/405;object-fit:cover;object-position:62% 50%;clip-path:polygon(16% 0,100% 0,100% 100%,0 100%);border-radius:0 4px 4px 0}
+.shot::after{content:"";position:absolute;left:-1px;bottom:-14px;width:60%;height:6px;background:var(--tile)}
+
+/* facts band */
+.band{background:var(--tile);color:#fff}
+.band .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.band .wrap>div{padding:26px 32px;border-left:1px solid rgba(255,255,255,.28);font:600 15.5px/1.35 var(--sans);color:#fff3ea}
+.band .wrap>div:first-child{border-left:0;padding-left:0}
+.band b{display:block;font:400 23px/1.15 var(--display);letter-spacing:.01em;color:#fff;margin-bottom:4px}
+
+/* sections */
+.sec{padding:104px 0}
+h1,h2{text-wrap:balance}
+h2{font:400 clamp(34px,3.6vw,46px)/1.08 var(--display);letter-spacing:.005em;color:var(--coal);margin-bottom:28px}
+h2 .cap{margin-right:16px;transform:translateY(-6px)}
+.lead-p{font-size:20px;color:#2c2926}
+.sec p+p{margin-top:20px}
+
+.services-sd .wrap{display:grid;grid-template-columns:560px 1fr;gap:72px;align-items:center}
+.services-sd figure{position:relative}
+.services-sd figure img{border-radius:4px;box-shadow:0 30px 50px -30px rgba(0,0,0,.55)}
+.services-sd figure::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:3px solid var(--tile);border-radius:4px;z-index:-1}
+.services-sd .txt p{color:#3a3531}
+
+/* reliable */
+.reliable{background:var(--paper);border-top:1px solid var(--line)}
+.reliable .wrap{display:grid;grid-template-columns:1fr 360px;gap:72px;align-items:start}
+.reliable .intro p{color:#3a3531;max-width:36em}
+.estimate{margin-top:36px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--tile);border-radius:4px;padding:26px 30px;font:600 19px/1.5 var(--sans);color:var(--ink);box-shadow:0 18px 34px -28px rgba(0,0,0,.45)}
+.estimate strong{color:var(--tile-dk);font-weight:800}
+.svc{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:48px}
+.svc li{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:20px 20px;font:700 17px/1.3 var(--sans);color:var(--ink)}
+.side{position:sticky;top:120px}
+.side figure{background:#fff;padding:12px;border:1px solid var(--line);border-radius:4px;box-shadow:0 24px 40px -30px rgba(0,0,0,.5);width:348px;max-width:100%}
+.side figure img{width:324px;border-radius:2px}
+.side .ridge{margin:0 12px}
+.side .call-card{background:var(--coal);color:#fff;border-radius:4px;padding:26px 26px 28px;margin-top:22px}
+.call-card small{display:block;font:700 13px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--tile-lt);margin-bottom:10px}
+.call-card a{display:block;font:400 38px/1 var(--display);letter-spacing:.01em;color:#fff;text-decoration:none}
+.call-card a:hover{color:var(--tile-lt)}
+
+/* contact */
+.contact{background:#0b0b0b url(img/shingles.jpg) center bottom/cover no-repeat;color:#e8e8e8;padding:96px 0 88px}
+.contact .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:end}
+.contact h2{color:#fff}
+.bigphone{display:inline-block;font:400 clamp(44px,5.4vw,68px)/1 var(--display);color:var(--tile);text-decoration:none;letter-spacing:.01em;margin:4px 0 28px}
+.bigphone:hover{color:var(--tile-lt)}
+.contact .ctas{margin:0}
+dl.c{display:grid;gap:22px;border-left:3px solid var(--tile);padding-left:30px}
+dl.c dt{font:700 12.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#9c9c9c;margin-bottom:7px}
+dl.c dd{font-size:18px;color:#fff}
+dl.c dd a{color:#fff;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+dl.c dd a:hover{border-color:var(--tile)}
+
+footer{background:#000;color:#a9a9a9;font:400 15px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:28px;padding-bottom:30px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer nav a:hover{color:var(--tile)}
+footer a{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  header.top .wrap{gap:24px}
+  .head-tel{font-size:20px}
+  nav.main a{padding:10px 10px;font-size:16px}
+  .hero .wrap{grid-template-columns:1fr 470px;gap:40px}
+  .eyebrow{letter-spacing:.1em;font-size:14px}
+  .services-sd .wrap{grid-template-columns:460px 1fr;gap:56px}
+  .reliable .wrap{grid-template-columns:1fr 330px;gap:48px}
+  .band .wrap>div{padding:22px 16px}
+}
+@media (max-width:900px){
+  nav.main{margin-left:0;position:absolute;top:100%;left:0;right:0}
+  nav.main ul{display:none;flex-direction:column;gap:0;background:var(--coal-2);padding:8px 32px 18px;box-shadow:0 18px 26px -18px rgba(0,0,0,.8);border-top:3px solid var(--tile)}
+  nav.main ul.open{display:flex}
+  nav.main a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:17px;border-radius:0}
+  nav.main a:hover{background:none}
+  header.top .wrap{position:relative;justify-content:space-between}
+  .head-tel{margin-left:auto}
+  .burger{display:block}
+  .hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:48px;padding-bottom:64px}
+  .shot{order:-1}
+  .shot img{clip-path:none;border-radius:4px;aspect-ratio:954/405}
+  .shot::after{display:none}
+  .band .wrap>div{padding:22px 20px}
+  .band b{font-size:21px}
+  .services-sd .wrap,.reliable .wrap,.contact .wrap{grid-template-columns:1fr;gap:48px}
+  .services-sd figure{margin-right:22px}
+  .side{position:static;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:end}
+  .side .call-card{margin-top:0}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:64px}
+  .brand{font-size:26px;gap:10px}
+  .brand .dog{width:42px;height:42px;box-shadow:0 0 0 2px var(--tile)}
+  .brand .dog img{width:36px;margin-top:3px}
+  .head-tel{display:none}
+  nav.main ul{padding:6px 20px 16px}
+  .hero{background-size:auto 100%}
+  .hero .wrap{gap:24px;padding-top:0;padding-bottom:40px}
+  .shot{margin:0 -20px}
+  .shot img{border-radius:0;aspect-ratio:390/150;object-position:70% 50%}
+  .eyebrow{font-size:12.5px;letter-spacing:.1em;margin-bottom:14px;gap:10px}
+  .eyebrow i{width:20px}
+  .hero h1{font-size:33px;line-height:1.1}
+  .hero h1 span+span{margin-top:6px}
+  .ctas{flex-direction:column;gap:12px;margin:24px 0 18px}
+  .btn{padding:16px 20px}
+  .rating{font-size:15px}
+  .band .wrap{grid-template-columns:1fr}
+  .band .wrap>div{padding:16px 0;border-left:0;border-top:1px solid rgba(255,255,255,.28)}
+  .band .wrap>div:first-child{border-top:0}
+  .band b{font-size:21px}
+  .sec{padding:64px 0}
+  h2{margin-bottom:22px}
+  h2 .cap{margin-right:12px}
+  .lead-p{font-size:18.5px}
+  .services-sd figure{margin-right:14px}
+  .services-sd figure::before{inset:14px -14px -14px 14px}
+  .estimate{padding:20px 20px;font-size:17.5px;margin-top:28px}
+  .svc{grid-template-columns:1fr;gap:10px;margin-top:32px}
+  .svc li{padding:16px 18px;font-size:16.5px}
+  .side{grid-template-columns:1fr;gap:20px}
+  .side figure{width:100%;max-width:348px}
+  .contact{padding:64px 0 60px}
+  .contact .wrap{gap:40px}
+  .bigphone{font-size:48px}
+  dl.c{padding-left:20px}
+  dl.c dd{font-size:17px;overflow-wrap:anywhere}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--tile);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3);border-top:2px solid var(--tile-dk)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="RoofRoof.Biz Inc., home"><i class="dog"><img src="img/roofroof-dog.jpg" alt="" width="165" height="174"></i><b class="wm">RoofRoof<span>.Biz Inc.</span></b></a>
+  <nav class="main" aria-label="Main"><ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Contact</a></li>
+  </ul></nav>
+  <a class="head-tel" href="tel:6196971024"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>619-697-1024</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><i></i>Roofing Contractor · San Diego, CA</p>
+    <h1><span>When we're doing your roof we're on top of it.</span><span>When we finish we stand behind it!</span></h1>
+    <div class="ctas">
+      <a class="btn btn-tile" href="tel:6196971024"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 619-697-1024</a>
+      <a class="btn btn-line" href="https://www.yelp.com/biz/bernard-russell-roofing-contractor-san-diego-4" target="_blank" rel="noopener">Yelp Reviews!</a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.9</strong> on Yelp · 20+ reviews</span></p>
+    <p class="lic"><span class="cap" aria-hidden="true"></span>CA Contractors License #613895</p>
+  </div>
+  <figure class="shot"><img src="img/tile-roof.jpg" alt="Clay tile roof against a blue sky" width="954" height="405"></figure>
+</div></section>
+
+<div class="ridge" aria-hidden="true" style="background-color:#0b0b0b"></div>
+<section class="band" aria-label="At a glance"><div class="wrap">
+  <div><b>Residential roofing</b>in San Diego, CA</div>
+  <div><b>Warrantied work</b>reliable roofing services</div>
+  <div><b>FREE written estimate</b>with a couple options</div>
+</div></section>
+
+<section class="sec services-sd"><div class="wrap">
+  <figure><img src="img/roof-trusses.jpg" alt="New roof trusses with a metal strap" width="959" height="459"></figure>
+  <div class="txt">
+    <h2><span class="cap" aria-hidden="true"></span>Roofing Services For San Diego!</h2>
+    <p class="lead-p">RoofRoof.Biz Inc. specializes in residential roofing in San Diego, CA. We provide you with reliable roofing services and professionally warrantied work.</p>
+    <p>You've got endless choices when it comes to roofers, so you want to make sure you hire the right team. You can rest easy knowing that we do exceptional work that is timely and affordable.</p>
+  </div>
+</div></section>
+
+<section class="sec reliable"><div class="wrap">
+  <div class="intro">
+    <h2><span class="cap" aria-hidden="true"></span>Reliable!</h2>
+    <p class="lead-p">You'll never feel pressured to get more done than needed.</p>
+    <p>It's important that you know what you need and just as important to know how it will get done.</p>
+    <p class="estimate">You'll get a complete <strong>FREE written estimate</strong> that includes a couple options and explanations that are plainly written.</p>
+    <ul class="svc">
+      <li><span class="cap" aria-hidden="true"></span>New Roof Installation</li>
+      <li><span class="cap" aria-hidden="true"></span>Roof Repairs</li>
+      <li><span class="cap" aria-hidden="true"></span>Roof Maintenance Plans</li>
+      <li><span class="cap" aria-hidden="true"></span>Roof &amp; Attic Inspection</li>
+      <li><span class="cap" aria-hidden="true"></span>Replacement Roofs</li>
+      <li><span class="cap" aria-hidden="true"></span>Residential Re-Roofing</li>
+    </ul>
+  </div>
+  <aside class="side">
+    <figure><img src="img/roofer-nailer.jpg" alt="Roofer nailing down asphalt shingles" width="324" height="323"></figure>
+    <div class="call-card"><small>Roofing &amp; Repairs</small><a href="tel:6196971024">619-697-1024</a></div>
+  </aside>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <i class="dog dog-lg" aria-hidden="true"><img src="img/roofroof-dog.jpg" alt="" width="165" height="174"></i>
+    <h2>RoofRoof.Biz Inc.</h2>
+    <a class="bigphone" href="tel:6196971024">619-697-1024</a>
+    <div class="ctas">
+      <a class="btn btn-line" href="https://www.yelp.com/biz/bernard-russell-roofing-contractor-san-diego-4" target="_blank" rel="noopener">Yelp Reviews!</a>
+    </div>
+  </div>
+  <dl class="c">
+    <div><dt>Address</dt><dd>6549 Mission Gorge Rd. #331<br>San Diego, CA 92120</dd></div>
+    <div><dt>Phone</dt><dd><a href="tel:6196971024">619-697-1024</a></dd></div>
+    <div><dt>E-mail</dt><dd><a href="mailto:Bernie@Cox.net">Bernie@Cox.net</a></dd></div>
+    <div><dt>CA Contractors License</dt><dd>#613895</dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Contact</a>
+  </nav>
+  <span>© Copyright 2026. All Rights Reserved RoofRoof.Biz Inc. · <a href="tel:6196971024">619-697-1024</a></span>
+</div></footer>
+
+<a class="callbar" href="tel:6196971024"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 619-697-1024</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
