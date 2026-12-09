@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Josho Auto | Auto Repair - Best Customer Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,500;0,700;0,800;1,800;1,900&family=Kaushan+Script&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#080808; --coal:#141414; --steel:#1f1f20; --line:#2c2c2e;
+  --red:#ed1c24; --red-2:#b50d0d; --red-3:#e73939; --ember:#911711;
+  --text:#d9d9d9; --dim:#9b9b9e; --white:#fff;
+  --head:"Inter", "Helvetica Neue", Arial, sans-serif;
+  --body:"Noto Sans", Verdana, Tahoma, sans-serif;
+  --script:"Kaushan Script", cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--black);color:var(--text);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(8,8,8,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+header .wrap{display:flex;align-items:center;gap:28px;min-height:84px}
+.logo{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;line-height:1;flex:none}
+.logo .word{font:italic 900 34px/.95 var(--head);letter-spacing:-.035em;color:var(--red);text-transform:uppercase;text-shadow:0 0 14px rgba(237,28,36,.45),0 1px 0 #5a0a0d}
+.logo .tag{font:400 15px/1 var(--script);color:var(--red);margin-top:5px;padding-bottom:3px;border-bottom:2px solid var(--red);text-shadow:0 1px 0 rgba(255,255,255,.18)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;padding:10px 12px;font:600 15px/1 var(--head);color:#e9e9e9;text-decoration:none;border-radius:3px}
+nav.main a:hover{color:#fff;background:var(--steel)}
+nav.main a.current{color:#fff;box-shadow:inset 0 -3px 0 var(--red)}
+.head-call{display:inline-flex;align-items:center;gap:9px;flex:none;background:linear-gradient(180deg,var(--red-3),var(--red-2));color:#fff;text-decoration:none;font:800 16px/1 var(--head);padding:13px 18px;border-radius:4px;box-shadow:0 8px 20px -10px rgba(237,28,36,.8)}
+.head-call:hover{background:var(--red)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:4px;width:46px;height:44px;cursor:pointer;margin-left:auto}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse 60% 80% at 100% 100%,rgba(181,13,13,.55),transparent 65%),radial-gradient(ellipse 40% 55% at 88% 20%,rgba(145,23,17,.35),transparent 70%),var(--black);padding:72px 0 96px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22px;background:linear-gradient(90deg,var(--red-2),var(--red-3) 45%,var(--red-2));clip-path:polygon(0 60%,100% 0,100% 100%,0 100%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 400px;gap:64px;align-items:center}
+.hello{font:700 15px/1.2 var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--red-3);margin-bottom:18px;display:flex;align-items:center;gap:14px}
+.hello::before{content:"";width:38px;height:3px;background:var(--red);transform:skewX(-30deg)}
+.hero h1{font:italic 900 clamp(38px,5.2vw,66px)/1.02 var(--head);letter-spacing:-.03em;color:#fff;margin-bottom:24px;max-width:13em}
+.hero h1 em{font-style:inherit;color:var(--red);text-shadow:0 0 18px rgba(237,28,36,.18)}
+.hero .lead{font-size:19px;color:#e2e2e2;max-width:33em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:4px;font:800 17px/1 var(--head);text-decoration:none;transition:background .15s,border-color .15s}
+.btn-red{background:linear-gradient(180deg,var(--red-3),var(--red-2));color:#fff;box-shadow:0 12px 26px -14px rgba(237,28,36,.9)}
+.btn-red:hover{background:var(--red)}
+.btn-line{border:2px solid #4a4a4d;color:#fff}
+.btn-line:hover{border-color:var(--red)}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font:500 16px/1.3 var(--head);color:var(--dim)}
+.rating .stars{color:var(--red);letter-spacing:2px;font-size:18px}
+.rating strong{color:#fff}
+
+/* info plate (their sidebar) */
+.plate{background:linear-gradient(180deg,#1b1b1c,#111112);border:1px solid var(--line);border-radius:6px;padding:8px 28px 22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9);position:relative}
+.plate::before{content:"";position:absolute;left:-1px;top:24px;bottom:24px;width:4px;background:var(--red);border-radius:0 3px 3px 0}
+.plate .row{padding:18px 0;border-bottom:1px solid var(--line)}
+.plate .row:last-of-type{border-bottom:0}
+.plate h3{font:700 12.5px/1 var(--head);letter-spacing:.18em;text-transform:uppercase;color:var(--red-3);margin-bottom:9px}
+.plate p{font-size:16.5px;line-height:1.55;color:#ececec}
+.plate a{text-decoration:none}
+.plate .tel{font:800 22px/1.2 var(--head);color:#fff}
+.plate .tel small{font:500 14px var(--body);color:var(--dim);margin-right:6px}
+.plate .mail{color:var(--text);border-bottom:1px solid #444}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:2px 18px}
+.hours dt{color:var(--dim)}
+.hours dd{color:#fff;font-weight:600}
+.hours .note{grid-column:1/-1;margin-top:6px;color:var(--text);font-style:italic}
+.plate .name{font:800 19px/1.2 var(--head);color:#fff}
+.yelp{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;padding:13px 16px;border-radius:4px;background:#2a0d0e;border:1px solid #5a1a1c;font:600 15px/1.3 var(--head);color:#fff;text-decoration:none}
+.yelp:hover{background:#3a1113}
+.yelp .stars{color:var(--red);letter-spacing:1px;white-space:nowrap;flex:none}
+
+/* repair + upgrade */
+.sec{padding:96px 0}
+.duo{background:var(--coal)}
+.duo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.duo article{padding:0 56px 0 0}
+.duo article+article{padding:0 0 0 56px;border-left:1px solid var(--line)}
+h2{font:italic 900 clamp(28px,3vw,38px)/1.1 var(--head);letter-spacing:-.02em;color:#fff;margin-bottom:22px}
+h2 .bar{display:block;width:56px;height:5px;background:var(--red);transform:skewX(-30deg);margin:0 0 20px 4px}
+.duo p{color:var(--text)}
+.duo p+p{margin-top:16px}
+
+/* specialist pair */
+.spec{border-top:1px solid var(--line)}
+.spec .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.spec{background:var(--coal)}
+.card{display:flex;flex-direction:column;align-items:flex-start;background:var(--black);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:30px 38px 38px}
+.card figure{margin:0 0 18px -8px}
+.card h2{font-size:clamp(24px,2.3vw,30px)}
+.card p{color:var(--text)}
+.card a{color:#fff;font-weight:600;text-decoration:none;border-bottom:1px solid var(--red)}
+
+/* footer */
+footer{background:linear-gradient(90deg,var(--red-2),#7a0a0a);color:#fbe3e3;font:500 15px/1.5 var(--head)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:30px;padding-bottom:30px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+footer nav a{color:#fff;font-weight:700;text-decoration:none}
+footer .fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2)}
+footer .fine a{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:1160px){
+  nav.main a{padding:10px 9px;font-size:14.5px}
+}
+@media (max-width:1080px){
+  .burger{display:block}
+  nav.main{position:absolute;top:100%;left:0;right:0;margin:0}
+  nav.main ul{display:none;flex-direction:column;gap:0;background:#0d0d0d;border-bottom:3px solid var(--red);padding:6px 32px 18px;box-shadow:0 20px 30px -18px rgba(0,0,0,.9)}
+  nav.main ul.open{display:flex}
+  nav.main a{padding:15px 0;font-size:16px;border-bottom:1px solid var(--line);border-radius:0}
+  nav.main a.current{box-shadow:none;color:var(--red-3)}
+  .hero .wrap{grid-template-columns:1fr 360px;gap:44px}
+  .duo article{padding-right:36px}
+  .duo article+article{padding-left:36px}
+  .spec .wrap{grid-template-columns:1fr}
+}
+@media (min-width:601px) and (max-width:1080px){
+  .card{flex-direction:row;align-items:center;gap:40px;padding:30px 40px 30px 30px}
+  .card figure{margin:0;flex:none}
+}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .plate{max-width:560px}
+  .duo .wrap{grid-template-columns:1fr;gap:56px}
+  .duo article,.duo article+article{padding:0;border:0}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header .wrap{min-height:70px;gap:12px}
+  nav.main ul{padding:4px 20px 16px}
+  .logo .word{font-size:27px}
+  .logo .tag{font-size:12.5px;margin-top:4px;border-bottom-width:1.5px}
+  .head-call{display:none}
+  .hero{padding:30px 0 52px}
+  .hello{font-size:13px;margin-bottom:12px;gap:10px}
+  .hello::before{width:26px}
+  .hero h1{font-size:35px;margin-bottom:16px}
+  .hero .lead{font-size:17px}
+  .ctas{flex-direction:column;margin:22px 0 18px}
+  .rating{font-size:15px}
+  .plate{padding:4px 20px 18px}
+  .plate .row{padding:15px 0}
+  .sec{padding:60px 0}
+  .card{padding:24px 20px 30px}
+  .yelp{font-size:14px;padding:12px 14px}
+  .yelp .stars{font-size:12px;letter-spacing:0}
+  .btn-line{display:none}
+  .hero{background:radial-gradient(ellipse 120% 45% at 100% 100%,rgba(181,13,13,.45),transparent 70%),var(--black)}
+  footer .wrap{padding-bottom:26px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:linear-gradient(180deg,var(--red-3),var(--red-2));color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--head);text-decoration:none;box-shadow:0 -8px 20px rgba(0,0,0,.6)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header><div class="wrap">
+  <a class="logo" href="#top" aria-label="Josho Auto, home"><span class="word">Josho Auto</span><span class="tag">European and Japanese Car Specialist</span></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <nav class="main" aria-label="Main">
+    <ul id="menu">
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">About Us</a></li>
+      <li><a href="#" onclick="return false">Services</a></li>
+      <li><a href="#" onclick="return false">Portfolio</a></li>
+      <li><a href="#" onclick="return false">Location</a></li>
+      <li><a href="#" onclick="return false">Reviews</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+  </nav>
+  <a class="head-call" href="tel:7145572601"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(714) 557-2601</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="hello">Welcome to Josho Auto</p>
+    <h1>Josho Auto is your <em>personal car specialist.</em></h1>
+    <p class="lead">Family operated, Josho Auto will take the best care of your car. Tomo Hanzaki, specialist for Josho Auto, will fix any problems you have for an affordable price.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:7145572601"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (714) 557-2601</a>
+      <a class="btn btn-line" href="mailto:joshoauto@gmail.com">Email us</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on Yelp · 60+ reviews</span></p>
+  </div>
+
+  <aside class="plate" aria-label="Location, hours and contact">
+    <div class="row">
+      <h3>Location</h3>
+      <p>2945 Randolph Ave. Unit D<br>Costa Mesa, CA 92626</p>
+    </div>
+    <div class="row">
+      <h3>Service Hours</h3>
+      <dl class="hours">
+        <dt>Monday–Friday</dt><dd>8:00am–5:00pm</dd>
+        <dt>Saturday</dt><dd>8:00am–12:00pm</dd>
+        <dd class="note">Call Us For Holiday Hours</dd>
+      </dl>
+    </div>
+    <div class="row">
+      <h3>Contact</h3>
+      <p><a class="tel" href="tel:7145572601"><small>Tele.</small>(714) 557-2601</a><br><a class="mail" href="mailto:joshoauto@gmail.com">joshoauto@gmail.com</a></p>
+    </div>
+    <div class="row">
+      <h3>Mechanic &amp; Specialist</h3>
+      <p class="name">Tomo Hanzaki</p>
+    </div>
+    <a class="yelp" href="https://www.yelp.com/biz/josho-auto-costa-mesa" target="_blank" rel="noopener"><span>Check out Josho Auto on Yelp</span><span class="stars">★★★★★</span></a>
+  </aside>
+</div></section>
+
+<section class="sec duo"><div class="wrap">
+  <article>
+    <h2><span class="bar" aria-hidden="true"></span>Car Repair and Tune-up</h2>
+    <p>Do you need an oil change, tune-up, or a repair? Do you live in Costa Mesa? Josho Auto is your trusty repair shop for any issue. Tomo Hanzaki is a European and Japanese car specialist and has years of experience working on the highest quality cars.</p>
+  </article>
+  <article>
+    <h2><span class="bar" aria-hidden="true"></span>Car Upgrade and Modification</h2>
+    <p>Josho Auto will upgrade any part in your car. If you have any kind of preferred modification to your car, Josho Auto is your one stop shop for everything you need. Tom has over 35 years of experience and can modify any car. You tell him what you want and he will make it happen! He is located in Costa Mesa, right by the 405.</p>
+  </article>
+</div></section>
+
+<section class="sec spec"><div class="wrap">
+  <article class="card">
+    <figure><img src="img/ferrari-wheel.png" alt="Ferrari alloy wheel" width="174" height="172"></figure>
+    <div>
+      <h2>Certified Auto Technician for High End Vehicles</h2>
+      <p>Tomo is a certified specialist for high end vehicles. He has repair and service experience with Ferrari, Lamborghini, Porsche, Rolls Royce, Bentley, Lotus. If you have any questions about your vehicle, feel free to call <a href="tel:7145572601">(714) 557-2601</a>. Also, you can just come by his shop in Costa Mesa.</p>
+    </div>
+  </article>
+  <article class="card">
+    <figure><img src="img/rotary-engine.png" alt="Mazda rotary engine housing and rotor" width="171" height="192"></figure>
+    <div>
+      <h2>Mazda Rotary Engine Specialist</h2>
+      <p>Tomo Hanzaki is trained and Certified as a Mazda Serviceman from the Mazda Corporation and passed the Qualification Test in 1995. Tom has since serviced, rebuilt, and repaired Mazda Rotary Engines. He has substantial experience working on Japanese cars and can service any of your rotary engine needs.</p>
+    </div>
+  </article>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Portfolio</a>
+    <a href="#" onclick="return false">Location</a>
+    <a href="#" onclick="return false">Reviews</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <div class="fine">
+    <span>Copyright Joshoauto.com 2009-2026</span>
+    <span>2945 Randolph Ave. Unit D, Costa Mesa, CA 92626 · <a href="tel:7145572601">(714) 557-2601</a> · <a href="mailto:joshoauto@gmail.com">joshoauto@gmail.com</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:7145572601"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (714) 557-2601</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
