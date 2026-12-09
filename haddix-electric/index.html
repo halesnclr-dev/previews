@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Haddix Electric Company | COMMERCIAL | RESIDENTIAL | INDUSTRIAL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#061019; --night-2:#0a1824; --deep:#0d2333; --cyan:#22c3f2; --cyan-2:#0594d0; --ice:#dff4fc;
+  --red:#d13a2b; --red-2:#b32b1e; --ink:#0f1a22; --text:#33414b; --muted:#62707a; --line:#dde5ea; --paper:#f3f7f9;
+  --display:"Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --sans:"Barlow", "Segoe UI", Arial, sans-serif;
+  --r:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:#fff;font-size:17.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.kicker{display:flex;align-items:center;gap:12px;font:700 14px/1.2 var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--cyan-2);margin-bottom:14px}
+.kicker::before{content:"";width:28px;height:2px;background:currentColor}
+h2{font:800 clamp(32px,3.6vw,46px)/1.04 var(--display);text-transform:uppercase;letter-spacing:.01em;color:var(--ink)}
+
+/* header */
+header.site{background:var(--night);position:sticky;top:0;z-index:30;border-bottom:1px solid rgba(34,195,242,.25)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px;position:relative}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff}
+.brand img{width:62px;height:62px;border-radius:50%;box-shadow:0 0 0 2px rgba(34,195,242,.35),0 0 24px rgba(34,195,242,.35)}
+.brand b{font:800 30px/1 var(--display);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.brand b span{color:var(--cyan)}
+nav.main{display:flex;align-items:center;gap:8px}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main ul a{display:block;white-space:nowrap;padding:12px 16px;font:700 16px/1 var(--display);letter-spacing:.14em;color:#d6e6ee;text-decoration:none}
+nav.main ul a:hover{color:var(--cyan)}
+.head-call{display:inline-flex;align-items:center;gap:9px;margin-left:12px;padding:13px 18px;background:var(--red);color:#fff;border-radius:var(--r);font:700 18px/1 var(--display);letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.head-call:hover{background:var(--red-2)}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.25);border-radius:var(--r);width:46px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;padding:84px 0 92px;
+  background:url(img/traces.svg) center/cover no-repeat,radial-gradient(60% 90% at 78% 45%,rgba(34,195,242,.28) 0,rgba(5,148,208,.12) 35%,rgba(6,16,25,0) 70%),linear-gradient(180deg,var(--night) 0,var(--deep) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.hero .kicker{color:var(--cyan)}
+.hero h1{font:800 clamp(46px,5.6vw,78px)/.98 var(--display);text-transform:uppercase;letter-spacing:.005em;margin-bottom:24px}
+.hero h1 em{font-style:normal;color:var(--cyan);text-shadow:0 0 28px rgba(34,195,242,.45)}
+.hero .lead{font-size:19.5px;line-height:1.6;color:#c9d8e0;max-width:33em}
+.hero .lead b{color:#fff;font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:var(--r);font:700 19px/1 var(--display);letter-spacing:.05em;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 26px -12px rgba(209,58,43,.8)}
+.btn-red:hover{background:var(--red-2)}
+.btn-line{border:2px solid rgba(34,195,242,.55);color:#fff}
+.btn-line:hover{border-color:var(--cyan);color:var(--cyan)}
+.trust{display:flex;flex-wrap:wrap;gap:10px}
+.trust span{display:inline-flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid rgba(255,255,255,.14);border-radius:40px;background:rgba(255,255,255,.04);font:600 14.5px/1.2 var(--sans);color:#d8e5ec}
+.trust span b{font:800 17px/1 var(--display);color:#fff;letter-spacing:.02em}
+.trust .aplus b{color:#ffd24a}
+.power{position:relative;justify-self:center;width:360px;height:360px;display:grid;place-items:center}
+.power::before,.power::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(34,195,242,.35)}
+.power::before{inset:0;box-shadow:0 0 60px rgba(34,195,242,.18) inset}
+.power::after{inset:46px;border-color:rgba(34,195,242,.55);border-style:dashed}
+.power img{position:relative;width:180px;height:180px;border-radius:50%;box-shadow:0 0 0 4px rgba(255,255,255,.9),0 0 0 9px rgba(34,195,242,.45),0 0 70px 10px rgba(34,195,242,.45)}
+.power .since{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);background:var(--night);border:1px solid rgba(34,195,242,.5);border-radius:40px;padding:8px 18px;font:700 15px/1 var(--display);letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);white-space:nowrap}
+
+/* trace divider */
+.trace{height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='22'%3E%3Cpath d='M0 11H70L80 4H150L160 11H240' fill='none' stroke='%2322c3f2' stroke-width='2'/%3E%3Ccircle cx='80' cy='4' r='3' fill='%2322c3f2'/%3E%3Ccircle cx='150' cy='4' r='3' fill='%2322c3f2'/%3E%3C/svg%3E") repeat-x center/240px 22px;background-color:var(--deep)}
+
+/* safety */
+.safety{padding:92px 0 86px}
+.safety .wrap{display:grid;grid-template-columns:268px 1fr;gap:72px;align-items:start}
+.safety figure img{width:268px}
+.safety p{font-size:19px;line-height:1.75;margin-bottom:18px;max-width:40em}
+.safety p strong{color:var(--ink);font-weight:700}
+.safety h2{margin-bottom:22px}
+.knows{margin-top:34px;padding-top:30px;border-top:1px solid var(--line)}
+.knows p{font-size:17.5px;color:var(--text);margin-bottom:18px}
+.work{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.work li{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;font:600 16px/1.35 var(--sans);color:var(--ink)}
+.work li::before{content:"";flex:none;width:10px;height:16px;margin-top:2px;background:var(--cyan-2);clip-path:polygon(60% 0,0 58%,45% 58%,30% 100%,100% 38%,55% 38%)}
+.knows .relocate{max-width:none;color:#e6f2f8;margin-top:20px;display:flex;align-items:center;gap:14px;background:var(--night);color:#e6f2f8;border-radius:var(--r);padding:18px 22px;font-weight:600}
+.relocate::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
+
+/* call promise */
+.promise{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:88px 0}
+.promise .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.promise h2{margin-bottom:22px}
+.promise p{font-size:18px;margin-bottom:16px}
+.powered{background:linear-gradient(160deg,var(--deep),var(--night));color:#fff;border-radius:var(--r);padding:42px 40px;position:relative;overflow:hidden;box-shadow:0 30px 60px -32px rgba(6,16,25,.8)}
+.powered::before{content:"";position:absolute;inset:0;background:url(img/traces.svg) center/cover no-repeat;opacity:.9}
+.powered>*{position:relative}
+.powered blockquote{font:700 clamp(28px,2.8vw,36px)/1.15 var(--display);text-transform:uppercase;letter-spacing:.01em;margin-bottom:26px}
+.powered blockquote em{font-style:normal;color:var(--cyan)}
+.bigphone{display:inline-flex;align-items:center;gap:14px;font:800 clamp(36px,3.8vw,48px)/1 var(--display);color:#fff;text-decoration:none;letter-spacing:.02em}
+.bigphone .ph{width:34px;height:34px;color:var(--red);background:#fff;border-radius:50%;padding:7px}
+.bigphone:hover{color:var(--cyan)}
+
+/* visit */
+.visit{padding:88px 0 92px}
+.visit .wrap{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:center}
+.shop{position:relative;width:340px}
+.shop img{width:300px;border-radius:var(--r);border:8px solid #fff;box-shadow:0 22px 44px -24px rgba(6,16,25,.55)}
+.shop::before{content:"";position:absolute;left:30px;top:30px;width:300px;height:225px;border:2px solid var(--cyan);border-radius:var(--r);z-index:-1}
+.shop{z-index:0}
+.visit p{font-size:19px;margin-bottom:12px}
+.visit .addr{display:inline-block;font:800 30px/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em;color:var(--ink);margin:6px 0 18px}
+.visit .ctas{margin:8px 0 34px}
+.btn-dark{background:var(--night);color:#fff}
+.btn-dark:hover{background:var(--deep)}
+.btn-ghost{border:2px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--cyan-2)}
+.sign{display:flex;align-items:center;gap:18px;padding-top:26px;border-top:1px solid var(--line)}
+.sign img{width:56px;height:56px;border-radius:50%}
+.sign p{margin:0;font-size:16.5px;line-height:1.45;color:var(--muted)}
+.sign p b{display:block;font:italic 700 26px/1.1 var(--display);color:var(--ink);letter-spacing:.01em}
+
+footer{background:var(--night);color:#93a7b3;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;padding-top:30px;padding-bottom:32px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font:700 15px/1.5 var(--display);letter-spacing:.14em}
+footer nav a:hover{color:var(--cyan)}
+.fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.1)}
+.fine a{color:#fff;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .hero .wrap{grid-template-columns:1.3fr 1fr;gap:32px}
+  .power{width:300px;height:300px}
+  .power::after{inset:36px}
+  .work{grid-template-columns:repeat(2,1fr)}
+  .safety .wrap{grid-template-columns:220px 1fr;gap:48px}
+  .safety figure img{width:220px}
+}
+@media (max-width:1060px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--night-2);padding:6px 32px 14px;border-bottom:2px solid var(--cyan-2);box-shadow:0 18px 26px -16px rgba(0,0,0,.6)}
+  nav.main ul.open{display:flex}
+  nav.main ul a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:18px}
+  .burger{display:block}
+}
+@media (max-width:920px){
+  .hero .wrap{grid-template-columns:1fr}
+  .power{display:none}
+  .safety .wrap,.promise .wrap{grid-template-columns:1fr;gap:40px}
+  .safety figure{display:none}
+  .visit .wrap{grid-template-columns:1fr;gap:44px}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.site .wrap{min-height:68px;gap:12px}
+  .brand{gap:10px}
+  .brand img{width:46px;height:46px}
+  .brand b{font-size:23px}
+  .head-call{display:none}
+  nav.main ul{padding:4px 20px 12px}
+  .hero{padding:36px 0 48px}
+  .hero .kicker{font-size:12.5px;letter-spacing:.16em;margin-bottom:12px}
+  .hero .kicker::before{width:18px}
+  .hero h1{font-size:44px;margin-bottom:14px}
+  .hero .lead{font-size:16.5px;line-height:1.55}
+  .ctas{flex-direction:column;gap:10px;margin:22px 0 18px}
+  .ctas .btn{width:100%}
+  .trust{gap:8px}
+  .trust span{padding:7px 12px;font-size:13.5px}
+  .safety,.promise,.visit{padding:56px 0}
+  .safety p{font-size:17px}
+  .work{grid-template-columns:1fr;gap:8px}
+  .work li{padding:12px 14px;font-size:15.5px}
+  .powered{padding:30px 22px}
+  .bigphone{font-size:34px}
+  .bigphone .ph{width:30px;height:30px}
+  .shop{width:auto;max-width:320px;margin-right:22px}
+  .shop img{width:100%}
+  .shop::before{left:18px;top:18px;width:100%;height:auto;bottom:-18px}
+  .visit .addr{font-size:25px}
+  .visit p{font-size:17px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 21px var(--display);letter-spacing:.04em;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3);border-top:3px solid var(--night)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Haddix Electric, home"><img src="img/emblem.png" alt="" width="180" height="180"><b>Haddix <span>Electric</span></b></a>
+  <nav class="main" aria-label="Main">
+    <ul id="menu">
+      <li><a href="#" onclick="return false">RESIDENTIAL</a></li>
+      <li><a href="#" onclick="return false">COMMERCIAL</a></li>
+      <li><a href="#" onclick="return false">INDUSTRIAL</a></li>
+      <li><a href="#" onclick="return false">CONTACT US</a></li>
+    </ul>
+    <a class="head-call" href="tel:3133867288"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>313 386 7288</a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="kicker">Commercial | Residential | Industrial</p>
+    <h1>Electrical safety is <em>nothing to gamble with.</em></h1>
+    <p class="lead"><b>Haddix Electric</b> has been proudly and safely serving the electrical needs of Downriver and the surrounding communities since 1988.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:3133867288"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 313 386 7288</a>
+      <a class="btn btn-line" href="#visit">5729 Allen Road, Allen Park</a>
+    </div>
+    <div class="trust">
+      <span class="aplus"><b>A+</b> BBB rating</span>
+      <span><b>Licensed</b> and Insured</span>
+      <span>Member of Allen Park Chamber of Commerce</span>
+    </div>
+  </div>
+  <div class="power" aria-hidden="true">
+    <img src="img/emblem.png" alt="" width="180" height="180">
+    <span class="since">Since 1988</span>
+  </div>
+</div></section>
+<div class="trace" aria-hidden="true"></div>
+
+<section class="safety"><div class="wrap">
+  <figure><img src="img/pliers.jpg" alt="An electrician cutting wires with pliers" width="268" height="516"></figure>
+  <div>
+    <h2>Welcome to Haddix Electric</h2>
+    <p>Haddix Electric takes electrical work seriously, which is why you can depend on Haddix Electric to provide <strong>the professionalism and knowledge you expect</strong> and <strong>the courtesy and respect that is deserved</strong>, at a price you can afford.</p>
+    <div class="knows">
+      <p>Our vast knowledge of electrical services doing Commercial, Residential and Industrial work ranges from:</p>
+      <ul class="work">
+        <li>changing service panels from fuses to breakers</li>
+        <li>220 lines for stove or dryer</li>
+        <li>lighting</li>
+        <li>installing dedicated or standard circuits</li>
+        <li>city code violation repairs</li>
+        <li>whole house generators</li>
+        <li>transfer switches for whole house or portable generators</li>
+        <li>new parking lot lighting installation</li>
+        <li>troubleshooting and repair</li>
+      </ul>
+      <p class="relocate">We also offer decommissioning and re-commissioning for business relocations.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="promise"><div class="wrap">
+  <div>
+    <h2>Treated with importance. Handled in a timely manner.</h2>
+    <p>When you call Haddix Electric, your call will be treated with importance and your situation will be handled in a timely manner.</p>
+    <p>When you make your appointment you will be kept updated on any time delays due to unforeseen situations, as we are aware of how valuable your time is.</p>
+  </div>
+  <div class="powered">
+    <blockquote>When you call Haddix Electric you will know you reached the right company to <em>keep you powered up.</em></blockquote>
+    <a class="bigphone" href="tel:3133867288"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>313 386 7288</a>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="shop"><img src="img/storefront.jpg" alt="The Haddix Electric storefront on Allen Road" width="300" height="225"></div>
+  <div>
+    <p>Haddix Electric is a licensed and insured business located at</p>
+    <span class="addr">5729 Allen Road in Allen Park, Michigan.</span>
+    <p>We look forward to hearing from you.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:3133867288"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 313 386 7288</a>
+    </div>
+    <div class="sign">
+      <img src="img/emblem.png" alt="" width="180" height="180">
+      <p>Sincerely,<b>Steve Haddix</b>Master Electrician, President/Owner · Haddix Electric</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#" onclick="return false">RESIDENTIAL</a>
+    <a href="#" onclick="return false">COMMERCIAL</a>
+    <a href="#" onclick="return false">INDUSTRIAL</a>
+    <a href="#" onclick="return false">CONTACT US</a>
+  </nav>
+  <a href="tel:3133867288" style="color:#fff;font-weight:600;text-decoration:none">313 386 7288</a>
+  <div class="fine">
+    <span>Copyright 2026 Haddix Electric Company. Licensed and Insured.</span>
+    <span>Member of Allen Park Chamber of Commerce</span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:3133867288"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 313 386 7288</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
