@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Charles P. Flynn Plumbing &amp; Heating | Wallingford, CT | 203-265-9820</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,600;0,700;1,500;1,600;1,700&family=Open+Sans:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1f3b63; --navy-deep:#14284a; --navy-ink:#0e1d36;
+  --pipe:#ff2931; --pipe-hi:#ff7a7f; --pipe-lo:#c4121b; --red:#e2232b; --red-dark:#c41820;
+  --stone:#aaa19c; --mist:#f1eeeb; --paper:#f8f6f4; --line:#e2ddd8;
+  --ink:#152338; --muted:#56606f; --sky:#dce8f4;
+  --serif:"Gelasio", Georgia, "Times New Roman", serif;
+  --sans:"Open Sans", Verdana, Arial, sans-serif;
+  --r:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:19px;height:19px;fill:currentColor;flex:none}
+
+/* ---------- logo, redrawn from their pipe wordmark ---------- */
+.logo{display:block;width:282px;text-decoration:none}
+.logo svg{display:block;width:100%;height:auto;overflow:visible}
+
+/* ---------- header ---------- */
+header.top{background:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;min-height:116px;padding-top:12px;padding-bottom:12px}
+.head-call{display:flex;align-items:center;gap:28px;text-align:right}
+.head-call .slot{display:flex;flex-direction:column;line-height:1.2}
+.head-call small{font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.head-call a{text-decoration:none;font:800 26px/1 var(--sans);font-stretch:88%;color:var(--navy)}
+.head-call a:hover{color:var(--red)}
+.head-call .slot+.slot{padding-left:28px;border-left:1px solid var(--line)}
+.head-call .slot+.slot a{color:var(--red)}
+
+/* ---------- nav ---------- */
+nav.bar{background:var(--navy);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 rgba(255,255,255,.06) inset}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:56px;position:relative}
+nav.bar ul{display:flex;list-style:none;gap:4px}
+nav.bar li a{display:block;padding:18px 18px;font:700 15px/1 var(--sans);color:#d5deea;text-decoration:none;letter-spacing:.01em}
+nav.bar li a:hover{color:#fff}
+nav.bar li a.current{color:#fff;box-shadow:inset 0 -4px 0 var(--pipe)}
+.lic-mini{font:600 13.5px/1 var(--sans);color:#aebcd0;letter-spacing:.02em}
+.lic-mini b{color:#fff;font-weight:700}
+.bar-tel{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:800 16px/1 var(--sans)}
+.bar-tel .ph{width:16px;height:16px;color:#ff8f93}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-11px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto;border-radius:1px}
+
+/* ---------- hero ---------- */
+.hero{background:radial-gradient(120% 90% at 85% 10%,#2a4a78 0,var(--navy) 45%,var(--navy-deep) 100%);color:#fff;padding:60px 0 72px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 424px;gap:60px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 13.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#c9d6e8;margin-bottom:20px}
+.eyebrow:before{content:"";width:28px;height:4px;border-radius:2px;background:var(--pipe)}
+.hero h1{font:italic 700 clamp(38px,4.1vw,53px)/1.1 var(--serif);letter-spacing:-.01em;margin-bottom:22px;text-wrap:balance}
+.hero h1 em{font-style:italic;color:#ffd9da}
+.hero .lead{font-size:19px;line-height:1.6;color:#dbe4ef;max-width:31em}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;padding:17px 26px;border-radius:var(--r);font:800 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px -12px rgba(226,35,43,.9)}
+.btn-red:hover{background:var(--red-dark)}
+.btn-line{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn-line:hover{border-color:#fff}
+.btn-line small{font:600 14px/1 var(--sans);color:#c9d6e8}
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px}
+.rating{display:flex;align-items:center;gap:10px;font:500 15.5px/1.3 var(--sans);color:#c9d6e8}
+.rating .stars{color:#ffc53d;letter-spacing:2px;font-size:18px}
+.rating strong{color:#fff;font-weight:800}
+.hero-pic{position:relative;justify-self:end}
+.hero-pic figure{background:#fff;padding:12px;border-radius:4px;box-shadow:0 30px 60px -28px rgba(0,0,0,.75);width:424px;max-width:100%;transform:rotate(1.2deg)}
+.hero-pic img{width:400px;border-radius:2px}
+
+/* license plate */
+.plate{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:250px;padding:9px 22px 10px;border-radius:9px;background:linear-gradient(180deg,#fff 0,#eef4fa 45%,#cfdff0 100%);color:var(--navy-ink);border:2px solid #0f2442;box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 4px #9fb6d0,0 8px 18px -10px rgba(0,0,0,.6);position:relative}
+.plate:before,.plate:after{content:"";position:absolute;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:#8fa4bd;box-shadow:inset 0 1px 1px rgba(0,0,0,.4)}
+.plate:before{left:9px}.plate:after{right:9px}
+.plate small{font:800 10.5px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#2c4c78}
+.plate b{font:800 21px/1.15 var(--sans);font-stretch:78%;letter-spacing:.06em;margin-top:4px;white-space:nowrap}
+.plate b i{font-style:normal;color:#9fb0c6;margin:0 6px}
+
+/* ---------- the pipe (signature, from their logo) ---------- */
+.pipe{position:relative;height:18px;background:linear-gradient(180deg,var(--pipe-hi) 0,var(--pipe) 28%,var(--pipe) 62%,var(--pipe-lo) 100%);z-index:2}
+.pipe i{position:absolute;top:-5px;width:16px;height:28px;border-radius:3px;background:linear-gradient(180deg,#ff8f93 0,#f0262e 30%,#e01d25 65%,#a90f17 100%);box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.pipe i:nth-child(1){left:12%}.pipe i:nth-child(2){left:50%}.pipe i:nth-child(3){left:88%}
+
+/* ---------- work ---------- */
+.sec{padding:104px 0}
+.kicker{display:block;font:700 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:16px}
+h2{font:italic 700 clamp(30px,3.3vw,42px)/1.14 var(--serif);color:var(--navy);letter-spacing:-.005em;text-wrap:balance}
+.work .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:72px;align-items:center}
+.work h2{margin-bottom:26px}
+.work p{color:#2c3647;margin-bottom:20px;max-width:34em}
+.work p.first{font-size:19.5px;line-height:1.6;color:var(--ink)}
+.work figure{background:#fff;padding:10px;border-radius:4px;box-shadow:0 22px 44px -26px rgba(20,40,74,.55);border:1px solid var(--line);width:322px;max-width:100%;justify-self:center;transform:rotate(-1.2deg)}
+.work figure img{width:300px;border-radius:2px}
+.card{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:64px;background:var(--mist);border-radius:var(--r);overflow:hidden}
+.card p{margin:0;padding:34px 40px;color:#2c3647;font-size:18px;max-width:none}
+.card p+p{border-left:1px solid var(--line)}
+.card p:first-child{box-shadow:inset 5px 0 0 var(--navy)}
+
+/* ---------- statement ---------- */
+.statement{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:84px 0;text-align:center}
+.statement blockquote{max-width:880px;margin:0 auto;font:italic 600 clamp(28px,3.4vw,42px)/1.3 var(--serif);color:var(--navy);text-wrap:balance}
+.statement blockquote:before,.statement blockquote:after{content:"";display:block;width:64px;height:8px;border-radius:4px;background:linear-gradient(180deg,var(--pipe-hi),var(--pipe) 40%,var(--pipe-lo));margin:0 auto 30px}
+.statement blockquote:after{margin:30px auto 0}
+
+/* ---------- memberships ---------- */
+.members .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.badge{display:flex;flex-direction:column;align-items:center;text-align:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:0 28px 30px;box-shadow:0 18px 34px -30px rgba(20,40,74,.5)}
+.badge .well{height:168px;display:flex;align-items:center;justify-content:center;width:100%;border-bottom:1px solid var(--line);margin-bottom:22px}
+.badge p{font:600 17px/1.45 var(--sans);color:var(--ink);max-width:16em}
+
+/* ---------- contact ---------- */
+.contact{background:var(--navy-deep);color:#dbe4ef;padding:96px 0;position:relative}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.contact h2{color:#fff;margin-bottom:18px}
+.contact .sub{font-size:18px;color:#c9d6e8;margin-bottom:30px}
+.lines{display:grid;gap:14px}
+.line{display:flex;align-items:center;justify-content:space-between;gap:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:22px 26px;text-decoration:none;transition:background .15s,border-color .15s}
+.line:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)}
+.line span{display:flex;flex-direction:column;gap:6px}
+.line small{font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#9fb0c6}
+.line b{font:800 32px/1 var(--sans);font-stretch:88%;color:#fff;letter-spacing:.01em}
+.line .go{width:52px;height:52px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;flex:none;color:#fff}
+.line.em .go{background:transparent;border:2px solid var(--pipe);color:#ff9a9e}
+.where{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:26px;font-size:16px;color:#c9d6e8}
+.where b{color:#fff;font-weight:700}
+
+/* ---------- footer ---------- */
+footer{background:var(--navy-ink);color:#9fb0c6;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:30px;padding-bottom:32px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:700}
+footer a{color:#fff;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr) 380px;gap:44px}
+  .hero-pic figure{width:380px}
+  .hero-pic img{width:356px}
+  .work .wrap{gap:56px}
+}
+@media (max-width:960px){
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--navy-deep);padding:6px 32px 18px;box-shadow:0 18px 28px -18px rgba(0,0,0,.7)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:16px}
+  nav.bar li a.current{box-shadow:none;color:#fff}
+  .burger{display:block}
+  .hero .wrap,.work .top,.contact .wrap{grid-template-columns:minmax(0,1fr);gap:44px}
+  .hero-pic figure{width:auto}
+  .hero-pic{justify-self:start}
+  .members .wrap{gap:18px}
+}
+@media (max-width:760px){
+  .head-call .slot+.slot{display:none}
+  .members .wrap{grid-template-columns:1fr}
+  .badge{flex-direction:row;text-align:left;padding:18px 22px;gap:20px}
+  .badge .well{height:auto;width:130px;flex:none;border:0;margin:0}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:84px;padding-top:10px;padding-bottom:10px}
+  .logo{width:204px}
+  .head-call{display:none}
+  nav.bar .wrap{min-height:54px}
+  nav.bar ul{padding:6px 20px 16px}
+  .bar-tel{font-size:18px}
+  .bar-tel .ph{width:19px;height:19px;color:#fff}
+  .hero{padding:34px 0 48px}
+  .eyebrow{font-size:12px;letter-spacing:.14em;margin-bottom:16px}
+  .hero h1{font-size:33px;line-height:1.12;margin-bottom:16px}
+  .hero .lead{font-size:17px}
+  .ctas{flex-direction:column;gap:10px;margin:24px 0 22px}
+  .btn{padding:16px 20px}
+  .trust{gap:14px}
+  .plate{min-width:0}
+  .plate b{font-size:19px}
+  .hero-pic figure{padding:8px;transform:none;width:auto}
+  .hero-pic img{width:100%}
+  .pipe{height:14px}
+  .pipe i{top:-4px;width:12px;height:22px}
+  .sec{padding:64px 0}
+  .work p.first{font-size:18px}
+  .work figure{transform:none;padding:8px;width:316px;justify-self:start}
+  .card{grid-template-columns:1fr;margin-top:40px}
+  .card p{padding:24px 22px;font-size:16.5px}
+  .card p+p{border-left:0;border-top:1px solid var(--line)}
+  .statement{padding:56px 0}
+  .statement blockquote{font-size:26px}
+  .statement blockquote:before{margin-bottom:22px}.statement blockquote:after{margin-top:22px}
+  .badge{padding:16px 16px;gap:16px}
+  .badge .well{width:118px}
+  .badge p{font-size:15.5px}
+  .contact{padding:60px 0}
+  .contact .wrap{gap:26px}
+  .contact .sub{margin-bottom:0}
+  .line{padding:18px 18px}
+  .line b{font-size:26px}
+  .line .go{width:46px;height:46px}
+  footer .wrap{padding-top:26px;padding-bottom:28px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:62px;box-shadow:0 -8px 20px rgba(0,0,0,.25)}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;color:#fff;font:800 17.5px/1 var(--sans)}
+  .callbar a.main{flex:1.6;background:var(--red)}
+  .callbar a.em{flex:1;background:var(--navy-deep);font-size:14px;font-weight:700;flex-direction:column;gap:4px;border-top:3px solid var(--pipe)}
+  .callbar a.em small{font:700 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#9fb0c6}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Charles P. Flynn Plumbing &amp; Heating LLC, home">
+    <svg viewBox="0 0 352 122" role="img" aria-hidden="true">
+      <defs>
+        <linearGradient id="pv" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#c4121b"/><stop offset=".3" stop-color="#ff2931"/><stop offset=".55" stop-color="#ff6a70"/><stop offset=".8" stop-color="#ff2931"/><stop offset="1" stop-color="#c4121b"/></linearGradient>
+        <linearGradient id="ph" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c4121b"/><stop offset=".3" stop-color="#ff2931"/><stop offset=".55" stop-color="#ff6a70"/><stop offset=".8" stop-color="#ff2931"/><stop offset="1" stop-color="#c4121b"/></linearGradient>
+      </defs>
+      <!-- pipe run: down, elbow, across, elbow, down -->
+      <path d="M13 2 V44 Q13 61 30 61 H322 Q339 61 339 78 V120" fill="none" stroke="#ff2931" stroke-width="13"/>
+      <rect x="6.5" y="2" width="13" height="34" fill="url(#pv)"/>
+      <rect x="44" y="54.5" width="264" height="13" fill="url(#ph)"/>
+      <rect x="332.5" y="90" width="13" height="30" fill="url(#pv)"/>
+      <!-- couplings -->
+      <rect x="3" y="30" width="20" height="7" rx="1.5" fill="#e01d25"/>
+      <rect x="36" y="51" width="7" height="20" rx="1.5" fill="#e01d25"/>
+      <rect x="309" y="51" width="7" height="20" rx="1.5" fill="#e01d25"/>
+      <rect x="329" y="84" width="20" height="7" rx="1.5" fill="#e01d25"/>
+      <text x="40" y="38" textLength="290" lengthAdjust="spacingAndGlyphs" font-family="Open Sans, Verdana, Arial, sans-serif" font-weight="800" font-size="33" fill="#183963">Charles P. Flynn</text>
+      <text x="2" y="104" textLength="318" lengthAdjust="spacingAndGlyphs" font-family="Open Sans, Verdana, Arial, sans-serif" font-weight="800" font-size="27" fill="#183963">Plumbing &amp; Heating LLC</text>
+    </svg>
+  </a>
+  <div class="head-call">
+    <div class="slot"><small>Call</small><a href="tel:2032659820">203-265-9820</a></div>
+    <div class="slot"><small>Cell emergency</small><a href="tel:2036712959">203-671-2959</a></div>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Safety</a></li>
+    <li><a href="#" onclick="return false">Bio-Clean</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:2032659820"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>203-265-9820</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Fully Licensed and Insured</p>
+    <h1>Providing Prompt Professional Service to the Wallingford area <em>since 1985!</em></h1>
+    <p class="lead">Charles P. Flynn Plumbing &amp; Heating is your complete source for all your residential and commercial plumbing needs.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:2032659820"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 203-265-9820</a>
+      <a class="btn btn-line" href="tel:2036712959"><small>Cell emergency</small>203-671-2959</a>
+    </div>
+    <div class="trust">
+      <p class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on Angi · 3 reviews</span></p>
+      <div class="plate" aria-label="CT License P1-203470, S3-308514"><small>CT License</small><b>P1-203470<i>·</i>S3-308514</b></div>
+    </div>
+  </div>
+  <div class="hero-pic">
+    <figure><img src="img/chaz.jpg" alt="Charles Flynn beside his Charles P. Flynn Plumbing &amp; Heating truck" width="400" height="271"></figure>
+  </div>
+</div></section>
+<div class="pipe" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<section class="sec work"><div class="wrap">
+  <div class="top">
+    <div>
+      <span class="kicker">Residential and commercial</span>
+      <h2>We guarantee to fix it right the first time</h2>
+      <p class="first">Whether it's a dripping faucet or an emergency pipe repair job, we have the training and the tools to handle both small and large plumbing jobs and we guarantee to fix it right the first time.</p>
+      <p>Our goal for this site is to provide a close-up look at our company, inform you of our services and show our commitment to protecting your health and safety.</p>
+    </div>
+    <figure><img src="img/truck.jpg" alt="The Charles P. Flynn Plumbing &amp; Heating service truck" width="300" height="225"></figure>
+  </div>
+  <div class="card">
+    <p>We offer repairs and remodeling services for small or large residential and commercial projects plus a wide selection of plumbing and heating fixtures and products.</p>
+    <p>We assist you in making the right decision for your home or business as well as your budget.</p>
+  </div>
+</div></section>
+
+<section class="statement"><div class="wrap">
+  <blockquote>We thrive on neatness, promptness and a great job at a fair price.</blockquote>
+</div></section>
+
+<section class="sec members" aria-label="Memberships"><div class="wrap">
+  <div class="badge"><div class="well"><img src="img/phcc.png" alt="PHCC" width="150" height="113"></div><p>Connecticut Association of Plumbing, Heating, Cooling Contractors</p></div>
+  <div class="badge"><div class="well"><img src="img/pdl.png" alt="PDL" width="100" height="91"></div><p>Member of the Plumber's Discussion List</p></div>
+  <div class="badge"><div class="well"><img src="img/kiwanis.png" alt="Kiwanis International" width="109" height="56"></div><p>Member of the Kiwanis Club of Wallingford</p></div>
+</div></section>
+
+<div class="pipe" aria-hidden="true"><i></i><i></i><i></i></div>
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <span class="kicker" style="color:#ff9a9e">Wallingford, CT 06492</span>
+    <h2>Charles P. Flynn Plumbing &amp; Heating</h2>
+    <p class="sub">CT License P1-203470 S3-308514</p>
+  </div>
+  <div>
+    <div class="lines">
+      <a class="line" href="tel:2032659820"><span><small>Phone</small><b>203-265-9820</b></span><span class="go"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span></a>
+      <a class="line em" href="tel:2036712959"><span><small>Cell emergency</small><b>203-671-2959</b></span><span class="go"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span></a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Safety</a>
+    <a href="#" onclick="return false">Bio-Clean</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <span>Copyright 2026 Charles P. Flynn Plumbing &amp; Heating LLC All Rights Reserved</span>
+</div></footer>
+
+<div class="callbar">
+  <a class="main" href="tel:2032659820"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 203-265-9820</a>
+  <a class="em" href="tel:2036712959"><small>Cell emergency</small>203-671-2959</a>
+</div>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
