@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dowless Roofing and Metal, Inc. | "Established in 1946" | Wilmington, NC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Lora:ital,wght@0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#05082a; --night-2:#0b1240; --night-3:#141d5a; --electric:#2453ff; --sky:#8cc2ff;
+  --copper:#c4733a; --copper-2:#e0965f; --copper-3:#8f4a1f;
+  --paper:#f6f4f0; --ink:#121633; --body:#3d4160; --muted:#6c7090; --line:#e4e1da;
+  --sans:"Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  --serif:"Lora", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1220px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.dia{color:var(--copper-2);font-style:normal;font-weight:400;padding:0 .35em}
+
+/* standing-seam metal: the signature device */
+.seam{background:
+  repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 52px,rgba(255,255,255,.55) 52px 53px,rgba(0,0,0,.28) 53px 56px,rgba(255,255,255,0) 56px 58px),
+  linear-gradient(180deg,#d98a52 0%,#b86630 45%,#8f4a1f 100%)}
+
+/* header */
+header.site{background:var(--night);color:#fff;border-bottom:1px solid rgba(140,194,255,.14)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
+.brand{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff}
+.brand .mark{width:40px;height:40px;border-radius:6px;flex:none;background:repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 8px,rgba(255,255,255,.6) 8px 9px,rgba(0,0,0,.3) 9px 11px,rgba(255,255,255,0) 11px 13px),linear-gradient(180deg,#d98a52 0%,#b86630 45%,#8f4a1f 100%)}
+.brand b{display:block;font:800 23px/1.05 var(--sans);letter-spacing:-.01em}
+.brand small{display:block;font:italic 500 14.5px/1.2 var(--serif);color:var(--copper-2);margin-top:3px}
+.head-call{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;background:var(--electric);padding:13px 20px;border-radius:999px;font:700 17px/1 var(--sans);letter-spacing:.01em}
+.head-call:hover{background:#3a66ff}
+
+nav.main{background:var(--night-2);position:sticky;top:0;z-index:30;border-bottom:1px solid rgba(0,0,0,.4)}
+nav.main .wrap{display:flex;align-items:center;justify-content:space-between;min-height:50px;position:relative}
+nav.main ul{display:flex;list-style:none;width:100%;justify-content:space-between}
+nav.main li a{display:block;padding:16px 0;font:600 14px/1 var(--sans);letter-spacing:.02em;color:#c9d2f2;text-decoration:none;border-bottom:3px solid transparent}
+nav.main li a:hover{color:#fff}
+nav.main li a.current{color:#fff;border-bottom-color:var(--copper)}
+nav.main .nav-tel{display:none;align-items:center;gap:8px;color:#fff;font:700 17px/1 var(--sans);text-decoration:none}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-11px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:var(--night);color:#fff;padding-bottom:72px;position:relative}
+.hero .photo{position:relative;height:480px;overflow:hidden}
+.hero .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 46%}
+.hero .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,42,.0) 55%,rgba(5,8,42,.85) 100%)}
+.card{position:relative;z-index:2;margin:-150px auto 0;max-width:1100px;background:linear-gradient(180deg,rgba(14,22,74,.96),rgba(8,13,52,.98));border:1px solid rgba(140,194,255,.18);border-radius:18px;padding:44px 56px 40px;box-shadow:0 40px 70px -30px rgba(0,0,0,.8);display:grid;grid-template-columns:1.45fr 1fr;gap:44px;align-items:end}
+.card::before{content:"";position:absolute;left:56px;right:56px;top:-1px;height:5px;border-radius:0 0 4px 4px}
+.card .seamline{position:absolute;left:56px;top:-1px;width:150px;height:6px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,#d98a52,#8f4a1f)}
+.eyebrow{font:italic 600 18px/1.2 var(--serif);color:var(--copper-2);margin-bottom:12px}
+.hero h1{font:italic 700 clamp(44px,5vw,64px)/1.02 var(--serif);letter-spacing:-.015em}
+.hero h1 q{quotes:"\201C" "\201D"}
+.hero h1 q::before,.hero h1 q::after{color:var(--copper-2)}
+.hero .lead{font-size:19px;line-height:1.55;color:#cdd5f4;margin-bottom:24px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:999px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-copper{background:var(--copper);color:#fff}
+.btn-copper:hover{background:var(--copper-2)}
+.btn-line{border:2px solid rgba(140,194,255,.35);color:#fff}
+.btn-line:hover{border-color:#fff}
+.trust{display:grid;gap:6px;font:500 15.5px/1.35 var(--sans);color:#aeb9e4}
+.trust .stars{color:#ffc53d;letter-spacing:2px;font-size:16px;margin-right:6px}
+.trust strong{color:#fff}
+
+/* welcome + services */
+.intro{background:var(--paper);padding:96px 0}
+.intro .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.letter{background:#fff;border:1px solid var(--line);border-radius:16px;padding:44px 46px;box-shadow:0 30px 50px -40px rgba(18,22,51,.5);position:relative;overflow:hidden}
+.letter::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px}
+.letter h2{font:italic 700 clamp(28px,2.8vw,36px)/1.15 var(--serif);color:var(--night-3);margin-bottom:22px}
+.letter p{color:var(--body);font-size:18.5px;margin-bottom:18px}
+.letter p:last-child{margin-bottom:0}
+.letter p b{font-style:italic;color:var(--ink)}
+.offer .kick{font:700 13px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--copper-3);margin-bottom:22px;display:flex;align-items:center;gap:12px}
+.offer .kick::before{content:"";width:34px;height:10px;border-radius:2px;background:inherit}
+.list{list-style:none;border-top:1px solid #d9d5cc}
+.list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 0;padding:18px 0;border-bottom:1px solid #d9d5cc;font:700 clamp(22px,2.2vw,27px)/1.2 var(--serif);color:var(--ink)}
+.list li a{text-decoration:none;color:var(--ink);background-image:linear-gradient(var(--copper),var(--copper));background-size:0 2px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .2s}
+.list li a:hover{background-size:100% 2px}
+.list li .dia{font-size:.8em}
+.list li.fab{color:var(--copper-3)}
+
+/* seam band */
+.band{color:#fff;padding:54px 0;position:relative}
+.band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.band p{font:800 clamp(28px,3.4vw,44px)/1.1 var(--sans);letter-spacing:-.01em;text-shadow:0 2px 0 rgba(0,0,0,.25)}
+.band p .dia{color:#fff3e8;opacity:.8}
+.band .btn{background:var(--night);color:#fff}
+.band .btn:hover{background:var(--night-3)}
+
+/* photos */
+.work{padding:96px 0;background:#fff}
+.work .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.work h2{font:italic 700 clamp(32px,3.4vw,46px)/1.05 var(--serif);color:var(--night-3)}
+.work .head p{font:600 15px/1.3 var(--sans);color:var(--muted);letter-spacing:.02em}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.wall figure{border-radius:12px;overflow:hidden;background:var(--paper)}
+.wall figure img{width:100%;height:100%;object-fit:cover}
+.wall .w2{grid-column:span 2;aspect-ratio:2/1}
+.wall .w1{aspect-ratio:3/2}
+
+/* contact */
+.contact{background:var(--night);color:#cdd5f4;padding:90px 0 84px}
+.contact .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:center}
+.contact h2{font:italic 700 clamp(34px,3.8vw,50px)/1.05 var(--serif);color:#fff;margin-bottom:22px}
+.contact h2 q{quotes:"\201C" "\201D"}
+.bigphone{display:inline-block;font:800 clamp(40px,4.6vw,58px)/1 var(--sans);letter-spacing:-.02em;color:#fff;text-decoration:none;margin-bottom:10px}
+.bigphone:hover{color:var(--sky)}
+.contact .fax{font-size:17px;color:#98a3d2}
+.cbox{background:var(--night-2);border:1px solid rgba(140,194,255,.18);border-radius:16px;padding:34px 34px 30px}
+.cbox dl{display:grid;gap:20px}
+.cbox dt{font:700 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--copper-2);margin-bottom:7px}
+.cbox dd{font-size:18.5px;color:#fff;line-height:1.45}
+.cbox dd a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(140,194,255,.45)}
+.cbox dd a.dir{display:inline-block;margin-top:6px;font-size:15px;font-weight:600;color:var(--sky);border:0}
+
+footer{background:#03051c;color:#8d97c4;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 30px;padding-top:30px;padding-bottom:32px}
+footer .brand b{font-size:18px}
+footer .brand .mark{width:32px;height:32px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer nav a{color:#c9d2f2;text-decoration:none;font-weight:600;font-size:14px}
+footer nav a:hover{color:#fff}
+footer .fine{flex-basis:100%;border-top:1px solid rgba(255,255,255,.08);padding-top:16px}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--night-2);padding:4px 32px 16px;box-shadow:0 18px 24px -16px rgba(0,0,0,.6)}
+  nav.main ul.open{display:flex}
+  nav.main li a{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:16px}
+  nav.main li a.current{border-bottom-color:rgba(255,255,255,.08);color:var(--copper-2)}
+  .burger{display:block}
+}
+@media (max-width:1000px){
+  .card{grid-template-columns:1fr;gap:24px;margin:-120px 32px 0;padding:38px 40px 34px}
+  .intro .wrap{grid-template-columns:1fr;gap:48px}
+  .contact .wrap{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:760px){
+  .head-call{display:none}
+  nav.main .nav-tel{display:inline-flex}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.site .wrap{min-height:70px}
+  .brand{gap:11px}
+  .brand .mark{width:32px;height:32px}
+  .brand b{font-size:18px}
+  .brand small{font-size:13px}
+  nav.main ul{padding:4px 20px 14px}
+  .hero{padding-bottom:56px}
+  .hero .photo{height:230px}
+  .card{margin:-60px 14px 0;padding:26px 22px 24px;border-radius:14px}
+  .card .seamline{left:22px;width:110px}
+  .eyebrow{font-size:16px;margin-bottom:8px}
+  .hero h1{font-size:40px}
+  .hero .lead{font-size:17px;margin-bottom:20px}
+  .ctas{flex-direction:column}
+  .btn{padding:16px 18px}
+  .trust{font-size:14.5px}
+  .intro,.work{padding:60px 0}
+  .letter{padding:28px 22px 28px 26px}
+  .letter p{font-size:17px}
+  .list li{font-size:21px;padding:14px 0}
+  .band{padding:40px 0}
+  .band p{font-size:27px}
+  .band .btn{width:100%}
+  .work .head{flex-direction:column;align-items:flex-start;gap:8px;margin-bottom:24px}
+  .wall{grid-template-columns:1fr 1fr;gap:8px}
+  .wall figure{border-radius:8px}
+  .contact{padding:60px 0}
+  .bigphone{font-size:40px}
+  .cbox{padding:26px 22px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--copper);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 19px/1 var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.28)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Dowless Roofing and Metal, Inc., home"><span class="mark seam" aria-hidden="true"></span><span><b>Dowless Roofing and Metal, Inc.</b><small>"Established in 1946"</small></span></a>
+  <a class="head-call" href="tel:9107910645"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>910-791-0645</a>
+</div></header>
+
+<nav class="main" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Products</a></li>
+    <li><a href="#" onclick="return false">Videos / Photo Gallery</a></li>
+    <li><a href="#" onclick="return false">Testimonies</a></li>
+    <li><a href="#" onclick="return false">Frequently Asked Questions</a></li>
+    <li><a href="#" onclick="return false">What to Expect</a></li>
+    <li><a href="#" onclick="return false">Request An Estimate</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul>
+  <a class="nav-tel" href="tel:9107910645"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>910-791-0645</a>
+</div></nav>
+
+<section class="hero">
+  <div class="photo">
+    <picture>
+      <source media="(max-width:600px)" srcset="img/slate-house-m.jpg" width="900" height="900">
+      <img src="img/slate-house.jpg" alt="Stone house with a slate-look roof and copper gutters" width="1920" height="1279">
+    </picture>
+  </div>
+  <div class="card">
+    <span class="seamline seam" aria-hidden="true"></span>
+    <div>
+      <p class="eyebrow">Wilmington, NC</p>
+      <h1><q>Let's talk about your roof</q></h1>
+    </div>
+    <div>
+      <p class="lead">We have been locally owned and operated serving the southeast since 1946.</p>
+      <div class="ctas">
+        <a class="btn btn-copper" href="tel:9107910645"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 910-791-0645</a>
+      </div>
+      <div class="trust">
+        <span><span class="stars" aria-label="5 stars">★★★★★</span><strong>4.8</strong> on CertainTeed · 75+ reviews</span>
+        <span>111 Old Eastwood Road · Wilmington, NC 28403</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="intro"><div class="wrap">
+  <article class="letter">
+    <span class="seam" style="position:absolute;left:0;top:0;bottom:0;width:7px" aria-hidden="true"></span>
+    <h2>Welcome to Dowless Roofing and Metal, Inc.</h2>
+    <p>We care about your roofing needs. Our personal attention to your roof will give your home or business style, charm, and just the right touch.</p>
+    <p><b>It is your investment.</b> We pride ourselves in troubleshooting problems and taking time to identify your needs.</p>
+    <p><b>We do the job right</b>, whether it is a complete reroof or repair.</p>
+  </article>
+  <div class="offer">
+    <ul class="list">
+      <li><a href="#" onclick="return false">Historic and Conventional Metal Roofs</a></li>
+      <li><a href="#" onclick="return false">Shingle Roofs</a><i class="dia">♦</i><a href="#" onclick="return false">Cedar Shake Roofs</a></li>
+      <li><a href="#" onclick="return false">Traditional and Synthetic Slate</a></li>
+      <li><a href="#" onclick="return false">Tile Roofs</a><i class="dia">♦</i><a href="#" onclick="return false">Flat Roofs</a></li>
+      <li class="fab">Sheet Metal Fabrication</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band seam"><div class="wrap">
+  <p>Residential<i class="dia">♦</i>Commercial<br>Reroofs<i class="dia">♦</i>Repairs</p>
+  <a class="btn" href="tel:9107910645"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 910-791-0645</a>
+</div></section>
+
+<section class="work"><div class="wrap">
+  <div class="wall">
+    <figure class="w2"><img src="img/historic-metal.jpg" alt="Historic two-storey house and red cottage with metal roofs" width="1100" height="550"></figure>
+    <figure class="w2"><img src="img/multifamily.jpg" alt="Multi-family building with dormers and a new roof" width="1100" height="550"></figure>
+    <figure class="w1"><img src="img/shingle-home.jpg" alt="Stucco home with an architectural shingle roof" width="800" height="533"></figure>
+    <figure class="w1"><img src="img/cedar-shake.jpg" alt="Cedar shake roof on a home with a front porch" width="328" height="219"></figure>
+    <figure class="w1"><img src="img/copper-cap.jpg" alt="Copper chimney cap fabricated in the shop" width="800" height="533"></figure>
+    <figure class="w1"><img src="img/flat-roof.jpg" alt="Flat membrane roof on a commercial building" width="800" height="533"></figure>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Contact Us</h2>
+    <a class="bigphone" href="tel:9107910645">910-791-0645</a>
+    <p class="fax">910-791-0750 FAX</p>
+  </div>
+  <div class="cbox">
+    <dl>
+      <div><dt>Dowless Roofing and Metal, Inc.</dt><dd>111 Old Eastwood Road<br>Wilmington, NC 28403<br><a class="dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=111+Old+Eastwood+Road,+Wilmington,+NC+28403" target="_blank" rel="noopener">Directions →</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:dowlessroofingme@bellsouth.net">dowlessroofingme@bellsouth.net</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="brand" href="#top" aria-label="Dowless Roofing and Metal, Inc., home"><span class="mark seam" aria-hidden="true"></span><span><b>Dowless Roofing and Metal, Inc.</b></span></a>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Products</a>
+    <a href="#" onclick="return false">Videos / Photo Gallery</a>
+    <a href="#" onclick="return false">Testimonies</a>
+    <a href="#" onclick="return false">Frequently Asked Questions</a>
+    <a href="#" onclick="return false">What to Expect</a>
+    <a href="#" onclick="return false">Request An Estimate</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <p class="fine">© 2026 Dowless Roofing and Metal, Inc.</p>
+</div></footer>
+
+<a class="callbar" href="tel:9107910645"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 910-791-0645</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
