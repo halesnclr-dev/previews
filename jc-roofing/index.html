@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Home for JC Roofing - Serving: Mineral Wells, Weatherford PK Lake</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --taupe:#80745b; --taupe-dk:#5f5542; --taupe-lt:#b9ae95;
+  --cream:#f1f0eb; --cream-2:#e7e3d8; --paper:#faf9f6;
+  --blue:#0068b0; --blue-dk:#00477a; --navy:#003255; --navy-2:#00213a; --sky:#3b88c0;
+  --ink:#2b261c; --muted:#6a604d;
+  --display:"Cinzel", "Trajan Pro", Georgia, serif;
+  --sans:"Lato", Verdana, Arial, sans-serif;
+  --r:4px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.ph{width:19px;height:19px;fill:currentColor;flex:none}
+
+/* ---------- masthead: their centred wordmark under a roofline ---------- */
+.mast{text-align:center;padding:24px 0 18px;background:var(--cream)}
+.mark{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--taupe)}
+.roofline{display:block;width:min(560px,100%);height:auto;margin-bottom:0}
+.mark .name{font:400 clamp(44px,7.2vw,90px)/1 var(--display);letter-spacing:.035em;color:var(--taupe)}
+.mark .since{display:flex;align-items:center;gap:16px;margin-top:10px;font:500 20px/1 var(--display);letter-spacing:.14em;color:var(--taupe)}
+.mark .since:before,.mark .since:after{content:"";width:46px;height:1px;background:var(--taupe-lt)}
+
+/* ---------- nav ---------- */
+nav.bar{background:var(--blue);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 var(--navy),0 8px 20px -14px rgba(0,30,55,.8)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:58px;position:relative}
+nav.bar ul{display:flex;list-style:none}
+nav.bar li a{display:block;padding:19px 24px;font:700 15.5px/1 var(--sans);letter-spacing:.04em;color:#eaf2f9;text-decoration:none;border-left:1px solid rgba(0,50,85,.55)}
+nav.bar li:first-child a{border-left:0;padding-left:0}
+nav.bar li a:hover{color:#fff}
+nav.bar li a.current{color:#fff;box-shadow:inset 0 -4px 0 #fff}
+nav.bar li:first-child a.current{box-shadow:none;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:11px}
+.bar-tel{display:inline-flex;align-items:center;gap:9px;color:#fff;text-decoration:none;font:900 18px/1 var(--sans);letter-spacing:.01em}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-11px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto;border-radius:1px}
+
+/* ---------- hero photo ---------- */
+.hero{position:relative;max-width:1538px;margin:0 auto;background:var(--navy-2)}
+.hero figure{position:relative;height:clamp(440px,64vh,620px);overflow:hidden}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.hero figure:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,26,46,.92) 0,rgba(0,26,46,.62) 30%,rgba(0,26,46,0) 62%),linear-gradient(90deg,rgba(0,26,46,.55) 0,rgba(0,26,46,0) 55%)}
+.hero-text{position:absolute;left:0;right:0;bottom:0;padding-bottom:46px;color:#fff}
+.hero-text h1{font:600 clamp(30px,3.3vw,44px)/1.18 var(--display);letter-spacing:.01em;max-width:21em;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;padding:17px 26px;border-radius:var(--r);font:900 17px/1 var(--sans);letter-spacing:.01em;text-decoration:none;transition:background .15s,border-color .15s}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 12px 26px -12px rgba(0,104,176,.9)}
+.btn-blue:hover{background:var(--blue-dk)}
+.btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff;padding:15px 24px}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.rating{display:flex;align-items:center;gap:10px;font:400 16px/1.3 var(--sans);color:#d9e4ee}
+.rating .stars{color:#ffc83d;letter-spacing:2px;font-size:18px}
+.rating strong{color:#fff;font-weight:900}
+
+/* ---------- picture tiles ---------- */
+.tiles{padding:96px 0 100px;background:var(--cream)}
+.tiles .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.tile{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 34px;text-decoration:none;color:inherit}
+.tile+.tile{border-left:1px solid var(--taupe-lt)}
+.tile:nth-child(3){border-left-color:var(--sky)}
+.tile h2{font:400 clamp(30px,3vw,40px)/1.08 var(--display);color:var(--taupe);margin-bottom:26px;min-height:2.16em;display:flex;align-items:flex-end;justify-content:center}
+.tile .frame{background:#fff;padding:7px;border:1px solid #cfc8b6;box-shadow:0 18px 30px -24px rgba(60,50,30,.7);transition:transform .2s,box-shadow .2s}
+.tile:hover .frame{transform:translateY(-3px);box-shadow:0 22px 34px -22px rgba(60,50,30,.75)}
+.tile .frame img{width:251px}
+.tile p{margin-top:24px;color:var(--muted);font-size:17.5px;max-width:17em}
+
+/* ---------- work gallery ---------- */
+.work{background:var(--paper);padding:96px 0 104px;border-top:1px solid var(--cream-2)}
+.work-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:36px}
+.work h2{font:400 clamp(30px,3.2vw,42px)/1.1 var(--display);color:var(--taupe)}
+.work-head span{font:700 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--sky)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid figure{position:relative;aspect-ratio:3/2;overflow:hidden;border-radius:var(--r);background:var(--cream-2)}
+.grid img{width:100%;height:100%;object-fit:cover}
+.grid figure.wide{grid-column:span 2;aspect-ratio:auto}
+.grid figcaption{position:absolute;left:12px;bottom:12px;background:rgba(0,33,58,.86);color:#fff;font:700 13.5px/1 var(--sans);letter-spacing:.03em;padding:9px 12px;border-radius:3px}
+
+/* ---------- call band, roof-peak top ---------- */
+.call{background:var(--navy);color:#fff;text-align:center;padding:132px 0 96px;clip-path:polygon(0 70px,50% 0,100% 70px,100% 100%,0 100%);margin-top:-70px;position:relative}
+.call h2{font:500 clamp(26px,3vw,38px)/1.15 var(--display);letter-spacing:.04em;color:#e9eff5}
+.call .big{display:inline-flex;align-items:center;gap:18px;margin-top:20px;font:900 clamp(40px,6vw,68px)/1 var(--sans);color:#fff;text-decoration:none;letter-spacing:.01em}
+.call .big .ring{width:64px;height:64px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px rgba(59,136,192,.25)}
+.call .big .ring .ph{width:28px;height:28px}
+.call .big:hover .ring{background:var(--sky)}
+.call .serv{margin-top:26px;font-size:16px;color:#a9bfd2;letter-spacing:.02em}
+
+/* ---------- footer ---------- */
+footer{background:var(--navy-2);color:#93a9bc;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:28px;padding-bottom:30px}
+footer .f-name{font:500 22px/1 var(--display);color:#e9eff5;letter-spacing:.04em}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:700}
+
+.callbar{display:none}
+
+@media (max-width:1060px){
+  nav.bar li a{padding:19px 16px}
+  .tile{padding:0 22px}
+}
+@media (max-width:900px){
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--blue-dk);padding:6px 32px 16px;box-shadow:0 18px 28px -18px rgba(0,0,0,.7)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a,nav.bar li:first-child a{padding:16px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.14);font-size:16px}
+  nav.bar li a.current,nav.bar li:first-child a.current{box-shadow:none;text-decoration:none}
+  .burger{display:block}
+  .tiles .wrap{grid-template-columns:1fr;gap:0}
+  .tile{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"img h" "img p";column-gap:28px;text-align:left;align-items:start;padding:28px 0}
+  .tile+.tile{border-left:0;border-top:1px solid var(--taupe-lt)}
+  .tile .frame{grid-area:img}
+  .tile h2{grid-area:h;min-height:0;justify-content:flex-start;margin:6px 0 10px}
+  .tile p{grid-area:p;margin:0;max-width:none}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid figure.wide{grid-column:span 2}
+}
+@media (max-width:700px){
+  .hero figure{height:auto;aspect-ratio:16/10}
+  .hero figure:after{background:linear-gradient(0deg,rgba(0,26,46,.55) 0,rgba(0,26,46,0) 40%)}
+  .hero-text{position:static;background:var(--navy);padding:26px 0 34px}
+  .hero-text h1{font-size:26px;text-shadow:none}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  .mast{padding:16px 0 12px}
+  .roofline{width:300px;margin-bottom:-4px}
+  .mark .name{font-size:44px}
+  .mark .since{font-size:14px;gap:12px;margin-top:7px}
+  .mark .since:before,.mark .since:after{width:28px}
+  nav.bar .wrap{min-height:54px}
+  nav.bar ul{padding:6px 20px 16px}
+  .bar-tel{font-size:18px}
+  .row{flex-direction:column;align-items:stretch;gap:12px;margin-top:20px}
+  .btn{padding:16px 20px}
+  .rating{justify-content:flex-start;order:-1;margin-bottom:4px}
+  .tiles{padding:44px 0 56px}
+  .tile{grid-template-columns:1fr;grid-template-areas:"h" "img" "p";text-align:center;justify-items:center;padding:30px 0}
+  .tile h2{justify-content:center;font-size:30px;margin:0 0 18px}
+  .tile p{margin-top:18px;max-width:20em}
+  .work{padding:60px 0 100px}
+  .work-head{flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:24px}
+  .grid{gap:10px}
+  .grid{grid-auto-flow:dense}
+  .grid figure:nth-child(2),.grid figure:nth-child(6){grid-column:span 2}
+  .grid figcaption{left:8px;bottom:8px;font-size:12px;padding:7px 9px}
+  .call{padding:96px 0 64px;clip-path:polygon(0 44px,50% 0,100% 44px,100% 100%,0 100%);margin-top:-44px}
+  .call .big{gap:12px;font-size:34px}
+  .call .big .ring{width:48px;height:48px}
+  .call .big .ring .ph{width:22px;height:22px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--blue);color:#fff;justify-content:center;align-items:center;gap:10px;height:62px;font:900 18px var(--sans);text-decoration:none;box-shadow:0 -8px 20px rgba(0,0,0,.25);border-top:3px solid var(--navy)}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="mast"><div class="wrap">
+  <a class="mark" href="#top" aria-label="JC Roofing, home">
+    <svg class="roofline" viewBox="0 0 560 64" aria-hidden="true"><path d="M8 60 L280 6 L552 60" fill="none" stroke="#80745b" stroke-width="3" stroke-linejoin="round"/><path d="M60 60 L280 17 L500 60" fill="none" stroke="#b9ae95" stroke-width="1.5" stroke-linejoin="round"/><path d="M384 9 H400 V29.8 L384 26.6 Z" fill="#80745b"/></svg>
+    <span class="name">JC Roofing</span>
+    <span class="since">Since 1996</span>
+  </a>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Metal Roofing</a></li>
+    <li><a href="#" onclick="return false">Shingle Roofing</a></li>
+    <li><a href="#" onclick="return false">Free Estimate</a></li>
+    <li><a href="#" onclick="return false">Learn About Us</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:9403281971"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(940) 328-1971</a>
+</div></nav>
+
+<section class="hero">
+  <figure><img src="img/hero.jpg" alt="Aerial view of a brick and stone home with a new shingle roof" width="1538" height="1080"></figure>
+  <div class="hero-text"><div class="wrap">
+    <h1>Serving Weatherford, Mineral Wells, Possum Kingdom Lake &amp; Surrounding Areas</h1>
+    <div class="row">
+      <a class="btn btn-blue" href="tel:9403281971"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Today! (940) 328-1971</a>
+      <a class="btn btn-ghost" href="#call">Free Estimate</a>
+      <p class="rating"><span class="stars">★★★★★</span><span><strong>4.7</strong> on Google · 15 reviews</span></p>
+    </div>
+  </div></div>
+</section>
+
+<section class="tiles"><div class="wrap">
+  <a class="tile" href="#" onclick="return false">
+    <h2>Metal Roofing</h2>
+    <span class="frame"><img src="img/tile-metal.jpg" alt="Standing seam metal roof" width="251" height="147"></span>
+    <p>We offer start-to-finish solutions for every project. We also offer full design services.</p>
+  </a>
+  <a class="tile" href="#" onclick="return false">
+    <h2>Shingle Roofing</h2>
+    <span class="frame"><img src="img/tile-shingle.jpg" alt="Shingle roof" width="251" height="147"></span>
+    <p>Check out samples of our recent work, and you'll agree that we're the best choice.</p>
+  </a>
+  <a class="tile" href="#" onclick="return false">
+    <h2>Learn About Us</h2>
+    <span class="frame"><img src="img/tile-about.jpg" alt="The JC Roofing owners" width="251" height="147"></span>
+    <p>Family owned and operated, we perform all levels of professional roof installations.</p>
+  </a>
+</div></section>
+
+<section class="work"><div class="wrap">
+  <div class="work-head"><h2>Samples of our recent work</h2></div>
+  <div class="grid">
+    <figure><img src="img/work-tudor.jpg" alt="Shingle roof on a Tudor-style home" width="1100" height="650" loading="lazy"></figure>
+    <figure><img src="img/work-standing-seam.jpg" alt="Standing seam metal roof on a stone home" width="1100" height="764" loading="lazy"><figcaption>Standing Seam 1.5", Mansard Brown</figcaption></figure>
+    <figure><img src="img/work-stone-coated.jpg" alt="Tile-profile metal roof on a brick home" width="1100" height="733" loading="lazy"></figure>
+    <figure><img src="img/work-ranch.jpg" alt="Red metal roof on a ranch home and gazebo" width="1100" height="573" loading="lazy"></figure>
+    <figure><img src="img/work-shingle.jpg" alt="Shingle roof on a stone home" width="800" height="500" loading="lazy"></figure>
+    <figure><img src="img/work-commercial.jpg" alt="Roof on a long two-storey commercial building" width="1100" height="756" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="call" id="call"><div class="wrap">
+  <h2>Call Today for Free Estimate!</h2>
+  <a class="big" href="tel:9403281971"><span class="ring"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>(940) 328-1971</a>
+</div></section>
+
+<footer><div class="wrap">
+  <span class="f-name">JC Roofing</span>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Metal Roofing</a>
+    <a href="#" onclick="return false">Shingle Roofing</a>
+    <a href="#" onclick="return false">Free Estimate</a>
+    <a href="#" onclick="return false">Learn About Us</a>
+  </nav>
+  <span>Copyright 2026. JC Roofing. All rights reserved.</span>
+</div></footer>
+
+<a class="callbar" href="tel:9403281971"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (940) 328-1971</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
