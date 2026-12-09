@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Home - Sage Electric Company | (916) 521-4507</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#16375b; --navy-2:#0f2843; --navy-3:#0a1d31; --steel:#2c4f78;
+  --red:#c20000; --gold:#f2b10e; --amber:#db8410;
+  --ice:#eef2f7; --mist:#dbe3ed; --ink:#14243a; --muted:#56657a; --line:#d5dde8;
+  --head:"Lexend", Verdana, Tahoma, sans-serif;
+  --body:"Public Sans", Arial, Helvetica, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:120px}
+.logo img{width:200px}
+.est{text-align:right;text-decoration:none;color:var(--navy);line-height:1.15}
+.est small{display:block;font:700 13px/1.2 var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:5px}
+.est b{display:inline-flex;align-items:center;gap:10px;font:800 31px/1 var(--head);letter-spacing:-.01em}
+.est b .ph{width:24px;height:24px;color:var(--amber)}
+.est:hover b{color:var(--steel)}
+
+/* nav */
+nav.bar{background:var(--navy);position:sticky;top:0;z-index:30;box-shadow:0 3px 0 var(--gold)}
+nav.bar .wrap{display:flex;align-items:stretch;justify-content:space-between;min-height:56px;position:relative}
+nav.bar .menus{display:flex;align-items:stretch;justify-content:space-between;flex:1}
+nav.bar ul{display:flex;list-style:none}
+nav.bar li a{display:flex;align-items:center;height:100%;padding:0 19px;font:600 15px/1 var(--head);color:#d8e2ee;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-3px}
+nav.bar li a:hover{color:#fff}
+nav.bar li a.current{color:#fff;border-bottom-color:var(--red);background:var(--navy-2)}
+nav.bar ul.sub li a{font-size:13.5px;font-weight:500;color:#a9bcd3;padding:0 14px}
+nav.bar ul.sub li:first-child a{border-left:1px solid rgba(255,255,255,.14);padding-left:22px}
+.bar-tel{display:none;color:#fff;font:700 17px/1 var(--head);text-decoration:none;align-items:center;gap:8px}
+.bar-tel .ph{color:var(--gold)}
+.burger{display:none;background:none;border:0;width:46px;height:52px;cursor:pointer;margin-left:-11px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{position:relative;background:var(--navy-2);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 78% 30%,rgba(44,79,120,.55),transparent 60%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(160,196,240,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(160,196,240,.10) 1px,transparent 1px),linear-gradient(rgba(160,196,240,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(160,196,240,.05) 1px,transparent 1px);
+  background-size:160px 160px,160px 160px,32px 32px,32px 32px;background-position:-1px -1px;
+  -webkit-mask-image:linear-gradient(100deg,transparent 18%,#000 75%);mask-image:linear-gradient(100deg,transparent 18%,#000 75%)}
+.plate-wrap{position:relative}
+.plate-wrap::before{content:"";position:absolute;top:-96px;bottom:-96px;right:-26px;width:330px;background:linear-gradient(165deg,#ffd447 0%,var(--gold) 35%,var(--amber) 100%);clip-path:polygon(66% 0,100% 0,63% 43%,86% 43%,22% 100%,40% 55%,16% 55%);filter:drop-shadow(0 0 22px rgba(242,177,14,.35))}
+.plate-wrap .plate{z-index:1}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 360px;gap:64px;align-items:center;padding-top:76px;padding-bottom:84px}
+.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font:600 14.5px/1.3 var(--head);letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.eyebrow span+span::before{content:"";display:inline-block;width:6px;height:6px;background:var(--red);transform:rotate(45deg);margin-right:14px;vertical-align:2px}
+.hero h1{font:italic 900 clamp(44px,6vw,76px)/1 var(--body);letter-spacing:-.02em;margin-bottom:26px}
+.hero h1 em{font-style:inherit;color:var(--gold)}
+.hero .lead{font-size:20px;line-height:1.55;color:#d3deeb;max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:34px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:4px;font:700 17px/1 var(--head);text-decoration:none;transition:background .15s,color .15s}
+.btn-gold{background:var(--gold);color:var(--navy-3)}
+.btn-gold:hover{background:#ffc93a}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font:500 16px/1.3 var(--body);color:#b9c8da}
+.rating strong{color:#fff;font-weight:700}
+.stars{font-size:19px;letter-spacing:2px;background:linear-gradient(90deg,var(--gold) 92%,#53698a 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* licence plate card */
+.plate{background:#fff;color:var(--ink);border-radius:6px;padding:28px 28px 24px;box-shadow:0 30px 50px -30px rgba(0,0,0,.8);position:relative}
+.plate::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;border-radius:6px 6px 0 0;background:linear-gradient(90deg,var(--navy) 0 60%,var(--red) 60% 80%,var(--gold) 80%)}
+.plate .lic{font:700 11.5px/1 var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.plate .num{display:block;font:800 38px/1.1 var(--head);letter-spacing:.04em;color:var(--red);margin:8px 0 18px}
+.plate ul{list-style:none;border-top:1px dashed var(--line)}
+.plate li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font:700 18px/1.25 var(--head);color:var(--navy)}
+.plate li:last-child{border-bottom:0;padding-bottom:2px}
+.plate li::before{content:"";flex:none;width:12px;height:18px;background:var(--amber);clip-path:polygon(55% 0,100% 0,62% 42%,90% 42%,22% 100%,40% 55%,10% 55%)}
+
+/* reasons: breaker panel */
+.sec{padding:88px 0}
+h2{font:800 clamp(28px,3.4vw,40px)/1.12 var(--head);color:var(--navy);letter-spacing:-.015em;margin-bottom:14px}
+.reasons{background:var(--ice)}
+.reasons h2{max-width:21em;margin-bottom:34px}
+.panel{background:linear-gradient(180deg,#2a3a4f,#1f2c3d);border-radius:10px;padding:22px;box-shadow:inset 0 0 0 2px #3a4c63,0 24px 40px -28px rgba(10,29,49,.7)}
+.panel-head{display:flex;justify-content:space-between;font:600 11.5px/1 var(--head);letter-spacing:.16em;text-transform:uppercase;color:#8ea2bb;padding:2px 6px 16px}
+.panel ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.panel li{display:flex;align-items:center;gap:14px;background:#f7f9fc;border-radius:5px;padding:14px 16px 14px 12px;font:700 16px/1.3 var(--body);color:var(--ink);min-height:76px}
+.brk{flex:none;width:22px;height:40px;border-radius:4px;background:#cfd8e3;box-shadow:inset 0 0 0 1px #b4c0cf;position:relative}
+.brk::after{content:"";position:absolute;left:3px;right:3px;top:3px;height:17px;border-radius:3px;background:var(--navy);box-shadow:0 2px 0 var(--red)}
+.panel li small{display:block;font:600 11px/1 var(--head);letter-spacing:.12em;color:#8796a9;margin-bottom:5px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.quote{font:italic 800 clamp(30px,3.6vw,44px)/1.15 var(--body);color:var(--navy);letter-spacing:-.01em;padding-left:30px;border-left:6px solid var(--gold)}
+.about .text p{margin-bottom:18px;color:#2b3b50}
+.about .text p.guarantee{margin-top:30px;margin-bottom:0;background:var(--navy);color:#e8eef6;border-radius:6px;padding:28px 30px;position:relative;font-size:18.5px}
+.guarantee::before{content:"";position:absolute;left:30px;top:-14px;width:28px;height:28px;background:var(--red);clip-path:polygon(55% 0,100% 0,62% 42%,86% 42%,26% 100%,42% 55%,14% 55%)}
+
+/* contact */
+.contact{background:var(--navy-3);color:#d3deeb;padding:84px 0;position:relative;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative}
+.contact h2{color:#fff}
+.contact p{font-size:19px;max-width:30em}
+.callcard{background:var(--gold);color:var(--navy-3);border-radius:6px;padding:30px 30px 26px;text-decoration:none;display:block;transition:background .15s}
+.callcard:hover{background:#ffc93a}
+.callcard small{display:block;font:700 13px/1.2 var(--head);letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px;color:#5b3a00}
+.callcard b{display:flex;align-items:center;gap:12px;font:800 clamp(30px,3.6vw,42px)/1 var(--head);letter-spacing:-.01em}
+.callcard b .ph{width:30px;height:30px}
+
+footer{background:var(--navy);color:#b9c8da;font:500 14.5px/1.5 var(--body);border-top:4px solid var(--red)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:28px;padding-bottom:30px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer nav a{color:#fff;text-decoration:none;font:600 14.5px/1.4 var(--head)}
+footer a{color:#fff}
+.fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14)}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.bar li a{padding:0 14px}
+  nav.bar ul.sub li a{padding:0 10px}
+  nav.bar ul.sub li:first-child a{padding-left:16px}
+}
+@media (max-width:1020px){
+  .hero .wrap{grid-template-columns:1fr 320px;gap:44px}
+  .about .wrap{grid-template-columns:1fr;gap:40px}
+  .contact .wrap{gap:40px}
+  .panel ol{grid-template-columns:1fr 1fr}
+  .eyebrow span:first-child{flex-basis:100%}
+  .eyebrow span:nth-child(2)::before{display:none}
+}
+@media (max-width:900px){
+  nav.bar .menus{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--navy-2);padding:6px 32px 18px;box-shadow:0 18px 26px -16px rgba(0,0,0,.6)}
+  nav.bar .menus.open{display:flex}
+  nav.bar ul{flex-direction:column}
+  nav.bar li a{padding:16px 0;height:auto;border-bottom:1px solid rgba(255,255,255,.1);margin:0;font-size:16px}
+  nav.bar li a.current{background:none;border-bottom-color:rgba(255,255,255,.1);color:var(--gold)}
+  nav.bar ul.sub{margin-top:10px}
+  nav.bar ul.sub li:first-child a{border-left:0;padding-left:0}
+  nav.bar ul.sub li a{padding:13px 0;font-size:14.5px}
+  .burger{display:block}
+  nav.bar .wrap{align-items:center}
+  .bar-tel{display:inline-flex}
+}
+@media (max-width:800px){
+  .contact .wrap{grid-template-columns:1fr}
+  .hero .wrap{grid-template-columns:1fr;padding-top:56px;padding-bottom:64px}
+  .plate{max-width:460px}
+  .plate-wrap{max-width:460px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:84px}
+  .logo img{width:136px}
+  .est{display:none}
+  nav.bar .menus{padding:4px 20px 16px}
+  .hero .wrap{padding-top:30px;padding-bottom:46px;gap:34px}
+  .eyebrow{font-size:12.5px;letter-spacing:.05em;gap:4px 10px;margin-bottom:14px}
+  .eyebrow span+span::before{margin-right:10px;width:5px;height:5px}
+  .hero h1{font-size:42px;margin-bottom:16px}
+  .hero .lead{font-size:17px}
+  .ctas{margin:22px 0 16px}
+  .ctas .btn{width:100%}
+  .rating{font-size:15px}
+  .plate-wrap::before{top:-58px;bottom:-70px;right:-34px;width:230px}
+  .plate{padding:24px 20px 20px}
+  .plate .num{font-size:32px}
+  .plate li{font-size:16.5px}
+  .sec,.contact{padding:60px 0}
+  .panel{padding:14px}
+  .panel-head{padding:2px 4px 12px}
+  .panel ol{grid-template-columns:1fr;gap:8px}
+  .panel li{min-height:0;padding:12px 14px 12px 12px;font-size:15.5px}
+  .quote{font-size:30px;padding-left:20px;border-left-width:5px}
+  .guarantee{padding:26px 22px 22px;font-size:17px}
+  .callcard{padding:24px 22px 22px}
+  .callcard b{font-size:30px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--gold);color:var(--navy-3);justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--head);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--navy)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Sage Electric Company, home"><img src="img/sage-logo.png" alt="Sage Electric Co · The Power of Wisdom" width="307" height="158"></a>
+  <a class="est" href="tel:9165214507"><small>For Estimates Call</small><b><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(916) 521-4507</b></a>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <div class="menus" id="menu">
+    <ul>
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">Services</a></li>
+      <li><a href="#" onclick="return false">Projects</a></li>
+      <li><a href="#" onclick="return false">References</a></li>
+      <li><a href="#" onclick="return false">Testimonials</a></li>
+      <li><a href="#" onclick="return false">Contact</a></li>
+    </ul>
+    <ul class="sub">
+      <li><a href="#" onclick="return false">About Us</a></li>
+      <li><a href="#" onclick="return false">Inspection Documents</a></li>
+    </ul>
+  </div>
+  <a class="bar-tel" href="tel:9165214507"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(916) 521-4507</a>
+</div></nav>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow"><span>Sage Electric Company</span><span>Sacramento</span><span>Roseville</span><span>Rocklin</span></p>
+      <h1>The Power<br><em>of Wisdom</em></h1>
+      <p class="lead">Sage Electric has been providing quality, attentive, and reliable electrical services to homeowners and businesses throughout the Sacramento, Roseville, Rocklin, and outlying areas since 2003.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="tel:9165214507"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (916) 521-4507</a>
+      </div>
+      <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.6</strong> on Yelp · 20 reviews</span></p>
+    </div>
+    <div class="plate-wrap"><div class="plate">
+      <p class="lic">License number</p>
+      <b class="num">828828</b>
+      <ul>
+        <li>Since 2003</li>
+        <li>Licensed and bonded</li>
+        <li>Homeowners and businesses</li>
+        <li>Placer County, Sacramento area</li>
+      </ul>
+    </div></div>
+  </div>
+</section>
+
+<section class="sec reasons"><div class="wrap">
+  <h2>Reasons to Choose Sage Electric for all your electrical needs:</h2>
+  <div class="panel">
+    <div class="panel-head"><span>Sage Electric Company</span></div>
+    <ol>
+      <li><span class="brk" aria-hidden="true"></span><span><small>01</small>Unsurpassed experience, quality, and reliability</span></li>
+      <li><span class="brk" aria-hidden="true"></span><span><small>02</small>High Quality Electrical Products and materials used</span></li>
+      <li><span class="brk" aria-hidden="true"></span><span><small>03</small>Fully Licensed and Insured Electrical Contractor</span></li>
+      <li><span class="brk" aria-hidden="true"></span><span><small>04</small>Quality services at reasonable prices</span></li>
+      <li><span class="brk" aria-hidden="true"></span><span><small>05</small>Warranty on all work</span></li>
+      <li><span class="brk" aria-hidden="true"></span><span><small>06</small>Customer Satisfaction</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="sec about"><div class="wrap">
+  <p class="quote">Our number one compliment is a referral to a friend.</p>
+  <div class="text">
+    <p>The professional, licensed and bonded electricians at Sage Electric are dedicated to providing quality work to our customers at a reasonable cost. We take pride in a quick response to our customer’s needs. Our work is always conducted in a professional and timely manner.</p>
+    <p class="guarantee">At Sage Electric we guarantee you will like our completed work or we will make the appropriate adjustments so that you are always highly satisfied with the quality of craftsmanship.</p>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Contact Jason Sage</h2>
+    <p>If you are looking for a professional, licensed electrician in the Placer County, Sacramento area please contact Jason Sage at <a href="tel:9165214507">(916) 521-4507</a>.</p>
+  </div>
+  <a class="callcard" href="tel:9165214507"><small>For Estimates Call</small><b><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(916) 521-4507</b></a>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Projects</a>
+    <a href="#" onclick="return false">References</a>
+    <a href="#" onclick="return false">Testimonials</a>
+    <a href="#" onclick="return false">Contact</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Inspection Documents</a>
+  </nav>
+  <div class="fine">
+    <span>Sage Electric Company all rights reserved copyright 2026</span>
+    <span>License number 828828 · <a href="tel:9165214507">(916) 521-4507</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:9165214507"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (916) 521-4507</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
