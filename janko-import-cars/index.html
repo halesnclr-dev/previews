@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Welcome to JanKo Import Cars, Inc.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Marcellus+SC&family=Hanken+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#08399c; --blue-2:#0b2f7a; --navy:#0a1f4d; --oval-a:#4357a6; --oval-b:#dfe6f6;
+  --grey:#555555; --grey-2:#454545; --steel:#e9edf5; --paper:#f5f7fb;
+  --ink:#1b1e25; --muted:#5b6170; --line:#d9dfeb;
+  --serif:"Marcellus", "Optima", Georgia, serif; --sc:"Marcellus SC", "Marcellus", Georgia, serif;
+  --sans:"Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* their oval logo, redrawn */
+.logo{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--ink)}
+.oval{display:flex;align-items:center;justify-content:center;width:156px;height:94px;border-radius:50%;background:linear-gradient(176deg,var(--oval-a) 8%,#7e8fc8 52%,var(--oval-b) 96%);border:2px solid #22378f;box-shadow:inset 0 2px 0 rgba(255,255,255,.25)}
+.oval span{font:400 45px/1 var(--serif);color:#fff;letter-spacing:-.01em;margin:-6px 0 0 4px;text-shadow:0 1px 1px rgba(10,30,90,.35)}
+.logo .inc{font:400 19px/1 var(--sc);letter-spacing:.06em;margin-top:7px;-webkit-text-stroke:.7px var(--ink);white-space:nowrap}
+
+header.top{background:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:16px;padding-bottom:16px}
+.head-info{text-align:right;line-height:1.3}
+.head-info .tel{display:block;font:800 30px/1.1 var(--sans);color:var(--blue);text-decoration:none;letter-spacing:-.01em}
+.head-info .tel small{font:700 14px var(--sans);color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-right:8px;vertical-align:4px}
+.head-info .addr{font-size:15.5px;color:var(--muted)}
+
+nav.bar{background:var(--grey);position:sticky;top:0;z-index:30;border-top:3px solid var(--blue)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:52px;position:relative}
+nav.bar ul{display:flex;list-style:none}
+nav.bar li a{display:block;padding:15px 18px;font:700 15px/1 var(--sans);color:#eceef2;text-decoration:none}
+nav.bar li:first-child a{padding-left:0}
+nav.bar li a:hover{color:#fff}
+nav.bar li a.current{color:#fff;box-shadow:inset 0 -4px 0 #8fa6e0}
+.bar-tel{display:none;color:#fff;font:800 18px/1 var(--sans);text-decoration:none;align-items:center;gap:8px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero: blue panel meets steel panel, their storefront on the seam */
+.hero{background:linear-gradient(90deg,var(--navy) 0,var(--blue-2) 62%,var(--steel) 62%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 480px;gap:56px;align-items:center;padding-top:64px;padding-bottom:64px}
+.makes{display:flex;flex-wrap:wrap;gap:6px 0;margin-bottom:22px;font:800 15px/1 var(--sans);letter-spacing:.09em;color:#c9d6f6}
+.makes span:not(:last-child)::after{content:"·";margin:0 10px;color:#7c92cf}
+.hero h1{font:400 clamp(34px,4.1vw,54px)/1.12 var(--serif);letter-spacing:-.005em;margin-bottom:20px}
+.hero .lead{font-size:20px;color:#dbe3f6;max-width:30em}
+.hero .lead strong{color:#fff;font-weight:800;letter-spacing:.02em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:999px;font:800 17px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-main{background:#fff;color:var(--blue)}
+.btn-main:hover{background:var(--oval-b)}
+.btn-ghost{border:2px solid rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{border-color:#fff}
+.meta{display:grid;gap:6px;font-size:15.5px;color:#c4cfea}
+.meta b{color:#fff;font-weight:700}
+.stars{color:#f5c542;letter-spacing:2px}
+.hero figure{position:relative;background:#fff;padding:10px 10px 0;box-shadow:0 30px 50px -28px rgba(5,20,60,.75);border-radius:4px}
+.hero figure img{border-radius:2px}
+.hero figcaption{font:600 14.5px/1.35 var(--sans);color:var(--muted);padding:11px 4px 12px;display:flex;justify-content:space-between;gap:12px}
+.hero figcaption b{color:var(--ink)}
+
+/* welcome */
+.sec{padding:88px 0}
+h2{font:400 clamp(30px,3.3vw,42px)/1.15 var(--serif);color:var(--blue);margin-bottom:24px}
+.welcome .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;align-items:center}
+.welcome p{color:#30343e;margin-bottom:18px;font-size:19px}
+.welcome p.first{font:500 22px/1.5 var(--sans);color:var(--ink)}
+.welcome p.first strong{color:var(--blue);font-weight:800;letter-spacing:.02em}
+.big-oval{justify-self:center;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:min(100%,400px);aspect-ratio:1.55;border-radius:50%;background:linear-gradient(176deg,var(--oval-a) 6%,#8a9ad0 55%,var(--oval-b) 98%);border:3px solid #22378f;color:#fff;padding:0 48px}
+.big-oval b{font:400 clamp(60px,7vw,92px)/.95 var(--serif);text-shadow:0 2px 2px rgba(10,30,90,.3)}
+.big-oval span{font:800 15px/1.35 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#0f2468;margin-top:12px;max-width:16em}
+
+/* photo album */
+.album{background:var(--grey-2);color:#eef0f4;padding:76px 0 64px}
+.album-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:26px}
+.album h2{color:#fff;margin:0}
+.arrows{display:flex;gap:10px}
+.arrows button{width:50px;height:50px;border-radius:50%;border:2px solid rgba(255,255,255,.35);background:none;color:#fff;font:700 22px/1 var(--sans);cursor:pointer}
+.arrows button:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(28px,calc((100vw - 1180px)/2 + 28px)) 18px;scrollbar-color:#8fa6e0 #3a3a3a}
+.strip figure{flex:none;width:400px;scroll-snap-align:start;scroll-margin-left:max(28px,calc((100vw - 1180px)/2 + 28px))}
+.strip .frame{height:300px;background:#2f2f2f;display:flex;align-items:center;justify-content:center;border-radius:3px;overflow:hidden}
+.strip img{max-height:300px;width:auto}
+.strip figcaption{font:600 14px/1 var(--sans);color:#b9bec8;margin-top:12px;letter-spacing:.04em}
+.strip figcaption b{color:#fff}
+
+/* visit */
+.visit{background:var(--paper);border-top:1px solid var(--line)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.bigphone{display:inline-block;font:900 clamp(38px,4.8vw,56px)/1 var(--sans);letter-spacing:-.02em;color:var(--blue);text-decoration:none;margin:2px 0 10px}
+.bigphone:hover{color:var(--navy)}
+.visit .addr{font-size:20px;color:#30343e;margin-bottom:26px}
+.visit .addr a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px solid #9fb2e4}
+.card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:30px 32px;box-shadow:0 18px 36px -30px rgba(10,31,77,.45)}
+.card h3{font:800 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:10px 28px;font-size:19px;margin-bottom:28px}
+.hours dt{font-weight:700}
+.pay{border-top:1px solid var(--line);padding-top:22px;font-size:17px;color:#30343e}
+.pay img{margin-top:12px}
+.fax{font-size:17px;color:var(--muted)}
+
+footer{background:var(--navy);color:#c4cfea;font:500 15px/1.6 var(--sans)}
+footer .wrap{padding-top:34px;padding-bottom:34px;display:grid;gap:14px;justify-items:center;text-align:center}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center}
+footer nav a{color:#fff;font-weight:700;text-decoration:none;padding:0 12px}
+footer nav a+a{border-left:1px solid rgba(255,255,255,.3)}
+footer strong{color:#fff;font-size:17px}
+footer a{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .hero .wrap{grid-template-columns:1fr 400px;gap:40px}
+  .hero{background:linear-gradient(90deg,var(--navy) 0,var(--blue-2) 66%,var(--steel) 66%)}
+  nav.bar li a{padding:15px 13px}
+}
+@media (max-width:900px){
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--grey-2);padding:6px 28px 16px;box-shadow:0 16px 24px -16px rgba(0,0,0,.6)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a,nav.bar li:first-child a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:16px}
+  nav.bar li a.current{box-shadow:none;color:#b9c9f3}
+  .burger{display:block}
+  .bar-tel{display:inline-flex}
+  .hero{background:linear-gradient(180deg,var(--navy),var(--blue-2))}
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .hero figure{max-width:480px}
+  .welcome .wrap,.visit .wrap{grid-template-columns:1fr;gap:48px}
+  .big-oval{justify-self:start}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{padding-top:12px;padding-bottom:12px}
+  .oval{width:112px;height:68px}
+  .oval span{font-size:32px;margin:-4px 0 0 3px}
+  .logo .inc{font-size:13.5px;margin-top:5px;-webkit-text-stroke:.5px var(--ink)}
+  .head-info{display:none}
+  nav.bar .wrap{min-height:50px}
+  nav.bar ul{padding:6px 20px 16px}
+  .hero .wrap{padding-top:30px;padding-bottom:44px}
+  .makes{font-size:11.5px;letter-spacing:.04em;margin-bottom:14px;flex-wrap:nowrap}
+  .makes span:not(:last-child)::after{margin:0 5px}
+  .hero h1{font-size:31px;margin-bottom:14px}
+  .hero .lead{font-size:17.5px}
+  .ctas{flex-direction:column;margin:22px 0 20px}
+  .meta{font-size:15px}
+  .hero figure{padding:7px 7px 0}
+  .hero figcaption{flex-direction:column;gap:2px;font-size:13.5px}
+  .sec{padding:60px 0}
+  .welcome p{font-size:17.5px}
+  .welcome p.first{font-size:19.5px}
+  .big-oval{padding:0 30px;width:min(100%,300px);justify-self:center}
+  .big-oval b{font-size:62px}
+  .big-oval span{font-size:12.5px}
+  .album{padding:56px 0 48px}
+  .arrows{display:none}
+  .strip{padding:0 20px 14px;gap:12px}
+  .strip figure{width:82vw;scroll-margin-left:20px}
+  .strip .frame{height:auto;aspect-ratio:4/3}
+  .strip img{max-height:none;width:100%;height:100%;object-fit:contain}
+  .card{padding:24px 20px}
+  .hours{font-size:17.5px;gap:8px 18px}
+  .visit .addr{font-size:18px}
+  footer nav a{padding:0 9px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--blue);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid #fff}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="JanKo Import Cars, Inc., home">
+    <span class="oval"><span>Janko</span></span>
+    <span class="inc">Import Cars, Inc.</span>
+  </a>
+  <div class="head-info">
+    <a class="tel" href="tel:9195542557"><small>Tel</small>919.554.2557</a>
+    <span class="addr">9912 Capital Boulevard, Wake Forest, NC 27587</span>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Car Sales</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">Parts</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Directions</a></li>
+    <li><a href="#" onclick="return false">Photos</a></li>
+    <li><a href="#" onclick="return false">Videos</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:9195542557"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>919.554.2557</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="makes" aria-label="Makes"><span>AUDI</span><span>BMW</span><span>MERCEDES</span><span>PORSCHE</span><span>VOLVO</span><span>VW</span></p>
+    <h1>Why go to the dealer to pay high prices and wait for days?</h1>
+    <p class="lead">If you are tired of slow service, indifferent attitudes and high prices, <strong>COME SEE US AT JANKO.</strong></p>
+    <div class="ctas">
+      <a class="btn btn-main" href="tel:9195542557"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 919.554.2557</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=9912+Capital+Boulevard,+Wake+Forest,+NC+27587" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <div class="meta">
+      <span><span class="stars">★★★★★</span> <b>5.0</b> on Carfax · 10+ reviews</span>
+      <span><b>Wake Forest, NC</b></span>
+      <span>Mon-Fri 8:00am - 5:00pm · Sat 9:00am - 2:00pm</span>
+    </div>
+  </div>
+  <figure>
+    <img src="img/storefront.jpg" alt="The JanKo Import Cars shop on Capital Boulevard" width="480" height="360">
+    <figcaption><b>JanKo Import Cars, Inc.</b><span>9912 Capital Boulevard</span></figcaption>
+  </figure>
+</div></section>
+
+<section class="sec welcome"><div class="wrap">
+  <div>
+    <h2>Welcome to JanKo Import Cars</h2>
+    <p class="first"><strong>JANKO IMPORT CARS</strong> specializes in the service and sales of pre-owned German Cars.</p>
+    <p>We have over 50 years experience with import cars ranging from complete engine and transmission rebuilds to routine oil and filter changes. When it becomes necessary to have your car serviced, you deserve the best in treatment and service. Our goal at JANKO IMPORT CARS is to provide you with both.</p>
+  </div>
+  <div class="big-oval" aria-label="Over 50 years experience with import cars"><b>50+</b><span>years experience with import cars</span></div>
+</div></section>
+
+<section class="album" aria-label="Photos">
+  <div class="wrap album-head">
+    <h2>Photos</h2>
+    <div class="arrows"><button aria-label="Previous photos" onclick="document.getElementById('strip').scrollBy({left:-418,behavior:'smooth'})">&#8592;</button><button aria-label="Next photos" onclick="document.getElementById('strip').scrollBy({left:418,behavior:'smooth'})">&#8594;</button></div>
+  </div>
+  <div class="strip" id="strip">
+    <figure><div class="frame"><img src="img/p01.jpg" alt="Black Mercedes S-Class under the carport" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>1</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p02.jpg" alt="Lexus SUV up on a lift in the shop" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>2</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p03.jpg" alt="Volkswagen Passat and other cars in the lot" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>3</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p04.jpg" alt="BMW X5 inside the service bay" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>4</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p05.jpg" alt="Mercedes on a lift with more cars in the bays" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>5</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p06.jpg" alt="BMW with the hood up in the shop" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>6</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p07.jpg" alt="BMW beside a cylinder head on the workbench" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>7</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p08.jpg" alt="Audi in the shop with a Mercedes on the lift behind" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>8</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p09.jpg" alt="Bentley and Mercedes parked outside" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>9</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p10.jpg" alt="The shop building with a Subaru out front" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>10</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p11.jpg" alt="Blue Subaru WRX on a lift" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>11</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p12.jpg" alt="Blue Subaru WRX with the hood open" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>12</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p13.jpg" alt="Mercedes SUV in the service bays" width="480" height="360" loading="lazy"></div><figcaption>Image: <b>13</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p14.jpg" alt="Customer with new car keys" width="480" height="231" loading="lazy"></div><figcaption>Image: <b>14</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p15.jpg" alt="Smiling customer in front of a car" width="300" height="199" loading="lazy"></div><figcaption>Image: <b>15</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p16.jpg" alt="Customer in a repair shop" width="400" height="267" loading="lazy"></div><figcaption>Image: <b>16</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p17.jpg" alt="Driver checking a flat tire" width="480" height="242" loading="lazy"></div><figcaption>Image: <b>17</b>/18</figcaption></figure>
+    <figure><div class="frame"><img src="img/p18.jpg" alt="Mechanic going over a repair with a customer" width="480" height="320" loading="lazy"></div><figcaption>Image: <b>18</b>/18</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec visit" id="visit"><div class="wrap">
+  <div>
+    <h2>JanKo Import Cars, Inc.</h2>
+    <a class="bigphone" href="tel:9195542557">Tel: 919.554.2557</a>
+    <p class="fax">Fax: 919.554.2558</p>
+    <p class="addr" style="margin-top:22px"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=9912+Capital+Boulevard,+Wake+Forest,+NC+27587" target="_blank" rel="noopener">9912 Capital Boulevard, Wake Forest, NC 27587</a></p>
+  </div>
+  <div class="card">
+    <h3>Hours</h3>
+    <dl class="hours">
+      <dt>Mon-Fri</dt><dd>8:00am - 5:00pm</dd>
+      <dt>Sat</dt><dd>9:00am - 2:00pm</dd>
+    </dl>
+    <div class="pay">
+      <p>Payment Options: Cash, American Express, MasterCard, Visa</p>
+      <img src="img/cards.jpg" alt="American Express, MasterCard and Visa accepted" width="145" height="30">
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a><a href="#" onclick="return false">Sales</a><a href="#" onclick="return false">Services</a><a href="#" onclick="return false">Parts</a><a href="#" onclick="return false">Directions</a>
+  </nav>
+  <strong>JanKo Import Cars, Inc.</strong>
+  <span>9912 Capital Boulevard, Wake Forest, NC 27587 · <a href="tel:9195542557">Tel: 919.554.2557</a> · Fax: 919.554.2558</span>
+  <span>Copyright 2026. All Rights Reserved.</span>
+</div></footer>
+
+<a class="callbar" href="tel:9195542557"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 919.554.2557</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
