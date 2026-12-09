@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Quality Plumbing &amp; Mechanical Inc. | Virginia Beach, VA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quintessential&family=Libre+Franklin:ital,wght@0,400..900;1,400..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maroon:#5e0507; --maroon-2:#760b10; --maroon-3:#8f1820; --wine:#3f0204;
+  --slate:#5b6f8c; --slate-dk:#3f4f68; --slate-xd:#2a3548; --slate-lt:#c3d1df;
+  --mauve:#bba5a5; --mist:#f3f4f6; --ink:#1b1e25; --text:#3b404b; --muted:#646b78; --line:#dde1e7;
+  --chan:"Quintessential","Monotype Corsiva","Apple Chancery",cursive;
+  --sans:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:#fff;font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1220px;margin:0 auto;padding:0 40px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.tt{display:inline-block;font:800 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.tt span{color:var(--slate)}
+
+/* ---------- header ---------- */
+header.top{background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:30}
+header.top .wrap{display:flex;align-items:center;gap:30px;min-height:96px}
+.mark{display:inline-block;text-decoration:none;font:400 36px/1 var(--chan);color:var(--maroon);text-shadow:2px 2px 0 #cfcfcf;flex:none}
+.mark span{display:block}
+.mark span+span{padding-left:2px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;padding:12px 14px;font:600 15px/1 var(--sans);color:var(--slate-dk);text-decoration:none;border-radius:3px}
+nav.main a:hover{background:var(--mist);color:var(--maroon)}
+nav.main a.cur{background:var(--maroon);color:#fff}
+.hcall{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.1;padding-left:26px;border-left:1px solid var(--line);flex:none}
+.hcall small{font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.hcall b{font:800 23px/1 var(--sans);color:var(--ink);letter-spacing:-.01em}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-8px;margin-left:auto}
+.burger span{display:block;width:24px;height:2.5px;background:var(--maroon);margin:5px auto}
+
+/* ---------- hero: their maroon as a solid band ---------- */
+.hero{background:linear-gradient(105deg,var(--wine) 0%,var(--maroon) 46%,var(--maroon-2) 100%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 440px;gap:64px;align-items:center;padding-top:56px;padding-bottom:60px;position:relative;z-index:1}
+.eyebrow{display:flex;align-items:center;gap:14px;color:#f1d3d5;margin-bottom:22px}
+.eyebrow::before{content:"";width:34px;height:3px;background:var(--slate-lt)}
+.hero h1{font:800 clamp(42px,5vw,64px)/1.02 var(--sans);letter-spacing:-.025em;max-width:11.5em}
+.hero h1 em{font-style:normal;color:var(--slate-lt)}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:3px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-white{background:#fff;color:var(--maroon)}
+.btn-white:hover{background:var(--slate-lt)}
+.btn-ghost{border:2px solid rgba(255,255,255,.5);color:#fff;padding:15px 24px}
+.btn-ghost:hover{border-color:#fff}
+.addr{display:flex;align-items:flex-start;gap:10px;margin-top:22px;font-size:16px;color:#ecd4d6}
+.addr svg{width:16px;height:16px;fill:var(--slate-lt);flex:none;margin-top:4px}
+.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;margin-top:38px;border-top:1px solid rgba(255,255,255,.22)}
+.stats div{padding:20px 36px 0 0;margin-right:36px;border-right:1px solid rgba(255,255,255,.22)}
+.stats div:last-child{border-right:0;margin-right:0;padding-right:0}
+.stats b{display:block;font:800 44px/1 var(--sans);letter-spacing:-.02em}
+.stats span{display:block;margin-top:8px;font-size:13.5px;line-height:1.4;color:#e5c9cb;max-width:13em}
+
+/* project feature card */
+.feature{background:#fff;color:var(--text);border-radius:4px;box-shadow:0 30px 60px -28px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.05);overflow:hidden}
+.feature .bar{background:var(--slate-dk);color:#fff;padding:15px 24px;display:flex;justify-content:space-between;align-items:center}
+.feature .bar .tt span{color:var(--slate-lt)}
+.feature .bar i{width:8px;height:8px;border-radius:50%;background:#e2a3a8;box-shadow:-14px 0 0 var(--slate-lt)}
+.feature .body{padding:24px}
+.feature .top{display:grid;grid-template-columns:180px 1fr;gap:20px;align-items:end}
+.feature .top img{width:180px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.feature h2{font:800 23px/1.15 var(--sans);color:var(--ink);letter-spacing:-.01em}
+.feature h2 small{display:block;font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--maroon-3);margin-bottom:10px}
+.feature ul{list-style:none;margin-top:20px;border-top:1px solid var(--line)}
+.feature li{position:relative;padding:11px 0 11px 22px;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.45;color:var(--text)}
+.feature li::before{content:"";position:absolute;left:2px;top:18px;width:8px;height:8px;background:var(--maroon-3);border-radius:1px}
+.feature .links{display:flex;gap:22px;margin-top:16px}
+.feature .links a{font:700 14.5px var(--sans);color:var(--maroon);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.feature .links a::after{content:"";width:6px;height:6px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg)}
+
+/* ---------- testimonials ---------- */
+.refs{background:var(--slate-xd);color:#fff;padding:80px 0 84px;position:relative;overflow:hidden}
+.refs .ducts{position:absolute;left:50%;top:0;transform:translateX(-50%);width:900px;max-width:none;opacity:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)}
+.refs .wrap{position:relative;z-index:1}
+.refs .fade{position:absolute;left:0;right:0;top:51px;height:61px;background:linear-gradient(rgba(42,53,72,0),var(--slate-xd))}
+.refs .head{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:34px}
+.refs .tt{font-size:14px}
+.refs .tt span{color:var(--slate-lt)}
+.refs .head::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.2);order:2}
+.refs .head .tt{order:1}
+.qs{display:grid;grid-template-columns:1.7fr 1fr;gap:24px}
+.q{background:#fff;color:var(--text);border-radius:4px;padding:38px 40px 32px;position:relative;display:flex;flex-direction:column;justify-content:space-between;border-top:5px solid var(--maroon-3)}
+.q::before{content:"\201C";position:absolute;top:10px;right:28px;font:800 96px/1 var(--sans);color:var(--slate-lt);opacity:.6}
+.q blockquote{font:500 21px/1.55 var(--sans);color:var(--ink);letter-spacing:-.005em;max-width:34em;position:relative;padding-right:48px}
+.q .vanimg{width:180px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.08);margin-bottom:22px}
+.q.short blockquote{font:700 30px/1.22 var(--sans);letter-spacing:-.02em;color:var(--maroon);padding-right:0}
+.q.short{justify-content:flex-start}
+.q.short .by{margin-top:auto}
+.q.short blockquote{margin-bottom:24px}
+.q .by{display:flex;align-items:center;gap:14px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.q .by .ini{width:46px;height:46px;border-radius:50%;background:var(--slate-dk);color:#fff;display:flex;align-items:center;justify-content:center;font:800 15px/1 var(--sans);flex:none;letter-spacing:.04em}
+.q .by b{display:block;font:800 16px/1.3 var(--sans);color:var(--ink)}
+.q .by span{display:block;font:700 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--slate)}
+
+/* ---------- who we are ---------- */
+.who{padding:96px 0}
+.who .wrap{display:grid;grid-template-columns:330px 1fr;gap:72px;align-items:start}
+.who-h{font:800 54px/.98 var(--sans);letter-spacing:-.03em;color:var(--maroon);padding-top:22px;border-top:6px solid var(--maroon)}
+.who-h span{display:block;color:var(--slate)}
+.van{background:var(--mist);border:1px solid var(--line);border-radius:4px;padding:22px;display:flex;flex-direction:column;align-items:center}
+.van img{width:180px;border-radius:2px;box-shadow:0 0 0 5px #fff,0 12px 24px -12px rgba(0,0,0,.5)}
+.van .mk{margin-top:20px;font:400 26px/1.05 var(--chan);color:var(--maroon);text-shadow:1px 1px 0 #cfcfcf;text-align:center}
+.who .copy p{font-size:20px;line-height:1.68;color:var(--text);margin-bottom:22px;max-width:36em}
+.who .copy p.big{font:600 27px/1.42 var(--sans);color:var(--ink);letter-spacing:-.015em}
+.who .copy .split{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:10px;padding-top:28px;border-top:1px solid var(--line)}
+.who .copy .split p{font-size:18px;margin:0}
+.quote-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px;margin-top:40px;padding:26px 30px;background:var(--mist);border-left:5px solid var(--maroon)}
+.quote-row strong{font:800 24px/1.25 var(--sans);color:var(--ink);letter-spacing:-.01em;flex:0 0 100%}
+.btn-maroon{background:var(--maroon);color:#fff}
+.btn-maroon:hover{background:var(--maroon-3)}
+.btn-line{border:2px solid var(--slate-lt);color:var(--slate-dk);padding:15px 24px;background:#fff}
+.btn-line:hover{border-color:var(--slate)}
+
+/* ---------- footer ---------- */
+footer{background:var(--slate-xd);color:#b9c3d2;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:28px 56px;align-items:center;padding-top:46px;padding-bottom:30px}
+footer .f-mark{font:400 30px/1.02 var(--chan);color:#fff;text-shadow:1px 1px 0 rgba(0,0,0,.4)}
+footer .f-mark span{display:block}
+footer address{font-style:normal;line-height:1.6}
+footer address a{color:#fff;font-weight:700;text-decoration:none}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:flex-end}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;color:#8590a3;font-size:14px}
+
+.callbar{display:none}
+
+@media (max-width:1120px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:6px 40px 16px;box-shadow:0 18px 26px -18px rgba(0,0,0,.4);border-top:1px solid var(--line)}
+  nav.main ul.open{display:flex}
+  nav.main a{padding:16px 2px;border-bottom:1px solid var(--line);border-radius:0;font-size:16px}
+  nav.main a.cur{background:none;color:var(--maroon);box-shadow:inset 4px 0 0 var(--maroon);padding-left:14px}
+  .burger{display:block;order:3;margin-left:0}
+  .hcall{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr 380px;gap:40px}
+  .stats div{padding-right:22px;margin-right:22px}
+  .who .wrap{grid-template-columns:260px 1fr;gap:48px}
+  .feature .top{grid-template-columns:1fr;gap:16px}
+}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .feature{max-width:520px}
+  .qs{grid-template-columns:1fr}
+  .who .wrap{grid-template-columns:1fr;gap:40px}
+  .who .side{max-width:420px}
+  footer .wrap{grid-template-columns:1fr}
+  footer nav{justify-content:flex-start}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:74px;gap:12px}
+  .mark{font-size:27px}
+  .hcall{display:none}
+  .burger{margin-left:auto}
+  nav.main ul{padding:4px 20px 14px}
+  .hero .wrap{padding-top:30px;padding-bottom:44px;gap:34px}
+  .eyebrow{margin-bottom:14px;font-size:11.5px;letter-spacing:.12em}
+  .eyebrow::before{width:22px}
+  .hero h1{font-size:40px}
+  .ctas{margin-top:24px}
+  .ctas .btn{width:100%}
+  .addr{font-size:15px;margin-top:18px}
+  .stats{margin-top:26px;grid-template-columns:repeat(3,1fr)}
+  .stats div{padding:16px 12px 0 0;margin-right:12px}
+  .stats b{font-size:32px}
+  .stats span{font-size:12px}
+  .feature .body{padding:18px}
+  .feature .top{grid-template-columns:1fr;gap:14px}
+  .feature h2{font-size:21px}
+  .refs{padding:58px 0}
+  .refs .ducts{width:900px}
+  .q{padding:30px 22px 24px}
+  .q blockquote{font-size:18px}
+  .q.short blockquote{font-size:26px}
+  .who{padding:60px 0}
+  .who .copy p{font-size:17.5px}
+  .who-h{font-size:40px}
+  .q blockquote{padding-right:0;padding-top:34px}
+  .q.short blockquote{padding-top:0}
+  .who .copy p.big{font-size:22px}
+  .who .copy .split{grid-template-columns:1fr;gap:18px}
+  .who .copy .split p{font-size:17px}
+  .quote-row{padding:22px 20px}
+  .quote-row .btn{width:100%}
+  footer .wrap{padding-top:36px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--maroon);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--slate)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="mark" href="#top" aria-label="Quality Plumbing &amp; Mechanical Inc., home"><span>Quality Plumbing</span><span>&amp; Mechanical Inc.</span></a>
+  <nav class="main" aria-label="Main">
+    <ul id="menu">
+      <li><a href="#" onclick="return false">About Us</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+      <li><a href="#" onclick="return false">Employment</a></li>
+      <li><a href="#" onclick="return false">Projects</a></li>
+      <li><a href="#" onclick="return false">Services</a></li>
+      <li><a class="cur" href="#top">Home</a></li>
+    </ul>
+  </nav>
+  <a class="hcall" href="tel:7573660059"><small>Phone</small><b>757-366-0059</b></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow tt">Full service plumbing and mechanical</p>
+      <h1>Providing our customers with quality work <em>since 2000</em></h1>
+      <div class="ctas">
+        <a class="btn btn-white" href="tel:7573660059"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 757-366-0059</a>
+        <a class="btn btn-ghost" href="#" onclick="return false">Request A Quote</a>
+      </div>
+      <p class="addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>1620 Centerville Turnpike, Suite 110, Virginia Beach, VA 23464</p>
+      <div class="stats">
+        <div><b>25+</b><span>years of quality and professional services</span></div>
+        <div><b>35+</b><span>years of expertise</span></div>
+        <div><b>A+</b><span>rating on BBB</span></div>
+      </div>
+    </div>
+
+    <article class="feature">
+      <div class="bar"><span class="tt">Project <span>Feature</span></span><i aria-hidden="true"></i></div>
+      <div class="body">
+        <div class="top">
+          <img src="img/holland6.jpg" alt="New piping at Holland Road Baptist Church" width="180" height="135">
+          <h2><small>Projects</small>Holland Road Baptist Church</h2>
+        </div>
+        <ul>
+          <li>Relocation of the bathrooms and kitchen areas to the new addition</li>
+          <li>Added several new fixtures to the men's and women's bathrooms</li>
+          <li>Extended and replaced existing utilities on the exterior of the building.</li>
+        </ul>
+        <div class="links"><a href="#" onclick="return false">more about this project</a><a href="#" onclick="return false">more services</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="refs">
+  <img class="ducts" src="img/ducts.jpg" alt="" width="900" height="111" aria-hidden="true"><div class="fade" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="head"><h2 class="tt">Our <span>Testimonials</span></h2></div>
+    <div class="qs">
+      <figure class="q">
+        <blockquote>I would have to say that Pepperdine Corporation was very pleased with both the work, and the professionalism of your employees. The job required some "thinking out of the box" and your staff was up for the challenge. It was a pleasure having your people on the job.</blockquote>
+        <figcaption class="by"><span class="ini" aria-hidden="true">JH</span><div><b>Jason Hayek</b><span>Pepperdine Corporation</span></div></figcaption>
+      </figure>
+      <figure class="q short">
+        <img class="vanimg" src="img/truck.jpg" alt="A Quality Plumbing &amp; Mechanical van" width="180" height="135">
+        <blockquote>Quality Plumbing did a fantastic job.</blockquote>
+        <figcaption class="by"><span class="ini" aria-hidden="true">LE</span><div><b>Loyola Enterprises</b></div></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="who"><div class="wrap">
+  <div class="side">
+    <h2 class="who-h">Who <span>We Are</span></h2>
+  </div>
+  <div class="copy">
+    <p class="big">Quality Plumbing and Mechanical Inc. is a full service plumbing and mechanical company with over 25 years of quality and professional services.</p>
+    <div class="split">
+      <p>Quality Plumbing and Mechanical employees have over 35 years of expertise under their belts. They continue to provide top notch service and attention to detail.</p>
+      <p>Quality Plumbing and Mechanical Inc. provides a wide array of products and services from simple to extremely technical. There is no job too big or too small that Quality Plumbing and Mechanical can’t tackle.</p>
+    </div>
+    <div class="quote-row">
+      <strong>When you need quality work the name says it all!</strong>
+      <a class="btn btn-maroon" href="#" onclick="return false">Request A Quote</a>
+      <a class="btn btn-line" href="tel:7573660059">Call 757-366-0059</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="f-mark"><span>Quality Plumbing</span><span>&amp; Mechanical Inc.</span></div>
+  <address>1620 Centerville Turnpike, Suite 110, Virginia Beach, VA 23464<br><a href="tel:7573660059">757-366-0059</a></address>
+  <nav aria-label="Footer">
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+    <a href="#" onclick="return false">Employment</a>
+    <a href="#" onclick="return false">Projects</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#top">Home</a>
+  </nav>
+  <p class="fine">Copyright 2026. All Rights Reserved.</p>
+</div></footer>
+
+<a class="callbar" href="tel:7573660059"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 757-366-0059</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('menu').classList.remove('open')})});
+</script>
+</body>
+</html>
