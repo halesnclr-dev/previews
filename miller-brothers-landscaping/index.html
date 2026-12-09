@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Miller Brothers Landscaping | Snohomish, WA | Landscape Design | Maintenance | Irrigation | Construction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pine:#24401c; --pine-2:#1a3015; --fern:#3a6023; --moss:#487031; --lime:#b7cd20; --lime-soft:#d6e27a;
+  --taupe:#6f6953; --taupe-2:#5b5644; --red:#b3200e; --cream:#f7f5ec; --cream-2:#efece0;
+  --ink:#1f2618; --text:#3a4232; --muted:#6a6f5e; --line:#e1dccb;
+  --display:"Marcellus", "Trajan Pro", Georgia, serif;
+  --sans:"Nunito Sans", "Segoe UI", Arial, sans-serif;
+  --r:4px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* header */
+header.top{background:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:112px}
+.logo{display:block;flex:none}
+.logo img{width:118px}
+.head-phones{display:flex;align-items:center;gap:28px}
+.head-phones a{display:block;text-decoration:none;text-align:right;line-height:1.15}
+.head-phones small{display:block;font:700 11.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.head-phones strong{font:400 25px/1 var(--display);color:var(--pine)}
+.head-phones a:hover strong{color:var(--moss)}
+.head-phones .sep{width:1px;height:40px;background:var(--line)}
+
+nav.bar{background:var(--taupe);border-bottom:6px solid var(--lime);position:sticky;top:0;z-index:30}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:50px;position:relative}
+nav.bar ul{display:flex;list-style:none;width:100%;justify-content:space-between}
+nav.bar a{display:block;padding:16px 4px;font:700 13px/1 var(--sans);letter-spacing:.12em;color:#f4f1e6;text-decoration:none;white-space:nowrap}
+nav.bar a:hover{color:var(--lime-soft)}
+nav.bar a.current{color:var(--lime)}
+nav.bar .bar-tel{display:none;align-items:center;padding:0;letter-spacing:0;gap:8px;color:#fff;font:800 16px/1 var(--sans);text-decoration:none}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero with contour lines */
+.hero{position:relative;background:url(img/contours.svg) center/cover no-repeat,radial-gradient(120% 90% at 85% 20%,#2f5224 0,var(--pine) 55%,var(--pine-2) 100%);color:#fff;padding:76px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 540px;gap:60px;align-items:center}
+.where{font:700 13px/1.3 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--lime);margin-bottom:18px}
+.hero h1{font:400 clamp(44px,5.3vw,70px)/1.04 var(--display);letter-spacing:.005em;margin-bottom:24px}
+.hero h1 span{display:block;color:var(--lime-soft)}
+.services{display:flex;flex-wrap:wrap;gap:10px 18px;list-style:none;font:700 15px/1 var(--sans);letter-spacing:.03em;color:#e4ead6;margin-bottom:34px}
+.services li{display:flex;align-items:center}
+.services li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);margin-right:10px;flex:none}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:var(--r);font:800 16.5px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-lime{background:var(--lime);color:var(--pine-2)}
+.btn-lime:hover{background:#c8dd36}
+.btn-line{border:2px solid rgba(255,255,255,.4);color:#fff}
+.btn-line:hover{border-color:#fff}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font:600 15px/1.3 var(--sans);color:#cfdac2}
+.rating .stars{color:#f2c94c;letter-spacing:2px;font-size:17px}
+.rating strong{color:#fff;font-weight:800}
+.collage{position:relative;align-self:end;margin-bottom:-1px}
+.collage .frame{background:#fff;padding:10px 10px 0;border-radius:var(--r) var(--r) 0 0;box-shadow:0 -10px 60px -20px rgba(0,0,0,.6)}
+.collage img{width:100%}
+.collage .cap{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;padding:12px 6px 14px;font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.seal{position:absolute;left:-58px;top:-44px;width:150px;height:150px;border-radius:50%;background:var(--red);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 18px 30px -14px rgba(0,0,0,.6),inset 0 0 0 5px var(--red),inset 0 0 0 7px rgba(255,255,255,.75);transform:rotate(-8deg)}
+.seal i{font:italic 700 19px/1.05 Georgia,"Times New Roman",serif;margin-bottom:6px}
+.seal b{font:800 12px/1.2 var(--sans);letter-spacing:.16em}
+.hero-copy{padding-bottom:80px}
+
+/* welcome */
+.welcome{background:var(--cream);padding:96px 0 90px;border-bottom:1px solid var(--line)}
+.welcome .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:72px;align-items:start}
+.welcome h2{font:400 clamp(30px,3.4vw,42px)/1.18 var(--display);color:var(--pine)}
+.welcome h2 .w{float:left;font:400 108px/.8 var(--display);color:var(--lime);margin:6px 10px 0 -4px;text-shadow:1px 1px 0 #9fb21a}
+.welcome .body p{font-size:20px;line-height:1.75;color:var(--text)}
+.welcome .body b{color:var(--pine);font-weight:800}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;list-style:none}
+.tags li{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:40px;padding:10px 18px 10px 12px;font:700 15px/1.2 var(--sans);color:var(--pine)}
+.tags li::before{content:"";width:14px;height:14px;border-radius:50% 50% 50% 0;background:var(--moss);transform:rotate(-45deg);flex:none}
+.years{display:flex;align-items:baseline;gap:14px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+.years b{font:400 64px/1 var(--display);color:var(--moss)}
+.years span{font:700 15px/1.35 var(--sans);letter-spacing:.04em;color:var(--muted);max-width:16em}
+
+/* call */
+.call{background:var(--moss);color:#fff;padding:84px 0;position:relative;overflow:hidden}
+.call::before{content:"";position:absolute;inset:0;background:url(img/contours.svg) center/cover no-repeat;opacity:.8}
+.call .wrap{position:relative;display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:center}
+.call h2{font:400 clamp(32px,3.8vw,48px)/1.12 var(--display)}
+.call h2 span{color:var(--lime-soft)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.num{display:block;background:#fff;color:var(--ink);border-radius:var(--r);padding:24px 24px 22px;text-decoration:none;border-bottom:6px solid var(--lime);box-shadow:0 22px 40px -26px rgba(0,0,0,.7);transition:transform .15s}
+.num:hover{transform:translateY(-2px)}
+.num small{display:block;font:700 11.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.num strong{display:block;font:400 clamp(26px,2.6vw,33px)/1 var(--display);color:var(--pine)}
+.addr{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:15.5px;color:#e7eedb;padding-top:6px}
+.addr b{color:#fff}
+
+footer{background:var(--pine-2);color:#b9c4ad;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:30px;padding-bottom:32px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer nav a{color:#fff;text-decoration:none;font:700 12.5px/1.6 var(--sans);letter-spacing:.1em}
+footer nav a:hover{color:var(--lime-soft)}
+.fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.1)}
+.fine a{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:1fr 440px;gap:56px}
+  .seal{left:-40px;width:130px;height:130px}
+  .seal i{font-size:17px}
+}
+@media (max-width:1020px){
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--taupe-2);padding:6px 32px 16px;box-shadow:0 18px 26px -16px rgba(0,0,0,.5)}
+  nav.bar ul.open{display:flex}
+  nav.bar ul a{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:14px}
+  .burger{display:block}
+}
+@media (max-width:900px){
+  .head-phones .sep,.head-phones a:first-child{display:none}
+  .hero{padding-top:56px}
+  .hero .wrap{grid-template-columns:1fr;gap:0}
+  .hero-copy{padding-bottom:64px}
+  .collage{max-width:540px;margin-left:44px}
+  .welcome .wrap,.call .wrap{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:84px}
+  .logo img{width:84px}
+  .head-phones a:first-child{display:block}
+  .head-phones a:last-child{display:none}
+  .head-phones strong{font-size:21px}
+  .head-phones small{font-size:10.5px;margin-bottom:5px}
+  nav.bar .bar-tel{display:inline-flex}
+  nav.bar ul{padding:4px 20px 14px}
+  .hero{padding-top:34px}
+  .where{font-size:11.5px;letter-spacing:.15em;margin-bottom:12px}
+  .hero h1{font-size:40px;margin-bottom:16px}
+  .services{font-size:13px;letter-spacing:.03em;margin-bottom:22px}
+  .services{gap:8px 16px}
+  .services li::before{margin-right:8px}
+  .ctas{flex-direction:column;gap:10px;margin-bottom:18px}
+  .ctas .btn{width:100%}
+  .hero-copy{padding-bottom:58px}
+  .collage{margin-left:26px}
+  .collage .frame{padding:7px 7px 0}
+  .collage .cap{font-size:10.5px;letter-spacing:.12em;padding:10px 4px 12px}
+  .seal{left:-26px;top:-40px;width:104px;height:104px}
+  .seal i{font-size:13.5px;margin-bottom:4px}
+  .seal b{font-size:9.5px}
+  .welcome{padding:60px 0}
+  .welcome h2 .w{font-size:84px}
+  .welcome .body p{font-size:17.5px}
+  .tags li{font-size:14px;padding:8px 14px 8px 10px}
+  .years b{font-size:52px}
+  .call{padding:58px 0}
+  .nums{grid-template-columns:1fr;gap:12px}
+  .num{padding:20px}
+  .addr{flex-direction:column;font-size:15px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--lime);color:var(--pine-2);justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:3px solid var(--pine)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Miller Brothers Landscaping, home"><img src="img/logo.png" alt="Miller Brothers Landscaping: Landscape, Irrigation, Lawn Maintenance. 'Street of Dreams' Award Winner. 1-866-432-0712" width="194" height="159"></a>
+  <div class="head-phones">
+    <a href="tel:8664320712"><small>Toll Free</small><strong>(866) 432-0712</strong></a>
+    <span class="sep"></span>
+    <a href="tel:3606683829"><small>Phone</small><strong>(360) 668-3829</strong></a>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">HOME</a></li>
+    <li><a href="#" onclick="return false">LANDSCAPING</a></li>
+    <li><a href="#" onclick="return false">IRRIGATION</a></li>
+    <li><a href="#" onclick="return false">MAINTENANCE</a></li>
+    <li><a href="#" onclick="return false">PRODUCT RESOURCE</a></li>
+    <li><a href="#" onclick="return false">PHOTO GALLERY</a></li>
+    <li><a href="#" onclick="return false">LINKS</a></li>
+    <li><a href="#" onclick="return false">CONTACT US</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:3606683829"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(360) 668-3829</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div class="hero-copy">
+    <p class="where">Snohomish, WA · Greater Puget Sound</p>
+    <h1>Full Service Landscape <span>&amp; Design</span></h1>
+    <ul class="services"><li>Landscape Design</li><li>Maintenance</li><li>Irrigation</li><li>Construction</li></ul>
+    <div class="ctas">
+      <a class="btn btn-lime" href="tel:3606683829"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (360) 668-3829</a>
+      <a class="btn btn-line" href="tel:8664320712">Toll Free (866) 432-0712</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>4.8</strong> on Google · 6 reviews</span></p>
+  </div>
+  <div class="collage">
+    <div class="seal"><i>Street of Dreams</i><b>AWARD WINNER</b></div>
+    <div class="frame"><img src="img/collage.jpg" alt="Stone steps, a paver walkway, planting beds and a stepping-stone path by Miller Brothers Landscaping" width="500" height="365"></div>
+  </div>
+</div></section>
+
+<section class="welcome"><div class="wrap">
+  <h2 aria-label="Welcome to Miller Brothers Landscaping Inc."><span class="w" aria-hidden="true">W</span><span aria-hidden="true">elcome to Miller Brothers Landscaping Inc.</span></h2>
+  <div class="body">
+    <p>Our experience spans over 40 years, providing <b>Landscaping Design</b> services as well as <b>Retaining Walls, Stone Work, Rockeries, Yard Maintenance</b> and <b>Sprinkler Systems Installation</b> in the Greater Puget Sound area of Washington State.</p>
+    <div class="years"><b>40+</b><span>years of experience</span></div>
+  </div>
+</div></section>
+
+<section class="call" id="contact"><div class="wrap">
+  <h2>Call us for <span>your next project.</span></h2>
+  <div class="nums">
+    <a class="num" href="tel:8664320712"><small>Toll Free</small><strong>(866) 432-0712</strong></a>
+    <a class="num" href="tel:3606683829"><small>Snohomish</small><strong>(360) 668-3829</strong></a>
+    <p class="addr"><span><b>Miller Brothers Landscaping, Inc.</b> · 8020 180th Street SE, Snohomish, WA 98296-8001</span><span>Fax (360) 668-1037</span></p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">HOME</a>
+    <a href="#" onclick="return false">LANDSCAPING</a>
+    <a href="#" onclick="return false">IRRIGATION</a>
+    <a href="#" onclick="return false">MAINTENANCE</a>
+    <a href="#" onclick="return false">PRODUCT RESOURCE</a>
+    <a href="#" onclick="return false">PHOTO GALLERY</a>
+    <a href="#" onclick="return false">LINKS</a>
+    <a href="#" onclick="return false">CONTACT US</a>
+  </nav>
+  <div class="fine">
+    <span>© 2026 Miller Brothers Landscaping Inc. | All Rights Reserved | <a href="#" onclick="return false">Privacy Policy</a></span>
+    <span>Toll Free <a href="tel:8664320712">(866) 432-0712</a> • <a href="tel:3606683829">(360) 668-3829</a> • Fax (360) 668-1037</span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:3606683829"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (360) 668-3829</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
