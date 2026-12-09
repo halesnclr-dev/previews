@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cody Malone Services (CMS) | Master Electrician | 703-409-0232</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0e0e10; --night-2:#161619; --night-3:#1f1f23; --line:#2c2c32;
+  --pink:#d92f5c; --crimson:#c71b4b; --rose:#f6a3b8; --glow:#ffd79a;
+  --text:#e9e7ea; --soft:#b4b1b8; --dim:#8b8890;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"Work Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:var(--night);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 30px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* their pink diagonal pattern */
+.pattern{background-color:var(--crimson);background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.09) 0 3px,transparent 3px 9px)}
+.topline{height:8px}
+
+/* header */
+header.site{background:var(--night);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:26px;min-height:82px}
+.mark{text-decoration:none;font:400 29px/1 var(--serif);color:var(--pink);letter-spacing:.005em;white-space:nowrap}
+.mark small{font-size:.72em;color:var(--rose)}
+nav.main{display:flex;align-items:center;gap:30px}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main li a{display:block;white-space:nowrap;padding:10px 15px;border-radius:3px;font:500 16px/1 var(--sans);color:var(--soft);text-decoration:none}
+nav.main li a:hover{color:#fff;background:var(--night-3)}
+nav.main li a.current{color:#fff;background:#343434}
+.head-call{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:40px;background:var(--crimson);color:#fff;font:600 17px/1 var(--sans);text-decoration:none;white-space:nowrap}
+.head-call:hover{background:var(--pink)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:4px;width:46px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:70px 0 84px;background:radial-gradient(ellipse 60% 70% at 78% 45%,rgba(255,200,130,.13),transparent 70%),var(--night)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.award{display:flex;align-items:flex-start;gap:12px;font:600 13.5px/1.45 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--rose);margin-bottom:24px;max-width:30em}
+.award .rib{flex:none;width:26px;height:34px;background:var(--pink);clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%);margin-top:1px}
+.hero h1{font:400 clamp(44px,5.4vw,70px)/1.02 var(--serif);color:#fff;letter-spacing:-.005em}
+.hero h1 em{display:block;font-style:italic;color:var(--glow);font-size:.5em;line-height:1.2;margin-top:12px}
+.where{margin:26px 0 30px}
+.where p{font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid #3a3a41;border-radius:30px;padding:8px 15px;font:500 15.5px/1.2 var(--sans);color:var(--text);background:rgba(255,255,255,.03)}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 28px;border-radius:40px;font:600 18px/1 var(--sans);text-decoration:none;transition:background .15s}
+.btn-pink{background:var(--crimson);color:#fff;box-shadow:0 10px 30px -12px rgba(217,47,92,.8)}
+.btn-pink:hover{background:var(--pink)}
+.rating{display:flex;align-items:center;gap:8px;font:500 15.5px/1.3 var(--sans);color:var(--soft)}
+.rating .stars{color:#ffc94d;letter-spacing:2px;font-size:17px}
+.rating strong{color:#fff}
+.hero figure{position:relative;justify-self:end;max-width:640px;width:100%}
+.hero figure img{width:640px;border-radius:6px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 30px 80px -20px rgba(255,190,120,.35),0 30px 60px -30px #000}
+
+/* what we do */
+.sec{padding:88px 0}
+.what{background:var(--night-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.what .intro{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start;margin-bottom:46px}
+h2{font:400 clamp(34px,3.6vw,46px)/1.08 var(--serif);color:#fff}
+h2::after{content:"";display:block;width:56px;height:3px;background:var(--pink);margin-top:16px}
+.what .intro p{font-size:20px;color:var(--text);max-width:36em}
+.reel{display:flex;gap:12px}
+.reel figure{flex:var(--a) 1 0;min-width:0}
+.reel img{width:100%;border-radius:3px}
+
+/* approach */
+.approach .wrap{display:grid;grid-template-columns:1fr 360px;gap:70px;align-items:start}
+.approach p{color:var(--soft);margin-bottom:18px;max-width:40em}
+.approach p.big{font:400 26px/1.35 var(--serif);color:#fff}
+.approach aside{position:relative}
+.approach aside img{width:360px;border-radius:4px;filter:saturate(.95)}
+.approach aside::before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid var(--pink);border-radius:6px;opacity:.55}
+
+/* switch plates */
+.plates{padding:56px 0}
+.plates .card{background:var(--night);border-radius:6px;padding:34px 40px;display:grid;grid-template-columns:auto 1fr auto;gap:28px 36px;align-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.plates .plate{width:64px;height:100px;border-radius:10px;background:linear-gradient(160deg,#fbe3ea,#f2bccb);position:relative;box-shadow:inset 0 -3px 0 rgba(0,0,0,.12)}
+.plates .plate::before,.plates .plate::after{content:"";position:absolute;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#c98b9c}
+.plates .plate::before{top:10px}.plates .plate::after{bottom:10px}
+.plates .plate i{position:absolute;left:50%;top:50%;width:16px;height:28px;margin:-14px 0 0 -8px;border-radius:3px;background:#fff;box-shadow:0 2px 0 rgba(0,0,0,.12)}
+.plates h3{font:400 28px/1.15 var(--serif);color:#fff;margin-bottom:6px}
+.plates p{color:var(--soft);font-size:17px}
+.plates a.etsy{display:inline-block;color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid var(--pink);padding-bottom:2px;white-space:nowrap}
+
+/* call */
+.call{padding:96px 0 100px;background:radial-gradient(ellipse 50% 60% at 50% 40%,rgba(217,47,92,.14),transparent 70%),var(--night)}
+.call .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.call h2{font-size:clamp(34px,3.8vw,48px)}
+.call .lines{margin-top:22px}
+.call .lines p{font-size:19px;color:var(--soft);margin-bottom:6px}
+.call .lines p b{color:#fff;font-weight:600}
+.call .anytime{margin-top:18px;color:var(--text)}
+.switch{justify-self:center;width:100%;max-width:400px;border-radius:22px;background:linear-gradient(165deg,#26262b,#18181c);border:1px solid #34343b;padding:46px 34px 40px;text-align:center;position:relative;box-shadow:0 30px 60px -30px #000,inset 0 1px 0 rgba(255,255,255,.06)}
+.switch::before,.switch::after{content:"";position:absolute;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#6c6c74,#2c2c31);box-shadow:inset 0 0 0 1px rgba(0,0,0,.5)}
+.switch::before{top:16px}.switch::after{bottom:16px}
+.switch small{display:block;font:600 13px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.switch .num{display:block;font:400 clamp(36px,4vw,46px)/1 var(--serif);color:#fff;text-decoration:none;margin-bottom:24px}
+.switch .btn{width:100%}
+.switch .mail{display:inline-block;margin-top:16px;color:var(--rose);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(246,163,184,.4)}
+.switch .tags{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:24px}
+.switch .tags span{font:600 13.5px/1 var(--sans);padding:9px 12px;border-radius:30px;background:rgba(217,47,92,.14);color:var(--rose)}
+.reviews-link{display:inline-block;margin-top:20px;color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid var(--pink)}
+
+footer{background:#050506;color:var(--dim);font:400 15px/1.6 var(--sans)}
+footer .topline{height:6px}
+footer .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:24px 40px;align-items:center;padding-top:34px;padding-bottom:34px}
+footer .dog{width:84px;border-radius:6px;background:#fff;padding:4px}
+footer .v{color:var(--soft)}
+footer .v b{display:block;color:#fff;font-weight:600}
+footer .v a{color:var(--rose);text-decoration:none}
+footer .v span+span::before{content:" · "}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:flex-end}
+footer nav a{color:#fff;text-decoration:none;font-weight:500}
+footer nav a:hover{color:var(--rose)}
+.fine{grid-column:1/-1;border-top:1px solid #1d1d21;padding-top:16px;font-size:14px}
+
+.callbar{display:none}
+
+@media (max-width:1080px){
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--night-2);padding:6px 30px 16px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px #000}
+  nav.main ul.open{display:flex}
+  nav.main li a{padding:16px 0;border-bottom:1px solid var(--line);border-radius:0;font-size:17px}
+  nav.main li a.current{background:none;color:var(--rose)}
+  .burger{display:block}
+  header.site .wrap{position:relative}
+}
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .hero figure{justify-self:start}
+  .what .intro{grid-template-columns:1fr;gap:20px}
+  .approach .wrap{grid-template-columns:1fr 300px;gap:44px}
+  .approach aside img{width:300px}
+  .call .wrap{grid-template-columns:1fr;gap:44px}
+  .switch{justify-self:start}
+}
+@media (max-width:700px){
+  .reel{flex-wrap:wrap;gap:10px}
+  .reel figure{flex-basis:calc(var(--a)*120px)}
+  .approach .wrap{grid-template-columns:1fr}
+  .approach aside{max-width:300px;margin-left:12px}
+  .plates .card{grid-template-columns:auto 1fr;padding:26px 22px}
+  .plates .card>a{grid-column:1/-1;white-space:normal;overflow-wrap:anywhere;justify-self:start}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  nav.main ul{padding:6px 20px 16px}
+  header.site .wrap{min-height:66px;gap:12px}
+  .mark{font-size:22px}
+  .head-call{display:none}
+  .hero{padding:30px 0 50px}
+  .award{font-size:12px;letter-spacing:.04em;margin-bottom:18px}
+  .award .rib{width:20px;height:27px}
+  .hero h1{font-size:42px}
+  .where{margin:20px 0 24px}
+  .chips span{font-size:14.5px;padding:7px 12px}
+  .ctas{flex-direction:column;align-items:stretch;gap:14px}
+  .rating{justify-content:center}
+  .sec{padding:60px 0}
+  .what .intro{margin-bottom:30px}
+  .what .intro p{font-size:18px}
+  .approach p.big{font-size:22px}
+  .plates{padding:40px 0}
+  .plates .plate{width:52px;height:82px}
+  .plates h3{font-size:24px}
+  .call{padding:64px 0 70px}
+  .switch{padding:42px 22px 36px}
+  footer .wrap{grid-template-columns:auto 1fr}
+  footer nav{grid-column:1/-1;justify-content:flex-start}
+  footer .v span{display:block}
+  footer .v span+span::before{content:none}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--crimson);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:600 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.5);border-top:2px solid var(--pink)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="topline pattern" aria-hidden="true"></div>
+<header class="site"><div class="wrap">
+  <a class="mark" href="#top">Cody Malone Services <small>(CMS)</small></a>
+  <nav class="main" aria-label="Main">
+    <ul id="menu">
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">Services</a></li>
+      <li><a href="#" onclick="return false">About Us</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+    <a class="head-call" href="tel:7034090232"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>703-409-0232</a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="award"><span class="rib" aria-hidden="true"></span>Chosen by Angie's List as the best of 2013, 2014, 2015, 2016, 2017 and 2018</p>
+    <h1>Recessed Lighting Specialists <em>(It's cheaper than you think)</em></h1>
+    <div class="where">
+      <p>Master Electrician in</p>
+      <div class="chips"><span>Northern VA</span><span>Stafford</span><span>Fredericksburg</span><span>Spotsylvania</span><span>Caroline</span><span>Richmond</span></div>
+    </div>
+    <div class="ctas">
+      <a class="btn btn-pink" href="tel:7034090232"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 703-409-0232</a>
+      <p class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on Angi · 300+ reviews</span></p>
+    </div>
+  </div>
+  <figure><img src="img/kitchen.jpg" alt="Recessed lights and glass pendants over a kitchen island" width="640" height="478"></figure>
+</div></section>
+
+<section class="sec what"><div class="wrap">
+  <div class="intro">
+    <h2>What We Do</h2>
+    <p>As a Master Electrician with over 20 years experience, we do everything from troubleshooting problems to installation of recessed lights and heavy-ups serving all of NOVA to include Stafford, Fredericksburg, Spotsylvania on down to Richmond.</p>
+  </div>
+  <div class="reel">
+    <figure style="--a:1.339"><img src="img/foyer.jpg" alt="Foyer and hallway lighting" width="640" height="478"></figure>
+    <figure style="--a:.747"><img src="img/dining.jpg" alt="Drum pendants over a dining table" width="478" height="640"></figure>
+    <figure style="--a:.75"><img src="img/great-room.jpg" alt="Track and recessed lighting in an open kitchen and great room" width="240" height="320"></figure>
+    <figure style="--a:.564"><img src="img/chandelier.jpg" alt="Chandelier over a dining table" width="229" height="406"></figure>
+    <figure style="--a:.564"><img src="img/pendants.jpg" alt="Pendants and recessed lights in a kitchen" width="229" height="406"></figure>
+  </div>
+</div></section>
+
+<section class="sec approach"><div class="wrap">
+  <div>
+    <h2>Our Approach</h2>
+    <p class="big" style="margin-top:26px">Our Approach is that of ensuring that the end product reflect smart, high quality and cost effective design and installation.</p>
+    <p>As a smaller company that is family-owned and operated by husband, wife and son, we guarantee our clients with a seasoned professional on each job.</p>
+    <p>We put a premium on customer satisfaction because without you, we are nothing.</p>
+    <p>No matter what the undertaking is - an emergency call, a single service call; a fast track, design assist project; large or small; commercial or residential, CMS has the finest quality staff, eager to help find competitive answers for the ever changing electrical needs of the new millennium.</p>
+  </div>
+  <aside><img src="img/owners.jpg" alt="The husband and wife behind Cody Malone Services" width="720" height="538"></aside>
+</div></section>
+
+<section class="plates pattern" aria-label="Switch plate covers"><div class="wrap">
+  <div class="card">
+    <div class="plate" aria-hidden="true"><i></i></div>
+    <div>
+      <h3>Custom made switch plate covers</h3>
+      <p>Don't forget the matching switch plate covers to complement your look or complete your room. See ...</p>
+    </div>
+    <a class="etsy" href="https://www.etsy.com/shop/PinkIsMyFavColor" target="_blank" rel="noopener">www.etsy.com/shop/PinkIsMyFavColor</a>
+  </div>
+</div></section>
+
+<section class="call" id="contact"><div class="wrap">
+  <div>
+    <h2>For Electrical Help, Call Us Today!</h2>
+    <div class="lines">
+      <p><b>Steve, Master Electrician</b> @ cell: 703-409-0232</p>
+      <p class="anytime">Please contact us anytime- 24/7! We look forward to hearing from you.</p>
+    </div>
+    <a class="reviews-link" href="https://www.angi.com/companylist/us/va/fredericksburg/cody-malone-services-reviews-6495808.htm" target="_blank" rel="noopener">See our reviews on Angie's List</a>
+  </div>
+  <div class="switch">
+    <small>ph:</small>
+    <a class="num" href="tel:7034090232">703-409-0232</a>
+    <a class="btn btn-pink" href="tel:7034090232"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call now</a>
+    <a class="mail" href="mailto:steve@codymaloneservices.net">Email</a>
+    <div class="tags"><span>No Job Too Small!</span><span>Licensed and Insured!</span></div>
+  </div>
+</div></section>
+
+<footer>
+  <div class="topline pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <img class="dog" src="img/doberman.jpg" alt="Cody Malone Services doberman mark" width="450" height="409">
+    <p class="v"><b>Master Electrician in NOVA, Repairs, Lighting</b><span>NOVA Corridor</span><span>ph: <a href="tel:7034090232">703-409-0232</a></span><span><a href="mailto:steve@codymaloneservices.net">steve@codymaloneservices.net</a></span></p>
+    <nav aria-label="Footer">
+      <a href="#top">Home</a>
+      <a href="#" onclick="return false">Services</a>
+      <a href="#" onclick="return false">About Us</a>
+      <a href="#" onclick="return false">Contact Us</a>
+    </nav>
+    <p class="fine">Copyright 2026 Cody Malone Services. All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:7034090232"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 703-409-0232</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
