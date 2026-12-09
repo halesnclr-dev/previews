@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Charlie's Roofing | Roofing Company in New York City | 718-475-0240</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cyan:#00aeef; --cyan-dk:#0089c2; --navy:#0a3550; --navy-2:#0d4566; --navy-3:#082a40; --deep:#061f30;
+  --ink:#231f20; --muted:#5a6670; --line:#dfe6eb; --mist:#eef6fb;
+  --brown:#7a3a0e; --rust:#a4521a; --gold:#f2c14e; --cream:#fbf1e2; --paper:#fdf8f1;
+  --serif:"Sorts Mill Goudy", "Goudy Old Style", Garamond, Georgia, serif;
+  --sans:"Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:19px;line-height:1.62;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+h1,h2{text-wrap:balance}
+.dia{display:inline-block;width:11px;height:11px;background:currentColor;transform:rotate(45deg) scaleY(.62);flex:none}
+
+/* logo, redrawn from their file in matching type */
+.logo{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:var(--ink);line-height:1}
+.logo .roof{width:68%;height:19px;margin:0 0 3px 9%;background:var(--cyan);
+  clip-path:polygon(0 78%,57.5% 78%,70.5% 0,83.5% 78%,100% 78%,100% 100%,83.5% 100%,70.5% 22%,57.5% 100%,0 100%)}
+.logo .name{font:400 46px/1 var(--serif);letter-spacing:-.01em;white-space:nowrap}
+.logo .name span{color:var(--cyan)}
+.logo .tag{font:italic 400 19.5px/1.1 var(--serif);color:#3b3637;margin-top:7px;letter-spacing:.01em;white-space:nowrap}
+
+/* header */
+header.top{background:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:128px}
+.head-contact{text-align:right;line-height:1.25}
+.head-contact small{display:block;font:italic 400 17px/1.2 var(--serif);color:var(--muted);margin-bottom:4px}
+.head-contact .tel{display:block;font:700 30px/1.1 var(--sans);color:var(--navy);text-decoration:none;letter-spacing:.01em}
+.head-contact .tel:hover{color:var(--cyan-dk)}
+.head-contact .mail{font-size:16px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+
+nav.bar{background:linear-gradient(#0f5a83,#0a4466);position:sticky;top:0;z-index:30;border-top:1px solid #0a3f5e;box-shadow:0 2px 0 var(--cyan)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:54px;position:relative}
+nav.bar ul{display:flex;list-style:none}
+nav.bar li a{display:block;padding:18px 22px;font:700 14px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#d6ebf7;text-decoration:none}
+nav.bar li a:hover{color:#fff}
+nav.bar li a.current{color:#fff;background:var(--navy-3);box-shadow:inset 0 -3px 0 var(--cyan)}
+.bar-tel{display:none;align-items:center;gap:8px;color:#fff;font:700 18px/1 var(--sans);text-decoration:none}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 85% 0%,#11557d 0%,rgba(17,85,125,0) 60%),linear-gradient(160deg,var(--navy) 0%,var(--deep) 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 600px;gap:48px;align-items:center;padding-top:64px;padding-bottom:84px}
+.eyebrow{display:flex;align-items:center;gap:12px;font:700 14px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:20px}
+.eyebrow .dia{color:var(--cyan)}
+.hero h1{font:400 clamp(44px,4.9vw,64px)/1.04 var(--serif);letter-spacing:-.01em;margin-bottom:22px}
+.hero h1 em{font-style:italic;color:#8fd8f6}
+.hero .lead{font-size:20px;line-height:1.55;color:#d3e4ef;max-width:31em}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:3px;font:700 18px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-cyan{background:var(--cyan);color:var(--deep)}
+.btn-cyan:hover{background:#3cc4f5}
+.btn-ghost{border:2px solid rgba(255,255,255,.3);color:#fff}
+.btn-ghost:hover{border-color:#fff}
+.trust{display:grid;gap:10px;font-size:16px;line-height:1.3;color:#b8cfdd}
+.trust p{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.trust .stars{color:var(--gold);letter-spacing:2px;font-size:19px}
+.trust strong{color:#fff;font-weight:700}
+.trust .dia{color:var(--cyan);margin:0 4px 0 5px}
+
+.hero .wrap{position:relative}
+.banner{align-self:end}
+.banner .crews{width:100%;aspect-ratio:690/254;object-fit:cover;clip-path:polygon(10% 0,100% 0,90.1% 100%,0 100%);filter:drop-shadow(0 0 0 #000)}
+.pennant{position:absolute;top:0;right:64px;width:212px;filter:drop-shadow(0 22px 22px rgba(0,0,0,.45));text-align:center}
+.pennant .head{background:linear-gradient(#9a4a14,var(--brown));color:var(--gold);font:400 21px/1.12 var(--serif);letter-spacing:.06em;text-transform:uppercase;padding:34px 14px 14px;border-bottom:2px solid #5d2a08}
+.pennant .body{background:linear-gradient(var(--cream),#f6e2c4);color:var(--rust);font:italic 400 19px/1.2 var(--serif);padding:16px 18px 54px;clip-path:polygon(0 0,100% 0,100% calc(100% - 40px),50% 100%,0 calc(100% - 40px))}
+.pennant .body span{display:block}
+.pennant .body .dia{display:block;margin:9px auto;color:var(--brown);width:12px;height:12px}
+
+/* offer ribbon */
+.offer{background:var(--cream);border-bottom:1px solid #eedcc0}
+.offer .wrap{display:flex;align-items:center;justify-content:center;gap:28px;padding-top:26px;padding-bottom:26px}
+.seal{flex:none;width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#1a6a98,var(--navy-3) 70%);box-shadow:0 0 0 4px #fff,0 0 0 5px #d9c3a0,0 12px 22px -10px rgba(8,42,64,.7);display:grid;place-items:center;color:var(--gold);font:italic 400 30px/.9 var(--serif);text-align:center;transform:rotate(-8deg)}
+.seal small{display:block;font-size:21px}
+.offer p{font:400 25px/1.25 var(--serif);color:var(--navy)}
+.offer p span{display:block;font:italic 400 19px/1.3 var(--serif);color:var(--rust);margin-top:4px}
+
+/* about */
+.sec{padding:100px 0}
+h2{font:400 clamp(36px,3.6vw,48px)/1.08 var(--serif);color:var(--navy);margin-bottom:30px;letter-spacing:-.01em}
+.about .wrap{display:grid;grid-template-columns:1fr 300px;gap:80px;align-items:start}
+.about p{color:#33393e;max-width:38em}
+.about p+p{margin-top:22px}
+.about p.first{font-size:21px;line-height:1.55;color:var(--ink)}
+.about p strong{color:var(--navy);font-weight:700}
+.about figure{background:#fff;border:1px solid var(--line);padding:14px 14px 20px;box-shadow:0 26px 40px -30px rgba(10,53,80,.6);position:sticky;top:96px}
+.about figure img{width:245px;margin:0 auto}
+.about figcaption{font:italic 400 18px/1.4 var(--serif);color:#4a5258;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+
+/* services */
+.services{background:linear-gradient(165deg,var(--navy) 0%,var(--deep) 100%);color:#fff;position:relative}
+.services h2{color:#fff}
+.services .top-row{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:40px}
+.services .top-row h2{margin:0}
+.services ul{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid rgba(255,255,255,.16);border-left:1px solid rgba(255,255,255,.16)}
+.services li{display:flex;flex-direction:column;gap:14px;padding:26px 22px 28px;border-right:1px solid rgba(255,255,255,.16);border-bottom:1px solid rgba(255,255,255,.16);font:400 22px/1.2 var(--serif);color:#f2f8fb;min-height:140px}
+.services li b{font:700 13px/1 var(--sans);letter-spacing:.14em;color:var(--cyan)}
+
+/* call band */
+.callband{background:var(--paper);padding:84px 0}
+.callband .wrap{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.callband p{font:400 clamp(30px,3.4vw,44px)/1.15 var(--serif);color:var(--navy)}
+.callband p a{color:var(--cyan-dk);text-decoration:none;white-space:nowrap;border-bottom:2px solid #9fdcf5}
+.callband .btn-cyan{background:var(--navy);color:#fff}
+.callband .btn-cyan:hover{background:var(--navy-2)}
+
+footer{background:#fff;border-top:4px solid var(--navy);color:var(--muted);font:400 15.5px/1.5 var(--sans)}
+footer .wrap{display:grid;justify-items:center;gap:16px;padding-top:40px;padding-bottom:40px;text-align:center}
+footer img{width:150px}
+footer a{color:var(--navy)}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px}
+footer nav a{text-decoration:none;font:700 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+footer nav a:hover{color:var(--cyan-dk)}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:1fr 470px;gap:36px}
+  .pennant{width:184px;right:52px}
+  .pennant .head{font-size:18px;padding-top:30px}
+  .pennant .body{font-size:17px}
+  .services ul{grid-template-columns:repeat(3,1fr)}
+  .about .wrap{gap:56px}
+}
+@media (max-width:900px){
+  header.top .wrap{min-height:112px}
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--navy-3);padding:6px 32px 16px;box-shadow:0 16px 24px -16px rgba(0,0,0,.6)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14.5px}
+  nav.bar li a.current{background:none;box-shadow:none;color:var(--cyan)}
+  .burger{display:block}
+  .bar-tel{display:inline-flex}
+  .hero .wrap{grid-template-columns:1fr;gap:44px;padding-top:52px}
+  .banner{max-width:620px;display:grid;justify-items:end}
+  .pennant{position:relative;top:auto;right:auto;margin:0 40px 0 0;order:2}
+  .pennant .head{padding-top:18px}
+  .about .wrap{grid-template-columns:1fr;gap:48px}
+  .about figure{position:static;width:max-content;max-width:100%;display:grid;grid-template-columns:245px 1fr;gap:22px;align-items:end}
+  .about figcaption{margin:0;padding:0;border:0;max-width:16em}
+  .services ul{grid-template-columns:repeat(2,1fr)}
+  .callband .wrap{grid-template-columns:1fr;gap:28px}
+  .callband .btn{justify-self:start}
+}
+@media (max-width:600px){
+  body{font-size:17.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:92px}
+  .logo .name{font-size:33px}
+  .logo .roof{height:11px;margin-bottom:3px}
+  .logo .tag{font-size:14px;margin-top:5px}
+  .head-contact{display:none}
+  nav.bar .wrap{min-height:52px}
+  nav.bar ul{padding:6px 20px 16px}
+  .hero .wrap{padding-top:30px;padding-bottom:48px;gap:36px}
+  .eyebrow{font-size:12.5px;letter-spacing:.12em;margin-bottom:14px;gap:10px}
+  .hero h1{font-size:38px;margin-bottom:16px}
+  .hero .lead{font-size:17.5px}
+  .ctas{flex-direction:column;gap:12px;margin:24px 0 20px}
+  .trust{font-size:15px}
+  .pennant{width:230px;margin:0;justify-self:center}
+  .pennant .head{font-size:16px;padding:14px 10px 10px}
+  .pennant .body{font-size:16px;padding:12px 10px 40px;clip-path:polygon(0 0,100% 0,100% calc(100% - 30px),50% 100%,0 calc(100% - 30px))}
+  .pennant .body .dia{margin:6px auto;width:9px;height:9px}
+  .offer .wrap{gap:18px;justify-content:flex-start;padding-top:22px;padding-bottom:22px}
+  .seal{width:76px;height:76px;font-size:24px}
+  .seal small{font-size:17px}
+  .offer p{font-size:20px}
+  .offer p span{font-size:16.5px}
+  .sec{padding:64px 0}
+  h2{margin-bottom:22px}
+  .about p.first{font-size:19px}
+  .about figure{grid-template-columns:1fr;width:100%;max-width:275px}
+  .about figure img{width:100%}
+  .services .top-row{display:block;margin-bottom:28px}
+  .services ul{grid-template-columns:1fr 1fr}
+  .services li{padding:18px 14px 20px;font-size:19px;min-height:0;gap:10px}
+  .callband{padding:56px 0}
+  .callband .btn{justify-self:stretch}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--cyan);color:var(--deep);justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.25);border-top:2px solid var(--navy)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Charlie's Roofing, Family Owned &amp; Operated Since 1949, home">
+    <span class="roof" aria-hidden="true"></span>
+    <span class="name"><span>Charlie's</span>Roofing</span>
+    <span class="tag">Family Owned &amp; Operated Since 1949</span>
+  </a>
+  <div class="head-contact">
+    <a class="tel" href="tel:7184750240">718-475-0240</a>
+    <a class="mail" href="mailto:info@stewartroofingnyc.com">info@stewartroofingnyc.com</a>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a class="current" href="#top">About Us</a></li>
+    <li><a href="#" onclick="return false">Our Services</a></li>
+    <li><a href="#" onclick="return false">Our Work</a></li>
+    <li><a href="#" onclick="return false">Client Testimonials</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:7184750240"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>718-475-0240</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><span class="dia" aria-hidden="true"></span>Commercial and residential roofing</p>
+    <h1>Proudly Serving <em>New York</em> for 3 generations</h1>
+    <p class="lead">Family owned and operated since 1949, Charlie's Roofing is a third-generation roofing company that is among the most trusted in the Tri-State Area.</p>
+    <div class="ctas">
+      <a class="btn btn-cyan" href="tel:7184750240"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 718-475-0240</a>
+    </div>
+    <div class="trust">
+      <p><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.7</strong> on Angi · 250+ reviews</span></p>
+      <p><span class="dia" aria-hidden="true"></span>License Number HIC 0761797 - Fully Insured.</p>
+    </div>
+  </div>
+  <div class="banner">
+    <img class="crews" src="img/roofing-crews.jpg" alt="Roofers at work: drilling metal roofing, torching down a flat roof, and working on a pitched roof" width="690" height="254">
+    <div class="pennant" role="img" aria-label="All our work is guaranteed. Free Estimates and Roof Inspection. Owner on Every Job. No Job Too Small.">
+      <div class="head">All our work is guaranteed</div>
+      <div class="body"><span>Free Estimates and Roof Inspection</span><i class="dia"></i><span>Owner on Every Job</span><i class="dia"></i><span>No Job Too Small</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="offer" aria-label="Discount"><div class="wrap">
+  <div class="seal" aria-hidden="true"><div>10%<small>Off</small></div></div>
+  <p>10% Off to all Seniors, NYPD, FDNY, Military &amp; Veterans<span>Call today to set up an appointment!</span></p>
+</div></section>
+
+<section class="sec about"><div class="wrap">
+  <div>
+    <h2>About Charlie's Roofing:</h2>
+    <p class="first">Charlie's Roofing is a reliable, full-service roofing contractor specializing in flat roofing. With quality roofers and a solid reputation, Charlie's Roofing has been providing customers with a wide range of service for over 75 years. Customers have always been our top priority.</p>
+    <p>Charlie's Roofing is the number one roofer when it comes to keeping residential or commercial buildings covered. Our attention to detail sets us apart from all the rest. We recognize the value you place on your property and are fully committed to providing you with both excellent work as well as great value.</p>
+    <p>We specialize in both commercial and residential roofing, aluminum coatings, rubber roofing, gutters and much more. <strong>We cover New York better than anybody else - and all our work is guaranteed!</strong></p>
+  </div>
+  <figure>
+    <img src="img/roofer-shingles.jpg" alt="Roofer installing shingles" width="245" height="245">
+    <figcaption>Charlie's Roofing offers a wide range of services, from initial inspections, to preventative maintenance, to repairs and full-scale roof replacements.</figcaption>
+  </figure>
+</div></section>
+
+<section class="sec services"><div class="wrap">
+  <div class="top-row"><h2>Our Services Include:</h2></div>
+  <ul>
+    <li><b>01</b>New Roofs and Repairs</li>
+    <li><b>02</b>Aluminum Coatings</li>
+    <li><b>03</b>Shingles</li>
+    <li><b>04</b>Tear-Offs</li>
+    <li><b>05</b>Waterproofing</li>
+    <li><b>06</b>Brick Pointing</li>
+    <li><b>07</b>Steps and Sidewalks</li>
+    <li><b>08</b>Gutters</li>
+    <li><b>09</b>Chimney Caps and Flashing</li>
+    <li><b>10</b>Skylights</li>
+  </ul>
+</div></section>
+
+<section class="callband" id="contact"><div class="wrap">
+  <p>Call us at <a href="tel:7184750240">718-475-0240</a> for a free estimate.</p>
+  <a class="btn btn-cyan" href="tel:7184750240"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 718-475-0240</a>
+</div></section>
+
+<footer><div class="wrap">
+  <img src="img/flags.png" alt="American and Scottish flags" width="150" height="50">
+  <p>©Copyright 2026, Charlie's Expert Roofing. All Rights Reserved. Tel: <a href="tel:7184750240">718-475-0240</a> | <a href="mailto:info@stewartroofingnyc.com">info@stewartroofingnyc.com</a></p>
+  <nav aria-label="Footer">
+    <a href="#top">About Us</a>
+    <a href="#" onclick="return false">Our Services</a>
+    <a href="#" onclick="return false">Our Work</a>
+    <a href="#" onclick="return false">Client Testimonials</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+</div></footer>
+
+<a class="callbar" href="tel:7184750240"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 718-475-0240</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
