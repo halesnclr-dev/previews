@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mikey's Plumbing Co. | 704-960-8324</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,600;0,700;1,600;1,700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1f2c6e; --navy-2:#151f52; --navy-3:#0e1640;
+  --yellow:#f2e21b; --blue:#00a3de; --red:#ef2b2d; --green:#009946;
+  --paper:#f6f3ec; --paper-2:#ece6d9; --tan:#c8b39b;
+  --ink:#1b2033; --muted:#5d6275; --line:#e1dacb;
+  --serif:"Crimson Pro", Georgia, "Times New Roman", serif;
+  --sans:"Jost", "Futura", "Century Gothic", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* signature: the crest's four quarters */
+.quarters{display:flex;height:6px}
+.quarters i{flex:1}
+.quarters i:nth-child(1){background:var(--yellow)}
+.quarters i:nth-child(2){background:var(--blue)}
+.quarters i:nth-child(3){background:var(--red)}
+.quarters i:nth-child(4){background:var(--green)}
+.rule{display:inline-flex;width:56px;height:5px;flex:none}
+.rule i{flex:1}
+.rule i:nth-child(1){background:var(--yellow)}.rule i:nth-child(2){background:var(--blue)}.rule i:nth-child(3){background:var(--red)}.rule i:nth-child(4){background:var(--green)}
+
+/* utility strip */
+.strip{background:var(--navy-3);color:#c9cfe6;font:500 14px/1 var(--sans)}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:38px}
+.strip a{text-decoration:none;color:#fff}
+.strip a:hover{color:var(--yellow)}
+.strip span+span::before{content:"·";margin:0 10px;color:#6f78a6}
+
+/* header */
+header.top{background:#fff;position:sticky;top:0;z-index:30;box-shadow:0 1px 0 var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:28px;min-height:84px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--navy);margin-right:auto}
+.brand img{width:50px}
+.brand span{font:700 30px/1 var(--serif);letter-spacing:-.005em;white-space:nowrap}
+nav.main ul{display:flex;list-style:none;gap:4px}
+nav.main a{display:block;padding:10px 14px;font:500 16px/1 var(--sans);color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
+nav.main a:hover{color:var(--navy);border-color:var(--tan)}
+nav.main a.current{color:var(--navy);font-weight:600;border-color:var(--blue)}
+.head-call{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;text-decoration:none;font:600 18px/1 var(--sans);padding:14px 20px;border-radius:6px;white-space:nowrap}
+.head-call:hover{background:var(--navy-2)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-8px}
+.burger span{display:block;width:24px;height:2px;background:var(--navy);margin:5px auto}
+
+/* hero */
+.hero{background:var(--paper);padding:64px 0 72px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.12fr;gap:64px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 14px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--navy);margin-bottom:22px}
+.hero h1{text-wrap:balance;font:700 clamp(46px,5.6vw,66px)/1 var(--serif);letter-spacing:-.02em;color:var(--navy);margin-bottom:24px}
+.hero h1 em{font-style:italic;color:var(--navy-2)}
+.ask{font:500 22px/1.3 var(--sans);color:var(--muted);margin-bottom:28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:18px 26px;border-radius:6px;font:600 18px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-main{background:var(--navy);color:#fff;box-shadow:0 10px 22px -12px rgba(21,31,82,.8)}
+.btn-main:hover{background:var(--navy-2)}
+.btn-main small{font-weight:400;color:#bfc7ea;font-size:16px}
+.btn-ghost{border:2px solid var(--tan);color:var(--navy)}
+.btn-ghost:hover{border-color:var(--navy)}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font:500 16px/1.3 var(--sans);color:var(--muted)}
+.rating .stars{color:#e0a40e;letter-spacing:2px;font-size:18px}
+.rating strong{color:var(--ink);font-weight:700}
+
+.shot{position:relative;margin-right:-8px}
+.shot img{width:100%;border-radius:8px;box-shadow:0 30px 50px -30px rgba(14,22,64,.55)}
+.shot .quarters{position:absolute;left:24px;right:200px;bottom:-6px;height:6px;border-radius:0 0 3px 3px;overflow:hidden}
+.stamp{position:absolute;right:40px;bottom:-58px;width:132px;height:150px;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 12px 34px;filter:drop-shadow(0 12px 18px rgba(14,22,64,.35))}
+.stamp svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.stamp{z-index:1;isolation:isolate}
+.stamp b{font:700 21px/1.05 var(--serif);letter-spacing:.01em}
+.stamp b span{display:block;font:600 13px/1 var(--sans);letter-spacing:.2em;color:var(--yellow);margin:6px 0}
+
+/* services: lettered like the side of the truck */
+.services{background:var(--navy);color:#fff;padding:76px 0 80px}
+.services .wrap{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
+.services h2{font:700 46px/1.02 var(--serif);color:#fff;letter-spacing:-.01em}
+.services h2 .rule{display:flex;margin-bottom:22px}
+.services li.cell-call{padding:12px 0}
+.services li.cell-call a{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:14px 18px;border:2px solid var(--yellow);border-radius:6px;color:var(--yellow);font:600 22px/1 var(--sans);text-decoration:none}
+.services li.cell-call a:hover{background:var(--yellow);color:var(--navy)}
+.services li.cell-call .ph{width:20px;height:20px}
+.services ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+.services li{display:flex;align-items:center;gap:18px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.14);font:600 30px/1.15 var(--serif);letter-spacing:-.005em}
+.services li:nth-child(-n+2){border-top:1px solid rgba(255,255,255,.14)}
+.shield{width:20px;height:24px;flex:none;clip-path:polygon(0 0,100% 0,100% 58%,50% 100%,0 58%)}
+.services li:nth-child(4n+1) .shield{background:var(--yellow)}
+.services li:nth-child(4n+2) .shield{background:var(--blue)}
+.services li:nth-child(4n+3) .shield{background:var(--red)}
+.services li:nth-child(4n+4) .shield{background:var(--green)}
+
+/* why pay more */
+.why{padding:96px 0;background:#fff}
+.why .wrap{display:grid;grid-template-columns:280px 1fr;gap:72px;align-items:center}
+.why .crest{width:260px;filter:drop-shadow(0 22px 26px rgba(14,22,64,.18))}
+.why .small{display:flex;align-items:center;gap:14px;font:600 15px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+.why h2{text-wrap:balance;font:700 clamp(44px,5.6vw,74px)/1 var(--serif);color:var(--navy);letter-spacing:-.02em;margin-bottom:20px}
+.why .answer{text-wrap:balance;font:italic 600 clamp(28px,3.2vw,40px)/1.15 var(--serif);color:#b81f22;max-width:20em}
+
+/* contact */
+.contact{background:var(--paper);border-top:1px solid var(--line);padding:88px 0 92px}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.contact h2{display:flex;flex-direction:column;gap:20px;font:700 44px/1.05 var(--serif);color:var(--navy);margin-bottom:20px}
+.bigphone{display:inline-block;font:600 clamp(38px,4.4vw,54px)/1 var(--sans);color:var(--navy);text-decoration:none;letter-spacing:-.01em;margin-bottom:30px}
+.bigphone:hover{color:var(--navy-2)}
+dl.c{display:grid;gap:18px;margin-bottom:30px}
+dl.c dt{font:600 12.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+dl.c dd{font-size:19px}
+dl.c dd a{color:var(--navy);font-weight:500;text-decoration:none;border-bottom:1px solid var(--tan)}
+dl.c dd a:hover{border-color:var(--navy)}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.areas{background:#fff;border:1px solid var(--line);border-radius:10px;padding:36px 36px 38px;box-shadow:0 20px 40px -32px rgba(14,22,64,.35)}
+.areas h3{display:flex;align-items:center;gap:14px;font:600 14px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--navy);margin-bottom:22px}
+.areas .home{font:700 38px/1.05 var(--serif);color:var(--navy);margin-bottom:22px;display:flex;align-items:center;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{border:1px solid var(--line);background:var(--paper);border-radius:40px;padding:10px 18px;font:500 16.5px/1.2 var(--sans);color:var(--ink)}
+
+footer{background:var(--navy-3);color:#c9cfe6;font:400 15px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;padding-top:36px;padding-bottom:36px}
+footer .fbrand{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none;font:700 24px/1 var(--serif)}
+footer .fbrand img{width:40px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:500}
+footer nav a:hover{color:var(--yellow)}
+footer a{color:#fff}
+.fine{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:14px}
+.fine a{text-decoration:none}
+
+.callbar{display:none}
+.lic-m{display:none}
+
+@media (max-width:1080px){
+  nav.main a{padding:10px 10px}
+  .hero .wrap{gap:48px}
+  .hero .btn-ghost{display:none}
+  .stamp{width:118px;height:136px;bottom:-52px}
+  .stamp b{font-size:19px}
+  .services .wrap{grid-template-columns:1fr;gap:36px}
+  .why .wrap{grid-template-columns:200px 1fr;gap:48px}
+  .why .crest{width:200px}
+}
+@media (max-width:960px){
+  nav.main{position:absolute;top:100%;left:0;right:0}
+  nav.main ul{display:none;flex-direction:column;gap:0;background:#fff;padding:6px 32px 18px;box-shadow:0 18px 24px -18px rgba(14,22,64,.5);border-top:1px solid var(--line)}
+  nav.main ul.open{display:flex}
+  nav.main a{padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}
+  nav.main a.current{border-bottom-color:var(--line);box-shadow:inset 4px 0 0 var(--blue);padding-left:14px}
+  header.top .wrap{position:relative}
+  .burger{display:block}
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .shot{margin-right:0;max-width:640px}
+  .stamp{right:28px}
+  .contact .wrap{grid-template-columns:1fr;gap:48px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  .strip{display:none}
+  header.top .wrap{min-height:66px;gap:12px}
+  .brand{gap:10px}
+  .brand img{width:38px}
+  .brand span{font-size:24px}
+  .head-call{display:none}
+  nav.main ul{padding:4px 20px 14px}
+  .hero{padding:0 0 40px}
+  .hero .wrap{display:flex;flex-direction:column-reverse;gap:24px;padding:0}
+  .hero .wrap>div:first-child{padding:0 20px}
+  .shot img{border-radius:0;aspect-ratio:16/9;object-fit:cover;object-position:50% 44%;box-shadow:none}
+  .shot .quarters{left:0;right:0;bottom:0;border-radius:0}
+  .stamp{display:none}
+  .lic-m{display:flex;align-items:center;gap:10px;margin-top:10px;font:600 15px/1.3 var(--sans);color:var(--navy);letter-spacing:.02em}
+  .lic-m .shield{width:14px;height:17px;background:var(--navy)}
+  .eyebrow{font-size:12.5px;letter-spacing:.13em;margin-bottom:14px;gap:10px}
+  .eyebrow .rule{width:36px;height:4px}
+  .hero h1{font-size:46px;margin-bottom:12px}
+  .ask{font-size:19px;margin-bottom:20px}
+  .ctas{margin-bottom:18px}
+  .ctas .btn{width:100%;padding:17px 18px}
+  .ctas .btn-ghost{display:none}
+  .rating{font-size:15px}
+  .services{padding:52px 0 56px}
+  .services h2{font-size:38px}
+  .services ul{grid-template-columns:1fr}
+  .services li{font-size:25px;padding:15px 0;gap:14px}
+  .services li:nth-child(2){border-top:0}
+  .shield{width:17px;height:20px}
+  .why{padding:60px 0}
+  .why .wrap{grid-template-columns:1fr;gap:28px;justify-items:start}
+  .why .crest{width:132px}
+  .why h2{font-size:44px}
+  .why .answer{font-size:28px}
+  .contact{padding:56px 0 60px}
+  .contact h2{font-size:38px}
+  .bigphone{font-size:38px;margin-bottom:24px}
+  .areas{padding:26px 22px 28px}
+  .areas .home{font-size:32px}
+  .chips span{font-size:15.5px;padding:9px 15px}
+  footer .wrap{padding-top:30px;padding-bottom:30px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--navy);color:#fff;justify-content:center;align-items:center;gap:10px;height:62px;font:600 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(14,22,64,.3)}
+  .callbar::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--yellow) 0 25%,var(--blue) 25% 50%,var(--red) 50% 75%,var(--green) 75%)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="quarters" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="strip"><div class="wrap">
+  <div><span>China Grove, NC 28023</span><span><a href="mailto:mpc_mhayes@yahoo.com">mpc_mhayes@yahoo.com</a></span></div>
+  <a href="http://www.facebook.com/pages/Kannapolis-NC/Mikeys-Plumbing-Co/129345763786052" target="_blank" rel="noopener">Facebook</a>
+</div></div>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Mikey's Plumbing Co., home"><img src="img/crest.png" alt="" width="519" height="571"><span>Mikey's Plumbing Co.</span></a>
+  <nav class="main" aria-label="Main"><ul id="menu">
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:7049608324"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>704-960-8324</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><span class="rule" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Kannapolis &amp; Surrounding Areas</p>
+    <h1>All Your Plumbing <em>needs.</em></h1>
+    <p class="ask">Need A Plumber?</p>
+    <div class="ctas">
+      <a class="btn btn-main" href="tel:7049608324"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Today <small>704-960-8324</small></a>
+      <a class="btn btn-ghost" href="#contact">Contact us</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> on Birdeye · 30+ reviews</span></p>
+    <p class="lic-m"><span class="shield" aria-hidden="true"></span>Licensed &amp; Insured</p>
+  </div>
+  <figure class="shot">
+    <img src="img/truck.jpg" alt="Mikey's Plumbing Company service truck with pipe rack" width="1600" height="1200">
+    <div class="quarters" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="stamp"><svg viewBox="0 0 132 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H132V88L66 150L0 88Z" fill="#1f2c6e"/><path d="M8 8H124V84.5L66 139L8 84.5Z" fill="none" stroke="#f2e21b" stroke-width="2"/></svg><b>Licensed<span>&amp;</span>Insured</b></div>
+  </figure>
+</div></section>
+
+<section class="services"><div class="wrap">
+  <div>
+    <h2><span class="rule" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Free Estimates</h2>
+  </div>
+  <ul>
+    <li><span class="shield" aria-hidden="true"></span>New Construction</li>
+    <li><span class="shield" aria-hidden="true"></span>Service &amp; Repairs</li>
+    <li><span class="shield" aria-hidden="true"></span>Residential</li>
+    <li><span class="shield" aria-hidden="true"></span>Commercial</li>
+    <li><span class="shield" aria-hidden="true"></span>Drain Cleaning</li>
+    <li><span class="shield" aria-hidden="true"></span>Water line replacement</li>
+    <li><span class="shield" aria-hidden="true"></span>Water Heaters</li>
+    <li class="cell-call"><a href="tel:7049608324"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>704-960-8324</a></li>
+  </ul>
+</div></section>
+
+<section class="why"><div class="wrap">
+  <img class="crest" src="img/crest.png" alt="Mikey's Plumbing Co. crest" width="519" height="571">
+  <div>
+    <p class="small"><span class="rule" aria-hidden="true"><i></i><i></i><i></i><i></i></span>We are a small company.</p>
+    <h2>Why should you pay more?</h2>
+    <p class="answer">Lower overhead means Lower Prices.</p>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2><span class="rule" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Call Us Today!</h2>
+    <a class="bigphone" href="tel:7049608324">704-960-8324</a>
+    <dl class="c">
+      <div><dt>Email</dt><dd><a href="mailto:mpc_mhayes@yahoo.com">mpc_mhayes@yahoo.com</a></dd></div>
+      <div><dt>Located in</dt><dd>China Grove, NC 28023</dd></div>
+    </dl>
+    <div class="links">
+      <a class="btn btn-main" href="#" onclick="return false">Contact us</a>
+      <a class="btn btn-ghost" href="http://www.facebook.com/pages/Kannapolis-NC/Mikeys-Plumbing-Co/129345763786052" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+  <div class="areas">
+    <h3>Surrounding Areas</h3>
+    <p class="home"><span class="shield" aria-hidden="true" style="background:var(--blue)"></span>Kannapolis</p>
+    <div class="chips"><span>Concord</span><span>Mooresville</span><span>Charlotte</span><span>Statesville</span><span>Huntersville</span><span>Salisbury</span><span>Landis</span><span>China Grove</span></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="fbrand" href="#top"><img src="img/crest.png" alt="" width="519" height="571">Mikey's Plumbing Co.</a>
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <div class="fine">
+    <span>Copyright 2026 Mikey's Plumbing Co. All rights reserved.</span>
+    <span>China Grove, NC 28023 · <a href="tel:7049608324">704-960-8324</a> · <a href="mailto:mpc_mhayes@yahoo.com">mpc_mhayes@yahoo.com</a></span>
+  </div>
+</div></footer>
+
+<a class="callbar" href="tel:7049608324"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Today 704-960-8324</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
