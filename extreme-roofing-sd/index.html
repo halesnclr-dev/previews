@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Extreme Roofing of San Diego, Inc. - Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wdth,wght@0,75..125,400..900;1,75..125,500..900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --violet:#5f2fa8; --violet-d:#3c1a78; --violet-l:#a07de2; --violet-xl:#e9e1f8;
+  --ink:#121116; --coal:#0d0c11; --steel:#2a2930; --silver:#c8c8d0; --mist:#efeff2; --paper:#f7f7f9;
+  --muted:#5b5966; --line:#dddce3;
+  --disp:"Saira","Arial Black",Arial,sans-serif;
+  --sans:"Open Sans",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* signature: the speed stripes from their logo */
+.stripes{display:inline-flex;gap:5px;transform:skewX(-28deg)}
+.stripes i{display:block;width:26px;height:9px;background:linear-gradient(#e2e2e8,#8d8c96)}
+.stripes i:nth-child(n+4){background:linear-gradient(#5a5964,#26252c)}
+
+/* logo, redrawn in type from their purple-chrome wordmark */
+.logo{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;line-height:1}
+.logo .x{font:italic 900 46px/0.9 var(--disp);font-stretch:125%;letter-spacing:-.035em;background:linear-gradient(180deg,#c9aef5 0%,#8a5dd8 30%,#4b2192 52%,#2c0f63 60%,#7b4ccc 82%,#b796ef 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1.4px #141218;padding:0 6px 0 2px}
+.logo .row{display:flex;align-items:center;gap:10px;margin-top:4px}
+.logo .row .stripes i{width:18px;height:8px}
+.logo .roof{font:italic 600 15px/1 var(--disp);font-stretch:118%;letter-spacing:.12em;color:#fff;-webkit-text-stroke:.6px #141218;text-shadow:0 0 1px #141218;padding:2px 8px 1px;background:linear-gradient(#2d2c33,#0f0e13);transform:skewX(-14deg)}
+.logo .sd{font:italic 600 11.5px/1 var(--disp);font-stretch:120%;letter-spacing:.2em;color:#8e8d97;margin:5px 0 0 34px}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header.top .bar{max-width:1280px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:30px;min-height:96px}
+header.top .logo{margin-right:auto}
+nav.main>ul{display:flex;list-style:none;gap:2px}
+nav.main li{position:relative}
+nav.main a{display:block;padding:12px 16px;font:600 16px/1 var(--disp);font-stretch:104%;letter-spacing:.06em;color:#26252c;text-decoration:none;text-transform:uppercase}
+nav.main a:hover{color:var(--violet)}
+nav.main a.current{color:var(--violet)}
+nav.main a.current::after{content:"";display:block;height:3px;background:var(--violet);margin-top:7px;transform:skewX(-28deg)}
+nav.main .sub{display:none;position:absolute;left:6px;top:100%;list-style:none;background:#fff;border:1px solid var(--line);border-top:3px solid var(--violet);box-shadow:0 18px 30px -18px rgba(20,10,40,.45);min-width:180px;padding:6px 0}
+nav.main li:hover>.sub,nav.main li:focus-within>.sub{display:block}
+nav.main .sub a{font-size:14.5px;padding:11px 18px;text-transform:none;letter-spacing:.02em}
+nav.main .caret{display:inline-block;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px}
+.head-tel{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.1;padding-left:24px;border-left:1px solid var(--line)}
+.head-tel small{font:600 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.head-tel strong{font:italic 800 24px/1 var(--disp);font-stretch:110%;color:var(--violet-d)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-10px}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto}
+
+/* hero: black slanted panel over their aerial job photo */
+.hero{position:relative;background:var(--coal);color:#fff;overflow:hidden;min-height:600px;display:flex}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 38%}
+.hero-panel{position:relative;z-index:2;width:min(690px,56%);background:linear-gradient(160deg,#16141c 0%,#0b0a0f 100%);clip-path:polygon(0 0,100% 0,84% 100%,0 100%);padding:76px 120px 64px max(40px,calc((100vw - 1200px)/2 + 40px))}
+.hero-panel::after{content:"";position:absolute;top:0;bottom:0;right:16%;width:10px;background:var(--violet);transform:skewX(-9.6deg);transform-origin:top;display:none}
+.eyebrow{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:24px;font:600 14px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--silver)}
+.hero h1{font:italic 900 clamp(40px,4.4vw,58px)/1 var(--disp);font-stretch:108%;letter-spacing:-.01em;text-transform:uppercase}
+.hero h1 span{display:block}
+.hero h1 span+span{color:var(--violet-l);margin-top:.12em}
+.hero .lead{margin-top:26px;font-size:18px;color:#d6d5dc;max-width:27em}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:2px;font:700 17px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s}
+.btn-violet{background:var(--violet);color:#fff}
+.btn-violet:hover{background:var(--violet-d)}
+.btn-line{border:2px solid #4a4855;color:#fff}
+.btn-line:hover{border-color:var(--violet-l)}
+.rating{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin-top:22px;font-size:15.5px;color:#b9b8c2}
+.rating .stars{color:#f6c344;letter-spacing:2px;font-size:18px}
+.rating strong{color:#fff;font-size:17px}
+.lic{position:absolute;z-index:2;right:max(40px,calc((100vw - 1200px)/2 + 40px));bottom:28px;background:rgba(13,12,17,.82);backdrop-filter:blur(4px);padding:12px 16px;border-left:4px solid var(--violet);font:600 13px/1.35 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#d8d7de}
+.lic b{display:block;font:italic 800 19px/1.1 var(--disp);font-stretch:110%;letter-spacing:.02em;color:#fff}
+
+.rule{height:14px;background:repeating-linear-gradient(-62deg,var(--violet) 0 22px,transparent 22px 30px),var(--coal)}
+
+/* welcome / services / boneyard: their three homepage blocks */
+.blocks{background:var(--paper);padding:96px 0 104px}
+.blocks .wrap{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:28px;align-items:stretch}
+.block{background:#fff;border:1px solid var(--line);padding:40px 36px 36px;display:flex;flex-direction:column;position:relative}
+.block h2{font:italic 800 34px/1.05 var(--disp);font-stretch:112%;letter-spacing:-.005em;color:var(--ink);margin-bottom:20px}
+.block p{color:#3b3a44}
+.block p+p{margin-top:14px}
+.block .more{margin-top:auto;padding-top:28px;display:inline-flex;align-items:center;gap:10px;font:700 15px/1 var(--sans);letter-spacing:.04em;color:var(--violet);text-decoration:none}
+.block .more::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-top:2px solid currentColor;transform:rotate(45deg)}
+.welcome{background:var(--coal);border-color:var(--coal);color:#fff}
+.welcome h2{color:#fff}
+.welcome p{color:#d4d3da;font-size:18px}
+.welcome .more{color:var(--violet-l)}
+.welcome .stripes{margin-bottom:26px}
+.block .big{font:italic 900 76px/.9 var(--disp);font-stretch:118%;letter-spacing:-.03em;color:var(--violet);margin:2px 0 14px}
+.block .big small{display:block;font:600 12.5px/1.2 var(--sans);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.card{border:1px solid var(--line);background:linear-gradient(135deg,#f3f2f6,#fff 60%);padding:22px 22px 20px;margin-bottom:6px}
+.card .vanity{display:block;font:italic 900 34px/1 var(--disp);font-stretch:115%;letter-spacing:-.015em;color:var(--violet-d);text-decoration:none;white-space:nowrap}
+.card .vanity:hover{color:var(--violet)}
+.card .lic2{display:block;margin-top:10px;font:600 13px/1 var(--sans);letter-spacing:.14em;color:var(--muted)}
+.card .site{display:block;margin-top:14px;font:italic 800 19px/1 var(--disp);font-stretch:112%;color:var(--ink)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.tags span{font:600 13.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:9px 13px;background:var(--violet-xl);color:var(--violet-d)}
+
+/* their slideshow, as a matched pair */
+.work{background:#fff;padding:0 0 96px}
+.work .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.work figure{position:relative;aspect-ratio:2/1;overflow:hidden;background:var(--mist)}
+.work img{width:100%;height:100%;object-fit:cover}
+.work figure::after{content:"";position:absolute;left:0;bottom:0;width:38%;height:8px;background:var(--violet);clip-path:polygon(0 0,100% 0,96% 100%,0 100%)}
+
+/* contact */
+.contact{background:var(--coal);color:#d6d5dc;padding:84px 0 70px}
+.contact .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;align-items:start}
+.contact h2{font:italic 800 40px/1 var(--disp);font-stretch:112%;color:#fff;margin-bottom:28px}
+.contact dl{display:grid;grid-template-columns:1fr 1fr;gap:26px 34px}
+.contact dt{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#8d8c97;margin-bottom:9px}
+.contact dd{font-size:17.5px;color:#fff}
+.contact dd a{text-decoration:none;color:#fff;border-bottom:1px solid #4d4b57}
+.contact .bigtel{font:italic 800 34px/1 var(--disp);font-stretch:110%;border:0}
+.connect{border-left:1px solid #2c2a33;padding-left:44px}
+.connect h3{font:italic 800 28px/1 var(--disp);font-stretch:112%;color:#fff;margin-bottom:22px}
+.fb{display:inline-flex;align-items:center;gap:12px;font-weight:600;color:#fff;text-decoration:none;padding:13px 18px;border:1px solid #3b3944}
+.fb:hover{border-color:var(--violet-l)}
+.fb svg{width:24px;height:24px}
+footer{background:#000;color:#8f8e98;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 28px;padding-top:24px;padding-bottom:26px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+
+.callbar{display:none}
+
+@media (max-width:1120px){
+  header.top .bar{padding:0 28px;gap:20px}
+  .wrap{padding:0 28px}
+  nav.main a{padding:12px 11px;font-size:15px}
+  .hero-panel{width:62%;padding:64px 110px 56px 28px}
+  .lic{right:28px}
+  .blocks .wrap{grid-template-columns:1fr 1fr}
+  .welcome{grid-column:1/-1}
+}
+@media (max-width:900px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 20px 30px -18px rgba(20,10,40,.45)}
+  nav.main.open{display:block}
+  nav.main>ul{flex-direction:column;gap:0;padding:6px 28px 16px}
+  nav.main a{padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+  nav.main a.current::after{display:none}
+  nav.main .sub{display:block;position:static;border:0;box-shadow:none;padding:0 0 0 18px;min-width:0}
+  nav.main .sub a{padding:13px 0;font-size:15px;color:var(--muted)}
+  nav.main .caret{display:none}
+  .burger{display:block}
+  .head-tel{margin-left:auto}
+  /* hero stacks: panel, then photo */
+  .hero{display:block;min-height:0}
+  .hero>img{position:static;height:auto;aspect-ratio:16/9;object-position:55% 45%}
+  .hero-panel{width:auto;clip-path:none;padding:44px 28px 40px}
+  .lic{position:static;margin:0;backdrop-filter:none;background:var(--steel)}
+  .contact .wrap{grid-template-columns:1fr;gap:40px}
+  .connect{border-left:0;padding-left:0;border-top:1px solid #2c2a33;padding-top:34px}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .bar{min-height:76px;padding:0 20px}
+  .logo .x{font-size:34px}
+  .logo .roof{font-size:12px}
+  .logo .sd{font-size:9.5px;margin-left:26px}
+  .logo .row .stripes i{width:12px;height:6px}
+  .head-tel{display:none}
+  .hero-panel{padding:26px 20px 30px}
+  .eyebrow{font-size:12px;letter-spacing:.12em;margin-bottom:16px;gap:10px}
+  .eyebrow .stripes i{width:16px;height:7px}
+  .hero h1{font-size:37px}
+  .hero .lead{font-size:16.5px;margin-top:18px}
+  .ctas{flex-direction:column;margin-top:24px}
+  .lic{padding:12px 20px}
+  .blocks{padding:56px 0 60px}
+  .blocks .wrap{grid-template-columns:1fr;gap:18px}
+  .block{padding:30px 22px 26px}
+  .block h2{font-size:30px}
+  .block .big{font-size:62px}
+  .card .vanity{font-size:30px}
+  .work{padding:0 0 60px}
+  .work .wrap{grid-template-columns:1fr;gap:16px}
+  .contact{padding:56px 0 48px}
+  .contact h2{font-size:34px}
+  .contact dl{grid-template-columns:1fr;gap:20px}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--violet);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:700 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="bar">
+  <a class="logo" href="#top" aria-label="Extreme Roofing of San Diego, Inc., home">
+    <span class="x">EXTREME</span>
+    <span class="row"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="roof">ROOFING</span></span>
+    <span class="sd">OF SAN DIEGO INC.</span>
+  </a>
+  <nav class="main" id="nav" aria-label="Main"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services<span class="caret" aria-hidden="true"></span></a>
+      <ul class="sub">
+        <li><a href="#" onclick="return false">Residential</a></li>
+        <li><a href="#" onclick="return false">Commercial</a></li>
+      </ul>
+    </li>
+    <li><a href="#" onclick="return false">Boneyard</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul></nav>
+  <a class="head-tel" href="tel:6193347663"><small>Call</small><strong>(619) 334-7663</strong></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero">
+  <img src="img/aerial.jpg" alt="Aerial view of a tile-roofed estate" width="1338" height="933">
+  <div class="hero-panel">
+    <p class="eyebrow"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Extreme Roofing of San Diego, Inc.</p>
+    <h1><span>Big enough to serve.</span><span>Small enough to care.</span></h1>
+    <p class="lead">Whether it's getting a new roof or repairing damage, we're here to help you every step of the way.</p>
+    <div class="ctas">
+      <a class="btn btn-violet" href="tel:6193347663"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (619) 334-7663</a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>4.9</strong> on GuildQuality · 40+ reviews</span></p>
+  </div>
+</section>
+<div class="rule" aria-hidden="true"></div>
+
+<section class="blocks"><div class="wrap">
+  <article class="block welcome">
+    <span class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    <h2>Welcome!</h2>
+    <p>Extreme Roofing of San Diego, Inc. has been around since 1999, so we really mean it when we say we're here to help you.</p>
+    <a class="more" href="#" onclick="return false">Read More</a>
+  </article>
+  <article class="block">
+    <h2>Services</h2>
+    <div class="card">
+      <a class="vanity" href="tel:6193347663">(619) 334-ROOF</a>
+      <span class="lic2">LIC# 769388</span>
+      <span class="site">extremeroofs.com</span>
+    </div>
+    <div class="tags"><span>Residential</span><span>Commercial</span></div>
+    <a class="more" href="#" onclick="return false">Read More</a>
+  </article>
+  <article class="block">
+    <h2>Boneyard</h2>
+    <p class="big">2008<small>Our tile boneyard</small></p>
+    <p>Our tile boneyard started in 2008, and has grown to one of the largest in Southern California.</p>
+    <a class="more" href="#" onclick="return false">Read More</a>
+  </article>
+</div></section>
+
+<section class="work" aria-label="Our roofs"><div class="wrap">
+  <figure><img src="img/stone-house.jpg" alt="Tile roof on a stone-towered home" width="1278" height="629"></figure>
+  <figure><img src="img/yellow-house.jpg" alt="Tile roof on a large yellow home with a flagpole" width="1280" height="640"></figure>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Contact Us</h2>
+    <dl>
+      <div><dt>Phone</dt><dd><a class="bigtel" href="tel:6193347663">(619) 334-7663</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:info@extremeroofs.com">info@extremeroofs.com</a></dd></div>
+      <div><dt>Address</dt><dd>11213 El Nopal<br>Lakeside, CA 92040</dd></div>
+      <div><dt>Contractor License Number</dt><dd>769388</dd></div>
+    </dl>
+  </div>
+  <div class="connect">
+    <h3>Stay Connected</h3>
+    <a class="fb" href="https://www.facebook.com/Extreme-Roofing-of-San-Diego-Inc-170597429694338/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#1877f2"/><path d="M16.5 24v-9h3l.5-3.5h-3.5V9.3c0-1 .3-1.7 1.8-1.7H20V4.5c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.6h-3V15h3v9z" fill="#fff"/></svg>Facebook</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">Boneyard</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <p>Copyright © 2026 Extreme Roofing of San Diego, Inc. | All Rights Reserved</p>
+</div></footer>
+
+<a class="callbar" href="tel:6193347663"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (619) 334-7663</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
