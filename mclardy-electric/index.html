@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>McLardy Electric | Sandy McLardy Electrician, Athens, ME | (207) 209-8184</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#cc4426; --red-2:#e05c4e; --red-dk:#a8341b; --blush:#fdecea; --blush-2:#f8d9d5;
+  --coal:#16181b; --coal-2:#202327; --coal-3:#2c3036; --ink:#1c1d1f; --muted:#5d6166; --line:#e9e2df; --paper:#faf7f5;
+  --sans:"Barlow", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+h1,h2,h3{text-wrap:balance}
+.bolt{width:14px;height:18px;fill:currentColor;flex:none}
+
+/* header */
+header.top{background:#fff;border-top:6px solid var(--red)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:118px}
+.logo img{width:206px}
+.head-right{text-align:right}
+.head-right .lines{font:700 15px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.head-right .tel{font:800 32px/1 var(--sans);color:var(--ink);text-decoration:none;letter-spacing:.01em}
+.head-right .tel:hover{color:var(--red)}
+
+nav.bar{background:var(--coal);position:sticky;top:0;z-index:30;border-bottom:3px solid var(--red)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:54px;position:relative}
+nav.bar ul{display:flex;list-style:none}
+nav.bar li a{display:block;padding:17px 20px;font:700 15px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#d9dadc;text-decoration:none}
+nav.bar li:first-child a{padding-left:0}
+nav.bar li a:hover{color:#fff}
+.bar-tel{display:inline-flex;align-items:center;gap:8px;font:800 17px/1 var(--sans);color:#fff;text-decoration:none}
+.bar-tel .ph{color:var(--red-2)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-left:-10px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero */
+.hero{background:radial-gradient(900px 520px at 100% 0%,rgba(204,68,38,.22),rgba(204,68,38,0) 70%),var(--coal);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 580px;gap:56px;align-items:center;padding-top:72px;padding-bottom:84px}
+.eyebrow{display:flex;align-items:center;gap:10px;font:700 15px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#f2a596;margin-bottom:18px}
+.eyebrow .bolt{color:var(--red-2)}
+.hero h1{font:italic 900 clamp(54px,6.2vw,84px)/.95 var(--sans);letter-spacing:-.015em;margin-bottom:22px}
+.hero h1 span{color:var(--red-2)}
+.lines{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:700 18px/1.3 var(--sans);color:#fff;margin-bottom:22px}
+.lines i{width:6px;height:6px;border-radius:50%;background:var(--red-2)}
+.hero .lead{font-size:20px;color:#c4c7cb;max-width:30em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:4px;font:800 18px/1 var(--sans);letter-spacing:.01em;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dk)}
+.btn-line{border:2px solid rgba(255,255,255,.28);color:#fff}
+.btn-line:hover{border-color:#fff}
+.trust{display:grid;gap:10px;font:500 16px/1.35 var(--sans);color:#aeb2b7}
+.trust p{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.trust .stars{color:#f6b73c;letter-spacing:2px;font-size:19px}
+.trust strong{color:#fff;font-weight:700}
+.trust .bolt{color:var(--red-2);width:12px;height:16px}
+.trust p.lic{flex-wrap:nowrap;align-items:flex-start}
+.trust p.lic .bolt{margin-top:1px}
+.shot{position:relative}
+.shot img{width:100%;border-radius:6px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.shot figcaption{position:absolute;left:16px;bottom:16px;background:rgba(22,24,27,.86);color:#fff;font:600 14.5px/1.2 var(--sans);padding:9px 13px;border-radius:3px;border-left:3px solid var(--red-2)}
+.shot::before{content:"";position:absolute;left:-28px;top:38px;bottom:38px;width:3px;background:var(--red);border-radius:2px}
+.shot::after{content:"";position:absolute;left:-34px;top:30px;width:15px;height:15px;border-radius:50%;border:3px solid var(--red);background:var(--coal)}
+
+/* badges */
+.badges{background:var(--blush);border-bottom:1px solid var(--blush-2)}
+.badges .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-top:28px;padding-bottom:28px}
+.badges .imgs{display:flex;align-items:center;gap:26px}
+.badges .imgs img{height:118px;width:auto}
+.badges p{font:700 22px/1.25 var(--sans);color:var(--ink);max-width:15em}
+.badges p a{color:var(--red-dk);text-decoration:none;border-bottom:2px solid #f0b2a6}
+.badges p small{display:block;font:500 15px/1.4 var(--sans);color:var(--muted);margin-top:4px}
+
+/* sections */
+.sec{padding:100px 0}
+h2{display:flex;align-items:center;gap:14px;font:italic 800 clamp(34px,3.6vw,46px)/1.05 var(--sans);letter-spacing:-.01em;color:var(--ink);margin-bottom:30px}
+h2 .plug{flex:none;display:flex;align-items:center;gap:0}
+h2 .plug b{width:26px;height:3px;background:var(--red);display:block}
+h2 .plug i{width:14px;height:14px;border:3px solid var(--red);border-radius:50%;display:block}
+
+.about .wrap{display:grid;grid-template-columns:1fr 520px;gap:72px;align-items:center}
+.quote{font:italic 800 clamp(34px,3.8vw,50px)/1.08 var(--sans);color:var(--red);margin-bottom:28px;letter-spacing:-.01em}
+.about p{color:#3a3d41;max-width:34em}
+.about p+p{margin-top:18px}
+.about .first{font-size:21px;color:var(--ink);font-weight:500}
+.about figure img{border-radius:6px}
+.cap{font:600 15px/1.35 var(--sans);color:var(--muted);margin-top:12px;display:flex;align-items:flex-start;gap:8px}
+.cap .bolt{color:var(--red);width:11px;height:15px;margin-top:2px}
+
+.services{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.services .wrap{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:start}
+.svc{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.svc li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:4px;padding:20px 22px;font-size:17px;line-height:1.45;color:#45494e}
+.svc li strong{display:block;font:800 20px/1.2 var(--sans);color:var(--ink);margin-bottom:5px}
+.services .side{position:sticky;top:90px;display:grid;gap:22px;justify-items:start}
+.mascot{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px;box-shadow:0 18px 30px -24px rgba(0,0,0,.45);transform:rotate(-1.5deg)}
+.services .mascot img{display:block;width:229px;max-width:100%;border-radius:3px;box-shadow:none}
+.services figure img{width:300px;border-radius:6px;box-shadow:0 24px 40px -28px rgba(0,0,0,.5)}
+
+.gallery{background:var(--coal);color:#fff}
+.gallery h2{color:#fff}
+.gallery h2 .plug i{background:var(--coal)}
+.gcap{font:600 14.5px/1.35 var(--sans);color:#aeb2b7;margin-top:10px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.ba figure{position:relative}
+.ba img{width:100%;border-radius:4px}
+.ba .tag{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font:800 14px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:3px}
+.ba .tag.after{background:#fff;color:var(--ink)}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px}
+.bento figure:first-child{grid-column:span 2;grid-row:span 2}
+.bento img{width:100%;aspect-ratio:832/497;object-fit:cover;border-radius:4px}
+.bento figure:first-child img{height:calc(100% - 30px);aspect-ratio:auto}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.strip .gcap{font-size:13.5px}
+
+.reviews .wrap>.top{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:36px}
+.reviews h2{margin:0}
+.more{font:800 16px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--red-dk);text-decoration:none;border-bottom:2px solid #f0b2a6;padding-bottom:4px}
+.rv{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;align-items:start}
+.rv blockquote{background:var(--blush);border-radius:6px;padding:28px 30px;position:relative}
+.rv .s{grid-column:span 2;align-self:stretch}
+.rv .l{grid-column:span 3}
+.rv blockquote::before{content:"\201C";position:absolute;right:22px;top:6px;font:italic 900 80px/1 var(--sans);color:#f2bdb3}
+.rv .proj{padding-right:40px;font:800 14px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--red-dk);margin-bottom:8px}
+.rv p{font-size:18px;color:#34373b;position:relative}
+.rv cite{display:block;margin-top:14px;font:700 16px/1.3 var(--sans);font-style:normal;color:var(--ink)}
+
+.hours{background:var(--coal);color:#e5e6e8;padding:96px 0}
+.hours .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.hours h2{color:#fff}
+.hours h2 .plug i{background:var(--coal)}
+dl.hrs{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.14)}
+dl.hrs div{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+dl.hrs dt{font:700 15px/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#aeb2b7}
+dl.hrs dd{font-size:18px;color:#fff}
+dl.hrs dd strong{font-weight:700}
+dl.hrs dd small{display:block;font-size:16px;color:#aeb2b7;margin-top:2px}
+.area{margin-top:22px;font-size:19px;color:#fff;display:flex;gap:10px;align-items:center}
+.area .bolt{color:var(--red-2)}
+.welcome{background:var(--coal-2);border:1px solid var(--coal-3);border-top:4px solid var(--red);border-radius:6px;padding:34px 34px 36px}
+.welcome p{font-size:19px;color:#d4d6d9}
+.welcome p a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
+.welcome .bigphone{display:block;font:italic 900 clamp(40px,4.4vw,56px)/1 var(--sans);color:#fff;text-decoration:none;margin:20px 0 22px;letter-spacing:-.01em}
+.welcome .bigphone:hover{color:var(--red-2)}
+.welcome .lic{font:600 15px/1.4 var(--sans);color:#aeb2b7;margin-top:22px;padding-top:18px;border-top:1px solid var(--coal-3)}
+
+footer{background:#0f1012;color:#a2a6ab;font:500 15px/1.6 var(--sans);border-top:3px solid var(--red)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding-top:26px;padding-bottom:28px}
+footer a{color:#fff;text-decoration:none}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:1fr 470px;gap:48px}
+  .about .wrap{grid-template-columns:1fr 440px;gap:48px}
+  .services .wrap{grid-template-columns:1fr 240px;gap:40px}
+  .services figure img{width:240px}
+  .badges .imgs img{height:100px}
+  nav.bar li a{padding:17px 14px;font-size:14px}
+}
+@media (max-width:900px){
+  nav.bar ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--coal-2);padding:6px 32px 16px;box-shadow:0 16px 24px -16px rgba(0,0,0,.6)}
+  nav.bar ul.open{display:flex}
+  nav.bar li a,nav.bar li:first-child a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .burger{display:block}
+  .hero .wrap,.about .wrap,.services .wrap,.hours .wrap{grid-template-columns:1fr;gap:48px}
+  .shot{max-width:640px}
+  .shot::before,.shot::after{display:none}
+  .badges .wrap{flex-direction:column;align-items:flex-start}
+  .services .side{position:static}
+  .strip{grid-template-columns:repeat(3,1fr)}
+  .rv{grid-template-columns:1fr}
+  .rv .s,.rv .l{grid-column:auto}
+}
+@media (max-width:600px){
+  body{font-size:17.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:84px}
+  .logo img{width:146px}
+  .head-right{display:none}
+  nav.bar ul{padding:6px 20px 16px}
+  .hero .wrap{padding-top:30px;padding-bottom:52px;gap:36px}
+  .eyebrow{font-size:12.5px;letter-spacing:.07em;margin-bottom:12px;gap:8px}
+  .hero h1{font-size:52px;margin-bottom:16px}
+  .lines{font-size:15.5px;gap:4px 8px;margin-bottom:16px}
+  .lines i{width:5px;height:5px}
+  .hero .lead{font-size:17.5px}
+  .ctas{flex-direction:column;margin:22px 0 18px}
+  .trust{font-size:14.5px}
+  .shot figcaption{left:10px;bottom:10px;font-size:13px}
+  .badges .imgs{gap:12px;flex-wrap:wrap}
+  .badges .imgs img{height:84px}
+  .badges p{font-size:19px}
+  .sec{padding:64px 0}
+  h2{gap:10px}
+  h2 .plug b{width:14px}
+  h2 .plug i{width:12px;height:12px}
+  .about .first{font-size:19px}
+  .svc{grid-template-columns:1fr;gap:10px}
+  .svc li{padding:16px 18px;font-size:16.5px}
+  .svc li strong{font-size:18.5px}
+  .services figure img{width:100%;max-width:300px}
+  .ba{gap:10px}
+  .ba .tag{top:8px;left:8px;font-size:12px;padding:6px 9px}
+  .bento{grid-template-columns:1fr 1fr;gap:10px}
+  .bento figure:first-child{grid-column:span 2;grid-row:auto}
+  .bento figure:first-child img{height:auto;aspect-ratio:832/497}
+  .bento figure:last-child{grid-column:span 2}
+  .gcap{font-size:13px}
+  .strip{gap:10px}
+  .strip .gcap{font-size:12.5px}
+  .reviews .wrap>.top{display:block}
+  .reviews .more{display:inline-block;margin-top:16px}
+  .rv blockquote{padding:22px 20px}
+  .rv p{font-size:17px}
+  .hours{padding:64px 0}
+  dl.hrs div{grid-template-columns:1fr;gap:2px}
+  .welcome{padding:26px 22px 28px}
+  .welcome .bigphone{font-size:40px}
+  .welcome .btn{display:flex;width:100%;font-size:16.5px;padding:16px 14px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--red);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 18px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3);border-top:2px solid var(--red-dk)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bolt" viewBox="0 0 14 18"><path d="M9 0L1 10.5h5L4.5 18 13 7H8z"/></symbol></svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="McLardy Electric, home"><img src="img/logo.png" alt="McLardy Electric" width="320" height="155"></a>
+  <div class="head-right">
+    <p class="lines">Custom Lighting - Generators - HVAC - Welding</p>
+    <a class="tel" href="tel:2072098184">(207) 209-8184</a>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Main"><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a href="#services">Services Offered</a></li>
+    <li><a href="#gallery">View Gallery</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#hours">Hours &amp; Service Area</a></li>
+  </ul>
+  <a class="bar-tel" href="tel:2072098184"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(207) 209-8184</a>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><svg class="bolt"><use href="#bolt"/></svg>Welcome to McLardy Electric, Athens, ME</p>
+    <h1>Just Do It <span>Right!</span></h1>
+    <p class="lines">Custom Lighting<i></i>Generators<i></i>HVAC<i></i>Welding</p>
+    <p class="lead">Our mission is to provide customers with honest, efficient electrical services at affordable prices.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:2072098184"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (207) 209-8184</a>
+      <a class="btn btn-line" href="mailto:simclardy@hotmail.com">Email us</a>
+    </div>
+    <div class="trust">
+      <p><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0</strong> on Google · 10+ reviews</span></p>
+      <p class="lic"><svg class="bolt"><use href="#bolt"/></svg><span>ME Lic # MS60022807, MA Master #23779-a, NJ Master #16406</span></p>
+    </div>
+  </div>
+  <figure class="shot">
+    <img src="img/generator-whole-house.jpg" alt="Generac standby generator installed beside a house" width="832" height="497">
+    <figcaption>Whole house generator installation</figcaption>
+  </figure>
+</div></section>
+
+<section class="badges" aria-label="HomeAdvisor"><div class="wrap">
+  <div class="imgs">
+    <a href="http://www.homeadvisor.com/rated.SandyMcLardyElectric.33016940.html" target="_blank" rel="noopener"><img src="img/ha-toprated.png" alt="HomeAdvisor Top Rated" width="160" height="157"></a>
+    <a href="http://www.homeadvisor.com/rated.SandyMcLardyElectric.33016940.html" target="_blank" rel="noopener"><img src="img/ha-elite.png" alt="HomeAdvisor Elite Service" width="164" height="157"></a>
+    <a href="http://www.homeadvisor.com/rated.SandyMcLardyElectric.33016940.html" target="_blank" rel="noopener"><img src="img/ha-screened.png" alt="HomeAdvisor Screened &amp; Approved" width="215" height="182"></a>
+  </div>
+  <p><a href="http://www.homeadvisor.com/rated.SandyMcLardyElectric.33016940.html" target="_blank" rel="noopener">Read our Ratings &amp; Reviews</a><small>on HomeAdvisor</small></p>
+</div></section>
+
+<section class="sec about"><div class="wrap">
+  <div>
+    <p class="quote">If it has to do with wires we do it.</p>
+    <p class="first">As a family business we are committed to maintaining the highest level of quality so you can feel confident that the job was done right.</p>
+    <p>McLardy Electric's background in welding, automotive repair, air-conditioning, electrical design and installation spans more than 25 years.</p>
+  </div>
+  <figure>
+    <img src="img/custom-welded-fixture.jpg" alt="Custom welded sign fixture for The Potter's House" width="832" height="497">
+    <figcaption class="cap"><svg class="bolt"><use href="#bolt"/></svg>Custom welded fixture by McLardy Electric</figcaption>
+  </figure>
+</div></section>
+
+<section class="sec services" id="services"><div class="wrap">
+  <div>
+    <h2><span class="plug" aria-hidden="true"><b></b><i></i></span>Services Offered</h2>
+    <ul class="svc">
+      <li><strong>Electrical Services</strong>single phase, residential and 3 phase commercial panel design, installation and repair.</li>
+      <li><strong>Wiring</strong>of residential and commercial buildings including remodeling.</li>
+      <li><strong>Networking and Flat TV Installations</strong>cable TV and ethernet (cat5, cat5e and cat6)</li>
+      <li><strong>Fans and ventilation</strong>attic exhaust systems, paddle fans and bathroom exhaust fans.</li>
+      <li><strong>Air-conditioning and Heating</strong>install and repair.</li>
+      <li><strong>Generator install, repair and design</strong></li>
+      <li><strong>Solar, Photovoltaic and Hydro System</strong>design and install.</li>
+      <li><strong>Custom Lighting Design</strong>radio rah, Leviton DHC, and more.</li>
+    </ul>
+  </div>
+  <div class="side">
+  <figure class="mascot">
+    <img src="img/zippy-services.jpg" alt="McLardy Electric's pig and wolf electricians at work on a panel" width="229" height="177">
+  </figure>
+  <figure>
+    <img src="img/panel-upgrade.jpg" alt="Upgraded electrical panel with new wiring" width="411" height="644">
+    <figcaption class="cap"><svg class="bolt"><use href="#bolt"/></svg>Electric panel upgrade/repair</figcaption>
+  </figure>
+  </div>
+</div></section>
+
+<section class="sec gallery" id="gallery"><div class="wrap">
+  <h2><span class="plug" aria-hidden="true"><b></b><i></i></span>View Gallery</h2>
+  <div class="ba">
+    <figure><img src="img/church-before.jpg" alt="Church interior before the remodel" width="610" height="497"><span class="tag">Before</span><figcaption class="gcap">Complete church remodel</figcaption></figure>
+    <figure><img src="img/church-after.jpg" alt="Church interior after the remodel, with new lighting" width="610" height="497"><span class="tag after">After</span><figcaption class="gcap">Finished product with lighting rebate-prescriptive lighting</figcaption></figure>
+  </div>
+  <div class="bento">
+    <figure><img src="img/solar-system.jpg" alt="Rows of solar panels" width="832" height="497"><figcaption class="gcap">We install solar systems</figcaption></figure>
+    <figure><img src="img/generator-installation.jpg" alt="Generac generator on a new pad" width="832" height="497"><figcaption class="gcap">Generator installation</figcaption></figure>
+    <figure><img src="img/generator-repair.jpg" alt="Generator engine under repair" width="832" height="497"><figcaption class="gcap">Generator repair</figcaption></figure>
+    <figure><img src="img/diesel-generator-repair.jpg" alt="Diesel generator set" width="832" height="497"><figcaption class="gcap">Diesel generator repair</figcaption></figure>
+    <figure><img src="img/parking-lot-lights.jpg" alt="Parking lot seen from a bucket lift" width="832" height="497"><figcaption class="gcap">A day with the birds repairing parking lot lights</figcaption></figure>
+    <figure><img src="img/industrial-pipe-work.jpg" alt="Steel beams and conduit in an industrial building" width="832" height="497"><figcaption class="gcap">Industrial pipe work</figcaption></figure>
+  </div>
+  <div class="strip">
+    <figure><img src="img/solar-meter.jpg" alt="Solar inverter and meter on a wall" width="411" height="548"><figcaption class="gcap">Solar meter installed to collect money from utility company</figcaption></figure>
+    <figure><img src="img/generator-smart-switch.jpg" alt="Generator transfer switch wiring" width="411" height="548"><figcaption class="gcap">Generator smart switch automatically sheds loads</figcaption></figure>
+    <figure><img src="img/exhaust-fan.jpg" alt="Large wall exhaust fan" width="411" height="548"><figcaption class="gcap">18,000 CFM exhaust fan installed</figcaption></figure>
+    <figure><img src="img/church-mini-split.jpg" alt="Mini-split unit high on a church wall" width="384" height="512"><figcaption class="gcap">Church HVAC mini-split unit installation</figcaption></figure>
+    <figure><img src="img/rooftop-compressor.jpg" alt="Air conditioning compressor on a flat roof" width="384" height="512"><figcaption class="gcap">Air conditioning compressor installed on flat roof with pitch pocket</figcaption></figure>
+    <figure><img src="img/outlet-in-tile.jpg" alt="Outlet set into wall tile" width="384" height="512"><figcaption class="gcap">Outlet installed in tile</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec reviews" id="reviews"><div class="wrap">
+  <div class="top">
+    <h2><span class="plug" aria-hidden="true"><b></b><i></i></span>Reviews</h2>
+    <a class="more" href="#" onclick="return false">Read more Reviews</a>
+  </div>
+  <div class="rv">
+    <blockquote class="s"><p>Sandy fixed my heat pump. It was a complicated fix but he was persistent and saved me thousands over the big HVAC company quoted. We had great heat all winter.</p><cite>Steve, Southampton, PA</cite></blockquote>
+    <blockquote class="s"><p class="proj">Project: Upgrade an Electrical Panel or Wiring</p><p>Worked with me on the timing, made solid recommendations on what was needed, completed work in a timely fashion, passed inspection with no issues or concerns. Great job.</p><cite>Barry, Lawrence, NJ</cite></blockquote>
+    <blockquote class="s"><p class="proj">Project: Install a Generator</p><p>Professional and responsive from start to finish</p><cite>Allan, Princeton Junction, NJ</cite></blockquote>
+    <blockquote class="l"><p>Sandy McLardy installed a Generac generator for our house in Princeton. The project was started and completed on time and on budget, it took 2.5 days from start to finish. Sandy recommended a good location for the generator and kept me informed of the progress of the installation along the way. When the project was completed everything was cleaned up. The generator installation passed all the required inspections with no problem. Throughout the process starting with ordering and delivery of the generator Sandy was always accessible by e-mail or phone. I would highly recommend Sandy.</p><cite>Jane, Philadelphia, PA</cite></blockquote>
+    <blockquote class="l"><p>Sandy McLardy installed a Generac automatic standby generator for our house in May of this year. We have had two power outages since then and the generator has kicked on and done what it should. He has also done some other electrical repairs in our house in addition to the generator. Sandy does excellent work. He answers phone calls and emails, arrives at the appointed time, keeps at a job until it is finished and cleans up afterwards. He listens to you and values your opinion, unlike some contractors who try to bamboozle you. His rates are reasonable and he tries to save you money rather than stuffing his own pockets. I would recommend him highly.</p><cite>Jen, Princeton Junction, NJ</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="hours" id="hours"><div class="wrap">
+  <div>
+    <h2><span class="plug" aria-hidden="true"><b></b><i></i></span>Hours &amp; Service Area</h2>
+    <dl class="hrs">
+      <div><dt>Monday - Friday</dt><dd><strong>8:00am - 5:00pm</strong></dd></div>
+      <div><dt>Saturdays</dt><dd><strong>2:00pm - 6:00pm</strong><small>By appointment ONLY, available upon request</small></dd></div>
+    </dl>
+    <p class="area"><svg class="bolt"><use href="#bolt"/></svg>We serve Athens and surrounding areas.</p>
+  </div>
+  <div class="welcome" id="contact">
+    <p>We welcome the opportunity to serve you, call Sandy McLardy at <a href="tel:2072098184">(207) 209-8184</a> for a FREE Consultation. Or email us at <a href="mailto:simclardy@hotmail.com">simclardy@hotmail.com</a></p>
+    <a class="bigphone" href="tel:2072098184">(207) 209-8184</a>
+    <a class="btn btn-red" href="tel:2072098184"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call for a FREE Consultation</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026, McLardy Electric, All Rights Reserved ~ Athens, ME 04912</span>
+  <span>Phone: <a href="tel:2072098184">207-209-8184</a> | email: <a href="mailto:simclardy@hotmail.com">simclardy@hotmail.com</a></span>
+</div></footer>
+
+<a class="callbar" href="tel:2072098184"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (207) 209-8184</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
