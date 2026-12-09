@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jason's Turbo Diesel Repair, LLC | Oregon, WI | (630) 334-0540</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --steel:#486390; --steel-2:#3b5480; --navy:#123466; --night:#0c1f3f;
+  --yellow:#f8e654; --gold:#daaa02; --gray:#f4f4f4; --gray-2:#ededed;
+  --ink:#16202e; --muted:#5a6676; --line:#dfe3ea;
+  --cond:"Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --sans:"IBM Plex Sans", "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:17.5px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header.top .wrap{display:flex;align-items:center;gap:26px;min-height:78px;position:relative}
+.word{text-decoration:none;color:var(--navy);font:800 26px/1 var(--cond);letter-spacing:.01em;text-transform:uppercase;white-space:nowrap}
+.word span{color:var(--steel);font-weight:600}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none}
+nav.main a{display:block;padding:10px 16px;font:700 18px/1 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--navy);text-decoration:none}
+nav.main a:hover{color:var(--steel)}
+nav.main a.current{background:var(--steel);color:var(--yellow);border-radius:3px}
+.head-call{display:inline-flex;align-items:center;gap:9px;font:800 22px/1 var(--cond);letter-spacing:.02em;color:var(--navy);text-decoration:none;white-space:nowrap}
+.head-call .ph{color:var(--steel)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin:0 -8px 0 auto}
+.burger span{display:block;width:26px;height:3px;background:var(--navy);margin:5px auto}
+
+/* hero: the theme's light-gray header with its wrenches, over the steel-blue swoosh */
+.hero{background:#f6f6f6;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:58px;padding-bottom:40px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font:700 16px/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:var(--steel)}
+.eyebrow:before{content:"";width:34px;height:3px;background:var(--gold)}
+.hero h1{font:800 clamp(52px,6.4vw,88px)/.92 var(--cond);text-transform:uppercase;color:var(--navy);letter-spacing:-.005em;margin:18px 0 18px}
+.hero h1 small{display:block;font-size:.42em;letter-spacing:.14em;color:var(--steel);margin-top:10px;font-weight:700}
+.tag{font:italic 700 clamp(25px,2.6vw,32px)/1.2 var(--cond);color:var(--ink);max-width:22em}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:28px 0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;background:var(--navy);color:#fff;text-decoration:none;font:800 23px/1 var(--cond);letter-spacing:.04em;padding:17px 26px;border-radius:4px;border-bottom:4px solid var(--gold);transition:background .15s}
+.btn:hover{background:var(--steel)}
+.btn .ph{width:20px;height:20px;color:var(--yellow)}
+.appt{font:700 19px/1.2 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--navy);border:2px solid var(--navy);padding:12px 14px;border-radius:4px}
+.rating{display:flex;align-items:center;gap:10px;font:500 15.5px/1.3 var(--sans);color:var(--muted)}
+.rating .st{color:var(--gold);letter-spacing:2px;font-size:17px}
+.rating strong{color:var(--ink)}
+.art{justify-self:end;width:100%;max-width:478px}
+.art img{width:100%;-webkit-mask-image:radial-gradient(ellipse 74% 72% at 54% 48%,#000 66%,transparent 100%);mask-image:radial-gradient(ellipse 74% 72% at 54% 48%,#000 66%,transparent 100%)}
+.swoosh{display:block;width:100%;height:70px;margin-top:-10px}
+
+/* year gauge band */
+.gauge{background:var(--steel);color:#fff;padding:6px 0 62px}
+.gauge .wrap{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.gauge p{font:600 clamp(22px,2.3vw,28px)/1.25 var(--cond);letter-spacing:.01em;max-width:15em}
+.gauge p b{color:var(--yellow);font-weight:800}
+.range{position:relative;padding-top:6px}
+.range .yrs{display:flex;justify-content:space-between;font:800 clamp(46px,5vw,64px)/1 var(--cond);color:#fff;letter-spacing:.01em}
+.range .bar{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--yellow),var(--gold));margin-top:14px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.range .bar:before,.range .bar:after{content:"";position:absolute;top:-8px;width:4px;height:30px;background:#fff;border-radius:2px}
+.range .bar:before{left:0}.range .bar:after{right:0}
+.range .ticks{display:flex;justify-content:space-between;margin-top:10px;padding:0 1px}
+.range .ticks i{width:2px;height:10px;background:rgba(255,255,255,.45)}
+
+/* offers */
+.sec{padding:92px 0}
+.kicker{display:inline-flex;align-items:center;gap:12px;font:700 16px/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:var(--steel);margin-bottom:14px}
+.kicker:before{content:"";width:34px;height:3px;background:var(--gold)}
+h2{font:800 clamp(36px,4vw,52px)/1 var(--cond);text-transform:uppercase;color:var(--navy);letter-spacing:.005em;margin-bottom:30px}
+.offers .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.offer{background:#fff;border:1px solid var(--line);border-top:5px solid var(--steel);border-radius:4px;padding:28px 28px 26px;box-shadow:0 18px 30px -26px rgba(18,52,102,.45)}
+.offer h3{font:700 25px/1.12 var(--cond);color:var(--navy);margin-bottom:14px;letter-spacing:.005em}
+.offer p{font-size:16.5px;color:#2b3646}
+.offer p strong{color:var(--navy)}
+
+/* what we do */
+.what{background:var(--gray);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.what .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.what .lead{font:600 clamp(24px,2.4vw,30px)/1.3 var(--cond);color:var(--navy);margin-bottom:18px}
+.what p{color:#2b3646;margin-bottom:16px}
+.rules{background:var(--night);color:#d7deea;border-radius:6px;padding:34px 34px 28px;position:relative}
+.rules h3{font:800 28px/1.1 var(--cond);text-transform:uppercase;color:var(--yellow);letter-spacing:.02em;margin-bottom:20px}
+.rules ul{list-style:none}
+.rules li{display:grid;grid-template-columns:30px 1fr;gap:14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.12);font-size:16.5px;line-height:1.55}
+.rules li:before{content:"";width:26px;height:26px;border-radius:50%;border:3px solid var(--yellow);background:linear-gradient(135deg,transparent 45%,var(--yellow) 45%,var(--yellow) 57%,transparent 57%);margin-top:1px;box-sizing:border-box}
+.rules li strong{color:#fff;font-weight:600}
+
+/* vendors */
+.vendors .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.vendors ul{list-style:none;border-top:2px solid var(--navy)}
+.vendors li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.vendors li b{font:700 22px/1.2 var(--cond);color:var(--navy);letter-spacing:.01em}
+.vendors li span{color:var(--muted);font-size:16px}
+.vendors li a{color:var(--steel);font-weight:600;text-decoration:none;border-bottom:2px solid var(--yellow)}
+.vendors li a:hover{color:var(--navy)}
+
+/* call band + contact */
+.call{background:var(--steel);color:#fff;position:relative;overflow:hidden}
+.call .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:84px;padding-bottom:84px}
+.call h2{color:#fff;margin-bottom:10px}
+.call .big{display:inline-block;font:800 clamp(52px,6vw,78px)/1 var(--cond);color:var(--yellow);text-decoration:none;letter-spacing:.01em;margin-bottom:22px}
+.call .big:hover{color:#fff}
+dl.c{display:grid;grid-template-columns:auto 1fr;gap:12px 22px;font-size:17px}
+dl.c dt{font:700 15px/1.6 var(--cond);letter-spacing:.16em;text-transform:uppercase;color:#c9d6ee}
+dl.c dd a{color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid var(--yellow)}
+.fine{background:rgba(0,0,0,.14);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:26px 26px 22px;font-size:14.5px;line-height:1.6;color:#dfe6f2}
+.fine b{display:block;font:700 15px/1 var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);margin-bottom:12px}
+
+footer{background:var(--night);color:#a9b6cb;font:400 14.5px/1.5 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 30px;padding-top:30px;padding-bottom:30px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font:700 17px/1.2 var(--cond);letter-spacing:.06em;text-transform:uppercase}
+footer a{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:1060px){
+  .burger{display:block}
+  .head-call{margin-left:auto}
+  .burger{margin-left:0}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:3px solid var(--steel);box-shadow:0 24px 30px -24px rgba(18,52,102,.5);margin:0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:6px 28px 16px}
+  nav.main a{padding:16px 0;border-bottom:1px solid var(--line);font-size:20px}
+  nav.main a.current{background:none;color:var(--steel)}
+  .offers .grid{grid-template-columns:1fr 1fr}
+  .offers .grid .offer:last-child{grid-column:1/-1}
+}
+@media (max-width:900px){
+  .hero .wrap,.what .wrap,.vendors .wrap,.call .wrap{grid-template-columns:1fr;gap:36px}
+  .art{justify-self:center;max-width:380px}
+  .gauge .wrap{grid-template-columns:1fr;gap:26px}
+}
+@media (max-width:600px){
+  body{font-size:16.5px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:64px}
+  .word{font-size:20px}
+  .head-call{display:none}
+  .burger{margin-left:auto}
+  nav.main ul{padding:4px 20px 14px}
+  .hero .wrap{padding-top:30px;padding-bottom:6px;gap:8px}
+  .eyebrow{font-size:14px}
+  .hero h1{font-size:52px;margin:14px 0 12px}
+  .tag{font-size:24px}
+  .ctas{flex-direction:column;align-items:stretch;gap:10px;margin:22px 0 16px}
+  .btn{font-size:24px}
+  .appt{text-align:center;font-size:17px}
+  .art{max-width:300px;margin-top:4px}
+  .swoosh{height:40px}
+  .gauge{padding-bottom:46px}
+  .sec{padding:60px 0}
+  .offers .grid{grid-template-columns:1fr}
+  .offer{padding:24px 20px 22px}
+  .rules{padding:28px 20px 22px}
+  .call .wrap{padding-top:60px;padding-bottom:60px}
+  dl.c{grid-template-columns:1fr;gap:4px}
+  dl.c dd{margin-bottom:10px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--navy);color:#fff;justify-content:center;align-items:center;gap:10px;height:60px;font:800 22px var(--cond);letter-spacing:.04em;text-decoration:none;box-shadow:0 -6px 18px rgba(12,31,63,.35);border-top:4px solid var(--gold)}
+  .callbar .ph{width:20px;height:20px;color:var(--yellow)}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <a class="word" href="#top">Jason's Turbo Diesel <span>Repair</span></a>
+  <nav class="main" id="nav" aria-label="Main"><ul>
+    <li><a class="current" href="#top">Home</a></li>
+    <li><a href="#" onclick="return false">Services</a></li>
+    <li><a href="#" onclick="return false">About Us</a></li>
+    <li><a href="#" onclick="return false">Contact Us</a></li>
+  </ul></nav>
+  <a class="head-call" href="tel:6303340540"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(630) 334-0540</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Oregon, WI 53575</span>
+      <h1>Jason's Turbo Diesel Repair<small>LLC.</small></h1>
+      <p class="tag">Fix VW TDI automobiles. Plain and simple that's what I do.</p>
+      <div class="ctas">
+        <a class="btn" href="tel:6303340540"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (630) 334-0540</a>
+        <span class="appt">Hours by Appointment ONLY!</span>
+      </div>
+      <p class="rating"><span class="st">★★★★★</span><span><strong>4.9</strong> on Google · 70+ reviews</span></p>
+    </div>
+    <figure class="art"><img src="img/wrenches.jpg" alt="A combination wrench and an adjustable wrench" width="478" height="308"></figure>
+  </div>
+  <svg class="swoosh" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 L0 52 C 420 44 900 30 1440 0 L1440 70 Z" fill="#486390"/></svg>
+</section>
+
+<section class="gauge" aria-label="Model years"><div class="wrap">
+  <p>We do most work on all <b>VW TDI Cars</b> from 1996 to 2015.</p>
+  <div class="range" aria-hidden="true">
+    <div class="yrs"><span>1996</span><span>2015</span></div>
+    <div class="bar"></div>
+    <div class="ticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</div></section>
+
+<section class="sec offers"><div class="wrap">
+  <span class="kicker">Clean diesels</span>
+  <h2>Call me and I can get it done ASAP.</h2>
+  <div class="grid">
+    <article class="offer">
+      <h3>So you decided to KEEP your "clean diesel"?</h3>
+      <p>Now is the time to get caught back up on the neglected maintenance.</p>
+    </article>
+    <article class="offer">
+      <h3>Tired of the $800-1000 bill for the 40-80K service on your new common rail car?</h3>
+      <p><strong>We are about half that amount.</strong> All 09-15' VW and Audi (semi) Clean diesels.</p>
+    </article>
+    <article class="offer">
+      <h3>Got a new 09' and up car? Have the intake flap code?</h3>
+      <p>Cheap and easy fix. Just message me. Don't spend $800 at the dealer.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="sec what"><div class="wrap">
+  <div>
+    <span class="kicker">What We Do</span>
+    <p class="lead">I MAY do some work on your Mercedes powered 3.0L Bluetec or BMW N47 4 cyl F30/31 chassis cars. Please ask for specifics.</p>
+    <p>I do not do everything for your car so please don't be offended if I turn away certain requests.</p>
+  </div>
+  <div class="rules">
+    <h3>Just a note to save you and me time.</h3>
+    <ul>
+      <li><span><strong>I DO NOT work on pickups or light duty semi trucks</strong> (Ford, Chevy, Dodge).</span></li>
+      <li><span><strong>I DO NOT SELL PARTS FOR YOU TO TAKE AND INSTALL.</strong> I am not a parts wholesale/retail operation. The parts I have are for installation in client cars only. If you need parts to fix your car, YOURSELF, I can refer you to many fine parts suppliers.</span></li>
+      <li><span><strong>We do NOT work on grease (VEGGIE OIL) cars.</strong> Don't even bother asking. That includes timing belts.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="sec vendors"><div class="wrap">
+  <div>
+    <span class="kicker">Parts</span>
+    <h2>Some vendors we do business with.</h2>
+  </div>
+  <ul>
+    <li><b>IDParts</b><span>your independent Diesel parts source · <a href="http://www.idparts.com/" target="_blank" rel="noopener">www.idparts.com</a></span></li>
+    <li><b>Drivebiwire</b><span>injector and service · <a href="http://www.dbwllc.net/" target="_blank" rel="noopener">www.dbwllc.net</a></span></li>
+    <li><b>Frostheater.com</b><span>VW coolant heaters · <a href="http://www.frostheater.com/" target="_blank" rel="noopener">www.frostheater.com</a></span></li>
+    <li><b>Zimbrick VW Middleton Parts</b><span>608-836-7777 · Have your VIN handy!</span></li>
+    <li><b>Napa, Oregon, WI</b><span>608-835-9922 · They have a large selection of TDI parts.</span></li>
+  </ul>
+</div></section>
+
+<section class="call" id="contact"><div class="wrap">
+  <div>
+    <h2>Call Us Today!</h2>
+    <a class="big" href="tel:6303340540">630-334-0540</a>
+    <dl class="c">
+      <dt>Email</dt><dd><a href="mailto:jasontdr@gmail.com">jasontdr@gmail.com</a></dd>
+      <dt>Location</dt><dd>Oregon, WI 53575</dd>
+    </dl>
+  </div>
+  <div class="fine">
+    Jason's Turbo Diesel Repair is in NO WAY affiliated with VWAG, VWofA or any of its dealer network, agents, associates or facilities. We do not warrant or extend any warranty service on parts or labor on any in warranty contract vehicles. The use of the words TDI and VW are here simply for representation of the cars we work on.
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">Services</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <span>Copyright 2011-2026 Jason's Turbo Diesel Repair, LLC. All rights reserved. · <a href="tel:6303340540">630-334-0540</a> · <a href="mailto:jasontdr@gmail.com">jasontdr@gmail.com</a></span>
+</div></footer>
+
+<a class="callbar" href="tel:6303340540"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (630) 334-0540</a>
+
+<script>
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
