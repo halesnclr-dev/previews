@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sanitech, Inc. | Janitorial Services | Montgomery, Alabama</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#01416f; --navy2:#00335a; --deep:#00243f; --blue:#0d63b5; --sky:#e9f2fa;
+  --orange:#f26a21; --orange2:#d9560f; --grey:#dedede;
+  --ink:#0f2233; --body:#3b4a57; --muted:#687784; --line:#dfe6ec;
+  --sans:"Open Sans", "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:18px;line-height:1.65;color:var(--body);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:18px;height:18px;fill:currentColor;flex:none}
+.kick{font:700 13px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+
+/* header */
+header.top{background:var(--deep);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+header.top .wrap{display:flex;align-items:center;gap:28px;min-height:84px}
+.logo img{width:230px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:2px}
+nav.main a{display:block;white-space:nowrap;padding:10px 14px;font:600 15.5px/1 var(--sans);color:#cfe0ee;text-decoration:none;border-radius:30px}
+nav.main a:hover{color:#fff;background:rgba(255,255,255,.08)}
+nav.main a.current{color:#fff;background:var(--blue)}
+.head-call{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;background:var(--orange);color:#fff;text-decoration:none;font:700 17px/1 var(--sans);padding:13px 18px;border-radius:30px}
+.head-call:hover{background:var(--orange2)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;margin-right:-8px}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto}
+
+/* hero: their broom pattern, wiped clean in a diagonal streak */
+.hero{position:relative;background:linear-gradient(180deg,#00467a,var(--navy) 60%,#013a63);color:#d6e5f2;overflow:hidden}
+.hero .pat{position:absolute;inset:0;background:url(img/pattern.jpg) center top/cover;-webkit-mask-image:linear-gradient(112deg,#000 0 46%,transparent 46% 74%,#000 74%);mask-image:linear-gradient(112deg,#000 0 46%,transparent 46% 74%,#000 74%)}
+.hero .streak{position:absolute;inset:0;background:linear-gradient(112deg,transparent 46%,rgba(255,255,255,.07) 46%,rgba(255,255,255,.02) 73.6%,transparent 73.6%);pointer-events:none}
+.hero .blade{position:absolute;top:-10%;bottom:-10%;left:74%;width:10px;background:linear-gradient(90deg,var(--orange),#ff9a5c);transform:skewX(-22deg);transform-origin:top;box-shadow:0 0 0 1px rgba(0,0,0,.08),-14px 0 30px rgba(255,255,255,.06);opacity:.95}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:84px}
+.hero .kick{color:#9cc7ec;display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.hero .kick:before{content:"";width:30px;height:3px;border-radius:2px;background:var(--orange)}
+.hero h1{font:800 clamp(44px,5.6vw,74px)/1.02 var(--sans);letter-spacing:-.025em;color:#fff;margin-bottom:22px}
+.hero h1 em{font-style:italic;color:var(--orange);display:block}
+.hero h1 span{display:block;text-wrap:balance}
+.hero .lead{font:600 21px/1.45 var(--sans);color:#e6f0f8;max-width:28em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 28px;border-radius:40px;font:700 18px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn-or{background:var(--orange);color:#fff;box-shadow:0 14px 26px -14px rgba(242,106,33,.9)}
+.btn-or:hover{background:var(--orange2)}
+.btn-bl{background:var(--blue);color:#fff;border:2px solid rgba(255,255,255,.18);padding:15px 26px}
+.btn-bl:hover{background:#1673cc}
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font:400 16px/1.3 var(--sans);color:#b9cfe2}
+.trust .stars{color:#ffc53d;letter-spacing:2px;font-size:18px}
+.trust strong{color:#fff}
+.vanbox{position:relative;justify-self:center}
+.vanbox img{width:450px}
+.vanbox:after{content:"";position:absolute;left:12%;right:12%;bottom:6px;height:18px;border-radius:50%;background:rgba(0,0,0,.25);filter:blur(10px);z-index:-1}
+
+/* welcome */
+.sec{padding:96px 0}
+h2{font:800 clamp(30px,3.3vw,42px)/1.12 var(--sans);letter-spacing:-.02em;color:var(--ink)}
+h2 em{font-style:italic;color:var(--blue)}
+.welcome .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
+.welcome .text p{margin-top:20px;font-size:18.5px}
+.welcome .text p:first-of-type{font-size:20px;color:var(--ink)}
+.side{display:grid;gap:22px}
+.frame{background:#fff;border:5px solid var(--grey);border-radius:4px;box-shadow:0 24px 40px -30px rgba(0,36,63,.6);justify-self:start;position:relative}
+.frame img{width:290px}
+.frame:after{content:"";position:absolute;right:-14px;bottom:-14px;width:60px;height:60px;border-right:5px solid var(--orange);border-bottom:5px solid var(--orange);border-radius:0 0 6px 0}
+.plan{background:var(--sky);border-radius:14px;padding:28px 28px 30px;border-left:6px solid var(--orange)}
+.plan p{font:700 21px/1.4 var(--sans);color:var(--ink);margin-bottom:20px}
+.plan .btn{padding:15px 24px;font-size:17px}
+
+/* services */
+.services{background:var(--sky);position:relative;overflow:hidden}
+.services .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:start}
+.services h2{margin-bottom:28px}
+.list{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.list li{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;font:600 16.5px/1.3 var(--sans);color:var(--ink);box-shadow:0 10px 20px -18px rgba(0,36,63,.5)}
+.list svg{width:22px;height:22px;flex:none;color:var(--orange)}
+.svc{background:linear-gradient(160deg,#0e6fc8,#0a4f93);border:5px solid var(--grey);border-radius:6px;color:#fff;padding:30px 28px;position:relative;overflow:hidden;box-shadow:0 30px 50px -34px rgba(0,36,63,.8)}
+.svc:before{content:"";position:absolute;inset:0;background:linear-gradient(112deg,transparent 52%,rgba(255,255,255,.08) 52% 70%,transparent 70%)}
+.svc h3{position:relative;font:800 34px/1 var(--sans);color:var(--orange);letter-spacing:-.02em;margin-bottom:18px}
+.svc ul{position:relative;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:9px 16px;margin-bottom:26px}
+.svc li{font:600 16px/1.3 var(--sans)}
+.svc p{position:relative;font:700 21px/1.25 var(--sans);margin-bottom:18px}
+.svc .btn{position:relative;padding:13px 22px;font-size:16px}
+
+/* call band */
+.call{background:var(--deep);color:#cfe0ee;position:relative;overflow:hidden}
+.call .pat{position:absolute;inset:0;background:url(img/pattern.jpg) center/cover;opacity:.55;-webkit-mask-image:linear-gradient(112deg,#000 0 30%,transparent 30% 52%,#000 52%);mask-image:linear-gradient(112deg,#000 0 30%,transparent 30% 52%,#000 52%)}
+.call .wrap{position:relative;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-top:76px;padding-bottom:76px}
+.call .kick{color:#9cc7ec;margin-bottom:12px}
+.bigphone{display:inline-flex;align-items:center;gap:16px;font:800 clamp(42px,5.4vw,68px)/1 var(--sans);letter-spacing:-.03em;color:#fff;text-decoration:none}
+.bigphone:hover{color:var(--orange)}
+.call .where{margin-top:12px;font-size:18px}
+.call .btns{display:flex;flex-wrap:wrap;gap:12px}
+
+footer{background:#001a2e;color:#7f97ab;font:400 15px/1.6 var(--sans)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 32px;padding-top:28px;padding-bottom:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:#fff;text-decoration:none;font-weight:600}
+footer nav a:hover{color:var(--orange)}
+
+.callbar{display:none}
+
+@media (max-width:1100px){
+  nav.main a{padding:10px 10px;font-size:15px}
+  .head-call{display:none}
+  .vanbox img{width:400px}
+}
+@media (max-width:960px){
+  .burger{display:block}
+  nav.main ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--deep);padding:6px 32px 18px;box-shadow:0 18px 26px -18px rgba(0,0,0,.5);border-top:1px solid rgba(255,255,255,.08)}
+  nav.main ul.open{display:flex}
+  nav.main a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:17px;border-radius:0}
+  nav.main a.current{background:none;color:var(--orange)}
+  .hero .wrap{grid-template-columns:1fr;gap:36px}
+  .vanbox{justify-self:start}
+  .hero .blade{left:82%}
+  .welcome .wrap,.services .wrap{grid-template-columns:1fr;gap:40px}
+  .side{grid-template-columns:auto 1fr;align-items:center}
+  .list{grid-template-columns:repeat(2,1fr)}
+  .svc{max-width:520px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:62px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:68px}
+  .logo img{width:176px}
+  nav.main ul{padding:4px 20px 14px}
+  .hero .pat{-webkit-mask-image:linear-gradient(112deg,#000 0 58%,transparent 58% 86%,#000 86%);mask-image:linear-gradient(112deg,#000 0 58%,transparent 58% 86%,#000 86%)}
+  .hero .streak{background:linear-gradient(112deg,transparent 58%,rgba(255,255,255,.07) 58%,rgba(255,255,255,.02) 85.6%,transparent 85.6%)}
+  .hero .blade{display:none}
+  .hero .kick .js{display:none}
+  .hero .wrap{padding-top:34px;padding-bottom:44px;gap:26px}
+  .hero .kick{font-size:12px;letter-spacing:.12em;margin-bottom:14px}
+  .hero .kick:before{width:20px}
+  .hero h1{font-size:40px;margin-bottom:14px}
+  .hero .lead{font-size:18px}
+  .ctas{margin:22px 0 16px}
+  .ctas .btn{width:100%}
+  .btn-bl{display:none}
+  .trust{font-size:15px}
+  .vanbox img{width:330px}
+  .sec{padding:60px 0}
+  .welcome .text p:first-of-type{font-size:18.5px}
+  .side{grid-template-columns:1fr}
+  .frame img{width:270px}
+  .plan{padding:22px 20px 24px}
+  .plan p{font-size:19px}
+  .plan .btn{width:100%}
+  .list{grid-template-columns:1fr;gap:8px}
+  .list li{padding:12px 14px;font-size:16px}
+  .svc{padding:24px 20px}
+  .svc h3{font-size:30px}
+  .svc ul{gap:8px 12px}
+  .svc li{font-size:15px}
+  .call .wrap{padding-top:56px;padding-bottom:56px}
+  .bigphone{font-size:44px}
+  .call .btns,.call .btns .btn{width:100%}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;height:62px;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;font:800 19px var(--sans);text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.3);border-top:3px solid var(--deep)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="tel" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1z" fill="currentColor"/><circle cx="19.5" cy="4.5" r="1.8" fill="currentColor"/></symbol>
+</defs></svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Sanitech, home"><img src="img/sanitech-logo.png" alt="Sanitech Inc. Janitorial Services" width="386" height="89"></a>
+  <nav class="main" aria-label="Main">
+    <ul id="menu">
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">About Us</a></li>
+      <li><a href="#" onclick="return false">Our Services</a></li>
+      <li><a href="#" onclick="return false">Quote Request</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+  </nav>
+  <a class="head-call" href="tel:3343955722"><svg class="ph"><use href="#tel"/></svg>334-395-5722</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero">
+  <div class="pat" aria-hidden="true"></div><div class="streak" aria-hidden="true"></div><div class="blade" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <p class="kick"><span class="js">Janitorial Services ·</span><span>Montgomery, Alabama</span></p>
+      <h1><span>If your office is a wreck,</span> <em>call Sanitech!</em></h1>
+      <p class="lead">Complete janitorial care for commercial spaces.</p>
+      <div class="ctas">
+        <a class="btn btn-or" href="tel:3343955722"><svg class="ph"><use href="#tel"/></svg>Call 334-395-5722</a>
+        <a class="btn btn-bl" href="#" onclick="return false">Request Quote</a>
+      </div>
+      <p class="trust"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0</strong> on Google · 6 reviews</span></p>
+    </div>
+    <div class="vanbox"><img src="img/van.png" alt="The Sanitech van: If your office is a wreck, call Sanitech. 334-395-5722" width="450" height="212"></div>
+  </div>
+</section>
+
+<section class="sec welcome"><div class="wrap">
+  <div class="text">
+    <h2>Sanitech, Inc. - <em>Solving every janitorial need.</em></h2>
+    <p>Centrally located in Montgomery, Alabama, Sanitech, Inc. has been providing exceptional commercial and industrial cleaning services for over two decades with a professionally trained staff who take pride in providing clean, professional work environments.</p>
+    <p>Our reputation has been built on providing exceptional janitorial services throughout Alabama - regardless of the size of your business. Try us once and see for yourself that we're the only janitorial cleaning contractor you will ever need.</p>
+  </div>
+  <div class="side">
+    <figure class="frame"><img src="img/floor-care.jpg" alt="Floor care with a buffing machine in an office lobby" width="290" height="196"></figure>
+    <div class="plan">
+      <p>Let us customize a janitorial service plan that has exactly what you need and is within your budget!</p>
+      <a class="btn btn-or" href="#" onclick="return false">Request Quote</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec services"><div class="wrap">
+  <div>
+    <h2>Our commercial cleaning services include:</h2>
+    <ul class="list">
+      <li><svg><use href="#spark"/></svg>Day porter service</li>
+      <li><svg><use href="#spark"/></svg>Detail cleaning</li>
+      <li><svg><use href="#spark"/></svg>Carpet cleaning</li>
+      <li><svg><use href="#spark"/></svg>Tile floor maintenance</li>
+      <li><svg><use href="#spark"/></svg>Ground maintenance</li>
+      <li><svg><use href="#spark"/></svg>Parking lot clean up</li>
+      <li><svg><use href="#spark"/></svg>Restroom sanitation</li>
+      <li><svg><use href="#spark"/></svg>Break room/kitchen sanitation</li>
+      <li><svg><use href="#spark"/></svg>Window cleaning</li>
+      <li><svg><use href="#spark"/></svg>Paper products</li>
+      <li><svg><use href="#spark"/></svg>Cleaning supplies</li>
+      <li><svg><use href="#spark"/></svg>Power washing</li>
+      <li><svg><use href="#spark"/></svg>Landscaping</li>
+      <li><svg><use href="#spark"/></svg>Light bulb maintenance</li>
+      <li><svg><use href="#spark"/></svg>Construction clean up</li>
+    </ul>
+  </div>
+  <aside class="svc">
+    <h3>Services</h3>
+    <ul>
+      <li>Floor Stripping</li><li>Day Porter</li>
+      <li>Floor Waxing</li><li>General Cleaning</li>
+      <li>Carpet Cleaning</li><li>Spring Cleaning</li>
+      <li>Janitorial Services</li><li>...and more!</li>
+    </ul>
+    <p>Ask about our scheduled services.</p>
+    <a class="btn btn-or" href="#" onclick="return false">Learn more</a>
+  </aside>
+</div></section>
+
+<section class="call" id="contact">
+  <div class="pat" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <p class="kick">Sanitech, Inc. · Janitorial Services</p>
+      <a class="bigphone" href="tel:3343955722">334-395-5722</a>
+      <p class="where">Montgomery, Alabama</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn-or" href="tel:3343955722"><svg class="ph"><use href="#tel"/></svg>Call Sanitech</a>
+      <a class="btn btn-bl" href="#" onclick="return false">Request Quote</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="#top">Home</a>
+    <a href="#" onclick="return false">About Us</a>
+    <a href="#" onclick="return false">Our Services</a>
+    <a href="#" onclick="return false">Quote Request</a>
+    <a href="#" onclick="return false">Contact Us</a>
+  </nav>
+  <span>Copyright 2026, Sanitech Inc.</span>
+</div></footer>
+
+<a class="callbar" href="tel:3343955722"><svg class="ph"><use href="#tel"/></svg>Call 334-395-5722</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
