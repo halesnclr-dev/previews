@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vasoli Electric Co., Inc. | Oreland, PA | 215-886-1000</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --orange:#f7931d; --orange-d:#d9790b; --vred:#ff5e02; --amber:#fdcb7a;
+  --char:#1f1f1f; --char-2:#2c2c2c; --char-3:#444; --ink:#1a1a1a; --muted:#5a5650; --line:#e3ded5; --paper:#f6f3ee;
+  --serif:"Libre Caslon Text", "Times New Roman", Times, serif;
+  --sans:"IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{width:19px;height:19px;fill:currentColor;flex:none}
+.nw{white-space:nowrap}
+
+/* diamond motif, from their logo and banner */
+.dia{display:inline-block;width:12px;height:12px;background:var(--orange);transform:rotate(45deg);flex:none}
+.dia-row{display:flex;justify-content:center;gap:16px;padding:0}
+.dia-row i{display:block;width:8px;height:8px;background:var(--orange);transform:rotate(45deg);opacity:.9}
+.dia-row i:nth-child(odd){background:transparent;outline:1.5px solid var(--orange);outline-offset:-1.5px}
+
+/* header */
+header.top{border-top:5px solid #e8840f;background:
+  repeating-linear-gradient(60deg,rgba(255,255,255,.22) 0 1px,transparent 1px 14px),
+  repeating-linear-gradient(-60deg,rgba(255,255,255,.22) 0 1px,transparent 1px 14px),
+  radial-gradient(40% 140% at 22% 50%,#fff3dc 0%,rgba(255,243,220,0) 70%),
+  linear-gradient(180deg,#ffd697,#fbb956)}
+header.top .wrap{display:flex;align-items:center;gap:26px;min-height:92px}
+.head-tel{margin-left:auto}
+.navbar{background:var(--char);position:sticky;top:0;z-index:40;border-bottom:3px solid var(--orange)}
+.navbar .wrap{display:flex;align-items:center;min-height:54px;position:relative}
+.bar-tel{display:none;align-items:center;gap:8px;margin-left:auto;color:#fff;text-decoration:none;font:600 17px/1 var(--sans)}
+.bar-tel .ph{color:var(--orange)}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);flex:none}
+.brand svg{width:80px;height:auto;flex:none;--d-out:#111;--d-in:#fff}
+.brand span{font:400 27px/1.1 var(--serif);letter-spacing:-.005em;white-space:nowrap}
+nav.main ul{display:flex;list-style:none;gap:0;margin-left:-14px}
+nav.main a{display:block;padding:18px 14px 17px;font:500 15.5px/1 var(--sans);color:#d8d3ca;text-decoration:none;white-space:nowrap}
+nav.main a:hover{color:#fff}
+nav.main a.current{color:#fff;background:var(--char-3)}
+.head-tel{display:inline-flex;align-items:center;gap:9px;background:var(--char);color:#fff;text-decoration:none;font:600 17px/1 var(--sans);padding:13px 16px;border-radius:2px;white-space:nowrap;flex:none}
+.head-tel .ph{color:var(--orange)}
+.head-tel:hover{background:#000}
+.burger{display:none;background:none;border:0;height:46px;cursor:pointer;color:#fff;font:600 15px/1 var(--sans);align-items:center;gap:10px;margin-left:-4px}
+.burger .bars{display:flex;flex-direction:column;gap:5px}
+.burger .bars span{display:block;width:22px;height:2px;background:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#ece8e1;padding:88px 0 96px;
+  background:
+    radial-gradient(60% 80% at 18% 30%,rgba(247,147,29,.16),transparent 65%),
+    repeating-linear-gradient(60deg,rgba(247,147,29,.06) 0 1px,transparent 1px 26px),
+    repeating-linear-gradient(-60deg,rgba(247,147,29,.06) 0 1px,transparent 1px 26px),
+    linear-gradient(180deg,#262626,#1b1b1b)}
+.hero .wrap{display:grid;grid-template-columns:1fr 330px;gap:80px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 14.5px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:22px}
+.hero h1{font:700 clamp(38px,4.6vw,60px)/1.12 var(--serif);color:#fff;letter-spacing:-.01em;margin-bottom:26px;max-width:15em}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.lead{font-size:19px;line-height:1.65;color:#cfc9bf;max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:2px;font:600 17.5px/1 var(--sans);text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn-orange{background:var(--orange);color:#1a1206}
+.btn-orange:hover{background:#ffa53a}
+.btn-line{border:1.5px solid #6b655d;color:#fff}
+.btn-line:hover{border-color:var(--orange)}
+.rating{display:flex;align-items:center;gap:12px;font:500 15.5px/1.3 var(--sans);color:#aaa399}
+.rating .stars{color:var(--orange);letter-spacing:2px;font-size:17px}
+.rating strong{color:#fff}
+
+.plates{background:#141414;border:1px solid #3a3a3a;padding:20px 20px 8px;position:relative;box-shadow:0 30px 50px -28px rgba(0,0,0,.8)}
+.plates::before{content:"";position:absolute;left:50%;top:-9px;width:16px;height:16px;margin-left:-8px;background:var(--orange);transform:rotate(45deg);box-shadow:0 0 0 5px #1d1d1d}
+.plates figure{margin-bottom:14px}
+.plates img{width:248px;height:78px;border:1px solid var(--orange);margin:0 auto}
+.plates figcaption{font:500 12.5px/1.3 var(--sans);letter-spacing:.04em;color:#8f887d;text-align:center;margin-top:7px}
+
+/* contact */
+.contact{padding:100px 0;background:var(--paper)}
+.contact .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:80px;align-items:center}
+.kicker{display:flex;align-items:center;gap:12px;font:600 14.5px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange-d);margin-bottom:16px}
+.contact h2{font:700 clamp(30px,3.4vw,44px)/1.18 var(--serif);color:var(--ink);letter-spacing:-.01em;margin-bottom:30px}
+.bigphone{display:inline-flex;align-items:center;gap:14px;font:600 clamp(34px,4vw,48px)/1 var(--sans);color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.bigphone svg{width:34px;height:34px;fill:var(--orange)}
+.bigphone:hover{color:var(--orange-d)}
+.contact .sub{margin-top:18px;font-size:17px;color:var(--muted)}
+.contact .sub a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--orange)}
+.card{background:var(--char);color:#e9e5de;padding:38px 38px 34px;position:relative}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--orange)}
+.card h3{font:700 26px/1.2 var(--serif);color:var(--orange);margin-bottom:22px}
+.card .co{font:600 19px/1.3 var(--sans);color:#fff;margin-bottom:6px}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:12px 18px;margin-top:22px;padding-top:22px;border-top:1px solid #3c3c3c;font-size:17.5px}
+.card dt{font-weight:600;color:#fff}
+.card dd a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(247,147,29,.6)}
+.card address{font-style:normal;font-size:17.5px;line-height:1.55;color:#d6d1c8}
+
+footer{background:#141414;color:#8f887d;font-size:14.5px;line-height:1.6}
+footer .dia-row{padding-top:34px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;padding-top:26px;padding-bottom:34px}
+footer .brand{color:#f2eee7}
+footer .brand svg{width:56px;--d-out:#fff;--d-in:#141414}
+footer .brand span{font-size:19px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer nav a{color:#d6d1c8;text-decoration:none}
+footer nav a:hover{color:var(--orange)}
+footer .fine{width:100%;padding-top:16px;border-top:1px solid #2c2c2c}
+
+.callbar{display:none}
+
+@media (max-width:1180px){
+  nav.main a{padding:18px 10px 17px;font-size:15px}
+  nav.main ul{margin-left:-10px}
+}
+@media (max-width:1060px){
+  nav.main{position:absolute;top:100%;left:0;right:0;margin:0;background:var(--char);display:none;padding:4px 32px 16px;border-bottom:3px solid var(--orange);box-shadow:0 18px 24px -18px rgba(0,0,0,.5)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;margin:0}
+  nav.main a{padding:16px 0;border-bottom:1px solid #3a3a3a;font-size:17px}
+  nav.main a.current{background:none;color:var(--orange)}
+  .burger{display:flex}
+  .hero .wrap{grid-template-columns:1fr 300px;gap:48px}
+}
+@media (max-width:860px){
+  .hero .wrap,.contact .wrap{grid-template-columns:1fr;gap:48px}
+  .plates{justify-self:start}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  header.top .wrap{min-height:70px;gap:10px}
+  .brand{gap:11px}
+  .brand svg{width:56px}
+  .brand span{font-size:21px}
+  .head-tel{display:none}
+  .bar-tel{display:inline-flex}
+  .navbar .wrap{min-height:50px}
+  nav.main{padding:4px 20px 14px}
+  .hero{padding:36px 0 56px}
+  .eyebrow{font-size:12.5px;letter-spacing:.13em;margin-bottom:14px;gap:10px}
+  .eyebrow .dia{width:9px;height:9px}
+  .hero h1{font-size:33px;line-height:1.16;margin-bottom:18px}
+  .lead{font-size:17px}
+  .ctas{margin:26px 0 20px}
+  .ctas .btn{flex:1 1 100%}
+  .ctas .btn-line{display:none}
+  .plates{justify-self:center;padding:18px 18px 6px}
+  .contact{padding:64px 0}
+  .contact .wrap{gap:40px}
+  .contact h2{font-size:28px}
+  .bigphone{font-size:36px}
+  .bigphone svg{width:28px;height:28px}
+  .card{padding:30px 24px 26px 28px}
+  .card h3{font-size:23px}
+  .card dl{font-size:16.5px}
+  footer .wrap{padding-bottom:30px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;height:62px;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#1a1206;text-decoration:none;font:700 19px/1 var(--sans);box-shadow:0 -6px 18px rgba(0,0,0,.3);border-top:2px solid var(--char)}
+  .callbar .ph{width:20px;height:20px}
+}
+</style>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="vlogo" viewBox="0 0 148 62"><path d="M74 0L148 31 74 62 0 31z" style="fill:var(--d-out,#111)"/><path d="M74 9.6L125 31 74 52.4 23 31z" style="fill:var(--d-in,#fff)"/><text x="74" y="44" text-anchor="middle" font-family="'Libre Caslon Text','Times New Roman',Times,serif" font-size="37" fill="#ff5e02">V</text></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Vasoli Electric Co., Inc., home"><svg viewBox="0 0 148 62" role="img" aria-label="Vasoli diamond V logo"><use href="#vlogo"/></svg><span>Vasoli Electric Co., Inc.</span></a>
+  <a class="head-tel" href="tel:2158861000"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>215-886-1000</a>
+</div></header>
+<div class="navbar"><div class="wrap">
+  <nav class="main" id="menu" aria-label="Main">
+    <ul>
+      <li><a class="current" href="#top">Home</a></li>
+      <li><a href="#" onclick="return false">History/Info</a></li>
+      <li><a href="#" onclick="return false">Member Organizations</a></li>
+      <li><a href="#" onclick="return false">Company Philosophy</a></li>
+      <li><a href="#" onclick="return false">Services</a></li>
+      <li><a href="#" onclick="return false">Client List</a></li>
+      <li><a href="#" onclick="return false">Contact Us</a></li>
+    </ul>
+  </nav>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span class="bars"><span></span><span></span><span></span></span>Menu</button>
+  <a class="bar-tel" href="tel:2158861000"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>215-886-1000</a>
+</div></div>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><span class="dia" aria-hidden="true"></span>Electrical Contractor · Oreland, PA</p>
+    <h1>Vasoli Electric has only one product, that being <em>Service.</em></h1>
+    <p class="lead">If it is important for you to select an Electrical Contractor who has a commitment to serving its customers and maintaining a distinguished track record of performance based on that Service; then we encourage your close examination of our past and present work experience.</p>
+    <div class="ctas">
+      <a class="btn btn-orange" href="tel:2158861000"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 215-886-1000</a>
+      <a class="btn btn-line" href="#contact">Contact us</a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0</strong> on Google · 2 reviews</span></p>
+  </div>
+  <div class="plates">
+    <figure><img src="img/building.jpg" alt="Vasoli Electric Co., Inc. Building" width="248" height="78"><figcaption>Vasoli Electric Co., Inc. Building</figcaption></figure>
+    <figure><img src="img/flag.jpg" alt="Stars and Stripes" width="248" height="78"><figcaption>Stars and Stripes</figcaption></figure>
+    <figure><img src="img/truck.jpg" alt="A Vasoli Electric Co., Inc. Truck" width="248" height="78"><figcaption>A Vasoli Electric Co., Inc. Truck</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <p class="kicker"><span class="dia" aria-hidden="true"></span>Vasoli Electric Co., Inc.</p>
+    <h2>Contact us to go over details of your Electrical Construction needs.</h2>
+    <a class="bigphone" href="tel:2158861000"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>215-886-1000</a>
+    <p class="sub"><a href="mailto:vasolielectric@vasoli.com">vasolielectric@vasoli.com</a></p>
+  </div>
+  <div class="card">
+    <h3>Contact Information</h3>
+    <p class="co">Vasoli Electric Co., Inc.</p>
+    <address>1430 Ulmer Ave, P.O. Box 89,<br>Oreland, PA 19075</address>
+    <dl>
+      <dt>Phone:</dt><dd><a href="tel:2158861000">215-886-1000</a></dd>
+      <dt>Fax:</dt><dd>215-886-0420</dd>
+      <dt>Email:</dt><dd><a href="mailto:vasolielectric@vasoli.com">vasolielectric@vasoli.com</a></dd>
+    </dl>
+  </div>
+</div></section>
+
+<footer>
+  <div class="dia-row" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <a class="brand" href="#top"><svg viewBox="0 0 148 62" aria-hidden="true"><use href="#vlogo"/></svg><span>Vasoli Electric Co., Inc.</span></a>
+    <nav aria-label="Footer">
+      <a href="#top">Home</a>
+      <a href="#" onclick="return false">History Info</a>
+      <a href="#" onclick="return false">Member Organizations</a>
+      <a href="#" onclick="return false">Company Philosophy</a>
+      <a href="#" onclick="return false">Services</a>
+      <a href="#" onclick="return false">Client List</a>
+      <a href="#" onclick="return false">Contact Us</a>
+    </nav>
+    <div class="fine">Copyright © 2026 Vasoli Electric Co., Inc.</div>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:2158861000"><svg class="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 215-886-1000</a>
+
+<script>
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
